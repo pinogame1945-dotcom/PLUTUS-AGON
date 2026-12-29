@@ -40,3 +40,29 @@ anything to GitHub Pages. It exports only aggregate information.
 This is a year benchmark; cross-year identity reconciliation, co-occurrence
 and incremental backfill are separate work. A later multi-year publisher
 should version snapshots and deliver years or time ranges independently.
+
+## Analysis revision 2: normalized compound labels
+
+The public layout remains schema 1; `analysis_revision: 2` distinguishes the
+changed vocabulary. Compare years only when analysis revisions match. The
+baseline noun-token denominator is unchanged (Sudachi C, as before).
+Adjacent noun spans are 2–6 morphemes; 4+ morphemes require a specific
+name/law/policy ending or explicit vocabulary. Selected nominal suffixes may
+complete names without contributing new baseline tokens. The 20-occurrence
+threshold still applies.
+
+Only explicitly reviewed aliases are normalized. Exact same-term overlapping
+morpheme spans count once; different concepts can overlap, and disjoint mentions
+count separately. Qualified short forms (e.g. foreign academic councils) are
+not automatically mapped to the domestic organization. Bare short forms use
+the domestic Diet-context interpretation; this remains a heuristic, not
+semantic entity disambiguation. Preserve meaningful protected terms.
+A fragment can be dropped only with direct containment evidence in a retained
+longer term and little independent lexical use. The benchmark summary reports
+matched alias spans before deduplication, number of overlapping matches removed,
+long-span matches, and selected canonical/fragment counts.
+
+For multi-year comparisons, regenerate each year with the same code and
+dictionary version. The exploratory workflow runs its selected years serially
+to avoid concurrent API collection; separate versioned artifacts preserve
+earlier revisions. No Pages deployment is performed.
