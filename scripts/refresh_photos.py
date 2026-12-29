@@ -36,6 +36,8 @@ MEMBER_ID=re.compile(r'^(衆議院|参議院)-[a-f0-9]{12}$')
 QID=re.compile(r'^Q[1-9][0-9]*$')
 MAX_BYTES=12*1024*1024
 PHOTO_DIM=384
+RULES_VERSION=2
+RETRY_ON_RULE_CHANGE={"identity_not_verified","no_unique_person_image","no_commons_download_url","image_unavailable"}
 Image.MAX_IMAGE_PIXELS=25_000_000
 
 
@@ -89,9 +91,15 @@ def claim_values(entity,prop):
     return values
 
 
-def page_candidates(member):
+def member_names(member):
     n=norm(member["name"])
-    return [n,n+" (政治家)",n+" ("+member["house"]+"議員)"]
+    match=re.fullmatch(r"([^\[\]]+)\[([^\[\]]+)\]",n)
+    return list(dict.fromkeys([match[1],match[2]] if match else [n]))
+
+
+def page_candidates(member):
+    return list(dict.fromkeys(t for n in member_names(member)
+                              for t in (n,n+" (政治家)",n+" ("+member["house"]+"議員)")))
 
 
 def verify_identity(member,entity):
@@ -101,7 +109,7 @@ def verify_identity(member,entity):
         return False
     names=[entity.get("labels",{}).get("ja",{}).get("value","")]
     names += [a.get("value","") for a in entity.get("aliases",{}).get("ja",[])]
-    if norm(member["name"]) not in {norm(n) for n in names}:
+    if not set(member_names(member)).intersection(norm(n) for n in names):
         return False
     readings=claim_values(entity,"P1814")
     if readings and member.get("kana") and kana(member["kana"]) not in {kana(n) for n in readings}:
@@ -121,14 +129,15 @@ def choose_candidate(member,pages,entities):
         return None,"ambiguous_identity" if len(candidates)>1 else "identity_not_verified"
     qid,e=next(iter(candidates.items()))
     images=claim_values(e,"P18")
+    individual=[x for x in images if re.search(r'\.(?:jpe?g|png|webp)$',x,re.I) and not GROUP.search(x)]
+    if images and not individual:return None,"image_not_individual_raster"
+    images=individual
     # If the preferred P18 is not unique, accept a Wikipedia lead image only if
     # it is one of the same verified person's explicit Wikidata P18 statements.
     if len(images)>1:
         page_images={file_key(p.get("pageimage","")) for p in pages if p.get("pageprops",{}).get("wikibase_item")==qid}
         images=[x for x in images if file_key(x) in page_images]
     if len(images)!=1:return None,"no_unique_person_image"
-    if not re.search(r'\.(?:jpe?g|png|webp)$',images[0],re.I) or GROUP.search(images[0]):
-        return None,"image_not_individual_raster"
     return {"wikidata_id":qid,"source_file":"File:"+images[0].removeprefix("File:")},None
 
 
@@ -183,17 +192,40 @@ def eligible_license(info):
             "title":meta_value(info,"ObjectName")},None
 
 
-def allowed_url(url,image=False):
-    try:u=urllib.parse.urlsplit(url)
-    except ValueError:return False
-    if u.scheme!="https" or u.username or u.password or u.port not in (None,443):return False
-    if image:return u.hostname=="upload.wikimedia.org" and u.path.startswith("/wikipedia/commons/")
+def allowed_url(url,image=False,allow_file_redirect=False):
+    try:
+        u=urllib.parse.urlsplit(url)
+        if u.scheme!="https" or u.username or u.password or u.port not in (None,443):return False
+    except (ValueError,TypeError,AttributeError):return False
+    if image:
+        if u.hostname=="upload.wikimedia.org" and u.path.startswith("/wikipedia/commons/"):return True
+        # Only the Commons file redirect endpoint, and only as an initial image request.
+        return (allow_file_redirect and u.hostname=="commons.wikimedia.org"
+                and u.path.startswith("/wiki/Special:Redirect/file/") and u.query=="width=330")
     return u.hostname in {"ja.wikipedia.org","www.wikidata.org","commons.wikimedia.org"} and u.path=="/w/api.php"
+
+
+def normalize_upload_url(url):
+    if not isinstance(url,str) or not url:return None
+    if url.startswith("//"):url="https:"+url
+    elif url.startswith("http://"):url="https://"+url[7:]
+    return url if allowed_url(url,True) else None
+
+
+def download_urls(info,canonical):
+    """Try the approved thumbnail, Commons' documented file redirect, then a small original."""
+    urls=[normalize_upload_url(info.get("thumburl"))]
+    if canonical.startswith("File:"):
+        title=canonical.removeprefix("File:").replace(" ","_")
+        urls.append("https://commons.wikimedia.org/wiki/Special:Redirect/file/"+urllib.parse.quote(title,safe="")+"?width=330")
+    if isinstance(info.get("size"),int) and 0<info["size"]<=MAX_BYTES:
+        urls.append(normalize_upload_url(info.get("url")))
+    return list(dict.fromkeys(u for u in urls if u))
 
 
 class SafeRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
-        is_image=urllib.parse.urlsplit(req.full_url).hostname=="upload.wikimedia.org"
+        is_image=allowed_url(req.full_url,True,allow_file_redirect=True)
         if not allowed_url(newurl,is_image):
             raise ValueError("Unexpected redirect destination")
         return super().redirect_request(req,fp,code,msg,headers,newurl)
@@ -214,7 +246,7 @@ class Client:
         time.sleep(seconds)
 
     def request(self,url,image=False):
-        if not allowed_url(url,image):raise ValueError("Unapproved URL")
+        if not allowed_url(url,image,allow_file_redirect=image):raise ValueError("Unapproved URL")
         for attempt in range(3):
             self.check()
             req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":"image/*" if image else "application/json"})
@@ -287,19 +319,23 @@ def render_image(raw):
 
 def status_due(state,member,day):
     if state.get("identity")!=identity(member):return True
+    if state.get("status") in RETRY_ON_RULE_CHANGE and state.get("rules_version",1)!=RULES_VERSION:return True
     try:return dt.date.fromisoformat(state["retry_after"])<=day
     except (KeyError,ValueError,TypeError):return True
 
 
 def record(state,member,day,status,detail=None,retry=14):
-    entry={"identity":identity(member),"status":status,"checked_at":day.isoformat(),"retry_after":(day+dt.timedelta(days=retry)).isoformat()}
+    entry={"identity":identity(member),"status":status,"checked_at":day.isoformat(),"retry_after":(day+dt.timedelta(days=retry)).isoformat(),"rules_version":RULES_VERSION}
     if detail:entry.update(detail)
     state[member["id"]]=entry
 
 
 def collect_batch(client,members,manifest,state,folder,day):
     titles=list(dict.fromkeys(t for m in members for t in page_candidates(m)))
-    result=client.api(WP,action="query",titles="|".join(titles),redirects=1,prop="pageprops|pageimages",ppprop="wikibase_item|disambiguation",piprop="name",pilicense="free",pilimit=50)
+    result={"query":{"pages":[],"normalized":[],"redirects":[]}}
+    for start in range(0,len(titles),48):
+        part=client.api(WP,action="query",titles="|".join(titles[start:start+48]),redirects=1,prop="pageprops|pageimages",ppprop="wikibase_item|disambiguation",piprop="name",pilicense="free",pilimit=50)
+        for key in result["query"]:result["query"][key].extend(part.get("query",{}).get(key,[]))
     page_map={m["id"]:find_pages(result,page_candidates(m)) for m in members}
     ids=sorted({p.get("pageprops",{}).get("wikibase_item","") for pages in page_map.values() for p in pages if QID.fullmatch(p.get("pageprops",{}).get("wikibase_item",""))})
     entities={}
@@ -352,16 +388,16 @@ def collect_batch(client,members,manifest,state,folder,day):
         old=manifest.get(mid)
         path=old.get("local_path","") if old and old.get("source_sha1")==sha and old.get("wikidata_id")==cand["wikidata_id"] and file_key(old.get("source_file"))==file_key(canonical) else ""
         if not IMAGE_FILE.fullmatch(path) or not (folder/path).is_file():
-            src=info.get("thumburl") or info.get("url")
-            if not src or not allowed_url(src,True):
-                manifest.pop(mid,None);record(state,m,day,"no_commons_download_url",cand);continue
-            try:
-                raw=client.request(src,image=True)
-                if raw is None and info.get("url")!=src and info.get("size",MAX_BYTES+1)<=MAX_BYTES and allowed_url(info.get("url",""),True):
-                    raw=client.request(info["url"],image=True)
-                image=render_image(raw)
-            except (ValueError,OSError,Image.DecompressionBombError) as e:
-                record(state,m,day,"image_unavailable",cand,retry=3)
+            urls=download_urls(info,canonical)
+            image=None
+            for src in urls:
+                try:
+                    image=render_image(client.request(src,image=True))
+                    break
+                except (ValueError,OSError,Image.DecompressionBombError):
+                    continue
+            if image is None:
+                record(state,m,day,"image_unavailable" if urls else "no_commons_download_url",{**cand,"download_routes":len(urls)},retry=3)
                 # Preserve an existing verified asset only if the same identity/source revision is still valid.
                 if not old or old.get("source_sha1")!=sha or old.get("wikidata_id")!=cand["wikidata_id"]:manifest.pop(mid,None)
                 continue
@@ -436,7 +472,7 @@ def refresh(data,folder,state_path,limit,budget):
     client=Client(budget)
     done=0
     try:
-        # 12 members x 3 distinct Wikipedia titles <= 36 titles per request.
+        # Wikipedia titles are independently chunked to stay under API limits.
         for start in range(0,len(due),12):
             batch=due[start:start+12]
             collect_batch(client,batch,manifest,state,folder,day)
