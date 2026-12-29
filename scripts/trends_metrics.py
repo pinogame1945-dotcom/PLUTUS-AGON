@@ -19,13 +19,29 @@ EXTRA_STOP = frozenset("""
 本法案 異議なし 異議ない 問題意識 情報提供 本委員会 当委員会 本会議
 答弁書 質問主意書 御答弁 ご答弁 説明責任 質疑応答 議事進行
 """.split())
+# Standalone discourse glue and floor-management language observed in the
+# 2025 rankings. Exact matches only: 閣議決定, 法案提出, 議会審議 etc.
+# may still be informative. Do not alter baseline token denominators.
+DEBATE_STOP = frozenset("""
+今日 本日 昨日 明日 午前 午後 今朝 先日 最後 最初 冒頭 当初 途中
+其々 それぞれ 全て すべて 多く うち 内 以外 なし 無し
+現状 在り方 あり方 考え方 基本的 理由 見解 趣旨 思い 期待 可能性
+御願い お願い 御礼 お礼 感謝 御挨拶 ご挨拶 挨拶 御発言 御答弁
+御質問 御意見 御説明 御指摘 御承知 御異議 御賛同 御協力
+散会 開会 閉会 休会 休憩 再開 異議 採決 表決 議題 日程 聴取 出席 欠席
+議席 起立 着席 質問者 発言者 助言者 速記 議事録 会議録 付託
+審査 審議 質疑 討論 可決 否決 提出 決定 提案 協議 継続 要求
+御指名 発言順 本議題 次の日程 本日の会議 本日の議題 異議無し 異議なし
+把握 設置 導入 見直し 拡大 向上 機能 分野 維持 発生 運営 促進
+作成 構築 効果 役割 努力 時代
+""".split())
 MIN_TERM_COUNT=20
 NEST_RATIO=0.85
 EXTERNAL_ROLES={"参考人","証人","公述人"}
 
 
 def eligible(word):
-    return agenda_eligible(word) and word not in EXTRA_STOP
+    return agenda_eligible(word) and word not in EXTRA_STOP and word not in DEBATE_STOP
 
 
 def compound_candidate(parts):
@@ -262,7 +278,7 @@ def collect_metrics(paths,retained,readings,month_keys=()):
                 profile["distinctive"]=candidates[:20]
             profiles.append(profile)
         return profiles
-    return {"tokens":tokens,"words":rows,"members":profiles(member_terms,members,lambda k:{"name":k[0],"reading":k[1]},distinctive=True),
+    return {"tokens":tokens,"month_tokens":dict(sorted(month_tokens.items())),"words":rows,"members":profiles(member_terms,members,lambda k:{"name":k[0],"reading":k[1]},distinctive=True),
             "caucuses":profiles(group_terms,groups,lambda k:{"caucus":k}),
             "committees":profiles(committee_terms,committees,lambda k:{"house":k[0],"meeting":k[1]}),
             "member_identities":len(members),"caucus_labels":len(groups),"meeting_types":len(committees),
