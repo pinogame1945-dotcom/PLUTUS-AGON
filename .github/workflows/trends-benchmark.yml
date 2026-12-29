@@ -6,10 +6,10 @@ on:
       - '.github/workflows/trends-benchmark.yml'
   workflow_dispatch:
     inputs:
-      year:
-        description: Calendar year to benchmark
+      years:
+        description: Calendar years, comma-separated
         required: true
-        default: '2024'
+        default: '2024,2025'
         type: string
 permissions:
   contents: read
@@ -17,11 +17,38 @@ concurrency:
   group: agon-trends-benchmark
   cancel-in-progress: false
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      years: ${{ steps.years.outputs.years }}
+    steps:
+      - name: Validate benchmark year selection
+        id: years
+        env:
+          REQUESTED_YEARS: ${{ inputs.years || '2024,2025' }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re
+          items = [s.strip() for s in os.environ["REQUESTED_YEARS"].split(",")]
+          if not items or any(not re.fullmatch(r"[0-9]{4}",s) for s in items):
+              raise SystemExit("Expected comma-separated four-digit years")
+          years = sorted(set(map(int,items)))
+          if any(not 1947 <= y <= datetime.date.today().year for y in years):
+              raise SystemExit("Year is outside the supported date range")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out:
+              print("years="+json.dumps(years,separators=(",",":")),file=out)
+          PY
   benchmark:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        year: ${{ fromJSON(needs.plan.outputs.years) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      YEAR: ${{ inputs.year || '2024' }}
+      YEAR: ${{ matrix.year }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,16 +58,11 @@ jobs:
         run: python -m pip install -r requirements-trends.txt
       - name: Test pagination and normalization
         run: python -m unittest discover -s tests -p "test_trends*.py" -v
-      - name: Measure cleaned agenda metrics and sharded public JSON
-        run: |
-          if [[ ! "$YEAR" =~ ^[0-9]{4}$ ]] || (( 10#$YEAR < 1947 )); then
-            echo 'Year must be a four-digit calendar year from 1947 onward' >&2
-            exit 1
-          fi
-          python scripts/benchmark_trends_metrics.py --from-date "$YEAR-01-01" --until-date "$YEAR-12-31" --output benchmark
+      - name: Measure normalized compounds and sharded public JSON
+        run: python scripts/benchmark_trends_metrics.py --from-date "$YEAR-01-01" --until-date "$YEAR-12-31" --output benchmark
       - uses: actions/upload-artifact@v4
         with:
-          name: diet-trends-public-benchmark-${{ env.YEAR }}
+          name: diet-trends-normalized-v2-${{ env.YEAR }}
           path: |
             benchmark/summary.json
             benchmark/public/
