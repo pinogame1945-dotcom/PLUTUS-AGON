@@ -10,6 +10,7 @@ import datetime as dt
 import hashlib
 import io
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -38,6 +39,7 @@ MAX_BYTES=12*1024*1024
 PHOTO_DIM=384
 RULES_VERSION=2
 RETRY_ON_RULE_CHANGE={"identity_not_verified","no_unique_person_image","no_commons_download_url","image_unavailable"}
+RETRY_BACKOFF=(15,30,60,120,120,120)
 Image.MAX_IMAGE_PIXELS=25_000_000
 
 
@@ -231,62 +233,89 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 
+def nonnegative_seconds(value):
+    try:seconds=float(value)
+    except (ValueError,TypeError,OverflowError):return 0
+    return seconds if math.isfinite(seconds) and seconds>=0 else 0
+
+
+def retry_after_seconds(value):
+    if not value:return 0
+    try:
+        seconds=float(value)
+        return nonnegative_seconds(seconds)
+    except (ValueError,TypeError,OverflowError):
+        try:
+            return nonnegative_seconds((parsedate_to_datetime(value)-dt.datetime.now(dt.timezone.utc)).total_seconds())
+        except (ValueError,TypeError,OverflowError):return 0
+
+
+def retry_delay(attempt,retry_after=None,lag=None):
+    # Treat Retry-After and reported lag as lower bounds, never as a cap.
+    return max(RETRY_BACKOFF[attempt],retry_after_seconds(retry_after),nonnegative_seconds(lag))
+
+
 class Client:
     def __init__(self,budget):
         self.deadline=time.monotonic()+budget
         self.opener=urllib.request.build_opener(SafeRedirect())
         self.requests=0
+        self.last_retry_after=None
 
     def check(self):
         if self.deadline-time.monotonic()<5:raise Deferred("Time budget reached")
 
     def delay(self,seconds):
-        if seconds>60 or time.monotonic()+seconds+5>=self.deadline:
+        if time.monotonic()+seconds+5>=self.deadline:
             raise Deferred(f"Server pause/time budget: {seconds}s")
         time.sleep(seconds)
 
+    def retry(self,reason,endpoint,attempt,retry_after=None,lag=None):
+        host=urllib.parse.urlsplit(endpoint).hostname
+        if attempt>=len(RETRY_BACKOFF):
+            raise Deferred(f"{reason} ({host}): retry limit reached; will resume")
+        wait=retry_delay(attempt,retry_after,lag)
+        print(f"{reason} ({host}): retry {attempt+1}/{len(RETRY_BACKOFF)} after {wait:g}s (budget remaining {max(0,self.deadline-time.monotonic()):.0f}s)",flush=True)
+        self.delay(wait)
+
     def request(self,url,image=False):
         if not allowed_url(url,image,allow_file_redirect=image):raise ValueError("Unapproved URL")
-        for attempt in range(3):
+        self.last_retry_after=None
+        for attempt in range(len(RETRY_BACKOFF)+1):
             self.check()
             req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":"image/*" if image else "application/json"})
             try:
                 self.requests+=1
-                with self.opener.open(req,timeout=25) as r:
+                with self.opener.open(req,timeout=min(25,self.deadline-time.monotonic()-1)) as r:
                     if not allowed_url(r.geturl(),image):raise ValueError("Unexpected response host")
                     data=r.read(MAX_BYTES+1)
                     if len(data)>MAX_BYTES:raise ValueError("Response too large")
+                    self.last_retry_after=r.headers.get("Retry-After")
                 self.delay(.35)
                 return data
             except urllib.error.HTTPError as e:
                 if e.code==404 and image:return None
                 if e.code in (429,503,502,504):
-                    retry=e.headers.get("Retry-After")
-                    try:wait=float(retry) if retry else 2**(attempt+1)*5
-                    except ValueError:
-                        try:wait=max(1,(parsedate_to_datetime(retry)-dt.datetime.now(dt.timezone.utc)).total_seconds())
-                        except Exception:wait=10
-                    if attempt==2:raise Deferred(f"HTTP {e.code}: stopped and will resume")
-                    self.delay(max(1,wait))
+                    self.retry(f"HTTP {e.code}",url,attempt,retry_after=e.headers.get("Retry-After"))
                     continue
                 if image and e.code in (400,403):return None
                 raise Deferred(f"HTTP {e.code}: stopped and will resume") from e
             except (urllib.error.URLError,TimeoutError) as e:
-                if attempt==2:raise Deferred(f"Temporary request failure: {e}") from e
+                if attempt>=2:raise Deferred(f"Temporary request failure: {e}") from e
                 self.delay(2**(attempt+1))
         raise Deferred("Request retry exhausted")
 
     def api(self,endpoint,**params):
         url=endpoint+"?"+urllib.parse.urlencode(dict(format="json",formatversion=2,maxlag=5,**params))
-        for attempt in range(3):
+        for attempt in range(len(RETRY_BACKOFF)+1):
             try:result=json.loads(self.request(url))
             except (ValueError,TypeError) as e:raise Deferred(f"Invalid API result: {e}") from e
             if not result.get("error"):return result
             error=result["error"]
-            if error.get("code") in ("maxlag","ratelimited","readonly") and attempt<2:
-                self.delay(max(5,float(error.get("lag",5))))
+            if error.get("code") in ("maxlag","ratelimited","readonly"):
+                self.retry(f"API {error['code']}",endpoint,attempt,retry_after=self.last_retry_after,lag=error.get("lag"))
                 continue
-            raise Deferred(f"API error: {error.get('code')}")
+            raise Deferred(f"API error: {error.get('code')} ({urllib.parse.urlsplit(endpoint).hostname})")
         raise Deferred("API retry exhausted")
 
 
