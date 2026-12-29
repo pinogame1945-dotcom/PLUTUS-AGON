@@ -37,7 +37,8 @@ MEMBER_ID=re.compile(r'^(衆議院|参議院)-[a-f0-9]{12}$')
 QID=re.compile(r'^Q[1-9][0-9]*$')
 MAX_BYTES=12*1024*1024
 PHOTO_DIM=384
-RULES_VERSION=2
+RULES_VERSION=3
+PREVIOUS_RULES_VERSION=2
 RETRY_ON_RULE_CHANGE={"identity_not_verified","no_unique_person_image","no_commons_download_url","image_unavailable"}
 RETRY_BACKOFF=(15,30,60,120,120,120)
 Image.MAX_IMAGE_PIXELS=25_000_000
@@ -119,7 +120,7 @@ def verify_identity(member,entity):
     return True
 
 
-def choose_candidate(member,pages,entities):
+def verified_people(member,pages,entities):
     candidates={}
     for page in pages:
         qid=page.get("pageprops",{}).get("wikibase_item","")
@@ -127,6 +128,11 @@ def choose_candidate(member,pages,entities):
         e=entities.get(qid,{})
         if not verify_identity(member,e):continue
         candidates[qid]=e
+    return candidates
+
+
+def choose_candidate(member,pages,entities):
+    candidates=verified_people(member,pages,entities)
     if len(candidates)!=1:
         return None,"ambiguous_identity" if len(candidates)>1 else "identity_not_verified"
     qid,e=next(iter(candidates.items()))
@@ -348,7 +354,12 @@ def render_image(raw):
 
 def status_due(state,member,day):
     if state.get("identity")!=identity(member):return True
-    if state.get("status") in RETRY_ON_RULE_CHANGE and state.get("rules_version",1)!=RULES_VERSION:return True
+    # Revision 3 changes only the "no unique person image" discovery route.
+    # Earlier unrelated failures keep their existing retry schedule.
+    status=state.get("status")
+    version=state.get("rules_version",1)
+    required=RULES_VERSION if status=="no_unique_person_image" else PREVIOUS_RULES_VERSION
+    if status in RETRY_ON_RULE_CHANGE and (not isinstance(version,int) or version<required):return True
     try:return dt.date.fromisoformat(state["retry_after"])<=day
     except (KeyError,ValueError,TypeError):return True
 
@@ -359,7 +370,219 @@ def record(state,member,day,status,detail=None,retry=14):
     state[member["id"]]=entry
 
 
-def collect_batch(client,members,manifest,state,folder,day):
+# Secondary discovery uses a verified person's QID, NOT visual recognition.
+# Commons structured data: haswbstatement:P180=QID; MediaInfo M<pageid>.
+FALLBACK_GROUP_TITLE=re.compile(r"\b(?:and|with|alongside|et al)\b|[&＆]|左から|右から|集合写真",re.I)
+PORTRAIT_AFFIXES=re.compile(
+    r"(?:[0-9]+|official|portrait|profile|photo|picture|headshot|cropped|crop|"
+    r"japan|japanese|politician|minister|memberofparliament|memberofthehouseofrepresentatives|"
+    r"houseofrepresentatives|houseofcouncillors|"
+    r"衆議院議員|参議院議員|国会議員|衆議院|参議院|議員|氏|大臣|"
+    r"公式|肖像|顔写真|写真|撮影|年|月|日|頃|版|切り抜き|トリミング)*",re.I)
+RASTER_TITLE=re.compile(r"\.(?:jpe?g|png|webp)$",re.I)
+COMMONS_METADATA="Artist|Attribution|Credit|Restrictions|ImageDescription|ObjectName|LicenseShortName|LicenseUrl|Copyrighted"
+
+
+def candidate_filename(value):
+    if not isinstance(value,str):return None
+    title="File:"+value.removeprefix("File:").strip()
+    if len(title)>250 or "|" in title or not RASTER_TITLE.search(title) or GROUP.search(title):
+        return None
+    return title
+
+
+def label_key(value):
+    normalized=unicodedata.normalize("NFKC",value or "").casefold()
+    return "".join(c for c in normalized if c.isalnum())
+
+
+def verified_names(member,entity):
+    names=member_names(member)
+    for lang in ("ja","en"):
+        label=entity.get("labels",{}).get(lang,{}).get("value")
+        if label:names.append(label)
+        names.extend(alias.get("value","") for alias in entity.get("aliases",{}).get(lang,[]))
+    return list(dict.fromkeys(name for name in names if isinstance(name,str) and len(label_key(name))>=2
+        and (not name.isascii() or len(re.findall(r"[A-Za-z]+",name))>=2)))
+
+
+def portrait_title_match(title,names):
+    """Exact personal name with only portrait/date/title affixes, not substring guesses."""
+    stem=RASTER_TITLE.sub("",title.removeprefix("File:"))
+    key=label_key(stem)
+    for name in names:
+        subject=label_key(name)
+        if not subject:continue
+        index=key.find(subject)
+        if index<0:continue
+        before,after=key[:index],key[index+len(subject):]
+        if PORTRAIT_AFFIXES.fullmatch(before) and PORTRAIT_AFFIXES.fullmatch(after):return True
+    return False
+
+
+def title_mentions_name(title,names):
+    key=label_key(RASTER_TITLE.sub("",title.removeprefix("File:")))
+    return any(label_key(name) and label_key(name) in key for name in names)
+
+
+def person_categories(entity):
+    cats=claim_values(entity,"P373")
+    link=entity.get("sitelinks",{}).get("commonswiki",{}).get("title","")
+    if link.startswith("Category:"):cats.append(link)
+    return list(dict.fromkeys("Category:"+c.removeprefix("Category:").strip() for c in cats
+        if isinstance(c,str) and c.strip() and "|" not in c and len(c)<240))[:2]
+
+
+def depictions(entity):
+    """Non-deprecated structured depicts statements; unknown values are conflicts."""
+    if not isinstance(entity,dict):return set(),False
+    props=entity.get("statements") or entity.get("claims") or {}
+    values=set();unknown=False
+    for claim in props.get("P180",[]):
+        if claim.get("rank")=="deprecated":continue
+        v=claim.get("mainsnak",{}).get("datavalue",{}).get("value")
+        q=v.get("id") if isinstance(v,dict) else None
+        if not q and isinstance(v,dict) and isinstance(v.get("numeric-id"),int) and v["numeric-id"]>0:
+            q="Q"+str(v["numeric-id"])
+        if not isinstance(q,str) or not QID.fullmatch(q):unknown=True
+        else:values.add(q)
+    return values,unknown
+
+
+def fallback_rank(page,info,media,qid,names,evidence,categories):
+    """Return an evidence-based safe candidate, or a review-only reason."""
+    title=page.get("title","")
+    if not candidate_filename(title) or FALLBACK_GROUP_TITLE.search(title):
+        return None,"group_or_non_raster_title"
+    lic,reason=eligible_license(info)
+    if reason:return None,reason
+    if info.get("mime") not in {"image/jpeg","image/png","image/webp"}:
+        return None,"image_not_individual_raster"
+    if not re.fullmatch(r"[a-zA-Z0-9]{20,64}",info.get("sha1","")):
+        return None,"source_checksum_missing"
+    depicted,unknown=depictions(media)
+    if unknown or depicted-{qid}:return None,"conflicting_or_unknown_depicts"
+    exact=portrait_title_match(title,names)
+    named=title_mentions_name(title,names)
+    direct_depicts=depicted=={qid}
+    catkeys={file_key(c.removeprefix("Category:")) for c in categories}
+    filecats={file_key(c.get("title","").removeprefix("Category:")) for c in page.get("categories",[])}
+    category="person_category" in evidence or bool(catkeys&filecats)
+    lead="wikipedia_lead" in evidence
+    p18="wikidata_p18" in evidence
+    width,height=info.get("width"),info.get("height")
+    portrait_shape=(isinstance(width,int) and isinstance(height,int) and min(width,height)>=64 and width<=height*1.3)
+    # A P180 singleton is useful subject evidence, but does not alone prove
+    # the scene has only that person. Require an additional subject cue.
+    if p18 and (direct_depicts or exact):
+        method="alternate_wikidata_p18"
+        score=100
+    elif direct_depicts and (named or lead or category):
+        method="commons_depicts"
+        score=90
+    elif exact and portrait_shape and (lead or category):
+        method="wikipedia_lead_verified_title" if lead else "commons_person_category"
+        score=75
+    else:return None,"insufficient_individual_evidence"
+    # Extra caution for unusually wide images even when their filename matches.
+    if isinstance(width,int) and isinstance(height,int) and (min(width,height)<64 or width>height*1.65):
+        return None,"non_portrait_dimensions"
+    return (score+10*direct_depicts+5*exact+3*portrait_shape,method),None
+
+
+def discover_candidate(client,member,pages,qid,entity):
+    """Progressively widen discovery for a verified person with no unique P18.
+
+    Every candidate stays on Commons, requires verified license metadata and
+    corroborated subject evidence. Search hits alone are never published.
+    """
+    names=verified_names(member,entity);categories=person_categories(entity)
+    hints={};checked=set();review=[];rejections={}
+    stats={"routes":[],"candidates":0,"checked":0,"rejected":rejections}
+    def add(value,evidence):
+        title=candidate_filename(value)
+        if not title:return
+        key=file_key(title)
+        if key not in hints:hints[key]={"title":title,"evidence":set()}
+        hints[key]["evidence"].add(evidence)
+    def reject(title,reason):
+        rejections[reason]=rejections.get(reason,0)+1
+        if len(review)<5:review.append({"file":title,"reason":reason})
+    def probe():
+        # Prioritize specific titles, and probe in bounded batches to avoid
+        # excessively long API URLs. Review all discovered candidates if none
+        # in the higher-priority batch qualifies.
+        pending=[v for k,v in hints.items() if (k,tuple(sorted(v["evidence"]))) not in checked]
+        pending.sort(key=lambda h:(-int(portrait_title_match(h["title"],names)),
+                                   -int(bool(h["evidence"]&{"wikidata_p18","wikipedia_lead","depicts_search"})),
+                                   file_key(h["title"])))
+        for offset in range(0,len(pending),16):
+            chunk=pending[offset:offset+16]
+            query=client.api(WC,action="query",titles="|".join(v["title"] for v in chunk),redirects=1,
+                prop="imageinfo|categories",cllimit=30,iiprop="url|size|mime|sha1|timestamp|extmetadata",
+                iiurlwidth=330,iiextmetadatalanguage="en",iiextmetadatafilter=COMMONS_METADATA)
+            found=[]
+            for h in chunk:
+                checked.add((file_key(h["title"]),tuple(sorted(h["evidence"]))))
+                matched=find_pages(query,[h["title"]])
+                if not matched or not matched[0].get("imageinfo"):
+                    reject(h["title"],"commons_file_not_found");continue
+                page=matched[0];info=page["imageinfo"][0]
+                # Validate cheap checks before requesting MediaInfo.
+                _,reason=eligible_license(info)
+                if reason:reject(page["title"],reason);continue
+                if GROUP.search(page["title"]) or FALLBACK_GROUP_TITLE.search(page["title"]):
+                    reject(page["title"],"group_or_non_raster_title");continue
+                found.append((h,page,info))
+            ids=list(dict.fromkeys("M"+str(p["pageid"]) for _,p,_ in found if isinstance(p.get("pageid"),int) and p["pageid"]>0))
+            media={}
+            for start in range(0,len(ids),20):
+                docs=client.api(WC,action="wbgetentities",ids="|".join(ids[start:start+20]),languages="ja|en")
+                media.update(docs.get("entities",{}))
+            good=[]
+            for h,page,info in found:
+                evidence=h["evidence"]
+                rank,reason=fallback_rank(page,info,media.get("M"+str(page.get("pageid")),{}),qid,names,evidence,categories)
+                if not rank:reject(page["title"],reason);continue
+                good.append((rank[0],file_key(page["title"]),{"wikidata_id":qid,"source_file":page["title"],
+                             "candidate_method":rank[1]}))
+            if good:
+                return sorted(good,key=lambda row:(-row[0],row[1]))[0][2]
+        return None
+    for image in claim_values(entity,"P18"):add(image,"wikidata_p18")
+    for p in pages:
+        if p.get("pageprops",{}).get("wikibase_item")==qid and "disambiguation" not in p.get("pageprops",{}):
+            add(p.get("pageimage"),"wikipedia_lead")
+    stats["routes"].append("alternate_p18_or_lead")
+    selected=probe()
+    if not selected:
+        stats["routes"].append("commons_depicts")
+        result=client.api(WC,action="query",list="search",srsearch="haswbstatement:P180="+qid,srnamespace=6,srlimit=20)
+        for row in result.get("query",{}).get("search",[]):add(row.get("title"),"depicts_search")
+        if categories:
+            stats["routes"].append("commons_person_category")
+            for category in categories:
+                result=client.api(WC,action="query",list="categorymembers",cmtitle=category,cmtype="file",cmlimit=30)
+                for row in result.get("query",{}).get("categorymembers",[]):add(row.get("title"),"person_category")
+        selected=probe()
+    if not selected:
+        # Name searches are discovery only, not identity evidence. Use the
+        # official Japanese name and a Wikidata Latin label when available.
+        stats["routes"].append("exact_name_search")
+        terms=member_names(member)[:1]
+        en=entity.get("labels",{}).get("en",{}).get("value")
+        if isinstance(en,str) and en in names:terms.append(en)
+        for term in dict.fromkeys(terms):
+            if '"' in term or "|" in term or len(term)>100:continue
+            result=client.api(WC,action="query",list="search",srsearch='intitle:"'+term+'"',srnamespace=6,srlimit=15)
+            for row in result.get("query",{}).get("search",[]):add(row.get("title"),"name_search")
+        selected=probe()
+    stats["candidates"]=len(hints);stats["checked"]=len({k for k,_ in checked})
+    if review:stats["review_candidates"]=review
+    return selected,stats
+
+
+def collect_batch(client,members,manifest,state,folder,day,preserve_existing=False):
     titles=list(dict.fromkeys(t for m in members for t in page_candidates(m)))
     result={"query":{"pages":[],"normalized":[],"redirects":[]}}
     for start in range(0,len(titles),48):
@@ -369,10 +592,22 @@ def collect_batch(client,members,manifest,state,folder,day):
     ids=sorted({p.get("pageprops",{}).get("wikibase_item","") for pages in page_map.values() for p in pages if QID.fullmatch(p.get("pageprops",{}).get("wikibase_item",""))})
     entities={}
     for start in range(0,len(ids),30):
-        data=client.api(WD,action="wbgetentities",ids="|".join(ids[start:start+30]),props="labels|aliases|claims",languages="ja")
+        data=client.api(WD,action="wbgetentities",ids="|".join(ids[start:start+30]),props="labels|aliases|claims|sitelinks",languages="ja|en")
         entities.update(data.get("entities",{}))
-    decisions={}
-    for m in members:decisions[m["id"]]=choose_candidate(m,page_map[m["id"]],entities)
+    decisions={};fallback_details={}
+    for m in members:
+        mid=m["id"]
+        cand,reason=choose_candidate(m,page_map[mid],entities)
+        if reason=="no_unique_person_image":
+            people=verified_people(m,page_map[mid],entities)
+            if len(people)==1:
+                qid,entity=next(iter(people.items()))
+                cand,stats=discover_candidate(client,m,page_map[mid],qid,entity)
+                fallback_details[mid]={"wikidata_id":qid,"candidate_search":stats}
+                if cand:
+                    reason=None
+                    print(f"Additional portrait candidate: {mid} {cand['candidate_method']}",flush=True)
+        decisions[mid]=(cand,reason)
     files=sorted({c["source_file"] for c,_ in decisions.values() if c})
     commons=client.api(WC,action="query",titles="|".join(files),redirects=1,prop="imageinfo",iiprop="url|size|mime|sha1|timestamp|extmetadata",iiurlwidth=330,iiextmetadatalanguage="en",iiextmetadatafilter="Artist|Attribution|Credit|Restrictions|ImageDescription|ObjectName|LicenseShortName|LicenseUrl|Copyrighted") if files else {}
     for m in members:
@@ -380,7 +615,7 @@ def collect_batch(client,members,manifest,state,folder,day):
         mid=m["id"];cand,reason=decisions[mid]
         if not cand:
             manifest.pop(mid,None)
-            record(state,m,day,reason,retry=14)
+            record(state,m,day,reason,fallback_details.get(mid),retry=14)
             continue
         pages=find_pages(commons,[cand["source_file"]])
         info=pages[0].get("imageinfo",[None])[0] if pages and pages[0].get("imageinfo") else None
@@ -393,7 +628,7 @@ def collect_batch(client,members,manifest,state,folder,day):
         other_qids.update(x.get("wikidata_id") for other,x in state.items() if other!=mid and file_key(x.get("source_file"))==file_key(canonical))
         if any(q and q!=cand["wikidata_id"] for q in other_qids):
             manifest.pop(mid,None);record(state,m,day,"shared_multi_person_image",cand,retry=30)
-            for other,p in list(manifest.items()):
+            for other,p in ([] if preserve_existing else list(manifest.items())):
                 if p.get("wikidata_id")!=cand["wikidata_id"] and file_key(p.get("source_file"))==file_key(canonical):
                     manifest.pop(other,None)
                     if other in state:state[other].update(status="shared_multi_person_image",retry_after=(day+dt.timedelta(days=30)).isoformat())
@@ -406,7 +641,7 @@ def collect_batch(client,members,manifest,state,folder,day):
         collisions=[other for other,p in manifest.items() if other!=mid and p.get("wikidata_id")!=cand["wikidata_id"] and file_key(p["source_file"])==file_key(canonical)]
         if collisions:
             manifest.pop(mid,None);record(state,m,day,"shared_multi_person_image",cand,retry=30)
-            for other in collisions:
+            for other in ([] if preserve_existing else collisions):
                 manifest.pop(other,None)
                 if other in state:state[other].update(status="shared_multi_person_image",retry_after=(day+dt.timedelta(days=30)).isoformat())
             continue
@@ -439,7 +674,7 @@ def collect_batch(client,members,manifest,state,folder,day):
         collisions=[other for other,p in manifest.items() if other!=mid and p.get("wikidata_id")!=cand["wikidata_id"] and p.get("local_path")==path]
         if collisions:
             manifest.pop(mid,None);record(state,m,day,"shared_multi_person_image",cand,retry=30)
-            for other in collisions:
+            for other in ([] if preserve_existing else collisions):
                 manifest.pop(other,None)
                 if other in state:state[other].update(status="shared_multi_person_image",retry_after=(day+dt.timedelta(days=30)).isoformat())
             continue
@@ -448,7 +683,7 @@ def collect_batch(client,members,manifest,state,folder,day):
                        "source_url":source_url,"source_sha1":sha,"local_path":path,
                        "modifications":"縮小・WebP変換（トリミングなし）","review_status":"auto_verified",
                        "checked_at":day.isoformat()}
-        record(state,m,day,"ready",cand,retry=90)
+        record(state,m,day,"ready",{**fallback_details.get(mid,{}),**cand},retry=90)
 
 
 def validate(folder,manifest=None):
@@ -481,12 +716,13 @@ def checkpoint(folder,state_path,manifest,state,members):
         if "images/"+p.name not in referenced:p.unlink()
 
 
-def refresh(data,folder,state_path,limit,budget):
+def refresh(data,folder,state_path,limit,budget,only_no_candidate=False):
     members=load_members(data);day=today_jst()
     manifest=read(folder/"manifest.json",{"photos":{}})["photos"]
     state=read(state_path,{"members":{}})["members"]
     # A matching hash/name alone is not enough if the official reading changes.
     for m in members:
+        if only_no_candidate:continue
         old=manifest.get(m["id"])
         if old and old.get("identity")!=identity(m):
             manifest.pop(m["id"]);state.pop(m["id"],None)
@@ -495,6 +731,9 @@ def refresh(data,folder,state_path,limit,budget):
         if m["id"] not in manifest and state.get(m["id"],{}).get("status")=="ready":
             state.pop(m["id"],None)
     due=[m for m in members if status_due(state.get(m["id"],{}),m,day)]
+    if only_no_candidate:
+        due=[m for m in due if m["id"] not in manifest and state.get(m["id"],{}).get("status")=="no_unique_person_image"]
+        print(f"Targeted candidate discovery: {len(due)} unresolved records; preserving {len(manifest)} cached portraits",flush=True)
     # Unchecked first; then longest-outstanding retry; keep old sessions' photos.
     due.sort(key=lambda m:(state.get(m["id"],{}).get("checked_at",""),m["id"]))
     due=due[:limit]
@@ -502,9 +741,10 @@ def refresh(data,folder,state_path,limit,budget):
     done=0
     try:
         # Wikipedia titles are independently chunked to stay under API limits.
-        for start in range(0,len(due),12):
-            batch=due[start:start+12]
-            collect_batch(client,batch,manifest,state,folder,day)
+        batch_size=4 if only_no_candidate else 12
+        for start in range(0,len(due),batch_size):
+            batch=due[start:start+batch_size]
+            collect_batch(client,batch,manifest,state,folder,day,preserve_existing=only_no_candidate)
             done+=len(batch)
             checkpoint(folder,state_path,manifest,state,members)
             print(f"Processed {done}/{len(due)}; ready {sum(m['id'] in manifest for m in members)}; requests {client.requests}",flush=True)
@@ -523,9 +763,10 @@ def main():
     p.add_argument("--limit",type=int,default=1000)
     p.add_argument("--budget-seconds",type=int,default=1100)
     p.add_argument("--validate-only",action="store_true")
+    p.add_argument("--only-no-candidate",action="store_true",help="Retry only unresolved photo-candidate records; preserve existing portraits")
     a=p.parse_args()
     if a.validate_only:validate(a.photo_dir)
-    else:refresh(a.data_dir,a.photo_dir,a.state_file,max(0,a.limit),max(5,a.budget_seconds))
+    else:refresh(a.data_dir,a.photo_dir,a.state_file,max(0,a.limit),max(5,a.budget_seconds),only_no_candidate=a.only_no_candidate)
 
 
 if __name__=="__main__":main()
