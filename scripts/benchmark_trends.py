@@ -13,19 +13,27 @@ from collections import Counter
 from trends_core import NDLClient, SudachiTerms, analyze_meeting, archive_bytes, compact, iter_meetings, month_ranges, write_atomic
 
 
-def benchmark(start, end, work, output):
+def benchmark(start, end, work, output, experiment_output=None):
     begin = time.monotonic()
     client = NDLClient()
-    tokenizer = SudachiTerms()
+    if experiment_output:
+        from trends_experiment import ExperimentTerms, summarize_experiment
+        tokenizer = ExperimentTerms()
+    else:
+        tokenizer = SudachiTerms()
     init_seconds = time.monotonic() - begin
     aggregate = Counter()
     excluded = Counter()
     totals = Counter()
     timings = Counter()
     monthly = []
+    experiment_months = []
     seen = set()
     for first, last in month_ranges(start, end):
         month = Counter()
+        month_terms = Counter()
+        if experiment_output:
+            tokenizer.compounds = Counter()
         before = time.monotonic()
         for meeting in iter_meetings(client, first, last):
             issue = meeting["issueID"]
@@ -56,8 +64,11 @@ def benchmark(start, end, work, output):
             for speech in derived["speeches"]:
                 for segment in speech["segments"]:
                     aggregate.update(segment)
+                    if experiment_output:month_terms.update(segment)
                     month["tokens"] += len(segment)
             timings["aggregate_seconds"] += time.monotonic() - mark
+        if experiment_output:
+            experiment_months.append((first.strftime("%Y-%m"),month["tokens"],month_terms,tokenizer.compounds))
         totals.update(month)
         monthly.append({"month": first.strftime("%Y-%m"), **month, "elapsed_seconds": round(time.monotonic()-before,3)})
         print("MONTH_BENCHMARK " + json.dumps(monthly[-1], ensure_ascii=False), flush=True)
@@ -74,6 +85,12 @@ def benchmark(start, end, work, output):
                           "elapsed_seconds": round(time.monotonic()-begin,3)},
               "monthly": monthly}
     write_atomic(output, compact(result) + b"\n")
+    if experiment_output:
+        experiment = summarize_experiment(experiment_months)
+        if experiment["baseline_tokens"] != totals["tokens"]:
+            raise ValueError("Experiment and original baseline totals differ")
+        write_atomic(experiment_output, compact(experiment) + b"\n")
+        print("EXPERIMENT_RESULT " + json.dumps({k:experiment[k] for k in ("baseline","filtered","compounds_only","agenda","unique_baseline","unique_filtered","unique_compounds","unique_agenda")},ensure_ascii=False),flush=True)
     print("BENCHMARK_RESULT " + json.dumps(result,ensure_ascii=False), flush=True)
 
 
@@ -82,9 +99,10 @@ def main():
     p.add_argument("--from-date", default="2025-01-01")
     p.add_argument("--until-date", default="2025-12-31")
     p.add_argument("--output", type=pathlib.Path, required=True)
+    p.add_argument("--experiment-output", type=pathlib.Path)
     args = p.parse_args()
     with tempfile.TemporaryDirectory(prefix="agon-trends-") as directory:
-        benchmark(dt.date.fromisoformat(args.from_date), dt.date.fromisoformat(args.until_date), pathlib.Path(directory), args.output)
+        benchmark(dt.date.fromisoformat(args.from_date), dt.date.fromisoformat(args.until_date), pathlib.Path(directory), args.output, args.experiment_output)
 
 
 if __name__ == "__main__":
