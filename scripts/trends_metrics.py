@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 
 from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic
 from trends_experiment import agenda_eligible, piece_form
+from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical)
 
 EXTRA_STOP = frozenset("""
 確認 意味 提供 体制 計画 規定 判断 現場 団体 改善 活動 評価 一方 通り
@@ -45,32 +46,11 @@ def eligible(word):
 
 
 def compound_candidate(parts):
-    if len(parts) not in (2,3):return None
-    if not any(eligible(p) and (len(p)>1 or p in "税米法費水") for p in parts):return None
-    word="".join(parts)
-    return word if 3<=len(word)<=32 and eligible(word) else None
+    return candidate(parts,eligible)
 
 
-def span_counts(run):
-    """Exact morpheme spans; count each shorter hit once per enclosing parent word."""
-    occurrences={}
-    for start,(piece,single) in enumerate(run):
-        if single and eligible(single):occurrences[(start,start+1)]=single
-        for width in (2,3):
-            if start+width>len(run):continue
-            word=compound_candidate([p for p,_ in run[start:start+width]])
-            if word:occurrences[(start,start+width)]=word
-    counts=Counter(occurrences.values())
-    nested=Counter()
-    for (start,end),word in occurrences.items():
-        parents=set()
-        for width in range(end-start+1,4):
-            for left in range(max(0,end-width),start+1):
-                right=left+width
-                p=occurrences.get((left,right))
-                if p and p!=word and len(p)>len(word):parents.add(p)
-        for p in parents:nested[(word,p)]+=1
-    return counts,nested
+def span_counts(run, **kwargs):
+    return normalized_spans(run,eligible,**kwargs)
 
 
 class MetricsTerms(SudachiTerms):
@@ -80,19 +60,32 @@ class MetricsTerms(SudachiTerms):
         self.pending=[]
         self.nested=Counter()
         self.base=Counter()
+        self.lexical=Counter()
+        self.lexical_nested=Counter()
+        self.alias_hits=Counter()
+        self.diagnostics=Counter()
 
     def __call__(self,body):
         counts=Counter();nested=Counter();base=Counter()
+        lexical=Counter();lexical_nested=Counter();alias_hits=Counter();diagnostics=Counter()
         has_baseline=False
         for part in chunks(body):
             baseline=[];run=[]
             def flush():
                 if run:
-                    c,n=span_counts(run);counts.update(c);nested.update(n);run.clear()
+                    c,n=span_counts(run,alias_hits=alias_hits,diagnostics=diagnostics,
+                                    lexical=lexical,lexical_nested=lexical_nested)
+                    counts.update(c);nested.update(n);run.clear()
             for item in self.engine.tokenize(part,self.mode):
                 pos=item.part_of_speech()
                 noun=pos[0]=="名詞" and pos[1]!="数詞" and not(pos[1]=="固有名詞" and pos[2]=="人名")
                 if not noun:
+                    # A narrow list of nominal suffixes may complete a law or
+                    # entity name, without changing the original baseline.
+                    if run and tuple(pos[:2])==("接尾辞","名詞的"):
+                        suffix=item.normalized_form()
+                        if suffix in NOMINAL_SUFFIXES:
+                            run.append((suffix,None));continue
                     flush();continue
                 normalized=item.normalized_form()
                 term=normalize_term(normalized)
@@ -100,7 +93,10 @@ class MetricsTerms(SudachiTerms):
                 piece=piece_form(normalized)
                 if piece is None:
                     flush()
-                    if term and eligible(term):counts[term]+=1
+                    if term and eligible(term):
+                        canonical_term=canonical(term,[(term,term)],0,1)
+                        counts[canonical_term]+=1;lexical[canonical_term]+=1
+                        if term!=canonical_term:alias_hits[(term,canonical_term)]+=1
                 else:run.append((piece,term))
             flush()
             if baseline:
@@ -109,6 +105,8 @@ class MetricsTerms(SudachiTerms):
             self.pending.append(counts)
             self.nested.update(nested)
             self.base.update(base)
+            self.lexical.update(lexical);self.lexical_nested.update(lexical_nested)
+            self.alias_hits.update(alias_hits);self.diagnostics.update(diagnostics)
 
 
 def prepare_meeting(meeting,tokenizer):
@@ -125,23 +123,30 @@ def prepare_meeting(meeting,tokenizer):
     return {**original,"speeches":rows}
 
 
-def prune_nested(counts,nested,base,min_count=MIN_TERM_COUNT,ratio=NEST_RATIO):
-    """Only discard near-always-embedded phrase fragments.
+def prune_nested(counts,nested,base,min_count=MIN_TERM_COUNT,ratio=NEST_RATIO,
+                 *,lexical_nested=None,protected=PROTECTED):
+    """Remove fragments only with direct evidence of a retained longer parent.
 
-    Preserve lexical standalone nouns and substantive short words. Require a
-    dominant, sufficiently frequent longer candidate; report the evidence.
+    The baseline lexical-count fallback preserves the older test/API shape.
+    For the normalized pass, subtract lexical occurrences embedded in this
+    particular parent; C-mode tokenization alone does not prove independence.
+    Explicitly meaningful names/concepts are protected.
     """
-    parents={}
+    candidates=defaultdict(list)
     for (child,parent),n in nested.items():
-        if counts[child]<min_count or counts[parent]<min_count or len(child)>=len(parent):continue
+        if child in protected or counts[child]<min_count or counts[parent]<min_count or len(child)>=len(parent):continue
         if n>counts[child]:raise ValueError("Nesting exceeds candidate occurrence count")
-        if base[child] > counts[child]*0.05:continue
-        if n/counts[child]<ratio:continue
-        old=parents.get(child)
-        if not old or (n,len(parent),parent)>(old[1],len(old[0]),old[0]):parents[child]=(parent,n)
+        independent=base[child] if lexical_nested is None else base[child]-lexical_nested[(child,parent)]
+        if independent<0:raise ValueError("Lexical nesting exceeds lexical occurrence count")
+        if independent>counts[child]*0.05 or n/counts[child]<ratio:continue
+        candidates[child].append((parent,n))
     result={}
-    for child,(parent,n) in parents.items():
-        if parent in parents:continue  # Only prune when the dominant parent survives.
+    # Resolve longest labels first. Only prune with measured direct containment
+    # in an actually retained parent, never inferred transitive coverage.
+    for child in sorted(candidates,key=lambda w:(-len(w),w)):
+        valid=[(parent,n) for parent,n in candidates[child] if parent not in result]
+        if not valid:continue
+        parent,n=max(valid,key=lambda x:(x[1],len(x[0]),x[0]))
         result[child]={"parent":parent,"count":counts[child],"nested_count":n,
                        "nested_share":round(n/counts[child],4)}
     return result
@@ -298,4 +303,4 @@ def summary(result,chosen,pruned,counts,base):
             "most_widespread_meetings":top(["meeting_count","member_count","count"]),
             "phrase_candidates":top(["count"],where=lambda word:base[word]<counts[word]),
             "suppressed":sorted(({"word":word,**r} for word,r in pruned.items()),key=lambda x:(-x["count"],x["word"]))[:100],
-            "method":"会議録の会派記載がある発言者について氏名・読みで同定。会派名は会議録記載の正式ラベルを区別。未記載・参考人等を議員数に算入しない。会議種別は院と会議名。共起による別名統合は行わず、85%以上が頻出する長い語に含まれ、単独の形態素としての出現が5%以下の候補のみ除外。全体20回以上の語の集計。"}
+            "method":"会議録の会派記載がある発言者について氏名・読みで同定。会派名は会議録記載の正式ラベルを区別。未記載・参考人等を議員数に算入しない。会議種別は院と会議名。明示的な略称辞書を用い、同一正規語の重複する形態素範囲は一件に統合。連続名詞2〜6語（4語以上は名称・法令等の語尾で制限）。85%以上が保持される長い語に含まれ、当該長い語の外での単独形態素の出現が5%以下で、保護語でない候補のみ除外。全体20回以上の語の集計。"}
