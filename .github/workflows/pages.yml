@@ -7,7 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       refresh:
-        description: Collect fresh official sources (false redeploys existing data)
+        description: Collect fresh official activity sources
+        type: boolean
+        default: true
+      refresh_photos:
+        description: Collect new and unverified portraits
         type: boolean
         default: true
       allow_decrease:
@@ -43,6 +47,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node --check app.js
+          node tests/test_photo_ui.js
       - name: Refresh verified Diet activity snapshot
         if: github.event_name != 'workflow_dispatch' || inputs.refresh
         env:
@@ -55,13 +60,19 @@ jobs:
           fi
       - name: Validate public data
         run: python scripts/refresh.py --validate-only
+      - name: Collect verified portraits incrementally
+        if: github.event_name != 'workflow_dispatch' || inputs.refresh_photos
+        continue-on-error: true
+        run: python scripts/refresh_photos.py --budget-seconds 1100
+      - name: Validate portrait manifest and cached images
+        run: python scripts/refresh_photos.py --validate-only
       - name: Save verified snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- data/
+          git add -- data/ photos/ photo-state.json
           if ! git diff --cached --quiet; then
-            git commit -m "data: refresh AGON Diet activity snapshot"
+            git commit -m "data: refresh AGON activity and portrait snapshots"
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
@@ -69,7 +80,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html app.js style.css .nojekyll _site/
-          cp -r data _site/
+          cp -r data photos _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

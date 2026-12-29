@@ -9,7 +9,7 @@
 python -m http.server 8000
 ```
 
-ブラウザで http://localhost:8000/ を開く。公開対象はHTML/CSS/JSと `data/` のみ。
+ブラウザで http://localhost:8000/ を開く。公開対象はHTML/CSS/JS、`data/`、`photos/`。
 
 ## 自動更新
 
@@ -20,7 +20,7 @@ GitHub Actionsの「Deploy AGON」から手動更新にも対応する。
 2. 国会会議録API・衆参の議員名簿、議案、質問、参院採決等を新規取得。
 3. 議員別の活動件数と活動ポイントを集計し、委員名簿・政府活動・閣法を追加。
 4. データの参照整合性・集計値・前回の取得件数との比較を検証。
-5. 検証済み公開用JSONだけをmainに保存し、同一ワークフローでGitHub Pagesへ公開。
+5. 検証済みの活動データ・写真素材庫をmainに保存し、同一ワークフローでGitHub Pagesへ公開。
 
 公開データは一時ディレクトリで構築し、成功時だけ置き換える。失敗時は前回の正常データを維持する。
 通常の公式資料は毎回取得し直す。同一実行内の重複取得のみキャッシュする。
@@ -30,21 +30,43 @@ GitHub Actionsの「Deploy AGON」から手動更新にも対応する。
 
 新会期の公式一覧・会議録が未掲載の場合は公開済みの会期を維持し、翌日の実行で再試行する。
 前回より主要な取得件数が減少した場合も自動公開しない。原典を確認して正当な訂正と判断した場合だけ、
-手動実行の `allow_decrease` を指定する。`refresh=false` は既存データを再公開する設定。
+手動実行の `allow_decrease` を指定する。`refresh=false` は活動データを再収集せず、`refresh_photos=false` は写真を更新しない設定。両方falseなら既存データを再公開する。
 
 ## ローカルでの更新・テスト
 
-Python 3.12、lxmlが必要。
+Python 3.12、lxml、Pillowが必要。
 ```sh
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python scripts/refresh.py
 python scripts/refresh.py --validate-only
+python scripts/refresh_photos.py
+python scripts/refresh_photos.py --validate-only
+node tests/test_photo_ui.js
 ```
 
 `refresh.py` は処理全体の会期を統一し、`fetch_meetings.py`、`build_data.py`、`enrich_activity.py` を順番に実行する。
 原典のキャッシュと中間成果物は一時ディレクトリにのみ保存し、公開・commitしない。
-公開物は氏名・属性・活動件数、公式資料へのリンク、活動メタデータのみ。
+活動データの公開物は氏名・属性・活動件数、公式資料へのリンク、活動メタデータのみ。
+
+## 議員顔写真
+
+`scripts/refresh_photos.py` を既存の日次Actionsに追加。活動スナップショットと独立した `photos/` に、
+検証済みの議員写真（WebP、長辺最大384px）と `manifest.json` を保存する。
+同一の確認済み原画像は再ダウンロードせず、会期をまたいでも同一人物の写真を再利用する。
+
+- Wikipediaの人物IDとWikidataの日本語氏名・衆参の在職情報・読み（登録時）を照合する。
+- 本人の画像としてWikidata P18に登録された画像のみを候補にする。集合写真の明示、異なる人物間の同一画像、曖昧な本人照合は保留する。
+- Commonsのファイル単位のライセンス・著作者・出典・注意情報を検証する。CC BY、CC BY-SA、CC0、明示されたパブリックドメインのみを許可し、権利に関する注意情報があるものは保留する。
+- フレームを変更せずWebP変換・縮小する。写真の著作者・出典・適用ライセンス・変更内容は個人成績ページで明記する。写真がない場合は共通シルエットを表示する。
+- 初回は全議員。未確認分は次回実行以降に順次収集し、未発見等は14日後、確認済みは90日後に再照合する。429/一時障害時はバックオフして中断・再開する。
+- `photo-state.json` は運用台帳（Pages非公開、リポジトリでは閲覧可能）。写真取得の失敗は活動集計を止めず、公開画像の整合性は別途検証する。
+
+本人・単独肖像の判断は公開メタデータによる自動照合であり、画像ごとの目視確認を実施したものではない。
+写真の権利条件は各Commonsファイルページと適用ライセンスを参照。再利用の問い合わせ・誤掲載の報告はリポジトリのIssuesへ。
+
+参照：[Commonsの再利用案内](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)、
+[Wikimedia API利用制限](https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits)。
 
 ## 集計上の制約
 - 活動ポイントは公開記録の件数についての試験的重み付け。政策の質・議員の人格・能力を評価するものではない。

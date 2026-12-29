@@ -5,3 +5,32 @@
 
 .season-select{font:inherit;color:inherit;background:#fff;color:#101523;border:1px solid #d1d7e0;border-radius:4px;padding:5px 8px;max-width:100%}
 [hidden]{display:none!important}
+
+/* Portraits retain the original frame. An unfilled silhouette is not a likeness. */
+.portrait{position:relative;display:inline-block;background:#e1e6ee;overflow:hidden;flex:none;isolation:isolate;vertical-align:middle;width:46px;height:57px;border-radius:3px}
+.portrait:before,.portrait:after{content:"";position:absolute;background:#a7b1bf;z-index:-1;left:50%;transform:translateX(-50%)}
+.portrait:before{width:32%;aspect-ratio:1;top:16%;border-radius:50%}
+.portrait:after{width:72%;height:47%;bottom:0;border-radius:48% 48% 0 0}
+.portrait img{display:block;width:100%;height:100%;object-fit:contain;background:#e9edf3}
+.member-flex{display:flex;align-items:center;gap:10px;min-width:0}
+.member-text{min-width:0;flex:1;white-space:normal}
+.photo-credit{display:block;max-width:100%;font-size:10px;line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+.photo-credit a:hover{text-decoration:underline;color:var(--accent)}
+.photo-credit-full{white-space:normal;overflow-wrap:anywhere;font-size:11px;margin-top:6px}
+.photo-details{display:block;margin-top:3px}
+.leader{position:relative;gap:3px}
+.leader-main{display:flex;flex:1;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;border:0;padding:0;background:none;min-width:0;width:100%}
+.leader:hover{text-decoration:none}.leader-main:hover .lead-name{text-decoration:underline;text-underline-offset:3px}
+.portrait-leader{height:116px;width:100%;max-width:160px;align-self:center}
+.leader .photo-credit{max-width:100%}
+.profile-person{display:flex;align-items:flex-start;gap:16px;min-width:0;flex:1}.profile-person-text{min-width:0}
+.portrait-profile{width:105px;height:132px}
+@media(max-width:700px){
+ .member-flex{gap:6px}.portrait-small{width:35px;height:46px}
+ .portrait-leader{height:88px;width:100%;max-width:105px}
+ .leader-main{gap:5px}.leader .photo-credit{font-size:9px}
+ .profilehead{flex-wrap:wrap}.profile-person{min-width:0;gap:10px;flex-basis:100%}
+ .portrait-profile{width:77px;height:100px}
+ .profile-person-text h2{font-size:25px;overflow-wrap:anywhere}
+ .photo-credit{font-size:9px}
+}
