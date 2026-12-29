@@ -64,7 +64,14 @@ jobs:
       - name: Collect verified portraits incrementally
         if: github.event_name != 'workflow_dispatch' || inputs.refresh_photos
         continue-on-error: true
-        run: python scripts/refresh_photos.py --budget-seconds 1100
+        env:
+          ONLY_NO_CANDIDATE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-no-candidate]') }}
+        run: |
+          if [ "$ONLY_NO_CANDIDATE" = "true" ]; then
+            python scripts/refresh_photos.py --budget-seconds 1100 --only-no-candidate
+          else
+            python scripts/refresh_photos.py --budget-seconds 1100
+          fi
       - name: Validate portrait manifest and cached images
         run: python scripts/refresh_photos.py --validate-only
       - name: Save verified snapshot
