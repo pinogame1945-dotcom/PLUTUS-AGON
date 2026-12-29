@@ -19,7 +19,8 @@ class MetricsTests(unittest.TestCase):
         self.assertEqual(counts["日本学術"],1)
         self.assertEqual(counts["日本学術会議"],1)
         self.assertEqual(nested["日本学術","日本学術会議"],1)
-        self.assertEqual(nested["学術会議","日本学術会議"],1)
+        self.assertEqual(counts["学術会議"],0)
+        self.assertEqual(nested["学術会議","日本学術会議"],0)
         c=Counter({"日本学術":100,"日本学術会議":98,"学術会議":300})
         n=Counter({("日本学術","日本学術会議"):98,("学術会議","日本学術会議"):98})
         result=m.prune_nested(c,n,Counter())
@@ -30,6 +31,7 @@ class MetricsTests(unittest.TestCase):
         old=core.SudachiTerms.__new__(core.SudachiTerms);old.engine=FakeEngine();old.mode=None
         new=m.MetricsTerms.__new__(m.MetricsTerms);new.engine=FakeEngine();new.mode=None
         new.pending=[];new.nested=Counter();new.base=Counter()
+        new.lexical=Counter();new.lexical_nested=Counter();new.alias_hits=Counter();new.diagnostics=Counter()
         self.assertEqual(list(old("fixture")),list(new("fixture")))
         self.assertEqual(new.pending[0]["物価対策"],1)
         self.assertNotIn("会議物価",new.pending[0])
