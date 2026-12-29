@@ -231,4 +231,117 @@ class CollectionTests(unittest.TestCase):
         self.assertFalse(r.status_due(dict(old,status="ready"),MEMBER,DAY))
 
 
+class CandidateDiscoveryTests(unittest.TestCase):
+    Q="Q100"
+    NAME="File:架空太郎 2025.jpg"
+
+    def test_structured_depicts_rejects_other_subjects_and_unknown(self):
+        media={"statements":{"P180":[claim({"id":self.Q})]}}
+        self.assertEqual(r.depictions(media),({self.Q},False))
+        media["statements"]["P180"].append(claim({"id":"Q101"}))
+        self.assertEqual(r.depictions(media),({self.Q,"Q101"},False))
+        media["statements"]["P180"].append({"rank":"normal","mainsnak":{"snaktype":"somevalue"}})
+        self.assertTrue(r.depictions(media)[1])
+
+    def test_strict_portrait_name_not_arbitrary_substring(self):
+        self.assertTrue(r.portrait_title_match(self.NAME,["架空太郎"]))
+        self.assertTrue(r.portrait_title_match("File:Taro Kaku official portrait 2025.jpg",["Taro Kaku"]))
+        self.assertFalse(r.portrait_title_match("File:架空太郎と架空次郎.jpg",["架空太郎"]))
+        self.assertFalse(r.portrait_title_match("File:Taro Kaku and Jiro Kaku.jpg",["Taro Kaku"]))
+
+    def test_qualified_routes_and_no_unverified_name_only(self):
+        info=metadata();info.update(width=240,height=300)
+        page={"title":self.NAME,"pageid":123}
+        media={"statements":{"P180":[claim({"id":self.Q})]}}
+        self.assertEqual(r.fallback_rank(page,info,media,self.Q,["架空太郎"],{"depicts_search"},[])[0][1],"commons_depicts")
+        self.assertIsNone(r.fallback_rank(page,info,{},self.Q,["架空太郎"],{"name_search"},[])[0])
+        self.assertEqual(r.fallback_rank(page,info,{},self.Q,["架空太郎"],{"wikipedia_lead"},[])[0][1],"wikipedia_lead_verified_title")
+        self.assertEqual(r.fallback_rank(page,info,{},self.Q,["架空太郎"],{"person_category"},[])[0][1],"commons_person_category")
+        page["categories"]=[{"title":"Category:Kaku Taro"}]
+        self.assertEqual(r.fallback_rank(page,info,{},self.Q,["架空太郎"],{"name_search"},["Category:Kaku Taro"])[0][1],"commons_person_category")
+        media["statements"]["P180"].append(claim({"id":"Q101"}))
+        self.assertIsNone(r.fallback_rank(page,info,media,self.Q,["架空太郎"],{"wikidata_p18"},[])[0])
+        bad=metadata(Restrictions="personality rights");bad.update(width=240,height=300)
+        self.assertIsNone(r.fallback_rank(page,bad,{},self.Q,["架空太郎"],{"wikipedia_lead"},[])[0])
+
+    def test_discover_no_p18_from_structured_search_and_publish(self):
+        base=self
+        class SearchClient(FakeClient):
+            def __init__(self):super().__init__([MEMBER]);self.calls=[]
+            def api(self,endpoint,**params):
+                self.calls.append((endpoint,params))
+                if endpoint==r.WP:
+                    p=wiki_page(MEMBER,base.Q);p.pop("pageimage");return {"query":{"pages":[p]}}
+                if endpoint==r.WD:
+                    e=entity(MEMBER,base.Q);e["claims"].pop("P18")
+                    return {"entities":{base.Q:e}}
+                if endpoint==r.WC:
+                    if params.get("list")=="search":
+                        return {"query":{"search":[{"title":base.NAME,"pageid":123}] if params["srsearch"]=="haswbstatement:P180="+base.Q else []}}
+                    if params.get("action")=="wbgetentities":
+                        return {"entities":{"M123":{"statements":{"P180":[claim({"id":base.Q})]}}}}
+                    info=metadata();info.update(width=240,height=300)
+                    return {"query":{"pages":[{"title":base.NAME,"pageid":123,"imageinfo":[info]}]}}
+                raise AssertionError(endpoint)
+        with tempfile.TemporaryDirectory() as d:
+            c=SearchClient();manifest={};state={}
+            r.collect_batch(c,[MEMBER],manifest,state,Path(d),DAY,preserve_existing=True)
+            self.assertEqual(state[MEMBER["id"]]["status"],"ready")
+            self.assertEqual(manifest[MEMBER["id"]]["candidate_method"],"commons_depicts")
+            self.assertEqual(state[MEMBER["id"]]["candidate_search"]["checked"],1)
+            self.assertEqual(c.downloads,1)
+            r.validate(Path(d),manifest)
+
+    def test_name_search_without_subject_corroboration_is_review_only(self):
+        base=self
+        class NameClient:
+            def api(self,endpoint,**params):
+                if params.get("list")=="search":
+                    hits=[{"title":base.NAME}] if params["srsearch"].startswith("intitle:") else []
+                    return {"query":{"search":hits}}
+                if params.get("action")=="wbgetentities":return {"entities":{}}
+                info=metadata();info.update(width=240,height=300)
+                return {"query":{"pages":[{"title":base.NAME,"pageid":123,"imageinfo":[info]}]}}
+        e=entity(MEMBER,self.Q);e["claims"].pop("P18")
+        p=wiki_page(MEMBER,self.Q);p.pop("pageimage")
+        cand,stats=r.discover_candidate(NameClient(),MEMBER,[p],self.Q,e)
+        self.assertIsNone(cand)
+        self.assertEqual(stats["rejected"]["insufficient_individual_evidence"],1)
+
+    def test_alternate_explicit_p18_after_ambiguous_lead(self):
+        base=self
+        class MultiClient:
+            def api(self,endpoint,**params):
+                if params.get("action")=="wbgetentities":return {"entities":{}}
+                info=metadata();info.update(width=240,height=300)
+                titles=params["titles"].split("|")
+                return {"query":{"pages":[{"title":t,"pageid":i+1,"imageinfo":[info]} for i,t in enumerate(titles)]}}
+        e=entity(MEMBER,self.Q,image=self.NAME.removeprefix("File:"))
+        e["claims"]["P18"].append(claim("Another image.jpg"))
+        p=wiki_page(MEMBER,self.Q);p.pop("pageimage")
+        self.assertEqual(r.choose_candidate(MEMBER,[p],{self.Q:e})[1],"no_unique_person_image")
+        cand,_=r.discover_candidate(MultiClient(),MEMBER,[p],self.Q,e)
+        self.assertEqual(cand["source_file"],self.NAME)
+        self.assertEqual(cand["candidate_method"],"alternate_wikidata_p18")
+
+    def test_v3_retries_only_candidate_status_from_revision_2(self):
+        old={"identity":r.identity(MEMBER),"checked_at":DAY.isoformat(),"retry_after":"2027-01-13","rules_version":2}
+        self.assertTrue(r.status_due(dict(old,status="no_unique_person_image"),MEMBER,DAY))
+        for status in ("ready","identity_not_verified","image_unavailable","no_commons_download_url"):
+            self.assertFalse(r.status_due(dict(old,status=status),MEMBER,DAY))
+        self.assertFalse(r.status_due(dict(old,status="no_unique_person_image",rules_version=3),MEMBER,DAY))
+
+    def test_targeted_conflict_does_not_remove_existing_ready_portrait(self):
+        c=FakeClient([MEMBER])
+        ready={"wikidata_id":"Q999","source_file":"File:Example portrait.jpg","local_path":"images/"+("a"*64)+".webp"}
+        manifest={OTHER["id"]:ready.copy()}
+        state={OTHER["id"]:{"status":"ready","source_file":ready["source_file"],"wikidata_id":ready["wikidata_id"]}}
+        with tempfile.TemporaryDirectory() as d:
+            r.collect_batch(c,[MEMBER],manifest,state,Path(d),DAY,preserve_existing=True)
+        self.assertEqual(manifest[OTHER["id"]],ready)
+        self.assertEqual(state[OTHER["id"]]["status"],"ready")
+        self.assertEqual(state[MEMBER["id"]]["status"],"shared_multi_person_image")
+        self.assertEqual(c.downloads,0)
+
+
 if __name__=="__main__":unittest.main()
