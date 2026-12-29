@@ -2,6 +2,7 @@
 """Reproducible full-year research run; upload aggregates only."""
 import argparse
 import datetime as dt
+import gzip
 import json
 import tempfile
 import time
@@ -9,8 +10,9 @@ from collections import Counter,defaultdict
 from pathlib import Path
 
 from trends_core import NDLClient,archive_bytes,compact,iter_meetings,month_ranges,write_atomic
-from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,prepare_meeting,observed_reading,
+from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meeting,observed_reading,
                             prune_nested,collect_metrics,summary)
+from trends_public import export_public
 
 
 def run(start,end,work,output):
@@ -42,9 +44,22 @@ def run(start,end,work,output):
                    "api_requests":client.requests,"tokenize_seconds":round(analyze_seconds,3),
                    "aggregate_seconds":round(aggregate_seconds,3),"elapsed_seconds":round(time.monotonic()-begun,3)})
     output.mkdir(parents=True,exist_ok=True)
+    report["method"]+=" 議事進行・議論の一般語を完全一致で追加除外。除外語を含む複合語は一律には除外しない。"
     detail={"version":1,"period":report["period"],"method":report["method"],**result}
-    write_atomic(output/"metrics.json",compact(detail)+b"\n")
-    report["metrics_json_bytes"]=(output/"metrics.json").stat().st_size
+    # Measure the verbose research representation without publishing or storing
+    # it. The deliverable consists exclusively of compact, bounded JSON files.
+    verbose_bytes=compact(detail)+b"\n"
+    report["metrics_json_bytes"]=len(verbose_bytes)
+    report["metrics_json_gzip_bytes"]=len(gzip.compress(verbose_bytes,compresslevel=6,mtime=0))
+    del verbose_bytes,detail
+    report["debate_stopwords"]=len(DEBATE_STOP)
+    report["removed_baseline_words"]=[{"word":w,"count":tokenizer.base[w]} for w in
+        sorted(DEBATE_STOP,key=lambda w:(-tokenizer.base[w],w)) if tokenizer.base[w]][:50]
+    t=time.monotonic()
+    report["public"]=export_public(result,report,output/"public")
+    report["export_seconds"]=round(time.monotonic()-t,3)
+    report["public"]["reduction_pct"]=round(100*(1-report["public"]["bytes"]/report["metrics_json_bytes"]),2)
+    report["elapsed_seconds"]=round(time.monotonic()-begun,3)
     write_atomic(output/"summary.json",compact(report)+b"\n")
     print("METRICS_RESULT "+json.dumps(report,ensure_ascii=False),flush=True)
 
