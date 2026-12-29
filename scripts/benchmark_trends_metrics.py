@@ -13,6 +13,7 @@ from trends_core import NDLClient,archive_bytes,compact,iter_meetings,month_rang
 from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meeting,observed_reading,
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
+from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED
 
 
 def run(start,end,work,output):
@@ -33,7 +34,7 @@ def run(start,end,work,output):
                 observed_reading(s,readings);counts.update(s["terms"])
         print("MONTH_METRICS "+json.dumps({"month":first.strftime("%Y-%m"),"meetings":month_count,"tokens":month_tokens},ensure_ascii=False),flush=True)
     if tokens!=sum(tokenizer.base.values()):raise ValueError("Baseline total divergence")
-    p=prune_nested(counts,tokenizer.nested,tokenizer.base)
+    p=prune_nested(counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested)
     chosen={w for w,n in counts.items() if n>=MIN_TERM_COUNT and w not in p}
     t=time.monotonic();result=collect_metrics(paths,chosen,readings,[first.strftime("%Y-%m") for first,_ in month_ranges(start,end)]);aggregate_seconds=time.monotonic()-t
     if result["tokens"]!=tokens or any(result["words"][w]["count"]!=counts[w] for w in chosen):
@@ -52,6 +53,14 @@ def run(start,end,work,output):
     report["metrics_json_bytes"]=len(verbose_bytes)
     report["metrics_json_gzip_bytes"]=len(gzip.compress(verbose_bytes,compresslevel=6,mtime=0))
     del verbose_bytes,detail
+    report["normalization"]={"version":2,"max_noun_span":MAX_WIDTH,"aliases":ALIASES,
+        "protected_terms":sorted(PROTECTED),"alias_matches":[{"raw":raw,"canonical":word,"matches":n}
+            for (raw,word),n in sorted(tokenizer.alias_hits.items())],
+        "diagnostics":dict(tokenizer.diagnostics)}
+    focus=set(ALIASES)|set(ALIASES.values())|{"政治資金規正","政治資金","安全保障","子ども家庭","子ども家庭庁","男女共同","男女共同参画","生成AI"}
+    report["normalization_focus"]=[{"word":w,"candidates":counts[w],"retained":w in chosen,
+        "suppression":p.get(w),"member_count":result["words"][w]["member_count"] if w in chosen else None}
+        for w in sorted(focus)]
     report["debate_stopwords"]=len(DEBATE_STOP)
     report["removed_baseline_words"]=[{"word":w,"count":tokenizer.base[w]} for w in
         sorted(DEBATE_STOP,key=lambda w:(-tokenizer.base[w],w)) if tokenizer.base[w]][:50]
