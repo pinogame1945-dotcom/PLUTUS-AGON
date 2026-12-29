@@ -66,6 +66,14 @@ class IdentityTests(unittest.TestCase):
         e["claims"]["P570"]=[claim({"time":"+2020-01-01T00:00:00Z"})]
         self.assertFalse(r.verify_identity(MEMBER,e))
 
+    def test_official_public_and_legal_names(self):
+        m=dict(MEMBER,name="架空 太郎[本名 太郎]")
+        self.assertIn("架空太郎",r.page_candidates(m))
+        self.assertIn("本名太郎",r.page_candidates(m))
+        self.assertTrue(r.verify_identity(m,entity(MEMBER)))
+        self.assertTrue(r.verify_identity(m,entity(dict(MEMBER,name="本名太郎"))))
+        self.assertFalse(r.verify_identity(m,entity(OTHER)))
+
     def test_disambiguation_and_multiple_identities(self):
         a=entity(MEMBER,"Q10");b=entity(MEMBER,"Q11")
         pages=[wiki_page(MEMBER,"Q10"),wiki_page(MEMBER,"Q11")]
@@ -77,6 +85,13 @@ class IdentityTests(unittest.TestCase):
         e=entity(MEMBER,"Q10")
         e["claims"].pop("P18")
         self.assertEqual(r.choose_candidate(MEMBER,[wiki_page(MEMBER,"Q10")],{"Q10":e})[1],"no_unique_person_image")
+
+    def test_multiple_p18_skips_explicit_group_photo(self):
+        e=entity(MEMBER,"Q10")
+        e["claims"]["P18"].append(claim("group photo.jpg"))
+        candidate,reason=r.choose_candidate(MEMBER,[wiki_page(MEMBER,"Q10")],{"Q10":e})
+        self.assertIsNone(reason)
+        self.assertEqual(candidate["source_file"],"File:Example portrait.jpg")
 
 
 class LicenseTests(unittest.TestCase):
@@ -130,6 +145,37 @@ class CollectionTests(unittest.TestCase):
         self.assertFalse(r.allowed_url("https://commons.wikimedia.org/w/index.php",False))
         b=io.BytesIO();Image.new("RGB",(400,100)).save(b,"JPEG")
         with self.assertRaises(ValueError):r.render_image(b.getvalue())
+
+    def test_missing_or_rejected_thumbnail_uses_other_verified_routes(self):
+        original="https://upload.wikimedia.org/wikipedia/commons/a/aa/example.jpg"
+        redirect="https://commons.wikimedia.org/wiki/Special:Redirect/file/Example_portrait.jpg?width=330"
+        info=metadata();info.update(thumburl="https://example.org/unapproved.jpg",url=original)
+        class FallbackClient(FakeClient):
+            def __init__(self):
+                super().__init__([MEMBER],info);self.urls=[]
+            def request(self,url,image=False):
+                self.urls.append(url)
+                if url==redirect:return None
+                return super().request(url,image)
+        with tempfile.TemporaryDirectory() as d:
+            m={};s={};c=FallbackClient()
+            r.collect_batch(c,[MEMBER],m,s,Path(d),DAY)
+            self.assertEqual(c.urls,[redirect,original])
+            self.assertEqual(s[MEMBER["id"]]["status"],"ready")
+        info.pop("thumburl");info.pop("url")
+        self.assertEqual(r.download_urls(info,"File:Example portrait.jpg"),[redirect])
+        self.assertEqual(r.normalize_upload_url("//upload.wikimedia.org/wikipedia/commons/a/b.jpg"),"https://upload.wikimedia.org/wikipedia/commons/a/b.jpg")
+        self.assertIsNone(r.normalize_upload_url("//upload.wikimedia.org.evil.test/wikipedia/commons/a/b.jpg"))
+        self.assertTrue(r.allowed_url(redirect,True,allow_file_redirect=True))
+        self.assertFalse(r.allowed_url(redirect,True))
+        self.assertFalse(r.allowed_url("https://commons.wikimedia.org/wiki/Special:Redirect/file/a.jpg?width=330&target=evil",True,True))
+
+    def test_old_failures_due_once_without_touching_ready(self):
+        old={"identity":r.identity(MEMBER),"checked_at":DAY.isoformat(),"retry_after":"2027-01-13"}
+        for status in r.RETRY_ON_RULE_CHANGE:
+            self.assertTrue(r.status_due(dict(old,status=status),MEMBER,DAY))
+            self.assertFalse(r.status_due(dict(old,status=status,rules_version=r.RULES_VERSION),MEMBER,DAY))
+        self.assertFalse(r.status_due(dict(old,status="ready"),MEMBER,DAY))
 
 
 if __name__=="__main__":unittest.main()
