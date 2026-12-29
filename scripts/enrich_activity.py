@@ -4,13 +4,13 @@ Run after build_data.py. Counts are observed, not a full attendance-rate denomin
 """
 from build_data import *
 from collections import defaultdict, Counter
-D=ROOT/'data'
+from sources import CLB_INDEX, UPPER_INDEX
+D=DATA
 LCOM='https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/iinkai/list.htm'
 UCOM='https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/'
 # URLs confirmed through official pages; the Senate index was inaccessible.
 UCODES='0063 0064 0065 0066 0067 0068 0069 0070 0071 0072 0073 0027 0028 0029 0031 0061 0062 0435 0805 0804 0821 0440 0439 0415 0438 0437 0442 0421 0436'.split()
-CLB='https://www.clb.go.jp/recent-laws/diet_bill/id=5339'
-CABINET='https://www.kantei.go.jp/jp/105/meibo/index.html'
+CLB=SCOPE.get('clb')
 EXTRA={'a':'委員会出席','g':'政府側発言','p':'議事運営','d':'理事・幹事出席','ga':'政府側出席','r':'修正動議提出','f':'附帯決議提案'}
 COUNTERS=dict(a='attendance',g='governmentMeetings',p='chairMeetings',d='directorMeetings',ga='governmentAttendance',r='amendments',f='resolutions')
 def dump(path,val):path.write_text(json.dumps(val,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
@@ -81,7 +81,7 @@ def main():
     # exact official names, suffix match for formatted cabinet participant lines.
     suffix=sorted(byboth,key=len,reverse=True)
     for meet in raw:
-        h=meet['nameOfHouse'];topic=meet['nameOfMeeting'];sp0=meet['speechRecord'][0]['speech']; lines=sp0.splitlines()
+        h=meet['nameOfHouse'];topic=meet['nameOfMeeting'];speeches=meet.get('speechRecord') or []; sp0=(speeches[0].get('speech') or '') if speeches else ''; lines=sp0.splitlines()
         idx,roster=member_header(lines)
         if idx is not None:
             coverage['headers']+=1
@@ -119,7 +119,7 @@ def main():
                     seen_gov.add(mid);m=members[mid];m['_headerkind'].add(mode)
                     add(mid,'ga',meet)
         elif topic!='本会議':coverage['missingHeaders']+=1
-        for sp in meet['speechRecord']:
+        for sp in speeches:
             if sp.get('speechOrder',0)==0:continue
             s=sp.get('speech') or '';name=sp.get('speaker') or ''
             role=(sp.get('speakerPosition') or '')+' '+(sp.get('speakerRole') or '')
@@ -150,14 +150,27 @@ def main():
     doc=get(LCOM)
     for a in doc.xpath('//a[@href]'):
         if re.search(r'\biin_[jts]\d+\.htm',a.get('href','')):lists.append(('衆議院',absolute(LCOM,a),txt(a)))
-    lists+=[('参議院',UCOM+'l'+code+'.htm','') for code in UCODES]
+    # Prefer the official current-session index; retain known committee codes as a
+    # fallback when that index cannot be fetched or no longer exposes direct links.
+    candidates=[]
+    try:
+        index=get(UPPER_INDEX)
+        candidates=[absolute(UPPER_INDEX,a) for a in links(index) if re.search(r'/list/l\d+\.htm$',absolute(UPPER_INDEX,a))]
+    except Exception as e:
+        print('Senate committee index unavailable:', str(e), flush=True)
+    if not candidates:
+        meta['warnings'].append('参院委員名簿：一覧を取得できず既知の委員会コードを使用')
+        candidates=[UCOM+'l'+code+'.htm' for code in UCODES]
+    else:
+        candidates+= [UCOM+'l'+code+'.htm' for code in UCODES]
+    lists+=[('参議院',u,'') for u in dict.fromkeys(candidates)]
     roster_coverage=Counter();memberships=0
     for house,u,title in lists:
         try:d=get(u)
-        except Exception as e:print('committee roster skipped',u,str(e),flush=True);continue
+        except Exception as e:print('committee roster skipped',u,str(e),flush=True);meta['warnings'].append('委員名簿取得不可：'+u);continue
         body=txt(d.xpath('//body')[0]);date=re.search(r'令和\s*\d+年\s*\d+月\s*\d+日現在',body)
         if house=='参議院':
-            if not re.search(r'第\s*222\s*回国会',body):continue
+            if not re.search(rf'第\s*{SESSION}\s*回国会',body):continue
             title=d.xpath('string(//title)').strip().split('委員名簿')[0]
         rows=0
         for row in d.xpath('//tr'):
@@ -172,7 +185,12 @@ def main():
         if rows:roster_coverage[house]+=1;memberships+=rows
     gov_bills=[]
     # Crosscheck official bill list with bill number / title from House index.
-    d=get(CLB);clb={}
+    clb={}
+    if CLB:
+        d=get(CLB);check_session(d,SESSION,CLB)
+    else:
+        d=html.fromstring('<html></html>')
+        meta['warnings'].append('内閣法制局：当会期の法案一覧リンク未掲載')
     for row in d.xpath('//tr'):
         c=cells(row)
         if len(c)==4 and txt(c[0]).isdigit():clb[txt(c[0])]=(txt(c[1]),txt(c[2]),txt(c[3]))
@@ -180,10 +198,10 @@ def main():
         c=cells(row)
         if len(c)!=6 or txt(c[0])!=str(SESSION):continue
         aa=links(c[5]);bb=links(c[4])
-        if not aa or not bb or not re.search(r'g22209\d+\.htm',aa[0].get('href','')):continue
+        if not aa or not bb or not re.search(rf'g{SESSION}09\d+\.htm',aa[0].get('href','')):continue
         number=txt(c[1]);title=txt(c[2]);status=txt(c[3]);cross=clb.get(number)
         gov_bills.append({'number':int(number),'title':title,'status':status,'ministry':cross[2] if cross and cross[1]==title else None,'confirmed':bool(cross and cross[0]==status and cross[1]==title),'url':absolute(BILLS,bb[0])})
-    dump(D/'government.json',{'bills':gov_bills,'source':CLB,'lawIndex':BILLS})
+    dump(D/'government.json',{'bills':gov_bills,'source':CLB or CLB_INDEX,'lawIndex':BILLS})
     for m in members.values():
         m['attendanceTopics']=sorted(m.pop('_att').items(),key=lambda x:(-x[1],x[0]))
         m['observedRoles']=sorted(m.pop('_role'));m['governmentRoles']=sorted(m.pop('_gov'));m['governmentKinds']=sorted(m.pop('_gkind') or m['_headerkind']);m.pop('_headerkind')
@@ -201,7 +219,7 @@ def main():
             m['roleDelta']=round(m['score']-avg,1)
             m['rolePeers']=len(g)
     meta['counts']['extended']={'attendanceHeaders':coverage['headers'],'attendanceHouse':{h:coverage[h] for h in counts_house},'attendanceRecords':coverage['attendanceRecords'],'unmatchedAttendanceNames':sum(unmatched.values()),'unmatchedGovernmentTurns':sum(gov_unmatched.values()),'headerMissing':coverage['missingHeaders'],'committeeRosters':dict(roster_coverage),'committeeMemberships':memberships,'governmentBills':len(gov_bills),'governmentBillsPassed':sum(x['status']=='成立' for x in gov_bills),'governmentBillsChecked':sum(x['confirmed'] for x in gov_bills),**{k:sum(m[k] for m in members.values()) for k in ['governmentMeetings','governmentTurns','governmentAttendance','chairMeetings','chairTurns','directorMeetings','amendments','resolutions']}}
-    meta['sources'].update({'衆院委員名簿':LCOM,'参院委員名簿（例）':UCOM+'l0064.htm','閣法一覧':CLB})
+    meta['sources'].update({'衆院委員名簿':LCOM,'参院委員名簿（例）':UCOM+'l0064.htm','閣法一覧':CLB or CLB_INDEX})
     meta['method']='観測した委員出席・理事出席・議事運営・政府側出席／発言会議を各1点、通常発言会議1点、質問主意書3点、議員立法提出5点、公布10点、提出賛成1点、修正動議3点、附帯決議の提案1点。会期中に確認できた役割別の平均ポイントとの差を参考表示する。閣法は個人得点に含まない。'
     meta['version']=2
     for h,code in [('衆議院','lower'),('参議院','upper')]:
