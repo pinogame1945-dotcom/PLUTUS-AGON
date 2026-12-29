@@ -9,7 +9,7 @@ on:
       years:
         description: Calendar years, comma-separated
         required: true
-        default: '2024,2025'
+        default: '2016,2017,2018,2019,2020,2021,2022,2023'
         type: string
 permissions:
   contents: read
@@ -25,7 +25,7 @@ jobs:
       - name: Validate benchmark year selection
         id: years
         env:
-          REQUESTED_YEARS: ${{ inputs.years || '2024,2025' }}
+          REQUESTED_YEARS: ${{ inputs.years || '2016,2017,2018,2019,2020,2021,2022,2023' }}
         run: |
           python3 - <<'PY'
           import datetime, json, os, re
