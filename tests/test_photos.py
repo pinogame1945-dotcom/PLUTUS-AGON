@@ -6,6 +6,7 @@ from pathlib import Path
 import tempfile
 import sys
 import unittest
+from unittest import mock
 
 from PIL import Image
 
@@ -55,6 +56,58 @@ class FakeClient:
     def request(self,url,image=False):
         self.downloads+=1
         b=io.BytesIO();Image.new("RGB",(240,300),(50,80,110)).save(b,"JPEG");return b.getvalue()
+
+
+class RetryTests(unittest.TestCase):
+    def test_maxlag_recovers_after_old_retry_limit(self):
+        c=r.Client(1100)
+        bad=json.dumps({"error":{"code":"maxlag","lag":6}}).encode()
+        good=b'{"query":{"pages":[]}}'
+        with mock.patch.object(c,"request",side_effect=[bad]*4+[good]) as req, mock.patch.object(c,"delay") as delay:
+            self.assertEqual(c.api(r.WP,action="query"),{"query":{"pages":[]}})
+            self.assertTrue(all("maxlag=5" in call.args[0] for call in req.call_args_list))
+            self.assertEqual([call.args[0] for call in delay.call_args_list],[15,30,60,120])
+
+    def test_server_retry_after_and_lag_are_lower_bounds(self):
+        self.assertEqual(r.retry_delay(0,"95",lag=6),95)
+        self.assertEqual(r.retry_delay(0,"7",lag="180"),180)
+        self.assertEqual(r.retry_delay(2,"invalid",lag="unknown"),60)
+        self.assertEqual(r.retry_after_seconds("nan"),0)
+        future=r.dt.datetime.now(r.dt.timezone.utc)+r.dt.timedelta(seconds=180)
+        from email.utils import format_datetime
+        self.assertGreater(r.retry_after_seconds(format_datetime(future,usegmt=True)),170)
+
+    def test_json_error_respects_response_retry_after(self):
+        c=r.Client(1100);c.last_retry_after="95"
+        bad=b'{"error":{"code":"maxlag","lag":6}}'
+        with mock.patch.object(c,"request",side_effect=[bad,b'{}']), mock.patch.object(c,"delay") as delay:
+            self.assertEqual(c.api(r.WD,action="wbgetentities"),{})
+            delay.assert_called_once_with(95)
+
+    def test_http_rate_limit_recovers_and_reads_retry_header(self):
+        c=r.Client(1100);u=r.WC+"?format=json"
+        error=r.urllib.error.HTTPError(u,429,"Too Many Requests",{"Retry-After":"75"},None)
+        response=mock.MagicMock();response.__enter__.return_value=response
+        response.geturl.return_value=u;response.read.return_value=b'{}';response.headers={"Retry-After":"90"}
+        with mock.patch.object(c.opener,"open",side_effect=[error,response]), mock.patch.object(c,"delay") as delay:
+            self.assertEqual(c.request(u),b'{}')
+            self.assertEqual([call.args[0] for call in delay.call_args_list],[75,.35])
+            self.assertEqual(c.last_retry_after,"90")
+
+    def test_persistent_overload_stops_after_bounded_waits(self):
+        c=r.Client(1100);bad=b'{"error":{"code":"maxlag"}}'
+        with mock.patch.object(c,"request",return_value=bad) as req, mock.patch.object(c,"delay") as delay:
+            with self.assertRaisesRegex(r.Deferred,"retry limit reached"):
+                c.api(r.WC,action="query")
+            self.assertEqual(req.call_count,len(r.RETRY_BACKOFF)+1)
+            self.assertEqual([call.args[0] for call in delay.call_args_list],list(r.RETRY_BACKOFF))
+
+    def test_budget_does_not_shorten_server_wait(self):
+        c=r.Client(100)
+        with mock.patch.object(r.time,"sleep") as sleep:
+            with self.assertRaisesRegex(r.Deferred,"time budget"):
+                c.retry("API maxlag",r.WP,0,retry_after="300")
+            sleep.assert_not_called()
 
 
 class IdentityTests(unittest.TestCase):
