@@ -49,7 +49,8 @@ jobs:
           node --check app.js
           node tests/test_photo_ui.js
       - name: Refresh verified Diet activity snapshot
-        if: github.event_name != 'workflow_dispatch' || inputs.refresh
+        # Tagged pushes resume portraits without recollecting Diet activity.
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-only]')) }}
         env:
           ALLOW_DECREASE: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_decrease }}
         run: |
