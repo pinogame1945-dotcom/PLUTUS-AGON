@@ -111,7 +111,7 @@ def export_public(result, report, root):
              "rising":[{"id":word_ids[r["word"]],**r} for r in rising],
              "emerging":[{"id":word_ids[r["word"]],**r} for r in emerging]})
     index={
-        "schema":1,"period":report["period"],"method":report["method"],
+        "schema":1,"analysis_revision":report.get("normalization",{}).get("version",1),"period":report["period"],"method":report["method"],
         "tokens":result["tokens"],"meetings":report["meetings"],"speech_records":report["speech_records"],
         "member_identities":result["member_identities"],"caucus_labels":result["caucus_labels"],
         "meeting_types":result["meeting_types"],"word_count":len(words),
