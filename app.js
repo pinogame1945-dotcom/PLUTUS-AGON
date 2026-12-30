@@ -28,7 +28,8 @@ function portrait(m,kind='small'){
 function photoCredit(m,full=false){
  const p=photoFor(m);if(!p)return '';
  const by=p.attribution||p.author;
- return '<span class="photo-credit'+(full?' photo-credit-full':'')+'" title="'+esc(by+' / '+p.license)+'"><a href="'+link(p.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(by)+'</a> · <a href="'+link(p.license_url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>'+(full?'<span class="photo-details">'+esc(p.title||p.source_file)+'<br>'+esc(p.credit&&p.credit!==by?p.credit+' · ':'')+esc(p.modifications)+'</span>':'')+'</span>';
+ const officialMark=p.source_kind==='kantei_official'&&!full?' · PLUTUS-AGON加工':'';
+ return '<span class="photo-credit'+(full?' photo-credit-full':'')+'" title="'+esc(by+' / '+p.license)+'"><a href="'+link(p.source_url)+'" target="_blank" rel="noopener noreferrer">'+esc(by)+'</a> · <a href="'+link(p.license_url)+'" target="_blank" rel="noopener noreferrer">'+esc(p.license)+'</a>'+officialMark+(full?'<span class="photo-details">'+esc(p.title||p.source_file)+'<br>'+esc(p.credit&&p.credit!==by?p.credit+' · ':'')+esc(p.modifications)+'</span>':'')+'</span>';
 }
 
 function rankList(list,metric){const s=[...list].sort((a,b)=>num(b,metric)-num(a,metric)||a.name.localeCompare(b.name,'ja'));let rank=1;return s.map((m,i)=>{if(i&&num(m,metric)!==num(s[i-1],metric))rank=i+1;return {...m,rank}})}

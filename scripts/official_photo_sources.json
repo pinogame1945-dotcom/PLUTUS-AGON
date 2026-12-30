@@ -1,0 +1,142 @@
+[
+  {
+    "member_id": "参議院-8481b36bf783",
+    "identity": {
+      "name": "小野田紀美",
+      "kana": "おのだきみ",
+      "house": "参議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo/daijin/onoda_kimi.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/36504_ext_7_0.jpg"
+  },
+  {
+    "member_id": "参議院-371b44b35301",
+    "identity": {
+      "name": "金子道仁",
+      "kana": "かねこみちひと",
+      "house": "参議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo/fukudaijin/kaneko_michihito.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/73077_ext_7_0.jpg"
+  },
+  {
+    "member_id": "衆議院-2fa1e04785bf",
+    "identity": {
+      "name": "長坂康正",
+      "kana": "ながさかやすまさ",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/nagasaka_yasumasa.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200918nagasaka_yasumasa.jpg"
+  },
+  {
+    "member_id": "衆議院-0a41bf1c493e",
+    "identity": {
+      "name": "上田英俊",
+      "kana": "うえだえいしゅん",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo_a/seimukan/ueda_eishun.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/63763_ext_7_0.jpg"
+  },
+  {
+    "member_id": "衆議院-415130c6eab9",
+    "identity": {
+      "name": "宮内秀樹",
+      "kana": "みやうちひでき",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/miyauchi_hideki.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200918miyauchi_hideki.JPG"
+  },
+  {
+    "member_id": "衆議院-5458c767af83",
+    "identity": {
+      "name": "三ッ林裕巳",
+      "kana": "みつばやしひろみ",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo/fukudaijin/mitsubayashi_hiromi.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/68184_ext_7_0.jpg"
+  },
+  {
+    "member_id": "衆議院-579b81aa522a",
+    "identity": {
+      "name": "田野瀬太道",
+      "kana": "たのせたいどう",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/tanose_taido.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200918tanose_taido.JPG"
+  },
+  {
+    "member_id": "衆議院-6e8f400d3806",
+    "identity": {
+      "name": "丹羽秀樹",
+      "kana": "にわひでき",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/niwa_hideki.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20210201niwa_hideki.jpg"
+  },
+  {
+    "member_id": "衆議院-becc99d427b5",
+    "identity": {
+      "name": "新谷正義",
+      "kana": "しんたにまさよし",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/shintani_masayoshi.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200918shintani_masayoshi.jpg"
+  },
+  {
+    "member_id": "衆議院-c22d3cee9689",
+    "identity": {
+      "name": "武田良太",
+      "kana": "たけだりょうた",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/daijin/takeda_ryouta.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200916takeda_ryouta.jpeg"
+  },
+  {
+    "member_id": "衆議院-e53605919850",
+    "identity": {
+      "name": "小林茂樹",
+      "kana": "こばやししげき",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo_a/fukudaijin/kobayashi_shigeki.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/63696_ext_7_0.jpg"
+  },
+  {
+    "member_id": "衆議院-e80e92724a49",
+    "identity": {
+      "name": "熊田裕通",
+      "kana": "くまだひろみち",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/99_suga/meibo/fukudaijin/kumada_hiromichi.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/20200918kumada_hiromichi.jpg"
+  },
+  {
+    "member_id": "参議院-729c24b27c7a",
+    "identity": {
+      "name": "藤木眞也",
+      "kana": "ふじきしんや",
+      "house": "参議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/105/meibo/fukudaijin/fujiki_shinya.html",
+    "image_url": "https://www.kantei.go.jp/contents/topics/68124_ext_7_0.jpg"
+  },
+  {
+    "member_id": "衆議院-688137686c63",
+    "identity": {
+      "name": "橋本岳",
+      "kana": "はしもとがく",
+      "house": "衆議院"
+    },
+    "source_url": "https://www.kantei.go.jp/jp/98_abe/meibo/fukudaijin/hashimoto_gaku.html",
+    "image_url": "https://www.kantei.go.jp/jp/content/hashimoto_gaku_01.JPG"
+  }
+]
