@@ -58,13 +58,15 @@ node tests/test_photo_ui.js
 - Wikipediaの人物IDとWikidataの日本語氏名・衆参の在職情報・読み（登録時）を照合する。記事タイトルで特定できない場合はWikidataを氏名検索し、同じ照合条件で本人を一意に特定できた場合のみ候補にする。
 - Wikidata P18を優先し、候補が一意でない場合や主候補が利用条件を満たさない場合はCommonsの depicts、本人カテゴリ、Wikipediaの先頭画像等を追加探索する。検索ヒットだけでは公開しない。集合写真の明示、異なる人物間の同一画像、曖昧な本人照合は保留する。
 - Commonsのファイル単位のライセンス・著作者・出典・注意情報を検証する。CC BY、CC BY-SA、CC0、明示されたパブリックドメインのみを許可し、Creative Commonsの言語別 deed URL は正規URLに統一する。肖像権の一般的な注意表示は `personality_rights_review` として分離し、個別用途の判断が済むまで公開しない。その他の利用制限・集合写真も保留する。
+- **首相官邸の公式肖像取得経路**：Wikimediaとは別に、個人名簿ページで氏名・読み・所属院・個別肖像を照合し、官邸の[コピーライトポリシー](https://www.kantei.go.jp/jp/terms.html)と[公共データ利用規約（第1.0版）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)を確認する。候補は `scripts/official_photo_sources.json` に個別登録し、第三者の権利表示や不一致のあるものは保留。本人識別のための報道・情報提供用途に限定する。既存のCommons写真は置換しない。
+- `python scripts/refresh_photos.py --official-only --budget-seconds 180` または mainへの `[photos-only] [photos-official]` タグ付きpushでこの経路のみ実行する。
 - フレームを変更せずWebP変換・縮小する。写真の著作者・出典・適用ライセンス・変更内容は個人成績ページで明記する。写真がない場合は共通シルエットを表示する。
 - 初回は全議員。未確認分は次回実行以降に順次収集し、未発見等は14日後、確認済みは90日後に再照合する。429/一時障害時はバックオフして中断・再開する。
 - `python scripts/refresh_photos.py --only-unresolved` は再試行時期に達した未取得分だけ処理する。ルール改訂で影響する保留状態は一度前倒しで再試行し、確認済み画像は変更しない。mainへの `[photos-only] [photos-unresolved]` タグ付きpushでも同じ処理を起動できる。
 - `photo-state.json` は運用台帳（Pages非公開、リポジトリでは閲覧可能）。写真取得の失敗は活動集計を止めず、公開画像の整合性は別途検証する。
 
 本人・単独肖像の判断は公開メタデータによる自動照合であり、画像ごとの目視確認を実施したものではない。
-写真の権利条件は各Commonsファイルページと適用ライセンスを参照。再利用の問い合わせ・誤掲載の報告はリポジトリのIssuesへ。
+写真の権利条件は各出典ページと適用ライセンスを参照。再利用の問い合わせ・誤掲載の報告はリポジトリのIssuesへ。
 
 参照：[Commonsの再利用案内](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)、
 [Wikimedia API利用制限](https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits)。
