@@ -33,11 +33,15 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       const context=await browser.newContext({viewport:{width,height:width<=390?844:960},deviceScaleFactor:1,isMobile:width<=390,hasTouch:width<=390});
       const page=await context.newPage(),errors=[];
       page.on('pageerror',e=>errors.push(e.message));
-      await page.goto(base);await page.locator('.leader-main').first().waitFor();
       const meta=JSON.parse(fs.readFileSync(path.join(root,'data/meta.json'),'utf8'));
+      const forced={lower:0,upper:0};
+      if(width===390)for(const house of ['lower','upper'])await page.route('**/data/'+meta.files[house][0]+'?*',route=>++forced[house]===1?route.fulfill({status:503,body:'Temporary test outage'}):route.continue());
+      await page.goto(base);await page.locator('.leader-main').first().waitFor();
+      if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
       await check(page,'ranking',width);await snap(page,width,'ranking');
       await page.getByRole('button',{name:'参議院',exact:true}).click();await page.locator('.leader-main').first().waitFor();
+      if(width===390){assert.ok(forced.upper>=2,'A transient upper-house 503 should be retried automatically');console.log('PASS transient 503 recovery for both houses')}
       await page.locator('.leader-main').first().click();await page.locator('.profile-stats').waitFor();
       await check(page,'profile',width);await snap(page,width,'profile');
       assert.equal(await page.getByRole('navigation',{name:'議員詳細'}).getByRole('button').count(),3);
