@@ -49,6 +49,8 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node --check app.js
+          node --check analysis.js
+          node tests/test_analysis.js
           node tests/test_photo_ui.js
       - name: Refresh verified Diet activity snapshot
         # Tagged pushes can resume portraits or republish without recollecting Diet activity.
@@ -96,7 +98,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html app.js style.css .nojekyll _site/
+          cp index.html app.js analysis.js style.css .nojekyll _site/
           cp -r data photos _site/
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
