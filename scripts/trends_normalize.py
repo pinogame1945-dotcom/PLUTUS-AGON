@@ -6,8 +6,27 @@ Do not equate merely related words or globally rewrite a truncated expression.
 """
 from collections import Counter, defaultdict
 
+ANALYSIS_REVISION = 3
 MAX_WIDTH = 6
-NOMINAL_SUFFIXES = frozenset({"法","法案","法律","庁","省","局","条約","条例","会","会議","委員会","規則","制度","計画","本部"})
+# Conservative one-to-one kyujitai equivalents, applied only to the analysis
+# text before morphology. No changes to original transcripts, names/metadata,
+# historical organizations, or semantic concepts. Avoid ambiguous reductions
+# such as 辨/辯/瓣 or historical kana spelling.
+ORTHOGRAPHY = str.maketrans(dict(zip(
+    "國會學經濟體豫勞權戰爭舊廳醫圖關稅實對處變條證價圓區縣廣營發觀黨團鐵萬歲藝餘彈狀應續獨總產險廢滿數聲寫",
+    "国会学経済体予労権戦争旧庁医図関税実対処変条証価円区県広営発観党団鉄万歳芸余弾状応続独総産険廃満数声写",
+    strict=True,
+)))
+
+
+def modern_spelling(text):
+    return text.translate(ORTHOGRAPHY)
+
+NOMINAL_SUFFIXES = frozenset({"法","法案","法律","庁","省","局","条約","条例","会","会議","委員会","規則","制度","計画","本部",
+                               "国","隊","党","団","所","権","税","制"})
+# Exact punctuation variants that Sudachi C otherwise breaks across a noun
+# boundary (and, in this example, excludes as a personal name).
+SURFACE_VARIANTS = {"リーマン・ショック": "リーマンショック"}
 # Confirmed aliases only. The short legal abbreviation and domestic council
 # shorthand are contextual: don't rewrite a separately qualified foreign term.
 ALIASES = {
@@ -17,6 +36,7 @@ ALIASES = {
     "子ども家庭庁": "こども家庭庁",
     "子供家庭庁": "こども家庭庁",
     "人工知能": "AI",
+    "リーマン・ショック": "リーマンショック",
 }
 QUALIFIED_SHORT = {"学術会議": "日本", "資金規正法": "政治"}
 PROTECTED = frozenset(ALIASES.values()) | frozenset({
@@ -30,7 +50,7 @@ LONG_ENDINGS = (
     "法", "法案", "法律", "条例", "条約", "協定", "規則",
     "委員会", "審議会", "会議", "本部", "機構", "機関", "協会", "庁", "省", "局",
     "計画", "戦略", "制度", "政策", "対策", "改革", "保障", "事業", "支援",
-    "問題", "震災", "地震", "災害", "事故", "大学", "研究所",
+    "問題", "震災", "地震", "災害", "事故", "事件", "戦争", "事変", "紛争", "危機", "大学", "研究所", "発電所", "憲法", "部隊",
 )
 
 
@@ -60,8 +80,43 @@ def candidate(parts, eligible):
     return raw
 
 
+def lexical_topic_phrase(word, engine, fine_mode, eligible):
+    """Classify a dictionary-level compound without changing its occurrence count.
+
+    C mode can return an entire established expression as one morpheme.
+    Re-tokenize just the retained label in A mode, not the full speech.
+    Nominal affixes are allowed, but a particle or verb cannot join a phrase.
+    An explicit conventional name ending also admits one-piece dictionary names.
+    """
+    if len(word) < 3 or not eligible(word):
+        return False
+    if len(word) >= 4 and any(word.endswith(suffix) and len(word)-len(suffix)>=2
+                              for suffix in LONG_ENDINGS):
+        # This fallback is limited to a conventional name-shaped label.
+        # Morphology below still rejects particle/verb-separated labels.
+        named_ending=True
+    else:
+        named_ending=False
+    # A canonical punctuation variant may be represented by a middle dot.
+    # Remove only the separator *within this label*, never across speech tokens.
+    label = word.replace("・", "")
+    parts = list(engine.tokenize(label, fine_mode))
+    nouns = 0
+    for item in parts:
+        pos = item.part_of_speech()
+        if pos[0] == "名詞" and pos[1] != "数詞" and not(pos[1]=="固有名詞" and pos[2]=="人名"):
+            nouns += 1
+        elif pos[0] == "接頭辞" or (pos[0]=="接尾辞" and pos[1] in {"名詞的","形状詞的"}):
+            continue
+        else:
+            return False
+    if not parts or parts[-1].part_of_speech()[:2] == ("接尾辞","形状詞的"):
+        return False
+    return bool(nouns and (len(parts)>=2 or named_ending))
+
+
 def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
-                     lexical=None, lexical_nested=None):
+                     lexical=None, lexical_nested=None, phrase_words=None):
     """Count distinct canonical occurrences; keep semantic nested terms.
 
     A same-term longer alias supersedes a shorter overlapping span. Different
@@ -110,6 +165,8 @@ def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
             occupied.update(slots)
             occurrences[(start,end)]=(word,is_lexical)
             counts[word]+=1
+            if not is_lexical and phrase_words is not None:
+                phrase_words.add(word)
             if is_lexical and lexical is not None:
                 lexical[word]+=1
     for (start,end),(word,is_lexical) in occurrences.items():
@@ -124,3 +181,4 @@ def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
             if is_lexical and lexical_nested is not None:
                 lexical_nested[(word,parent)]+=1
     return counts,nested
+
