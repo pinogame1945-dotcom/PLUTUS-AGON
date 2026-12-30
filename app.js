@@ -11,7 +11,32 @@ const anchor=(u,t)=>'<a href="'+link(u)+'" target="_blank" rel="noopener norefer
 const num=(m,f)=>Number(m[f]??0);
 let meta,activeMember=null,sequence=0,government=null,dataBase='./data/',portraits={},analysisUI=null;
 const revision=()=>encodeURIComponent(meta.revision||meta.asOf||meta.version);
-async function load(h){if(store[h])return store[h];const files=meta.files[h];const parts=await Promise.all(files.map(x=>fetch(dataBase+x+'?v='+revision()).then(r=>{if(!r.ok)throw Error(x);return r.json()})));return store[h]={members:parts.flatMap(p=>p.members),events:Object.assign({},...parts.map(p=>p.events))}}
+// The snapshot is static and sharded. Avoid a burst of 40+ requests at once, and
+// recover from transient CDN/network errors without presenting partial rankings.
+const shardQueue=[], pendingLoads={};let shardActive=0;
+function drainShardQueue(){while(shardActive<6&&shardQueue.length){const {task,resolve,reject}=shardQueue.shift();shardActive++;Promise.resolve().then(task).then(resolve,reject).finally(()=>{shardActive--;drainShardQueue()})}}
+function queueShard(task){return new Promise((resolve,reject)=>{shardQueue.push({task,resolve,reject});drainShardQueue()})}
+async function fetchShard(url,request=fetch,pause=ms=>new Promise(r=>setTimeout(r,ms))){
+ for(let attempt=0;attempt<3;attempt++){
+  let response;
+  try{response=await request(url)}catch(error){if(attempt===2)throw error;await pause(400*2**attempt);continue}
+  if(response.ok)return response.json();
+  if(attempt===2||![408,429,500,502,503,504].includes(response.status))throw Error('Data request failed: '+response.status);
+  const header=response.headers?.get('Retry-After');let retry=0;
+  if(header){retry=/^\d+$/.test(header)?Number(header)*1000:Math.max(0,Date.parse(header)-Date.now());if(!Number.isFinite(retry))retry=0;if(retry>10000)throw Error('Data temporarily unavailable')}
+  await pause(Math.max(retry,400*2**attempt));
+ }
+}
+async function load(h){
+ if(store[h])return store[h];if(pendingLoads[h])return pendingLoads[h];
+ pendingLoads[h]=(async()=>{
+  const files=meta.files[h],rev=revision();
+  const results=await Promise.allSettled(files.map(file=>queueShard(()=>fetchShard(dataBase+file+'?v='+rev))));
+  const failure=results.find(r=>r.status==='rejected');if(failure)throw failure.reason;
+  const parts=results.map(r=>r.value);return store[h]={members:parts.flatMap(p=>p.members),events:Object.assign({},...parts.map(p=>p.events))};
+ })();
+ try{return await pendingLoads[h]}finally{delete pendingLoads[h]}
+}
 function buttons(){return '<div class="seg" aria-label="院"><button data-house="lower" aria-pressed="'+(state.house==='lower')+'" class="'+(state.house==='lower'?'active':'')+'">衆議院</button><button data-house="upper" aria-pressed="'+(state.house==='upper')+'" class="'+(state.house==='upper'?'active':'')+'">参議院</button></div>'}
 function openMember(id){location.hash='member='+encodeURIComponent(id)}
 function analyzer(){return analysisUI||(analysisUI=AGONAnalysis.createUI({el,esc,fmt,options,buttons,portrait,photoCredit,fields,roles,anchor}))}
@@ -124,11 +149,12 @@ async function render(){
   else if(state.tab==='parties')parties(d);
   else if(state.tab==='analysis')analyzer().render(state.analysisView,d,h,meta);
   else memberList(d);
- }catch(e){if(seq===sequence)el.innerHTML='<p class="notice error">データを読み込めません。再読み込みしてください。</p>';console.error(e)}
+ }catch(e){if(seq===sequence)el.innerHTML='<div class="load-error panel"><p class="notice error">データを読み込めませんでした。</p><button class="analysis-action primary-action" data-retry>再試行</button></div>';console.error(e)}
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
- if(b.hasAttribute('data-close-photo')){document.getElementById('photo-dialog').close()}
+ if(b.hasAttribute('data-retry')){render()}
+ else if(b.hasAttribute('data-close-photo')){document.getElementById('photo-dialog').close()}
  else if(b.dataset.photoCredit){showPhotoCredit(b.dataset.photoCredit)}
  else if(b.dataset.profileView&&activeMember){state.profileView=b.dataset.profileView;state.eventPage=0;profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('[data-profile-view="'+state.profileView+'"]')?.focus({preventScroll:true})}
  else if(b.dataset.eventPage&&activeMember){state.eventPage+=Number(b.dataset.eventPage);profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('.profile-nav')?.scrollIntoView({block:'start'})}
