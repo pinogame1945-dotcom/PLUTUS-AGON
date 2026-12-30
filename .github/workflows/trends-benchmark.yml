@@ -9,7 +9,7 @@ on:
       years:
         description: Calendar years, comma-separated
         required: true
-        default: '2016,2017,2018,2019,2020,2021,2022,2023'
+        default: '2026'
         type: string
 permissions:
   contents: read
@@ -25,15 +25,16 @@ jobs:
       - name: Validate benchmark year selection
         id: years
         env:
-          REQUESTED_YEARS: ${{ inputs.years || '2016,2017,2018,2019,2020,2021,2022,2023' }}
+          REQUESTED_YEARS: ${{ inputs.years || '2026' }}
         run: |
           python3 - <<'PY'
           import datetime, json, os, re
+          from zoneinfo import ZoneInfo
           items = [s.strip() for s in os.environ["REQUESTED_YEARS"].split(",")]
           if not items or any(not re.fullmatch(r"[0-9]{4}",s) for s in items):
               raise SystemExit("Expected comma-separated four-digit years")
           years = sorted(set(map(int,items)))
-          if any(not 1947 <= y <= datetime.date.today().year for y in years):
+          if any(not 1947 <= y <= datetime.datetime.now(ZoneInfo("Asia/Tokyo")).year for y in years):
               raise SystemExit("Year is outside the supported date range")
           with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out:
               print("years="+json.dumps(years,separators=(",",":")),file=out)
@@ -59,7 +60,12 @@ jobs:
       - name: Test pagination and normalization
         run: python -m unittest discover -s tests -p "test_trends*.py" -v
       - name: Measure normalized compounds and sharded public JSON
-        run: python scripts/benchmark_trends_metrics.py --from-date "$YEAR-01-01" --until-date "$YEAR-12-31" --output benchmark
+        run: |
+          UNTIL="$YEAR-12-31"
+          TODAY="$(TZ=Asia/Tokyo date +%F)"
+          if [[ "$TODAY" < "$UNTIL" ]]; then UNTIL="$TODAY"; fi
+          echo "NDL collection period: $YEAR-01-01 through $UNTIL (published records only)"
+          python scripts/benchmark_trends_metrics.py --from-date "$YEAR-01-01" --until-date "$UNTIL" --output benchmark
       - uses: actions/upload-artifact@v4
         with:
           name: diet-trends-normalized-v2-${{ env.YEAR }}
