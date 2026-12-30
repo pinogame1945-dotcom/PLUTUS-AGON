@@ -18,7 +18,7 @@ ENTRY = {"member_id": MEMBER["id"], "identity": r.identity(MEMBER),
          "source_url": o.HOST + "/jp/99_suga/meibo/fukudaijin/example_taro.html",
          "image_url": o.HOST + "/jp/content/example_taro.jpg"}
 POLICY = f'<meta charset="utf-8"><main>内閣官房に帰属 公共データ利用規約 PDL1.0 出典を記載 編集・加工 <a href="{o.LICENSE_URL}">規約</a></main>'.encode()
-PROFILE = f'<meta charset="utf-8"><title>大臣 架空 太郎（かくう たろう）</title><main><h1>架空 太郎</h1><p>かくう たろう</p><div><img src="{ENTRY["image_url"]}" alt="架空 太郎"></div><h2>プロフィール</h2><p>衆議院議員</p></main>'.encode()
+PROFILE = f'<meta charset="utf-8"><title>大臣 架空 太郎（かくう たろう）</title><main><h1>架空 太郎</h1><p>かくう たろう</p><div><img src="{ENTRY["image_url"]}" alt="顔写真：架空 太郎"></div><h2>プロフィール</h2><p>衆議院議員</p></main>'.encode()
 DAY = dt.date(2026, 12, 30)
 
 
