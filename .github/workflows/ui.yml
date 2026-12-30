@@ -1,0 +1,40 @@
+name: AGON browser checks
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'app.js'
+      - 'analysis.js'
+      - 'style.css'
+      - 'tests/test_ui_browser.js'
+      - '.github/workflows/ui.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser testing dependency
+        run: npm install --prefix "$RUNNER_TEMP/agon-ui" --no-save --no-package-lock playwright-core@1.54.2
+      - name: Verify mobile and desktop layouts in Chrome
+        env:
+          NODE_PATH: ${{ runner.temp }}/agon-ui/node_modules
+          UI_SCREENSHOT_DIR: ${{ runner.temp }}/agon-ui/screenshots
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node tests/test_ui_browser.js
+      - name: Keep review screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agon-browser-screenshots
+          path: ${{ runner.temp }}/agon-ui/screenshots/
+          if-no-files-found: warn
+          retention-days: 3
