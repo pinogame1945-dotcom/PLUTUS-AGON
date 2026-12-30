@@ -63,8 +63,12 @@ jobs:
           fi
       - name: Validate public data
         run: python scripts/refresh.py --validate-only
-      - name: Collect verified portraits incrementally
+      - name: Collect official government portraits
         if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh_photos) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[pages-only]')) }}
+        continue-on-error: true
+        run: python scripts/refresh_photos.py --official-only --budget-seconds 180
+      - name: Collect verified portraits incrementally
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh_photos) && !(github.event_name == 'push' && (contains(github.event.head_commit.message, '[pages-only]') || contains(github.event.head_commit.message, '[photos-official]'))) }}
         continue-on-error: true
         env:
           ONLY_NO_CANDIDATE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-no-candidate]') }}
