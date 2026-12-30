@@ -66,3 +66,33 @@ For multi-year comparisons, regenerate each year with the same code and
 dictionary version. The exploratory workflow runs its selected years serially
 to avoid concurrent API collection; separate versioned artifacts preserve
 earlier revisions. No Pages deployment is performed.
+
+
+## Analysis revision 3: dictionary compounds and archival spelling
+
+The JSON schema is still 1. Revision 3 corrects a presentation-classification
+loss: an established compound returned as one C-mode noun (for example
+東日本大震災, 消費税, 原子力発電所) is now eligible for top_phrases.
+Retained word labels are classified using observed multi-noun spans or
+fine-grained A-mode morphology with nominal affixes and conventional name
+endings. This does not add occurrences or change deduplication. Single-word
+generalities and adjectival endings are not admitted by the new lexical
+classifier. The existing span heuristic and direct-containment pruning remain.
+
+A conservative one-to-one old/new kanji spelling table is applied **before**
+the C-mode speech analysis (e.g. 經濟 → 経済). An explicitly checked middle-dot
+variant is also normalized before morphology. The original meeting text and
+speaker/caucus metadata are not rewritten. This changes the baseline noun
+denominator where orthography changes segmentation. Exact standalone era
+names and procedural words are excluded from the agenda view only, not from
+the denominator or as constituents of meaningful expressions.
+
+Revision 3 is a heuristic, not complete historical orthography conversion or
+entity disambiguation (historical kana, ambiguous kanji, OCR errors, changing
+institutions and unknown compounds are not guessed). The same 20-occurrence
+minimum remains; absence from words/index.json does not establish zero.
+Regenerate **all** years for like-for-like comparison with revision 3.
+The benchmark workflow's v2 artifact name and year selection are intentionally
+unchanged at this stage: update those before launching the next benchmark
+to keep earlier artifacts separate. No collection or deployment is triggered
+by this code-only revision.
