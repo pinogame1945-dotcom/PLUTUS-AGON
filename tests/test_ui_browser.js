@@ -18,10 +18,20 @@ async function check(page,label,width){
   if(width<=390)assert.ok(geom.table.every(t=>t.s<=t.w+2),`${label} at ${width}px horizontal table scroll: ${JSON.stringify(geom.table)}`);
   assert.equal(await page.locator('.error').count(),0,`${label} error`);
   const body=await page.locator('body').innerText();
+  assert.doesNotMatch(await page.locator('#content').innerText(),/写真出典|写真の出典/,`${label}: no photo credits around portraits`);
+  const attribution=await page.evaluate(()=>({images:new Set([...document.querySelectorAll('#content [data-portrait-member] img')].map(img=>img.parentElement.dataset.portraitMember)).size,credits:document.querySelectorAll('#page-photo-credits .credit-line').length,footerAfterMain:!!(document.querySelector('main').compareDocumentPosition(document.querySelector('#page-photo-credits'))&Node.DOCUMENT_POSITION_FOLLOWING)}));
+  assert.equal(attribution.credits,attribution.images,`${label}: one credit per visible portrait identity`);assert.ok(attribution.footerAfterMain);
   assert.doesNotMatch(body,/トリミングなし|WebP変換|試作版|2資料一致|主管省庁未照合/);
   console.log(`PASS ${width}px ${label}`);
 }
 async function snap(page,width,label){if(width===390||width===1440){await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:path.join(output,`${width}-${label}.png`),animations:'disabled',fullPage:false})}}
+async function tapMember(page,target,isMobile){
+  const id=await target.evaluate(e=>e.closest('[data-member-row]')?.dataset.memberRow||e.closest('a[data-member]')?.dataset.member);
+  assert.ok(id,'Tapped member has a destination');
+  if(isMobile)await target.tap();else await target.click();
+  await page.locator('.profile-stats').waitFor();
+  assert.equal(decodeURIComponent(new URL(page.url()).hash.slice(8)),id);
+}
 async function clickNav(page,name){await page.getByRole('navigation',{name:'メインメニュー'}).getByRole('button',{name,exact:true}).click()}
 (async()=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -40,25 +50,41 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
       await check(page,'ranking',width);await snap(page,width,'ranking');
+      // The actual mobile report was a tap on a non-name area of a row near the bottom.
+      await tapMember(page,page.locator('.member-table tbody [data-member-row] .num').last(),width<=390);
+      await check(page,'ranking score cell to profile',width);
+      await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('.member-table').waitFor();
+      await tapMember(page,page.locator('.member-table tbody [data-member-row] .portrait').first(),width<=390);
+      await check(page,'ranking portrait to profile',width);
+      await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('.member-table').waitFor();
       await page.getByRole('button',{name:'参議院',exact:true}).click();await page.locator('.leader-main').first().waitFor();
       if(width===390){assert.ok(forced.upper>=2,'A transient upper-house 503 should be retried automatically');console.log('PASS transient 503 recovery for both houses')}
-      await page.locator('.leader-main').first().click();await page.locator('.profile-stats').waitFor();
+      await tapMember(page,page.locator('.leader-main .portrait').first(),width<=390);
       await check(page,'profile',width);await snap(page,width,'profile');
       assert.equal(await page.getByRole('navigation',{name:'議員詳細'}).getByRole('button').count(),3);
-      const credit=page.locator('.profile-photo .photo-credit');
-      if(await credit.count()){await credit.click();await page.locator('#photo-dialog[open]').waitFor();assert.ok(await page.locator('#photo-dialog .credit-info a').count()>=3);await check(page,'photo credit',width);await snap(page,width,'photo-credit');await page.locator('.dialog-done').click();await page.locator('#photo-dialog[open]').waitFor({state:'hidden'})}
+      const credit=page.locator('#page-photo-credits .credit-line');
+      if(await credit.count()){assert.equal(await credit.count(),1);assert.ok(await credit.locator('a').count()>=3);await check(page,'profile footer attribution',width);await credit.scrollIntoViewIfNeeded();if(width===390)await page.screenshot({path:path.join(output,'390-profile-footer.png')})}
       await page.getByRole('button',{name:/^活動記録/}).click();await page.locator('#event-type').waitFor();await check(page,'activity records',width);
       if(await page.locator('[data-event-page="1"]').count()){await page.locator('[data-event-page="1"]').click();assert.match(await page.locator('.pager').innerText(),/2\s*\//)}
       await page.getByRole('button',{name:'所属委員会',exact:true}).click();await page.getByRole('heading',{name:'委員会名簿'}).waitFor();await check(page,'committee membership',width);
       await clickNav(page,'議員名鑑');await page.locator('.directory-table').waitFor();await check(page,'directory',width);await snap(page,width,'directory');
+      const directoryRow=page.locator('.directory-table tbody [data-member-row]').first();
+      await tapMember(page,directoryRow.locator('.num'),width<=390);await check(page,'directory score to profile',width);
+      await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('.directory-table').waitFor();
+      const footer=page.locator('#page-photo-credits details');if(await footer.count()){assert.equal(await footer.getAttribute('open'),null);await footer.locator('summary').click();assert.notEqual(await footer.getAttribute('open'),null);assert.ok(await footer.locator('.credit-line a').count()>0);await footer.locator('summary').click()}
+
       await clickNav(page,'会派成績');await page.locator('.party-table').waitFor();await check(page,'party ranking',width);await snap(page,width,'party-ranking');
       await clickNav(page,'分析');await page.locator('.compare-cards').waitFor();await check(page,'compare',width);await snap(page,width,'compare');
+      await tapMember(page,page.locator('.compare-card .portrait').first(),width<=390);await check(page,'comparison portrait to profile',width);
+      await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('.compare-cards').waitFor();
       const add=page.locator('#a-search');await add.fill('');await page.locator('#a-search-results button').first().click();await page.locator('.compare-card').nth(2).waitFor();await check(page,'three members compared',width);
       await page.locator('[data-a-remove]').last().click();assert.equal(await page.locator('.compare-card').count(),2);
       await page.getByRole('button',{name:'活動推移',exact:true}).click();await page.locator('#a-chart').waitFor();await check(page,'trend',width);await snap(page,width,'trend');
       await page.getByRole('button',{name:'累積',exact:true}).click();await check(page,'cumulative trend',width);
       await page.getByRole('button',{name:'委員会別分析',exact:true}).click();await page.locator('#a-committee').waitFor();await check(page,'committee analysis',width);await snap(page,width,'committee');
+      if(await page.locator('.ranked-table [data-member-row]').count()){await tapMember(page,page.locator('.ranked-table [data-member-row] .num').first(),width<=390);await check(page,'committee score to profile',width);await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('#a-committee').waitFor()}
       await page.getByRole('button',{name:'会派詳細分析',exact:true}).click();await page.locator('.distribution').waitFor();await check(page,'party analysis',width);await snap(page,width,'party');
+      if(await page.locator('.ranked-table [data-member-row]').count()){await tapMember(page,page.locator('.ranked-table [data-member-row] .portrait').first(),width<=390);await check(page,'party top member photo to profile',width);await page.getByRole('button',{name:/一覧に戻る/}).click();await page.locator('.distribution').waitFor()}
       await clickNav(page,'内閣法案');await page.getByRole('heading',{name:'内閣法案',exact:true}).waitFor();await check(page,'government bills',width);await snap(page,width,'government');
       await clickNav(page,'集計ルール');await page.locator('.rules').waitFor();await check(page,'rules',width);await snap(page,width,'rules');
       assert.deepEqual(errors,[],`Browser errors at ${width}px: ${errors.join(';')}`);
