@@ -92,7 +92,32 @@ entity disambiguation (historical kana, ambiguous kanji, OCR errors, changing
 institutions and unknown compounds are not guessed). The same 20-occurrence
 minimum remains; absence from words/index.json does not establish zero.
 Regenerate **all** years for like-for-like comparison with revision 3.
-The benchmark workflow's v2 artifact name and year selection are intentionally
-unchanged at this stage: update those before launching the next benchmark
-to keep earlier artifacts separate. No collection or deployment is triggered
-by this code-only revision.
+The backfill workflow uses versioned v3 aggregate artifacts. The research
+branch does not deploy to Pages.
+
+## Full 1947–2026 backfill and failure recovery
+
+A single Actions run plans 80 independent annual jobs in five logical
+blocks of 16 years, with one active year at a time (fail-fast disabled).
+The run date is frozen in Japan time; current-year data is published-records
+only. Each year first downloads complete calendar-month source partitions,
+validates counts/dates/identifiers, and commits compressed raw JSON locally
+only on completion of each partition. Missing or failed months are not
+interpreted as empty. On a normal failure, completed source months are
+uploaded to a separate raw checkpoint artifact. A hard runner termination
+can still lose the not-yet-uploaded local checkpoint.
+
+Analysis reads the archived records offline after all date partitions are
+complete. Raw artifacts are not included in the aggregate artifact or Pages.
+Both kinds of Actions artifact expire after 30 days; preserve necessary
+artifacts in a dedicated authorized archive before expiry. They are not
+a permanent archive. In a public repository, Actions artifacts must not
+be considered private storage. Raw records retain source metadata and text.
+
+The workflow audits annual v3 aggregate artifact presence after the first
+pass, automatically retries only missing years once using raw checkpoints
+from this run, then audits final coverage. Remaining missing years make
+the final coverage step fail and are listed in the run summary. Subsequent
+manual run selections can target years/ranges independently. A separate
+long-term archive and correction-detection policy is still required.
+
