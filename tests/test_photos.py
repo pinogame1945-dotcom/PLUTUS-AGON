@@ -146,6 +146,23 @@ class IdentityTests(unittest.TestCase):
         self.assertIsNone(reason)
         self.assertEqual(candidate["source_file"],"File:Example portrait.jpg")
 
+    def test_wikidata_search_requires_verified_identity_and_rejects_ambiguity(self):
+        class SearchClient:
+            def api(self,endpoint,**params):
+                if params["action"]=="wbsearchentities":return {"search":[{"id":"Q10"},{"id":"Q11"}]}
+                return {"entities":{"Q10":entity(MEMBER,"Q10"),"Q11":entity(OTHER,"Q11")}}
+        pages=[];entities={}
+        r.search_verified_people(SearchClient(),MEMBER,pages,entities)
+        self.assertEqual(r.choose_candidate(MEMBER,pages,entities)[0]["wikidata_id"],"Q10")
+        self.assertEqual(len(pages),1)
+        class AmbiguousClient(SearchClient):
+            def api(self,endpoint,**params):
+                if params["action"]=="wbgetentities":return {"entities":{"Q10":entity(MEMBER,"Q10"),"Q11":entity(MEMBER,"Q11")}}
+                return super().api(endpoint,**params)
+        pages=[];entities={}
+        r.search_verified_people(AmbiguousClient(),MEMBER,pages,entities)
+        self.assertEqual(r.choose_candidate(MEMBER,pages,entities)[1],"ambiguous_identity")
+
 
 class LicenseTests(unittest.TestCase):
     def test_credit_and_sharealike(self):
@@ -163,6 +180,31 @@ class LicenseTests(unittest.TestCase):
     def test_public_domain_must_be_explicit(self):
         self.assertIsNone(r.eligible_license(metadata(LicenseShortName="Public domain",LicenseUrl="",Copyrighted="True"))[0])
         self.assertIsNotNone(r.eligible_license(metadata(LicenseShortName="Public domain",LicenseUrl="",Copyrighted="False"))[0])
+
+    def test_cc0_localized_deed_is_canonicalized(self):
+        for suffix in ("", "deed.en", "deed.ja", "legalcode"):
+            url="http://creativecommons.org/publicdomain/zero/1.0/"+suffix
+            lic,reason=r.eligible_license(metadata(LicenseShortName="CC0",LicenseUrl=url))
+            self.assertIsNone(reason)
+            self.assertEqual(lic["license_url"],"https://creativecommons.org/publicdomain/zero/1.0/")
+        for url in ("https://example.com/publicdomain/zero/1.0/deed.en",
+                    "https://creativecommons.org.evil.test/publicdomain/zero/1.0/deed.en",
+                    "https://example.com@creativecommons.org/publicdomain/zero/1.0/deed.en",
+                    "https://creativecommons.org/publicdomain/zero/1.0/unknown",
+                    "https://creativecommons.org/publicdomain/zero/1.0/deed.en?redirect=evil",
+                    "ftp://creativecommons.org/publicdomain/zero/1.0/deed.en"):
+            self.assertEqual(r.eligible_license(metadata(LicenseShortName="CC0",LicenseUrl=url))[1],"cc0_url_not_verified")
+
+    def test_ported_cc_license_localized_deed(self):
+        lic,reason=r.eligible_license(metadata(LicenseShortName="CC BY-SA 3.0 pl",LicenseUrl="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en"))
+        self.assertIsNone(reason)
+        self.assertEqual(lic["license_url"],"https://creativecommons.org/licenses/by-sa/3.0/pl/")
+        self.assertIsNone(r.eligible_license(metadata(LicenseShortName="CC BY-SA 3.0 pl",LicenseUrl="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"))[0])
+
+    def test_personality_warning_is_separate_review_not_permission(self):
+        self.assertEqual(r.eligible_license(metadata(Restrictions="personality rights")),(None,"personality_rights_review"))
+        self.assertEqual(r.eligible_license(metadata(Restrictions="personality rights; other restrictions")),(None,"restrictions_or_group_photo"))
+        self.assertEqual(r.eligible_license(metadata(Restrictions="personality rights",ImageDescription="group photo")),(None,"restrictions_or_group_photo"))
 
 
 class CollectionTests(unittest.TestCase):
@@ -196,6 +238,9 @@ class CollectionTests(unittest.TestCase):
     def test_safe_hosts_and_dimensions(self):
         self.assertFalse(r.allowed_url("https://upload.wikimedia.org.evil.test/wikipedia/commons/x",True))
         self.assertFalse(r.allowed_url("https://commons.wikimedia.org/w/index.php",False))
+        self.assertTrue(r.allowed_url("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/example.jpg/330px-example.jpg",True))
+        self.assertFalse(r.allowed_url("https://thumb.wikimedia.org.evil.test/wikipedia/commons/thumb/a.jpg",True))
+        self.assertFalse(r.allowed_url("https://thumb.wikimedia.org/wikipedia/en/thumb/a.jpg",True))
         b=io.BytesIO();Image.new("RGB",(400,100)).save(b,"JPEG")
         with self.assertRaises(ValueError):r.render_image(b.getvalue())
 
@@ -248,6 +293,9 @@ class CandidateDiscoveryTests(unittest.TestCase):
         self.assertTrue(r.portrait_title_match("File:Taro Kaku official portrait 2025.jpg",["Taro Kaku"]))
         self.assertFalse(r.portrait_title_match("File:架空太郎と架空次郎.jpg",["架空太郎"]))
         self.assertFalse(r.portrait_title_match("File:Taro Kaku and Jiro Kaku.jpg",["Taro Kaku"]))
+        self.assertTrue(r.portrait_title_match("File:Official portrait of Taro Kaku 2026.jpg",["Taro Kaku"]))
+        self.assertTrue(r.portrait_title_match("File:Taro Kaku, Parliamentary Vice-Minister for Foreign Affairs 2026.jpg",["Taro Kaku"]))
+        self.assertFalse(r.portrait_title_match("File:Taro Kaku, Parliamentary Vice-Minister for Foreign Affairs with Jiro Kaku.jpg",["Taro Kaku"]))
 
     def test_qualified_routes_and_no_unverified_name_only(self):
         info=metadata();info.update(width=240,height=300)
@@ -308,6 +356,28 @@ class CandidateDiscoveryTests(unittest.TestCase):
         self.assertIsNone(cand)
         self.assertEqual(stats["rejected"]["insufficient_individual_evidence"],1)
 
+    def test_rejected_primary_p18_uses_independently_verified_alternative(self):
+        base=self
+        primary="File:Example portrait.jpg"
+        class AlternateClient(FakeClient):
+            def api(self,endpoint,**params):
+                if endpoint!=r.WC:return super().api(endpoint,**params)
+                if params.get("list")=="search":return {"query":{"search":[{"title":base.NAME}]}}
+                if params.get("action")=="wbgetentities":return {"entities":{"M555":{"statements":{"P180":[claim({"id":base.Q})]}}}}
+                images=[]
+                for title in params["titles"].split("|"):
+                    info=metadata(Restrictions="personality rights") if title==primary else metadata()
+                    info.update(width=240,height=300)
+                    images.append({"title":title,"pageid":555,"imageinfo":[info]})
+                return {"query":{"pages":images}}
+        with tempfile.TemporaryDirectory() as d:
+            c=AlternateClient([MEMBER]);manifest={};state={}
+            r.collect_batch(c,[MEMBER],manifest,state,Path(d),DAY,preserve_existing=True)
+            self.assertEqual(manifest[MEMBER["id"]]["source_file"],base.NAME)
+            self.assertEqual(state[MEMBER["id"]]["status"],"ready")
+            self.assertEqual(c.downloads,1)
+            r.validate(Path(d),manifest)
+
     def test_alternate_explicit_p18_after_ambiguous_lead(self):
         base=self
         class MultiClient:
@@ -324,12 +394,13 @@ class CandidateDiscoveryTests(unittest.TestCase):
         self.assertEqual(cand["source_file"],self.NAME)
         self.assertEqual(cand["candidate_method"],"alternate_wikidata_p18")
 
-    def test_v3_retries_only_candidate_status_from_revision_2(self):
-        old={"identity":r.identity(MEMBER),"checked_at":DAY.isoformat(),"retry_after":"2027-01-13","rules_version":2}
-        self.assertTrue(r.status_due(dict(old,status="no_unique_person_image"),MEMBER,DAY))
-        for status in ("ready","identity_not_verified","image_unavailable","no_commons_download_url"):
+    def test_v4_retries_affected_statuses_only_once(self):
+        old={"identity":r.identity(MEMBER),"checked_at":DAY.isoformat(),"retry_after":"2027-01-13","rules_version":3}
+        for status in r.RETRY_ON_RULE_CHANGE:
+            self.assertTrue(r.status_due(dict(old,status=status),MEMBER,DAY))
+            self.assertFalse(r.status_due(dict(old,status=status,rules_version=4),MEMBER,DAY))
+        for status in ("ready","shared_multi_person_image","personality_rights_review"):
             self.assertFalse(r.status_due(dict(old,status=status),MEMBER,DAY))
-        self.assertFalse(r.status_due(dict(old,status="no_unique_person_image",rules_version=3),MEMBER,DAY))
 
     def test_targeted_conflict_does_not_remove_existing_ready_portrait(self):
         c=FakeClient([MEMBER])
