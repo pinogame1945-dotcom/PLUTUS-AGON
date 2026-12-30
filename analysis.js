@@ -4,7 +4,7 @@
   const WEIGHTS=Object.freeze({'委員会出席':1,'質疑・討論':1,'理事・幹事出席':1,'議事運営':1,'政府側出席':1,'政府側発言':1,'質問主意書':3,'議員立法':5,'提出賛成':1,'修正動議提出':3,'附帯決議提案':1});
   const MEETING_KINDS=['委員会出席','質疑・討論','理事・幹事出席','議事運営','政府側出席','政府側発言'];
   const TREND_METRICS=[['score','日付付き活動ポイント'],['委員会出席','委員会出席'],['質疑・討論','質疑・討論'],['政府側発言','政府側発言会議'],['議事運営','議事運営会議'],['議員立法','議員立法提出'],['採決','賛否投票']];
-  const COLORS=['#284c78','#a65232','#68743b','#73568b'];
+  const COLORS=['#18548a','#b05c30','#447960','#865c92'];
   const VIEW_TITLES={compare:'議員間比較',trend:'活動推移',committee:'委員会別分析',party:'会派詳細分析'};
   const n=(m,k)=>Number.isFinite(Number(m[k]))?Number(m[k]):0;
   const eventList=(m,events)=>[...new Set(m.events??[])].map(id=>events[id]).filter(Boolean);
@@ -173,15 +173,15 @@
         const left=width<440?40:54,right=14,top=15,bottom=38,pw=width-left-right,ph=h-top-bottom;
         const max=Math.max(.004,...points.map(x=>x.value)),raw=max/4,mag=10**Math.floor(Math.log10(raw)),step=Math.max(points.some(p=>!Number.isInteger(p.value))?0.001:1,([1,2,5,10].map(x=>x*mag).find(x=>x>=raw)??10*mag)),axis=step*4;
         ctx2.clearRect(0,0,width,h);ctx2.font='11px system-ui, sans-serif';ctx2.textBaseline='middle';ctx2.textAlign='right';
-        for(let i=0;i<=4;i++){const v=axis*i/4,y=top+ph*(1-i/4);ctx2.strokeStyle='#dedede';ctx2.lineWidth=1;ctx2.beginPath();ctx2.moveTo(left,y);ctx2.lineTo(width-right,y);ctx2.stroke();ctx2.fillStyle='#595959';ctx2.fillText(format(v),left-7,y)}
+        for(let i=0;i<=4;i++){const v=axis*i/4,y=top+ph*(1-i/4);ctx2.strokeStyle='#dbe2e8';ctx2.lineWidth=1;ctx2.beginPath();ctx2.moveTo(left,y);ctx2.lineTo(width-right,y);ctx2.stroke();ctx2.fillStyle='#53616d';ctx2.fillText(format(v),left-7,y)}
         const dx=pw/Math.max(1,points.length),line=mode==='cumulative';hit=points.map((p,i)=>({x:left+dx*(i+.5),y:top+ph*(1-p.value/axis)}));
         if(line){
           ctx2.beginPath();hit.forEach((p,i)=>i?ctx2.lineTo(p.x,p.y):ctx2.moveTo(p.x,p.y));ctx2.strokeStyle=COLORS[0];ctx2.lineWidth=2.5;ctx2.stroke();
           ctx2.fillStyle=COLORS[0];for(const p of hit){ctx2.beginPath();ctx2.arc(p.x,p.y,3,0,2*Math.PI);ctx2.fill()}
-        }else{for(let i=0;i<hit.length;i++){ctx2.fillStyle=i===active?'#1b395e':COLORS[0];const w=Math.max(1,Math.min(33,dx*.68));ctx2.fillRect(hit[i].x-w/2,hit[i].y,w,top+ph-hit[i].y)}}
-        const every=Math.max(1,Math.ceil(points.length/(width<480?4:8)));ctx2.textAlign='center';ctx2.fillStyle='#595959';
+        }else{for(let i=0;i<hit.length;i++){ctx2.fillStyle=i===active?'#123b65':COLORS[0];const w=Math.max(1,Math.min(33,dx*.68));ctx2.fillRect(hit[i].x-w/2,hit[i].y,w,top+ph-hit[i].y)}}
+        const every=Math.max(1,Math.ceil(points.length/(width<480?4:8)));ctx2.textAlign='center';ctx2.fillStyle='#53616d';
         for(let i=0;i<points.length;i++){if(i%every!==0&&i!==points.length-1)continue;if(i===points.length-1&&i%every!==0&&i%every<every/2)continue;ctx2.fillText(points[i].start.slice(5).replace('-','/'),hit[i].x,h-18)}
-        if(active>=0&&hit[active]){const p=hit[active];ctx2.strokeStyle='#595959';ctx2.setLineDash([3,3]);ctx2.beginPath();ctx2.moveTo(p.x,top);ctx2.lineTo(p.x,top+ph);ctx2.stroke();ctx2.setLineDash([]);if(line){ctx2.fillStyle=COLORS[0];ctx2.beginPath();ctx2.arc(p.x,p.y,5,0,2*Math.PI);ctx2.fill()}}
+        if(active>=0&&hit[active]){const p=hit[active];ctx2.strokeStyle='#53616d';ctx2.setLineDash([3,3]);ctx2.beginPath();ctx2.moveTo(p.x,top);ctx2.lineTo(p.x,top+ph);ctx2.stroke();ctx2.setLineDash([]);if(line){ctx2.fillStyle=COLORS[0];ctx2.beginPath();ctx2.arc(p.x,p.y,5,0,2*Math.PI);ctx2.fill()}}
       }
       const move=e=>{const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left;if(!hit.length)return;let best=0;for(let i=1;i<hit.length;i++)if(Math.abs(hit[i].x-x)<Math.abs(hit[best].x-x))best=i;active=best;draw();const p=points[best];tip.textContent=p.start+(p.start!==p.end?'〜'+p.end:'')+' / '+format(p.value)+' '+unit;tip.hidden=false;tip.style.left=Math.max(0,Math.min(canvas.clientWidth-tip.offsetWidth,hit[best].x-tip.offsetWidth/2))+'px';tip.style.top=Math.min(height-35,Math.max(0,hit[best].y-34))+'px'};
       const leave=()=>{active=-1;tip.hidden=true;draw()};
