@@ -65,7 +65,13 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'ãƒ¡ã
       const leaderboard=await page.locator('.leaderboard').evaluate(e=>({width:e.getBoundingClientRect().width,radius:getComputedStyle(e).borderRadius,background:getComputedStyle(e).backgroundColor}));
       assert.equal(leaderboard.radius,'12px');
       assert.equal(leaderboard.background,'rgb(255, 255, 255)');
-      if(width===411)assert.ok(Math.abs(leaderboard.width-391)<=1,'411px phone: 10px gutters');
+      if(width===411){
+        assert.ok(Math.abs(leaderboard.width-391)<=1,'411px phone: 10px gutters');
+        const centered=await page.locator('.leader-main .portrait').evaluateAll(es=>es.every(e=>{const r=e.getBoundingClientRect(),p=e.parentElement.getBoundingClientRect();return Math.abs(r.left+r.width/2-p.left-p.width/2)<2}));
+        assert.ok(centered,'Leader portraits must be centered above names');
+        const heading=await page.locator('.member-table th:nth-child(3)').evaluate(e=>{const r=document.createRange();r.selectNodeContents(e);return r.getClientRects().length});
+        assert.equal(heading,1,'Activity score header must fit one line');
+      }
       
       // The actual mobile report was a tap on a non-name area of a row near the bottom.
       await tapMember(page,page.locator('.member-table tbody [data-member-row] .num').last(),width<=411);
