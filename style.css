@@ -285,7 +285,7 @@ body{font-size:15px;line-height:1.55;font-family:system-ui,-apple-system,"Noto S
 .mast{background:var(--header);color:#fff}
 .top{height:58px;gap:16px}
 h1{font-size:23px;font-weight:750;letter-spacing:0;line-height:1.28}
-h1 a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+h1 a:hover{color:#fff;opacity:.9}
 .parent{color:#fff;font-weight:650;letter-spacing:.025em}
 .parent:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .session-band{background:#f6f9fc;border-top:0;color:var(--ink)}
@@ -324,7 +324,7 @@ h3{font-weight:700;font-size:17px}
 .lead-name{font-weight:700;font-size:17px}
 .lead-score{color:var(--accent);font-weight:750;font-size:32px;letter-spacing:-.02em}
 .table-shell{border:0;background:#fff}
-th{background:#e2e9ef;color:#435465;font-size:12px}
+th{background:#e2e9ef;color:#435465;font-size:12px;text-wrap:balance}
 td{border-top:1px solid #e7ecf0}
 tbody tr:hover{background:#f1f6fa}
 .name{font-weight:700}
@@ -347,6 +347,8 @@ tbody tr:hover{background:#f1f6fa}
 .stat strong,.analysis-stat strong{font-weight:750;letter-spacing:-.02em}
 .stat.key-stat{background:var(--accent-soft);color:var(--accent)}
 .stat.key-stat span{color:#294c6c}
+#content>.stats .stat{background:#fff}
+#content>.stats .stat.key-stat{background:#dce9f4}
 .profile-stats .key-stat strong{font-size:32px}
 .profile-caption{margin:10px 0 0}
 .profile-nav,.analysis-nav{background:#fff;border:0;border-radius:10px;padding:4px;gap:4px;overflow:hidden;margin-bottom:12px}
@@ -400,7 +402,7 @@ tbody tr:hover{background:#f1f6fa}
  .leader{padding:0 6px}
  .leader:first-child{padding-left:0}
  .leader:last-child{padding-right:0}
- .leader-main{gap:5px}
+ .leader-main{gap:5px;align-items:center}
  .lead-rank{font-size:14px;align-self:center}
  .lead-rank small{font-size:10px}
  .portrait-leader{max-width:74px;height:82px}
@@ -466,4 +468,11 @@ tbody tr:hover{background:#f1f6fa}
  .portrait-small{width:34px;height:43px}
  .analysis-nav button{font-size:11px}
  .stats-group,.panel,.analysis-block,.profile-card{padding:11px}
+}
+
+@media(max-width:540px){
+ .member-table th:nth-child(3),.member-table td:nth-child(3),.directory-table th:nth-child(2),.directory-table td:nth-child(2),.analysis-table th:nth-child(3),.analysis-table td:nth-child(3){width:91px}
+ .member-table:not(.directory-table) th:nth-child(3),.directory-table th:nth-child(2){padding-inline:5px}
+ .directory-table th:nth-child(3),.directory-table td:nth-child(3){width:auto}
+ .party-table th:nth-child(3){max-width:none;text-wrap:balance}
 }
