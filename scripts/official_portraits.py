@@ -21,10 +21,11 @@ LICENSE = "公共データ利用規約（第1.0版）"
 AUTHOR = "内閣官房"
 ATTRIBUTION = "首相官邸ホームページ"
 PROVIDER = "kantei_official"
+RULES_VERSION = 2
 MODIFICATIONS = "PLUTUS-AGONによる縮小・WebP変換（トリミングなし）"
 PROFILE_RE = re.compile(r"/jp/[0-9]+(?:_[a-z]+)?/meibo(?:_[a-z]+)?/(?:daijin|fukudaijin|seimukan)/[a-z0-9_]+\.html")
 IMAGE_RE = re.compile(r"/(?:jp/content/[a-zA-Z0-9_.-]+|contents/topics/[0-9]+_ext_[0-9]+_[0-9]+)\.(?:jpe?g|png|webp)", re.I)
-EXCEPTION = re.compile(r"写真(?:提供|協力|出典|：|:)|撮影\s*[：:]|無断転載|転載禁止|著作権(?:者|は)|©|Ⓒ|copyright\s*[:：]", re.I)
+EXCEPTION = re.compile(r"写真(?:提供|協力|出典)|撮影\s*[：:]|無断転載|転載禁止|著作権(?:者|は)|©|Ⓒ|copyright\s*[:：]", re.I)
 
 
 class ReviewRequired(ValueError):
@@ -165,7 +166,7 @@ def collect(r, data, folder, state_path, registry, budget=180, client=None):
         attempt = state.get(mid, {}).get("official_attempt", {})
         if old and old.get("source_url") == entry["source_url"] and old.get("image_url") == entry["image_url"] and old.get("identity") == r.identity(member) and (folder / old["local_path"]).is_file() and not r.status_due(state.get(mid, {}), member, day):
             continue
-        if not old and attempt.get("source_url") == entry["source_url"] and attempt.get("image_url") == entry["image_url"] and attempt.get("retry_after", "") > day.isoformat():
+        if not old and attempt.get("rules_version")==RULES_VERSION and attempt.get("source_url") == entry["source_url"] and attempt.get("image_url") == entry["image_url"] and attempt.get("retry_after", "") > day.isoformat():
             continue
         due.append((entry, member))
     if not due:
@@ -218,7 +219,7 @@ def collect(r, data, folder, state_path, registry, budget=180, client=None):
             print(f"Official portrait deferred: {member['name']}: {e}", flush=True)
         else:
             continue
-        state.setdefault(mid, {})["official_attempt"] = {"status": status,
+        state.setdefault(mid, {})["official_attempt"] = {"status": status, "rules_version": RULES_VERSION,
             "source_url": entry["source_url"], "image_url": entry["image_url"],
             "checked_at": day.isoformat(), "retry_after": (day + dt.timedelta(days=3 if status == "deferred" else 14)).isoformat()}
     r.checkpoint(folder, state_path, manifest, state, members)
