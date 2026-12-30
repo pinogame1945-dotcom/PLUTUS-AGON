@@ -34,10 +34,13 @@ class PublicTests(unittest.TestCase):
                     "speakerGroup":"会派A","speech":(
                     "東日本大震災。消費税。經濟政策。経済政策。日本國憲法。リーマン・ショック。昭和。")*25}]}
         with tempfile.TemporaryDirectory() as d:
-            root=Path(d);work=root/"work";work.mkdir();out=root/"out"
+            root=Path(d);work=root/"work";work.mkdir();out=root/"out";raw=root/"raw"
             day=datetime.date(1947,5,20)
-            with patch.object(benchmark,"NDLClient",Client),patch.object(benchmark,"iter_meetings",return_value=[meeting]),patch("builtins.print"):
-                benchmark.run(day,day,work,out)
+            import trends_archive as archive
+            with patch.object(archive,"iter_meetings",return_value=[meeting]),patch("builtins.print"):
+                archive.collect(day,day,raw,client=Client())
+            with patch.object(benchmark,"NDLClient",Client),patch.object(benchmark,"iter_meetings",side_effect=AssertionError("live API forbidden")),patch("builtins.print"):
+                benchmark.run(day,day,work,out,raw_archive=raw)
             idx=json.loads((out/"public/index.json").read_text())
             rows={r[1]:r[2] for r in idx["top_phrases"]}
             self.assertEqual(idx["analysis_revision"],3)
