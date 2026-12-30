@@ -66,9 +66,12 @@ jobs:
         continue-on-error: true
         env:
           ONLY_NO_CANDIDATE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-no-candidate]') }}
+          ONLY_UNRESOLVED: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-unresolved]') }}
         run: |
           if [ "$ONLY_NO_CANDIDATE" = "true" ]; then
             python scripts/refresh_photos.py --budget-seconds 1100 --only-no-candidate
+          elif [ "$ONLY_UNRESOLVED" = "true" ]; then
+            python scripts/refresh_photos.py --budget-seconds 1100 --only-unresolved
           else
             python scripts/refresh_photos.py --budget-seconds 1100
           fi

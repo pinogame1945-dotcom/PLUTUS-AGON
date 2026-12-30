@@ -37,9 +37,13 @@ MEMBER_ID=re.compile(r'^(衆議院|参議院)-[a-f0-9]{12}$')
 QID=re.compile(r'^Q[1-9][0-9]*$')
 MAX_BYTES=12*1024*1024
 PHOTO_DIM=384
-RULES_VERSION=3
-PREVIOUS_RULES_VERSION=2
-RETRY_ON_RULE_CHANGE={"identity_not_verified","no_unique_person_image","no_commons_download_url","image_unavailable"}
+RULES_VERSION=4
+# Only retry affected unresolved states once per rule revision, not ready assets.
+RETRY_ON_RULE_CHANGE={"identity_not_verified","no_unique_person_image","no_commons_download_url","image_unavailable",
+    "cc0_url_not_verified","license_or_author_not_verified","license_not_approved","restrictions_or_group_photo"}
+RETRY_PRIORITY={"cc0_url_not_verified":0,"image_unavailable":1,"no_commons_download_url":1,
+    "license_or_author_not_verified":2,"identity_not_verified":3,"restrictions_or_group_photo":4,
+    "license_not_approved":5,"personality_rights_review":6,"no_unique_person_image":7}
 RETRY_BACKOFF=(15,30,60,120,120,120)
 Image.MAX_IMAGE_PIXELS=25_000_000
 
@@ -131,6 +135,26 @@ def verified_people(member,pages,entities):
     return candidates
 
 
+def search_verified_people(client,member,pages,entities):
+    """Find exact roster identities missed by Wikipedia title resolution.
+
+    Wikidata search results are only hints. Continue to require the same
+    human/name/reading/house checks and reject multiple verified identities.
+    """
+    ids=[]
+    for name in member_names(member):
+        result=client.api(WD,action="wbsearchentities",search=name,language="ja",type="item",limit=8)
+        ids.extend(row["id"] for row in result.get("search",[]) if isinstance(row.get("id"),str) and QID.fullmatch(row["id"]))
+    ids=list(dict.fromkeys(ids))
+    if not ids:return
+    data=client.api(WD,action="wbgetentities",ids="|".join(ids),props="labels|aliases|claims|sitelinks",languages="ja|en")
+    entities.update(data.get("entities",{}))
+    present={p.get("pageprops",{}).get("wikibase_item") for p in pages}
+    for qid in ids:
+        if qid not in present and verify_identity(member,entities.get(qid,{})):
+            pages.append({"pageprops":{"wikibase_item":qid}})
+
+
 def choose_candidate(member,pages,entities):
     candidates=verified_people(member,pages,entities)
     if len(candidates)!=1:
@@ -178,18 +202,32 @@ def eligible_license(info):
     credit=meta_value(info,"Credit")
     restrictions=meta_value(info,"Restrictions")
     desc=meta_value(info,"ImageDescription")
-    if restrictions or GROUP.search(desc) or GROUP.search(meta_value(info,"ObjectName")):
+    if GROUP.search(desc) or GROUP.search(meta_value(info,"ObjectName")):
         return None,"restrictions_or_group_photo"
-    u=urllib.parse.urlsplit(raw_url)
-    cc=re.fullmatch(r"CC BY(-SA)? ([1-4]\.\d)(?: [A-Z]{2,4})?",short,re.I)
-    cc_path=re.fullmatch(r'/licenses/(by(?:-sa)?)/([1-4]\.\d)(?:/[a-z0-9-]+)?/?',u.path,re.I)
+    # A general personality-rights notice is not a copyright license failure.
+    # Keep it in a distinct review queue; do not automatically publish it.
+    if restrictions:
+        if re.fullmatch(r"personality(?: rights)?(?: warning)?[.]?",restrictions,re.I):
+            return None,"personality_rights_review"
+        return None,"restrictions_or_group_photo"
+    try:
+        u=urllib.parse.urlsplit(raw_url)
+        trusted=(u.scheme in {"http","https"} and u.hostname=="creativecommons.org" and not u.username
+                 and not u.password and u.port in (None,443 if u.scheme=="https" else 80) and not u.query and not u.fragment)
+    except ValueError:
+        u=urllib.parse.urlsplit("");trusted=False
+    # Commons uses localized deed URLs e.g. /publicdomain/zero/1.0/deed.en.
+    # Permit only recognized deed/legalcode suffixes on the actual CC host.
+    path=re.sub(r'/(?:deed|legalcode)(?:\.[a-z][a-z0-9-]*)?/?$', '/', u.path, flags=re.I)
+    cc=re.fullmatch(r"CC BY(-SA)? (1\.0|2\.0|2\.5|3\.0|4\.0)(?: ([A-Z]{2,8}))?",short,re.I)
+    cc_path=re.fullmatch(r'/licenses/(by(?:-sa)?)/(1\.0|2\.0|2\.5|3\.0|4\.0)(?:/([a-z]{2,8}))?/?',path,re.I)
     if cc:
         expected="by-sa" if cc[1] else "by"
-        if u.scheme not in {"http","https"} or u.hostname!="creativecommons.org" or not cc_path or cc_path[1].lower()!=expected or cc_path[2]!=cc[2] or not (author or attribution):
+        if not trusted or not cc_path or cc_path[1].lower()!=expected or cc_path[2]!=cc[2] or (cc[3] and (cc_path[3] or "").lower()!=cc[3].lower()) or not (author or attribution):
             return None,"license_or_author_not_verified"
-        license_url="https://creativecommons.org"+u.path
+        license_url="https://creativecommons.org"+path.rstrip("/")+"/"
     elif re.fullmatch(r'CC0(?: 1\.0)?',short,re.I):
-        if u.hostname!="creativecommons.org" or not re.fullmatch(r'/publicdomain/zero/1\.0/?',u.path):
+        if not trusted or not re.fullmatch(r'/publicdomain/zero/1\.0/?',path):
             return None,"cc0_url_not_verified"
         license_url="https://creativecommons.org/publicdomain/zero/1.0/"
     elif short.casefold() in {"public domain","pd"} and meta_value(info,"Copyrighted").casefold()=="false":
@@ -207,6 +245,7 @@ def allowed_url(url,image=False,allow_file_redirect=False):
     except (ValueError,TypeError,AttributeError):return False
     if image:
         if u.hostname=="upload.wikimedia.org" and u.path.startswith("/wikipedia/commons/"):return True
+        if u.hostname=="thumb.wikimedia.org" and u.path.startswith("/wikipedia/commons/thumb/"):return True
         # Only the Commons file redirect endpoint, and only as an initial image request.
         return (allow_file_redirect and u.hostname=="commons.wikimedia.org"
                 and u.path.startswith("/wiki/Special:Redirect/file/") and u.query=="width=330")
@@ -354,12 +393,9 @@ def render_image(raw):
 
 def status_due(state,member,day):
     if state.get("identity")!=identity(member):return True
-    # Revision 3 changes only the "no unique person image" discovery route.
-    # Earlier unrelated failures keep their existing retry schedule.
     status=state.get("status")
     version=state.get("rules_version",1)
-    required=RULES_VERSION if status=="no_unique_person_image" else PREVIOUS_RULES_VERSION
-    if status in RETRY_ON_RULE_CHANGE and (not isinstance(version,int) or version<required):return True
+    if status in RETRY_ON_RULE_CHANGE and (not isinstance(version,int) or version<RULES_VERSION):return True
     try:return dt.date.fromisoformat(state["retry_after"])<=day
     except (KeyError,ValueError,TypeError):return True
 
@@ -375,11 +411,18 @@ def record(state,member,day,status,detail=None,retry=14):
 FALLBACK_GROUP_TITLE=re.compile(r"\b(?:and|with|alongside|et al)\b|[&＆]|左から|右から|集合写真",re.I)
 PORTRAIT_AFFIXES=re.compile(
     r"(?:[0-9]+|official|portrait|profile|photo|picture|headshot|cropped|crop|"
-    r"japan|japanese|politician|minister|memberofparliament|memberofthehouseofrepresentatives|"
+    r"japan|japanese|politician|minister|of|the|memberofparliament|memberofthehouseofrepresentatives|"
     r"houseofrepresentatives|houseofcouncillors|"
     r"衆議院議員|参議院議員|国会議員|衆議院|参議院|議員|氏|大臣|"
     r"公式|肖像|顔写真|写真|撮影|年|月|日|頃|版|切り抜き|トリミング)*",re.I)
 RASTER_TITLE=re.compile(r"\.(?:jpe?g|png|webp)$",re.I)
+OFFICIAL_ROLE_SUFFIX=re.compile(
+    r"(?:parliamentaryvice|seniorvice|vice|state|deputy)?minister(?:of|for)"
+    r"(?:foreignaffairs|finance|justice|defense|defence|economytradeandindustry|"
+    r"landinfrastructuretransportandtourism|theenvironment|environment|healthlabourandwelfare|"
+    r"educationculturesports scienceandtechnology|internalaffairsandcommunications|"
+    r"agricultureforestryandfisheries|digitaltransformation|reconstruction|disastermanagement|"
+    r"specialmissions|cabinetoffice)(?:[0-9]{4})?(?:cropped[0-9]*)?".replace(" ",""),re.I)
 COMMONS_METADATA="Artist|Attribution|Credit|Restrictions|ImageDescription|ObjectName|LicenseShortName|LicenseUrl|Copyrighted"
 
 
@@ -416,7 +459,7 @@ def portrait_title_match(title,names):
         index=key.find(subject)
         if index<0:continue
         before,after=key[:index],key[index+len(subject):]
-        if PORTRAIT_AFFIXES.fullmatch(before) and PORTRAIT_AFFIXES.fullmatch(after):return True
+        if PORTRAIT_AFFIXES.fullmatch(before) and (PORTRAIT_AFFIXES.fullmatch(after) or OFFICIAL_ROLE_SUFFIX.fullmatch(after)):return True
     return False
 
 
@@ -490,19 +533,21 @@ def fallback_rank(page,info,media,qid,names,evidence,categories):
     return (score+10*direct_depicts+5*exact+3*portrait_shape,method),None
 
 
-def discover_candidate(client,member,pages,qid,entity):
+def discover_candidate(client,member,pages,qid,entity,exclude_files=()):
     """Progressively widen discovery for a verified person with no unique P18.
 
     Every candidate stays on Commons, requires verified license metadata and
     corroborated subject evidence. Search hits alone are never published.
     """
     names=verified_names(member,entity);categories=person_categories(entity)
+    excluded={file_key(name) for name in exclude_files}
     hints={};checked=set();review=[];rejections={}
     stats={"routes":[],"candidates":0,"checked":0,"rejected":rejections}
     def add(value,evidence):
         title=candidate_filename(value)
         if not title:return
         key=file_key(title)
+        if key in excluded:return
         if key not in hints:hints[key]={"title":title,"evidence":set()}
         hints[key]["evidence"].add(evidence)
     def reject(title,reason):
@@ -528,6 +573,7 @@ def discover_candidate(client,member,pages,qid,entity):
                 if not matched or not matched[0].get("imageinfo"):
                     reject(h["title"],"commons_file_not_found");continue
                 page=matched[0];info=page["imageinfo"][0]
+                if file_key(page["title"]) in excluded:continue
                 # Validate cheap checks before requesting MediaInfo.
                 _,reason=eligible_license(info)
                 if reason:reject(page["title"],reason);continue
@@ -598,6 +644,9 @@ def collect_batch(client,members,manifest,state,folder,day,preserve_existing=Fal
     for m in members:
         mid=m["id"]
         cand,reason=choose_candidate(m,page_map[mid],entities)
+        if reason=="identity_not_verified" and mid not in manifest:
+            search_verified_people(client,m,page_map[mid],entities)
+            cand,reason=choose_candidate(m,page_map[mid],entities)
         if reason=="no_unique_person_image":
             people=verified_people(m,page_map[mid],entities)
             if len(people)==1:
@@ -623,6 +672,22 @@ def collect_batch(client,members,manifest,state,folder,day,preserve_existing=Fal
             manifest.pop(mid,None);record(state,m,day,"commons_file_not_found",cand);continue
         canonical=pages[0]["title"]
         cand["source_file"]=canonical
+        # A primary P18 may be unsuitable even if the person is verified.
+        # For unresolved members try the other subject-verified routes, while
+        # retaining the primary refusal if no eligible alternate is found.
+        _,primary_reason=eligible_license(info)
+        if mid not in manifest and (primary_reason or info.get("mime") not in {"image/jpeg","image/png","image/webp"} or GROUP.search(canonical)) and not cand.get("candidate_method"):
+            qid=cand["wikidata_id"]
+            alternate,stats=discover_candidate(client,m,page_map[mid],qid,entities.get(qid,{}),exclude_files=(canonical,))
+            fallback_details[mid]={"wikidata_id":qid,"candidate_search":stats}
+            if alternate:
+                result=client.api(WC,action="query",titles=alternate["source_file"],redirects=1,
+                    prop="imageinfo",iiprop="url|size|mime|sha1|timestamp|extmetadata",iiurlwidth=330,
+                    iiextmetadatalanguage="en",iiextmetadatafilter=COMMONS_METADATA)
+                ap=find_pages(result,[alternate["source_file"]])
+                if ap and ap[0].get("imageinfo"):
+                    cand=alternate;canonical=ap[0]["title"];cand["source_file"]=canonical;info=ap[0]["imageinfo"][0]
+                    decisions[mid]=(cand,None)
         other_qids={c["wikidata_id"] for other,(c,_) in decisions.items() if other!=mid and c and file_key(c["source_file"])==file_key(canonical)}
         # Conflicts from earlier runs are retained in the operational ledger.
         other_qids.update(x.get("wikidata_id") for other,x in state.items() if other!=mid and file_key(x.get("source_file"))==file_key(canonical))
@@ -635,7 +700,9 @@ def collect_batch(client,members,manifest,state,folder,day,preserve_existing=Fal
             continue
         lic,reason=eligible_license(info)
         if reason or info.get("mime") not in {"image/jpeg","image/png","image/webp"} or GROUP.search(canonical):
-            manifest.pop(mid,None);record(state,m,day,reason or "image_not_individual_raster",cand,retry=30);continue
+            detail={**fallback_details.get(mid,{}),**cand}
+            if reason=="personality_rights_review":detail["restriction_notice"]=meta_value(info,"Restrictions")
+            manifest.pop(mid,None);record(state,m,day,reason or "image_not_individual_raster",detail,retry=30);continue
         # Do not show one source photo as two distinct politicians. A person who
         # moves between houses can retain the same verified Wikidata QID.
         collisions=[other for other,p in manifest.items() if other!=mid and p.get("wikidata_id")!=cand["wikidata_id"] and file_key(p["source_file"])==file_key(canonical)]
@@ -716,13 +783,14 @@ def checkpoint(folder,state_path,manifest,state,members):
         if "images/"+p.name not in referenced:p.unlink()
 
 
-def refresh(data,folder,state_path,limit,budget,only_no_candidate=False):
+def refresh(data,folder,state_path,limit,budget,only_no_candidate=False,only_unresolved=False):
     members=load_members(data);day=today_jst()
     manifest=read(folder/"manifest.json",{"photos":{}})["photos"]
     state=read(state_path,{"members":{}})["members"]
     # A matching hash/name alone is not enough if the official reading changes.
+    targeted=only_no_candidate or only_unresolved
     for m in members:
-        if only_no_candidate:continue
+        if targeted:continue
         old=manifest.get(m["id"])
         if old and old.get("identity")!=identity(m):
             manifest.pop(m["id"]);state.pop(m["id"],None)
@@ -733,18 +801,22 @@ def refresh(data,folder,state_path,limit,budget,only_no_candidate=False):
     due=[m for m in members if status_due(state.get(m["id"],{}),m,day)]
     if only_no_candidate:
         due=[m for m in due if m["id"] not in manifest and state.get(m["id"],{}).get("status")=="no_unique_person_image"]
-        print(f"Targeted candidate discovery: {len(due)} unresolved records; preserving {len(manifest)} cached portraits",flush=True)
+    elif only_unresolved:
+        due=[m for m in due if m["id"] not in manifest]
+    if targeted:
+        print(f"Targeted portrait discovery: {len(due)} unresolved records; preserving {len(manifest)} cached portraits",flush=True)
     # Unchecked first; then longest-outstanding retry; keep old sessions' photos.
-    due.sort(key=lambda m:(state.get(m["id"],{}).get("checked_at",""),m["id"]))
+    due.sort(key=lambda m:(state.get(m["id"],{}).get("checked_at",""),
+        RETRY_PRIORITY.get(state.get(m["id"],{}).get("status"),-1) if targeted else 0,m["id"]))
     due=due[:limit]
     client=Client(budget)
     done=0
     try:
         # Wikipedia titles are independently chunked to stay under API limits.
-        batch_size=4 if only_no_candidate else 12
+        batch_size=4 if targeted else 12
         for start in range(0,len(due),batch_size):
             batch=due[start:start+batch_size]
-            collect_batch(client,batch,manifest,state,folder,day,preserve_existing=only_no_candidate)
+            collect_batch(client,batch,manifest,state,folder,day,preserve_existing=targeted)
             done+=len(batch)
             checkpoint(folder,state_path,manifest,state,members)
             print(f"Processed {done}/{len(due)}; ready {sum(m['id'] in manifest for m in members)}; requests {client.requests}",flush=True)
@@ -764,9 +836,10 @@ def main():
     p.add_argument("--budget-seconds",type=int,default=1100)
     p.add_argument("--validate-only",action="store_true")
     p.add_argument("--only-no-candidate",action="store_true",help="Retry only unresolved photo-candidate records; preserve existing portraits")
+    p.add_argument("--only-unresolved",action="store_true",help="Retry due unresolved portraits, preserving all existing assets")
     a=p.parse_args()
     if a.validate_only:validate(a.photo_dir)
-    else:refresh(a.data_dir,a.photo_dir,a.state_file,max(0,a.limit),max(5,a.budget_seconds),only_no_candidate=a.only_no_candidate)
+    else:refresh(a.data_dir,a.photo_dir,a.state_file,max(0,a.limit),max(5,a.budget_seconds),only_no_candidate=a.only_no_candidate,only_unresolved=a.only_unresolved)
 
 
 if __name__=="__main__":main()
