@@ -50,6 +50,8 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
       assert.equal(await page.title(),'国会議員活動ランキング | PLUTUS');
+      const palette=await page.evaluate(()=>({header:getComputedStyle(document.querySelector('.mast')).backgroundColor,headerText:getComputedStyle(document.querySelector('.mast')).color,session:getComputedStyle(document.querySelector('.session-band')).backgroundColor,footer:getComputedStyle(document.querySelector('.site-footer')).backgroundColor,score:getComputedStyle(document.querySelector('.num')).color,theme:document.querySelector('meta[name="theme-color"]').content}));
+      assert.deepEqual(palette,{header:'rgb(255, 255, 255)',headerText:'rgb(34, 34, 34)',session:'rgb(243, 243, 243)',footer:'rgb(243, 243, 243)',score:'rgb(34, 34, 34)',theme:'#ffffff'});
       assert.equal(await page.locator('h1').innerText(),'国会議員活動ランキング');
       assert.equal(await page.locator('footer').innerText().then(s=>s.replace(/\s+/g,' ')),'運営：PLUTUS 集計ルール・出典');
       assert.doesNotMatch(await page.locator('.mast').innerText(),/AGON|国会リーグ/);
