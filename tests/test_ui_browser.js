@@ -14,6 +14,7 @@ async function check(page,label,width){
   const geom=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,main:document.querySelector('main').getBoundingClientRect().width,table:[...document.querySelectorAll('.table-shell')].filter(x=>x.getBoundingClientRect().width>0).map(x=>({w:x.clientWidth,s:x.scrollWidth})),bad:[...document.querySelectorAll('main button, main select, main input, .nav button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left< -1||r.right>window.innerWidth+1)}).map(e=>e.textContent.trim().slice(0,40))}));
   assert.ok(geom.scroll<=geom.width+1,`${label} at ${width}px document overflow: ${JSON.stringify(geom)}`);
   assert.equal(geom.bad.length,0,`${label} at ${width}px overflowing controls: ${JSON.stringify(geom.bad)}`);
+  if(width<=390){const rankWidth=await page.locator('.ranked-table th:first-child').count()?await page.locator('.ranked-table th:first-child').first().evaluate(e=>e.getBoundingClientRect().width):0;assert.ok(!rankWidth||rankWidth<=40,`${label} oversized ranking column: ${rankWidth}`)}
   if(width<=390)assert.ok(geom.table.every(t=>t.s<=t.w+2),`${label} at ${width}px horizontal table scroll: ${JSON.stringify(geom.table)}`);
   assert.equal(await page.locator('.error').count(),0,`${label} error`);
   const body=await page.locator('body').innerText();
