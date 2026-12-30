@@ -78,6 +78,46 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(r["架空語中"]["parent"],"架空語中長")
         self.assertEqual(r["架空語"]["parent"],"架空語別長")
 
+    def test_historical_spelling_scope(self):
+        self.assertEqual(n.modern_spelling("經濟政策・日本國憲法・勞働組合法・國民健康保險"),
+                         "経済政策・日本国憲法・労働組合法・国民健康保険")
+        self.assertEqual(n.modern_spelling("辨辯瓣 防衛庁 防衛省"),"辨辯瓣 防衛庁 防衛省")
+        for word in ("昭和","平成","令和","明治","積極的"):
+            self.assertFalse(m.eligible(word),word)
+        self.assertTrue(m.eligible("昭和恐慌"))
+        self.assertTrue(m.eligible("平成不況"))
+
+    @unittest.skipUnless(importlib.util.find_spec("sudachipy"),"pinned Sudachi installed in Actions")
+    def test_dictionary_compounds_ranked_without_double_counting(self):
+        from sudachipy import tokenizer
+        t=m.MetricsTerms()
+        list(t("東日本大震災。東日本大震災。原子力発電所、消費税、放射線。社会保障と安全保障。経済、地方、積極的。"))
+        counts=t.pending[0]
+        phrases=t.topic_phrases(set(counts))
+        for word in ("東日本大震災","原子力発電所","消費税","放射線","社会保障","安全保障"):
+            self.assertIn(word,phrases)
+            self.assertEqual(counts[word],2 if word=="東日本大震災" else 1)
+        for word in ("経済","地方","積極的"):
+            self.assertNotIn(word,phrases)
+        self.assertFalse(n.lexical_topic_phrase("景気の回復",t.engine,tokenizer.Tokenizer.SplitMode.A,m.eligible))
+        self.assertFalse(n.lexical_topic_phrase("間接的",t.engine,tokenizer.Tokenizer.SplitMode.A,m.eligible))
+
+    @unittest.skipUnless(importlib.util.find_spec("sudachipy"),"pinned Sudachi installed in Actions")
+    def test_historical_text_and_punctuation_variants(self):
+        t=m.MetricsTerms()
+        list(t("經濟政策と経済政策。日本國憲法と日本国憲法。勞働組合法と労働組合法。警察予備隊。"
+               "リーマン・ショックとリーマンショック。昭和恐慌と昭和。"))
+        counts=t.pending[0]
+        for word in ("経済政策","日本国憲法","労働組合法","リーマンショック"):
+            self.assertEqual(counts[word],2,word)
+        for word in ("昭和恐慌","警察予備隊"):
+            self.assertEqual(counts[word],1,word)
+        self.assertEqual(counts["昭和"],0)
+        self.assertEqual(counts["リーマン・ショック"],0)
+        self.assertEqual(t.diagnostics["surface_variants_normalized"],1)
+        self.assertGreater(t.diagnostics["historical_characters_normalized"],0)
+        self.assertEqual(sum(t.base.values()),sum(len(v) for v in list(SudachiTerms()(n.modern_spelling("經濟政策と経済政策。日本國憲法と日本国憲法。勞働組合法と労働組合法。警察予備隊。リーマンショックとリーマンショック。昭和恐慌と昭和。")))))
+
     def test_nominal_suffix_without_baseline_change(self):
         class Morph:
             def __init__(self,word,pos):self.word=word;self.pos=pos
@@ -92,7 +132,7 @@ class NormalizeTests(unittest.TestCase):
                         Morph("を",part),Morph("議論",noun)]
         old=SudachiTerms.__new__(SudachiTerms);old.engine=Engine();old.mode=None
         new=m.MetricsTerms.__new__(m.MetricsTerms);new.engine=Engine();new.mode=None
-        new.pending=[]
+        new.pending=[];new.phrase_words=set()
         for name in ("base","nested","lexical","lexical_nested","alias_hits","diagnostics"):
             setattr(new,name,Counter())
         self.assertEqual(list(old("fixture")),list(new("fixture")))
@@ -110,3 +150,4 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(counts["資金規正法"],0)
 
 if __name__=="__main__":unittest.main()
+
