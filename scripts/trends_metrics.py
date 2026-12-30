@@ -13,7 +13,8 @@ from urllib.parse import urlsplit
 
 from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic
 from trends_experiment import agenda_eligible, piece_form
-from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical)
+from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical,
+                              modern_spelling,lexical_topic_phrase,SURFACE_VARIANTS)
 
 EXTRA_STOP = frozenset("""
 確認 意味 提供 体制 計画 規定 判断 現場 団体 改善 活動 評価 一方 通り
@@ -35,6 +36,8 @@ DEBATE_STOP = frozenset("""
 御指名 発言順 本議題 次の日程 本日の会議 本日の議題 異議無し 異議なし
 把握 設置 導入 見直し 拡大 向上 機能 分野 維持 発生 運営 促進
 作成 構築 効果 役割 努力 時代
+昭和 平成 令和 大正 明治 諸君 御審議 御出席 御起立 御報告 御賛成 御反対
+積極的 一般的 一時的 最終的 一番 一層 一応 一切 各種
 """.split())
 MIN_TERM_COUNT=20
 NEST_RATIO=0.85
@@ -54,7 +57,7 @@ def span_counts(run, **kwargs):
 
 
 class MetricsTerms(SudachiTerms):
-    """One tokenizer pass with identical baseline and separate candidate spans."""
+    """One pass on spelling-normalized analysis text; baseline nouns and candidates."""
     def __init__(self):
         super().__init__()
         self.pending=[]
@@ -64,17 +67,31 @@ class MetricsTerms(SudachiTerms):
         self.lexical_nested=Counter()
         self.alias_hits=Counter()
         self.diagnostics=Counter()
+        self.phrase_words=set()
+
+    def topic_phrases(self, retained):
+        from sudachipy import tokenizer
+        return {w for w in retained if w in self.phrase_words or
+                lexical_topic_phrase(w,self.engine,tokenizer.Tokenizer.SplitMode.A,eligible)}
 
     def __call__(self,body):
         counts=Counter();nested=Counter();base=Counter()
         lexical=Counter();lexical_nested=Counter();alias_hits=Counter();diagnostics=Counter()
         has_baseline=False
-        for part in chunks(body):
+        modern=modern_spelling(body)
+        if modern!=body:
+            diagnostics["historical_characters_normalized"]+=sum(a!=b for a,b in zip(body,modern))
+        for raw,replacement in SURFACE_VARIANTS.items():
+            if raw in modern:
+                diagnostics["surface_variants_normalized"]+=modern.count(raw)
+                modern=modern.replace(raw,replacement)
+        phrase_words=set()
+        for part in chunks(modern):
             baseline=[];run=[]
             def flush():
                 if run:
                     c,n=span_counts(run,alias_hits=alias_hits,diagnostics=diagnostics,
-                                    lexical=lexical,lexical_nested=lexical_nested)
+                                    lexical=lexical,lexical_nested=lexical_nested,phrase_words=phrase_words)
                     counts.update(c);nested.update(n);run.clear()
             for item in self.engine.tokenize(part,self.mode):
                 pos=item.part_of_speech()
@@ -107,6 +124,7 @@ class MetricsTerms(SudachiTerms):
             self.base.update(base)
             self.lexical.update(lexical);self.lexical_nested.update(lexical_nested)
             self.alias_hits.update(alias_hits);self.diagnostics.update(diagnostics)
+            self.phrase_words.update(phrase_words)
 
 
 def prepare_meeting(meeting,tokenizer):
@@ -290,7 +308,7 @@ def collect_metrics(paths,retained,readings,month_keys=()):
             "member_tokens":sum(members.values()),"caucus_tokens":sum(groups.values())}
 
 
-def summary(result,chosen,pruned,counts,base):
+def summary(result,chosen,pruned,counts,*,phrase_words):
     rows=result["words"]
     def top(key,limit=50,where=lambda w:True):
         selected=sorted((r for w,r in rows.items() if where(w)),key=lambda x:tuple(-x[y] for y in key)+(x["word"],))[:limit]
@@ -301,6 +319,7 @@ def summary(result,chosen,pruned,counts,base):
             "member_tokens":result["member_tokens"],"caucus_tokens":result["caucus_tokens"],
             "most_frequent":top(["count"]),"most_widespread_members":top(["member_count","meeting_count","count"]),
             "most_widespread_meetings":top(["meeting_count","member_count","count"]),
-            "phrase_candidates":top(["count"],where=lambda word:base[word]<counts[word]),
+            "phrase_candidates":top(["count"],where=lambda word:word in phrase_words),
             "suppressed":sorted(({"word":word,**r} for word,r in pruned.items()),key=lambda x:(-x["count"],x["word"]))[:100],
             "method":"会議録の会派記載がある発言者について氏名・読みで同定。会派名は会議録記載の正式ラベルを区別。未記載・参考人等を議員数に算入しない。会議種別は院と会議名。明示的な略称辞書を用い、同一正規語の重複する形態素範囲は一件に統合。連続名詞2〜6語（4語以上は名称・法令等の語尾で制限）。85%以上が保持される長い語に含まれ、当該長い語の外での単独形態素の出現が5%以下で、保護語でない候補のみ除外。全体20回以上の語の集計。"}
+
