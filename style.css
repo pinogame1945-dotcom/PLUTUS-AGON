@@ -261,7 +261,7 @@ footer a{margin-left:auto;color:var(--muted);font-weight:600}footer a:hover{text
 }
 @media(max-width:540px){
  .nav{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:0}.nav button{font-size:13px;min-height:38px;padding:7px 2px}.nav button:nth-child(n+4){border-top:1px solid #eef1f3}
- .analysis-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.analysis-nav button:nth-child(n+3){border-top:1px solid var(--line)}
+ .analysis-nav{grid-template-columns:repeat(4,minmax(0,1fr))}.analysis-nav button{font-size:11px;padding:7px 3px}
  .profile-person-text h2{font-size:23px}.profile-caption{align-items:flex-start}.portrait-profile{width:78px;height:102px}
  .member-table,.analysis-table{table-layout:fixed}.member-table th:nth-child(3),.member-table td:nth-child(3),.analysis-table th:nth-child(3),.analysis-table td:nth-child(3){width:82px}.directory-table th:nth-child(2),.directory-table td:nth-child(2){width:82px}.directory-table th:nth-child(3),.directory-table td:nth-child(3){width:auto}.member-table td.num,.analysis-table td.num{font-size:18px}.party-table{table-layout:fixed}.party-table th:first-child{width:39%}.party-table th:nth-child(2){width:16%}.party-table th:nth-child(3){width:26%}.party-table th:nth-child(4){width:19%}.party-table td{overflow-wrap:anywhere;white-space:normal}.party-table td.num{font-size:18px}
 }
