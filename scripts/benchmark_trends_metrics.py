@@ -13,16 +13,18 @@ from trends_core import NDLClient,archive_bytes,compact,iter_meetings,month_rang
 from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meeting,observed_reading,
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
+from trends_archive import load_month
 from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
-def run(start,end,work,output):
+def run(start,end,work,output,raw_archive=None):
     begun=time.monotonic();client=NDLClient();tokenizer=MetricsTerms()
     counts=Counter();readings=defaultdict(set);paths=[];seen=set();speeches=0
     analyzed=0;tokens=0;analyze_seconds=0;cache_bytes=0
     for first,last in month_ranges(start,end):
         month_count=0;month_tokens=0
-        for m in iter_meetings(client,first,last):
+        partition=load_month(raw_archive,first,last) if raw_archive is not None else iter_meetings(client,first,last)
+        for m in partition:
             issue=m["issueID"]
             if issue in seen:raise ValueError("Duplicate meeting across partitions")
             seen.add(issue);month_count+=1;speeches+=len(m.get("speechRecord") or [])
@@ -33,6 +35,7 @@ def run(start,end,work,output):
                 analyzed+=1;tokens+=s["tokens"];month_tokens+=s["tokens"]
                 observed_reading(s,readings);counts.update(s["terms"])
         print("MONTH_METRICS "+json.dumps({"month":first.strftime("%Y-%m"),"meetings":month_count,"tokens":month_tokens},ensure_ascii=False),flush=True)
+    if not seen or not tokens:raise ValueError("No analyzable records in selected period")
     if tokens!=sum(tokenizer.base.values()):raise ValueError("Baseline total divergence")
     p=prune_nested(counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested)
     chosen={w for w,n in counts.items() if n>=MIN_TERM_COUNT and w not in p}
@@ -43,7 +46,7 @@ def run(start,end,work,output):
     report=summary(result,chosen,p,counts,phrase_words=phrase_words)
     report.update({"period":{"from":start.isoformat(),"until":end.isoformat()},"meetings":len(seen),
                    "speech_records":speeches,"analyzed_speeches":analyzed,"internal_cache_gzip_bytes":cache_bytes,
-                   "api_requests":client.requests,"tokenize_seconds":round(analyze_seconds,3),
+                   "api_requests":client.requests,"source_mode":"archive" if raw_archive is not None else "live_api","tokenize_seconds":round(analyze_seconds,3),
                    "aggregate_seconds":round(aggregate_seconds,3),"elapsed_seconds":round(time.monotonic()-begun,3)})
     output.mkdir(parents=True,exist_ok=True)
     report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
@@ -77,8 +80,8 @@ def run(start,end,work,output):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--from-date",default="2025-01-01");p.add_argument("--until-date",default="2025-12-31")
-    p.add_argument("--output",type=Path,required=True);args=p.parse_args()
+    p.add_argument("--output",type=Path,required=True);p.add_argument("--raw-archive",type=Path);args=p.parse_args()
     with tempfile.TemporaryDirectory(prefix="agon-metrics-") as d:
-        run(dt.date.fromisoformat(args.from_date),dt.date.fromisoformat(args.until_date),Path(d),args.output)
+        run(dt.date.fromisoformat(args.from_date),dt.date.fromisoformat(args.until_date),Path(d),args.output,raw_archive=args.raw_archive)
 if __name__=="__main__":main()
 
