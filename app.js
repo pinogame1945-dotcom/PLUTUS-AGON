@@ -82,6 +82,7 @@ async function governmentPage(seq){
 function rules(){
  const c=meta.counts,x=c.extended;el.innerHTML='<section class="panel rules"><h2>集計ルール</h2><p>第'+meta.session+'回国会（'+esc(meta.from)+'〜'+esc(meta.until)+'）の公開資料。データ取得日 '+esc(meta.asOf)+'。</p><h3>活動ポイント（試作）</h3><dl><dt>委員出席・通常発言会議・理事等の出席・議事運営会議・政府側出席・政府側発言会議　各1点</dt><dd>議員名が確認できた同一会議で、各活動種別を1回。委員長の進行と政府答弁は通常発言から分けます。発言回数の多さは直接加点しません。</dd><dt>質問主意書3点 / 議員立法提出5点 / 公布追加10点 / 提出賛成1点</dt><dd>公式の提出者・賛成者一覧を氏名照合。政府提出法案は個人の得点外。</dd><dt>修正動議・修正案提出発言3点 / 附帯決議案提案発言1点</dt><dd>会議録で実際の提出を明言した代表発言のみ。全提案者や成立を網羅する指標ではありません。</dd></dl><h3>役割別評価</h3><p>会期中の政府側発言・出席や議事運営、理事としての出席から役割を分類。複数の役割の場合は政務、委員長等、理事等を優先。役割平均との差は、同じ院・同じ役割の平均ポイントとの差。野球のWARと同一の指標ではありません。</p><p>採決は参議院のみ。投票なしは欠席とは限りません。会議録から実際の出席を確認できますが、委員の異動により出席義務のある会議数が確定できないため、出席率・欠席数は未算出。委員名簿の取得時点の所属は会期中全期間に遡及しません。点は公開された活動量であり、政策や能力の評価ではありません。</p><h3>取得したデータ</h3><ul><li>議員名簿：衆議院 '+fmt(c.roster['衆議院'])+'人／参議院 '+fmt(c.roster['参議院'])+'人</li><li>会議録：'+fmt(c.meetings.meetings)+'会議、'+fmt(c.meetings.records)+'発言レコード</li><li>委員出席：'+fmt(x.attendanceHeaders)+'会議、延べ'+fmt(x.attendanceRecords)+'人回（氏名照合未完 '+fmt(x.unmatchedAttendanceNames)+'件）</li><li>委員名簿：衆院 '+fmt(x.committeeRosters['衆議院'])+'種類／参院 '+fmt(x.committeeRosters['参議院'])+'種類、延べ'+fmt(x.committeeMemberships)+'人枠</li><li>政府側発言：'+fmt(x.governmentTurns)+'件／議事運営発言 '+fmt(x.chairTurns)+'件</li><li>質問主意書：'+fmt(c.questions.rows)+'件／議員立法 '+fmt(c.bills.pages)+'件</li><li>修正動議・修正案提出発言：'+fmt(x.amendments)+'件／附帯決議提案発言 '+fmt(x.resolutions)+'件</li><li>参院記名採決：'+fmt(c.votes.parsed)+'件／閣法 '+fmt(x.governmentBills)+'件</li></ul><p>質問主意書・法案は公式一覧の掲載範囲。共同名義の省略表記は推定で補いません。未取得のデータを活動なしとはみなしません。</p><h3>公式出典</h3><ul>'+Object.entries(meta.sources).map(([k,v])=>'<li>'+anchor(v,k)+'</li>').join('')+'</ul>'+((meta.warnings||[]).length?'<h3>取得上の注意</h3><ul>'+meta.warnings.map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>':'')+'</section>';
 }
+async function loadCommitteeData(){if(store.both)return store.both;const [lower,upper]=await Promise.all([load('lower'),load('upper')]);return store.both={members:[...lower.members,...upper.members],events:{...lower.events,...upper.events}}}
 async function render(){
  const seq=++sequence;
  const hash=location.hash, match=hash.match(/^#analysis=(compare|trend|committee|party)$/);
@@ -95,7 +96,7 @@ async function render(){
  try{
   if(!id&&state.tab==='government'){await governmentPage(seq);return}
   const h=id?(id.startsWith('参議院-')?'upper':'lower'):state.house;
-  const d=await load(h);if(seq!==sequence)return;
+  const d=await (!id&&state.tab==='analysis'&&state.analysisView==='committee'?loadCommitteeData():load(h));if(seq!==sequence)return;
   if(id)profile(d,id);
   else if(state.tab==='parties')parties(d);
   else if(state.tab==='analysis')analyzer().render(state.analysisView,d,h,meta);
