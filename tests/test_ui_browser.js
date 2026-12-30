@@ -11,7 +11,7 @@ fs.mkdirSync(output,{recursive:true});
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg'};
 const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://localhost');const file=path.resolve(root,'.'+decodeURIComponent(url.pathname==='/'?'/index.html':url.pathname));if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return}res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res)});
 async function check(page,label,width){
-  const geom=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,main:document.querySelector('main').getBoundingClientRect().width,table:[...document.querySelectorAll('.table-shell')].filter(x=>x.getBoundingClientRect().width>0).map(x=>({w:x.clientWidth,s:x.scrollWidth})),bad:[...document.querySelectorAll('main button, main select, main input, .nav button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left< -1||r.right>window.innerWidth+1)}).map(e=>e.textContent.trim().slice(0,40))}));
+  const geom=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,main:document.querySelector('main').getBoundingClientRect().width,table:[...document.querySelectorAll('.table-shell')].filter(x=>x.getBoundingClientRect().width>0).map(x=>({w:x.clientWidth,s:x.scrollWidth})),bad:[...document.querySelectorAll('main button, main select, main input, .nav button, .mast h1, .mast .parent, .footer-inner a, .footer-inner button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.left< -1||r.right>window.innerWidth+1)}).map(e=>e.textContent.trim().slice(0,40))}));
   assert.ok(geom.scroll<=geom.width+1,`${label} at ${width}px document overflow: ${JSON.stringify(geom)}`);
   assert.equal(geom.bad.length,0,`${label} at ${width}px overflowing controls: ${JSON.stringify(geom.bad)}`);
   if(width<=390){const rankWidth=await page.locator('.ranked-table th:first-child').count()?await page.locator('.ranked-table th:first-child').first().evaluate(e=>e.getBoundingClientRect().width):0;assert.ok(!rankWidth||rankWidth<=40,`${label} oversized ranking column: ${rankWidth}`)}
@@ -49,6 +49,14 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       await page.goto(base);await page.locator('.leader-main').first().waitFor();
       if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
+      assert.equal(await page.title(),'国会議員活動ランキング | PLUTUS');
+      assert.equal(await page.locator('h1').innerText(),'国会議員活動ランキング');
+      assert.equal(await page.locator('footer').innerText().then(s=>s.replace(/\s+/g,' ')),'運営：PLUTUS 集計ルール・出典');
+      assert.doesNotMatch(await page.locator('.mast').innerText(),/AGON|国会リーグ/);
+      await page.locator('footer button').click();await page.locator('.rules').waitFor();
+      assert.equal(await page.getByRole('link',{name:/公開データ・ソースコード/}).count(),1);
+      await check(page,'footer rules link',width);
+      await clickNav(page,'ランキング');await page.locator('.leader-main').first().waitFor();
       await check(page,'ranking',width);await snap(page,width,'ranking');
       // The actual mobile report was a tap on a non-name area of a row near the bottom.
       await tapMember(page,page.locator('.member-table tbody [data-member-row] .num').last(),width<=390);
