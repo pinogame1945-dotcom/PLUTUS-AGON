@@ -50,18 +50,37 @@
     for(const p of points){sum+=p.value;p.value=(mode==='cumulative'?sum:p.value)/divisor}
     return {points,undated:undated/divisor,outside:outside/divisor,publicationBonus:publicationBonus/divisor,total:total/divisor};
   }
+  const meetingURL=e=>e.url.replace(/#.*$/,'').replace(/\/\d+$/,'');
+  function meetingHouses(members,events){
+    const evidence=new Map();
+    for(const m of members)for(const e of eventList(m,events)){
+      if(!MEETING_KINDS.includes(e.kind)||!e.url)continue;
+      const url=meetingURL(e),a=evidence.get(url)??{explicit:new Set(),sameHouse:new Set()};
+      if(e.meetingHouse)a.explicit.add(e.meetingHouse);
+      // The collector assigns non-government meeting activities only via an
+      // exact name match in the meeting's own chamber. Existing archived
+      // event shards predate meetingHouse; this is evidence, not ID guessing.
+      if(!['政府側出席','政府側発言'].includes(e.kind)&&['衆議院','参議院'].includes(m.house))a.sameHouse.add(m.house);
+      evidence.set(url,a);
+    }
+    const map=new Map();
+    for(const [url,a] of evidence){
+      const chosen=a.explicit.size?a.explicit:a.sameHouse;
+      map.set(url,chosen.size===1?[...chosen][0]:'開催院不明');
+    }
+    return map;
+  }
   function committeeIndex(members,events){
-    const groups=new Map();
+    const groups=new Map(),houses=meetingHouses(members,events);
     for(const m of members){
       for(const e of eventList(m,events)){
         if(!MEETING_KINDS.includes(e.kind)||!e.title||!e.url)continue;
-        let g=groups.get(e.title);
-        if(!g){g={name:e.title,meetings:new Map(),members:new Map(),counts:Object.fromEntries(MEETING_KINDS.map(k=>[k,0]))};groups.set(e.title,g)}
-        // The same official meeting has several activity kinds and many members.
-        const url=e.url.replace(/#.*$/,'').replace(/\/\d+$/,'');
+        const url=meetingURL(e),house=houses.get(url)??'開催院不明',key=house+'|'+e.title;
+        let g=groups.get(key);
+        if(!g){g={key,name:e.title,house,meetings:new Map(),members:new Map(),counts:Object.fromEntries(MEETING_KINDS.map(k=>[k,0]))};groups.set(key,g)}
         if(!g.meetings.has(url))g.meetings.set(url,{date:e.date,url});
         if(!g.members.has(m.id))g.members.set(m.id,{member:m,counts:Object.fromEntries(MEETING_KINDS.map(k=>[k,0])),seen:new Set()});
-        const row=g.members.get(m.id), token=e.kind+'|'+url;
+        const row=g.members.get(m.id),token=e.kind+'|'+url;
         if(!row.seen.has(token)){row.seen.add(token);row.counts[e.kind]++;g.counts[e.kind]++}
       }
     }
@@ -137,7 +156,7 @@
       const format=per?(x=>Number(x).toLocaleString('ja-JP',{maximumFractionDigits:3})):fmt;
       const label=TREND_METRICS.find(([k])=>k===s.metric)?.[1]??s.metric;
       const rows=t.points.map(p=>'<tr><td>'+esc(p.start)+(p.start!==p.end?' 〜 '+esc(p.end):'')+'</td><td>'+format(p.value)+'</td></tr>').join('');
-      el.innerHTML=header('trend')+'<section class="analysis-block"><div class="analysis-controls">'+select('対象','a-scope',[['member','議員'],['party','会派'],['house','院全体']],s.scope)+(s.scope==='party'?select('会派','a-trend-party',optionList(parties),s[h+'Party']):'')+select('指標','a-trend-metric',TREND_METRICS.filter(([k])=>k!=='採決'||h==='upper'),s.metric)+(s.scope!=='member'?select('集計','a-trend-scale',[['avg','1人当たり'],['sum','延べ合計']],per?'avg':'sum'):'')+'</div>'+(s.scope==='member'?'<div class="analysis-row trend-person"><div class="compare-person">'+(chosen?portrait(chosen,'small')+'<div>'+named(chosen)+'<small class="muted">'+esc(chosen.party)+' · '+esc(chosen.position)+'</small>'+photoCredit(chosen)+'</div>':'')+'</div>'+searchMarkup()+'</div>':'')+'</section><section class="analysis-block"><div class="analysis-row"><div><h3>'+esc(title)+' · '+esc(label)+'</h3><span class="muted">'+esc(metadata.from)+' 〜 '+esc(metadata.until)+(per?' · 1人当たり':'')+'</span></div><div class="seg analysis-seg"><button data-a-mode="daily" class="'+(s.mode==='daily'?'active':'')+'">日別</button><button data-a-mode="weekly" class="'+(s.mode==='weekly'?'active':'')+'">週別</button><button data-a-mode="cumulative" class="'+(s.mode==='cumulative'?'active':'')+'">累積</button></div></div><div class="analysis-stats trend-stats">'+tile('日付付き合計',format(t.total)+' '+unit)+tile(s.scope==='member'?'日付なし・公布加点（対象外）':'対象議員',s.scope==='member'?fmt(t.undated+t.publicationBonus)+' '+unit:fmt(group.length)+' 人')+(s.mode!=='cumulative'&&peak?tile('最多'+(s.mode==='daily'?'日':'週'),peak.start.slice(5)+' · '+format(peak.value)+' '+unit):'')+'</div><div class="analysis-chart"><canvas id="a-chart" role="img" aria-label="'+esc(title+'の'+label+'の推移。数値は下のデータ表でも確認できます。')+'"></canvas><div id="a-chart-tip" class="chart-tip" hidden></div></div><p class="analysis-note">'+(s.metric==='score'?'日付付きの活動記録に既存の配点を適用。日付なし '+format(t.undated)+'点・公布追加 '+format(t.publicationBonus)+'点'+(t.outside?'・期間外 '+format(t.outside)+'点':'')+'はグラフから除外したため、総合ポイントとは異なる場合があります。':'記録日で集計。日付なし・期間外の記録は除外。'+(s.metric==='採決'?'賛成・反対のみを計上。':'')+(t.undated+t.outside?' 対象外 '+format(t.undated+t.outside)+'件。':''))+'</p><details class="analysis-details"><summary>グラフの数値</summary><div class="table-shell"><table class="analysis-table"><thead><tr><th scope="col">期間</th><th scope="col">'+esc(label)+'</th></tr></thead><tbody>'+rows+'</tbody></table></div></details></section>';
+      el.innerHTML=header('trend')+'<section class="analysis-block"><div class="analysis-controls">'+select('対象','a-scope',[['member','議員'],['party','会派'],['house','院全体']],s.scope)+(s.scope==='party'?select('会派','a-trend-party',optionList(parties),s[h+'Party']):'')+select('指標','a-trend-metric',TREND_METRICS.filter(([k])=>k!=='採決'||h==='upper'),s.metric)+(s.scope!=='member'?select('集計','a-trend-scale',[['avg','1人当たり'],['sum','延べ合計']],per?'avg':'sum'):'')+'</div>'+(s.scope==='member'?'<div class="analysis-row trend-person"><div class="compare-person">'+(chosen?portrait(chosen,'small')+'<div>'+named(chosen)+'<small class="muted">'+esc(chosen.party)+' · '+esc(chosen.position)+'</small>'+photoCredit(chosen)+'</div>':'')+'</div>'+searchMarkup()+'</div>':'')+'</section><section class="analysis-block"><div class="analysis-row"><div><h3>'+esc(title)+' · '+esc(label)+'</h3><span class="muted">'+esc(metadata.from)+' 〜 '+esc(metadata.until)+(per?' · 1人当たり':'')+'</span></div><div class="seg analysis-seg"><button data-a-mode="daily" class="'+(s.mode==='daily'?'active':'')+'">日別</button><button data-a-mode="weekly" class="'+(s.mode==='weekly'?'active':'')+'">週別</button><button data-a-mode="cumulative" class="'+(s.mode==='cumulative'?'active':'')+'">累積</button></div></div><div class="analysis-stats trend-stats">'+tile('日付付き合計',format(t.total)+' '+unit)+tile(s.scope==='member'?(s.metric==='score'?'日付なし・公布加点（対象外）':'日付なし・期間外（対象外）'):'対象議員',s.scope==='member'?fmt(t.undated+t.publicationBonus+t.outside)+' '+unit:fmt(group.length)+' 人')+(s.mode!=='cumulative'&&peak?tile('最多'+(s.mode==='daily'?'日':'週'),peak.start.slice(5)+' · '+format(peak.value)+' '+unit):'')+'</div><div class="analysis-chart"><canvas id="a-chart" role="img" aria-label="'+esc(title+'の'+label+'の推移。数値は下のデータ表でも確認できます。')+'"></canvas><div id="a-chart-tip" class="chart-tip" hidden></div></div><p class="analysis-note">'+(s.metric==='score'?'日付付きの活動記録に既存の配点を適用。日付なし '+format(t.undated)+'点・公布追加 '+format(t.publicationBonus)+'点'+(t.outside?'・期間外 '+format(t.outside)+'点':'')+'はグラフから除外したため、総合ポイントとは異なる場合があります。':'記録日で集計。日付なし・期間外の記録は除外。'+(s.metric==='採決'?'賛成・反対のみを計上。':'')+(t.undated+t.outside?' 対象外 '+format(t.undated+t.outside)+'件。':''))+'</p><details class="analysis-details"><summary>グラフの数値</summary><div class="table-shell"><table class="analysis-table"><thead><tr><th scope="col">期間</th><th scope="col">'+esc(label)+'</th></tr></thead><tbody>'+rows+'</tbody></table></div></details></section>';
       bind('a-scope',v=>{s.scope=v;update()});bind('a-trend-party',v=>{s[h+'Party']=v;update()});bind('a-trend-metric',v=>{s.metric=v;update()});bind('a-trend-scale',v=>{s.perPerson=v==='avg';update()});
       searchBox(d,h,chosen?[chosen.id]:[],id=>{s[h]=id;update()},'別の議員を検索');
       el.querySelectorAll('[data-a-mode]').forEach(b=>b.onclick=()=>{s.mode=b.dataset.aMode;update()});
@@ -170,15 +189,15 @@
       draw();if(typeof ResizeObserver!=='undefined'){observer=new ResizeObserver(()=>{if(canvas.isConnected)draw()});observer.observe(canvas.parentElement)}
     }
     function committeePage(d,h){
-      const s=ui.committee,groups=committeeIndex(d.members,d.events);
+      const s=ui.committee,target=h==='lower'?'衆議院':'参議院',groups=committeeIndex(d.members,d.events).filter(g=>g.house===target||!['衆議院','参議院'].includes(g.house));
       if(!groups.length){el.innerHTML=header('committee')+'<p class="notice">この会期の委員会活動記録はありません。</p>';return}
-      if(!groups.some(g=>g.name===s[h]))s[h]=groups[0].name;
-      const g=groups.find(g=>g.name===s[h]);const records=[...g.members.values()].filter(row=>row.counts[s.metric]>0).sort((a,b)=>b.counts[s.metric]-a.counts[s.metric]||a.member.name.localeCompare(b.member.name,'ja'));
+      if(!groups.some(g=>g.key===s[h]))s[h]=groups[0].key;
+      const g=groups.find(g=>g.key===s[h]);const records=[...g.members.values()].filter(row=>row.counts[s.metric]>0).sort((a,b)=>b.counts[s.metric]-a.counts[s.metric]||a.member.name.localeCompare(b.member.name,'ja'));
       s.page=Math.min(s.page,Math.max(0,Math.ceil(records.length/20)-1));
       const cols=[s.metric,...['委員会出席','質疑・討論','政府側発言','理事・幹事出席','議事運営'].filter(k=>k!==s.metric).slice(0,3)];
-      const pageRows=records.slice(s.page*20,s.page*20+20).map(row=>'<tr><td class="rank">'+fmt(1+records.filter(x=>x.counts[s.metric]>row.counts[s.metric]).length)+'</td><td class="member"><div class="member-flex">'+portrait(row.member)+'<div class="member-text">'+named(row.member)+'<small class="row-sub">'+esc(row.member.party)+' · '+esc(row.member.position)+'</small>'+photoCredit(row.member)+'</div></div></td>'+cols.map((k,i)=>'<td class="'+(i?'hide-mobile':'num')+'">'+fmt(row.counts[k])+'</td>').join('')+'</tr>').join('');
+      const pageRows=records.slice(s.page*20,s.page*20+20).map(row=>'<tr><td class="rank">'+fmt(1+records.filter(x=>x.counts[s.metric]>row.counts[s.metric]).length)+'</td><td class="member"><div class="member-flex">'+portrait(row.member)+'<div class="member-text">'+named(row.member)+'<small class="row-sub">'+esc(row.member.house)+' · '+esc(row.member.party)+' · '+esc(row.member.position)+'</small>'+photoCredit(row.member)+'</div></div></td>'+cols.map((k,i)=>'<td class="'+(i?'hide-mobile':'num')+'">'+fmt(row.counts[k])+'</td>').join('')+'</tr>').join('');
       const meetings=[...g.meetings.values()].sort((a,b)=>String(b.date??'').localeCompare(String(a.date??'')));
-      el.innerHTML=header('committee')+'<section class="analysis-block"><div class="analysis-controls">'+select('委員会・会議','a-committee',groups.map(x=>[x.name,x.name+'（'+x.meetings.size+'会議）']),g.name)+select('ランキング指標','a-committee-metric',optionList(MEETING_KINDS),s.metric)+'</div><h3 class="committee-title">'+esc(g.name)+'</h3><div class="analysis-stats">'+tile('記録会議',fmt(g.meetings.size)+' 件')+tile('委員出席',fmt(g.counts['委員会出席'])+' 人回')+tile('質疑・討論',fmt(g.counts['質疑・討論'])+' 人回')+tile('政府側発言',fmt(g.counts['政府側発言'])+' 人回')+'</div></section><section class="analysis-block"><div class="analysis-row"><h3>'+esc(s.metric)+'ランキング</h3><span class="muted">'+fmt(records.length)+'人</span></div><div class="table-shell"><table class="analysis-table"><thead><tr><th>順位</th><th class="member">議員</th>'+cols.map((k,i)=>'<th class="'+(i?'hide-mobile':'')+'">'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+(pageRows||'<tr><td colspan="'+(cols.length+2)+'">対象記録なし</td></tr>')+'</tbody></table></div><div class="pager"><button data-a-page="-1" '+(!s.page?'disabled':'')+'>前へ</button><span>'+fmt(s.page+1)+' / '+fmt(Math.max(1,Math.ceil(records.length/20)))+'</span><button data-a-page="1" '+((s.page+1)*20>=records.length?'disabled':'')+'>次へ</button></div><p class="analysis-note">会議録で確認できた実績のみ。委員名簿への所属、出席義務、欠席・出席率を示すものではありません。</p><details class="analysis-details"><summary>会議の原典（'+fmt(meetings.length)+'件）</summary><ul class="events">'+meetings.map(m=>'<li class="event"><span>'+esc(m.date??'日付未取得')+'</span><div>'+anchor(m.url,g.name+' 会議録')+'</div></li>').join('')+'</ul></details></section>';
+      el.innerHTML=header('committee')+'<section class="analysis-block"><div class="analysis-controls">'+select('委員会・会議','a-committee',groups.map(x=>[x.key,(x.house===target?'':x.house+' · ')+x.name+'（'+x.meetings.size+'会議）']),g.key)+select('ランキング指標','a-committee-metric',optionList(MEETING_KINDS),s.metric)+'</div><h3 class="committee-title">'+esc(g.house)+' · '+esc(g.name)+'</h3><div class="analysis-stats">'+tile('記録会議',fmt(g.meetings.size)+' 件')+tile('委員出席',fmt(g.counts['委員会出席'])+' 人回')+tile('質疑・討論',fmt(g.counts['質疑・討論'])+' 人回')+tile('政府側発言',fmt(g.counts['政府側発言'])+' 人回')+'</div></section><section class="analysis-block"><div class="analysis-row"><h3>'+esc(s.metric)+'ランキング</h3><span class="muted">'+fmt(records.length)+'人</span></div><div class="table-shell"><table class="analysis-table"><thead><tr><th>順位</th><th class="member">議員</th>'+cols.map((k,i)=>'<th class="'+(i?'hide-mobile':'')+'">'+esc(k)+'</th>').join('')+'</tr></thead><tbody>'+(pageRows||'<tr><td colspan="'+(cols.length+2)+'">対象記録なし</td></tr>')+'</tbody></table></div><div class="pager"><button data-a-page="-1" '+(!s.page?'disabled':'')+'>前へ</button><span>'+fmt(s.page+1)+' / '+fmt(Math.max(1,Math.ceil(records.length/20)))+'</span><button data-a-page="1" '+((s.page+1)*20>=records.length?'disabled':'')+'>次へ</button></div><p class="analysis-note">院の切替は開催院。同じ名前の衆参委員会は別集計し、他院所属の政府側出席・答弁者も含めます。会議録上の記録であり、出席義務や出席率ではありません。</p><details class="analysis-details"><summary>会議の原典（'+fmt(meetings.length)+'件）</summary><ul class="events">'+meetings.map(m=>'<li class="event"><span>'+esc(m.date??'日付未取得')+'</span><div>'+anchor(m.url,g.name+' 会議録')+'</div></li>').join('')+'</ul></details></section>';
       bind('a-committee',v=>{s[h]=v;s.page=0;update()});bind('a-committee-metric',v=>{s.metric=v;s.page=0;update()});
       el.querySelectorAll('[data-a-page]').forEach(b=>b.onclick=()=>{s.page+=Number(b.dataset.aPage);update()});
     }
@@ -209,6 +228,6 @@
     function chooseParty(party,h,position='',metric='score'){ui.party[h]=party;ui.party.position=position;ui.party.metric=metric}
     return {render,cleanChart,addCompare,chooseTrend,chooseParty};
   }
-  const api={WEIGHTS,MEETING_KINDS,VIEW_TITLES,summary,histogram,trend,committeeIndex,rankFor,createUI};
+  const api={WEIGHTS,MEETING_KINDS,VIEW_TITLES,summary,histogram,trend,meetingHouses,committeeIndex,rankFor,createUI};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.AGONAnalysis=api;
 })(globalThis);

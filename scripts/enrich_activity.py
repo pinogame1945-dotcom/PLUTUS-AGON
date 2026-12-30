@@ -70,7 +70,7 @@ def main():
         m=members[mid]
         if eid in m['events']:return False
         m['events'].append(eid);m[COUNTERS[key]]+=1
-        events[eid]=event(eid,EXTRA[key],title or meet['nameOfMeeting'],url or meet.get('meetingURL') or 'https://kokkai.ndl.go.jp/txt/'+meet['issueID'],meet['date'],None)
+        events[eid]=dict(event(eid,EXTRA[key],title or meet['nameOfMeeting'],url or meet.get('meetingURL') or 'https://kokkai.ndl.go.jp/txt/'+meet['issueID'],meet['date'],None),meetingHouse=meet['nameOfHouse'])
         return True
     def govt_kind(s):
         if re.search('大臣政務官',s):return '大臣政務官'
