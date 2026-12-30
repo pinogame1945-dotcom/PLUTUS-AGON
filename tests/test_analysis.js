@@ -31,12 +31,27 @@ assert.equal(group.meetings.size,1);
 assert.equal(group.counts['委員会出席'],2);
 assert.equal(group.counts['質疑・討論'],1);
 assert.equal(group.members.get('a').counts['委員会出席'],1);
+// Separate identically named committees by the actual hosting chamber.
+const crossPeople=[{id:'L',house:'衆議院',events:['l','g']},{id:'U',house:'参議院',events:['u']}];
+const crossEvents={
+ l:{kind:'委員会出席',title:'経済産業委員会',url:'https://kokkai.ndl.go.jp/txt/l',date:'2026-11-01'},
+ u:{kind:'委員会出席',title:'経済産業委員会',url:'https://kokkai.ndl.go.jp/txt/u',date:'2026-11-01'},
+ g:{kind:'政府側発言',title:'経済産業委員会',url:'https://kokkai.ndl.go.jp/txt/u',date:'2026-11-01'}
+};
+const cg=A.committeeIndex(crossPeople,crossEvents);
+assert.equal(cg.length,2);
+assert.equal(cg.find(x=>x.house==='参議院').members.get('L').counts['政府側発言'],1);
+assert.equal(cg.find(x=>x.house==='衆議院').counts['政府側発言'],0);
+assert.equal(A.meetingHouses([crossPeople[0]],{g:{...crossEvents.g,meetingHouse:'参議院'}}).get('https://kokkai.ndl.go.jp/txt/u'),'参議院');
+assert.equal(A.meetingHouses([crossPeople[0]],{g:crossEvents.g}).get('https://kokkai.ndl.go.jp/txt/u'),'開催院不明');
 // Audit actual public snapshot. All current scores must reconcile with
 // dated activity plus undated, out-of-period and promulgation bonus points.
 const meta=JSON.parse(fs.readFileSync('data/meta.json', 'utf8'));
+const bothPeople=[],bothEvents={};
 for(const [house,files] of Object.entries(meta.files)){
  const people=[],ev={};
  for(const file of files){const x=JSON.parse(fs.readFileSync('data/'+file,'utf8'));people.push(...x.members);Object.assign(ev,x.events)}
+ bothPeople.push(...people);Object.assign(bothEvents,ev);
  const full=A.trend(people,ev,meta.from,meta.until,'score','weekly');
  const total=people.reduce((s,m)=>s+m.score,0);
  assert.equal(full.total+full.undated+full.outside+full.publicationBonus,total,house+' score reconciliation');
@@ -50,4 +65,8 @@ for(const [house,files] of Object.entries(meta.files)){
  assert.equal(ref.reduce((s,x)=>s+x.count,0),people.length);
  console.log(house+': '+people.length+' members, '+total+' points reconciled');
 }
+const meetingMap=A.meetingHouses(bothPeople,bothEvents);
+const groupings=A.committeeIndex(bothPeople,bothEvents);
+assert.equal(groupings.reduce((s,g)=>s+g.meetings.size,0),meetingMap.size);
+console.log('Meeting chamber evidence: '+meetingMap.size+' meetings, '+[...meetingMap.values()].filter(v=>v==='開催院不明').length+' unresolved');
 console.log('Analysis tests: comparison, quantiles, histogram, event/date weights, deduplication, both houses passed.');
