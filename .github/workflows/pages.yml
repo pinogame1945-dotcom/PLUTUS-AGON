@@ -31,6 +31,8 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      pages_artifact: ${{ steps.artifact_name.outputs.name }}
     permissions:
       contents: write
       pages: read
@@ -49,8 +51,8 @@ jobs:
           node --check app.js
           node tests/test_photo_ui.js
       - name: Refresh verified Diet activity snapshot
-        # Tagged pushes resume portraits without recollecting Diet activity.
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-only]')) }}
+        # Tagged pushes can resume portraits or republish without recollecting Diet activity.
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh) && !(github.event_name == 'push' && (contains(github.event.head_commit.message, '[photos-only]') || contains(github.event.head_commit.message, '[pages-only]'))) }}
         env:
           ALLOW_DECREASE: ${{ github.event_name == 'workflow_dispatch' && inputs.allow_decrease }}
         run: |
@@ -62,7 +64,7 @@ jobs:
       - name: Validate public data
         run: python scripts/refresh.py --validate-only
       - name: Collect verified portraits incrementally
-        if: github.event_name != 'workflow_dispatch' || inputs.refresh_photos
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.refresh_photos) && !(github.event_name == 'push' && contains(github.event.head_commit.message, '[pages-only]')) }}
         continue-on-error: true
         env:
           ONLY_NO_CANDIDATE: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[photos-no-candidate]') }}
@@ -92,8 +94,14 @@ jobs:
           mkdir -p _site
           cp index.html app.js style.css .nojekyll _site/
           cp -r data photos _site/
+      # A re-run may retain the artifact from the previous attempt. Give each
+      # build attempt a unique name and pass the exact name to its deploy job.
+      - name: Choose unique Pages artifact name
+        id: artifact_name
+        run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ steps.artifact_name.outputs.name }}
           path: _site
   deploy:
     needs: build
@@ -108,3 +116,5 @@ jobs:
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.pages_artifact }}
