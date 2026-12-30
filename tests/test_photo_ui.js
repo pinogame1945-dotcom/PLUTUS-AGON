@@ -19,15 +19,23 @@ portraits[example.id]=entry;
 globalThis.testResults={
  approved:portrait(example,'profile'),
  credit:photoCredit(example,true),
+ details:creditDetails(example),
+ alternate:alternateName({...example,name:"石垣 のりこ[小川 のり子]"}),
+ short:shortName({...example,name:"石垣 のりこ[小川 のり子]"}),
  wrongIdentity:portrait({...example,kana:'ちがう'}),
  invalidPath:(( )=>{entry.local_path='../private.jpg';return portrait(example)})()
 };
 `,context);
 const r=context.testResults;
 assert.match(r.approved,/<img src="\.\/photos\/images\/[a-f0-9]{64}\.webp"/);
-assert.match(r.credit,/Example &lt;author&gt;/);
-assert.match(r.credit,/creativecommons\.org\/licenses\/by-sa\/4\.0/);
-assert.match(r.credit,/縮小・WebP変換/);
+assert.match(r.credit,/data-photo-credit=/);
+assert.doesNotMatch(r.credit,/Example|WebP|トリミング/);
+assert.match(r.details,/Example &lt;author&gt;/);
+assert.match(r.details,/creativecommons\.org\/licenses\/by-sa\/4\.0/);
+assert.match(r.details,/縮小・形式変換/);
+assert.doesNotMatch(r.details,/WebP|トリミングなし/);
+assert.equal(r.alternate,"小川 のり子");
+assert.equal(r.short,"石垣 のりこ");
 assert.match(r.wrongIdentity,/portrait-empty/);
 assert.doesNotMatch(r.wrongIdentity,/<img/);
 assert.doesNotMatch(r.invalidPath,/<img/);
