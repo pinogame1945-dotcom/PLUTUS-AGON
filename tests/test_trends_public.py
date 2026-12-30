@@ -1,10 +1,13 @@
+import datetime
 import gzip
+import importlib.util
 import json
 import sys
 import tempfile
 import unittest
 from collections import Counter,defaultdict
 from pathlib import Path
+from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import trends_metrics as metrics
 import trends_public as public
@@ -19,6 +22,32 @@ class PublicTests(unittest.TestCase):
             self.assertEqual(metrics.compound_candidate(parts),"".join(parts))
         self.assertTrue(metrics.eligible("食料価格"))
 
+    @unittest.skipUnless(importlib.util.find_spec("sudachipy"),"pinned Sudachi installed in Actions")
+    def test_revision_three_offline_full_pipeline(self):
+        import benchmark_trends_metrics as benchmark
+        class Client:
+            requests=0
+        mid="100105254X00119470520"
+        meeting={"imageKind":"会議録","issueID":mid,"date":"1947-05-20","session":1,
+                 "nameOfHouse":"衆議院","nameOfMeeting":"本会議",
+                 "speechRecord":[{"speechID":mid+"_001","speechOrder":1,"speaker":"試験例",
+                    "speakerGroup":"会派A","speech":(
+                    "東日本大震災。消費税。經濟政策。経済政策。日本國憲法。リーマン・ショック。昭和。")*25}]}
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);work=root/"work";work.mkdir();out=root/"out"
+            day=datetime.date(1947,5,20)
+            with patch.object(benchmark,"NDLClient",Client),patch.object(benchmark,"iter_meetings",return_value=[meeting]),patch("builtins.print"):
+                benchmark.run(day,day,work,out)
+            idx=json.loads((out/"public/index.json").read_text())
+            rows={r[1]:r[2] for r in idx["top_phrases"]}
+            self.assertEqual(idx["analysis_revision"],3)
+            for word,count in {"東日本大震災":25,"消費税":25,"経済政策":50,
+                               "日本国憲法":25,"リーマンショック":25}.items():
+                self.assertEqual(rows[word],count)
+            all_words={r[0] for r in json.loads((out/"public/words/index.json").read_text())}
+            self.assertNotIn("昭和",all_words)
+            self.assertNotIn("經濟政策",all_words)
+
     def test_roundtrip_across_shards(self):
         # More than 128 terms to exercise the second word shard.
         words={f"政策語{i:03d}":i+20 for i in range(130)}
@@ -32,12 +61,13 @@ class PublicTests(unittest.TestCase):
             d=Path(d);p=d/"r.gz";p.write_bytes(gzip.compress(json.dumps(rec).encode()))
             readings=defaultdict(set);metrics.observed_reading(rec["speeches"][0],readings)
             result=metrics.collect_metrics([p],set(words),readings,["1947-05","1947-06"])
-            report=metrics.summary(result,set(words),{},Counter(words),Counter())
+            report=metrics.summary(result,set(words),{},Counter(words),phrase_words={"安全保障"})
             report.update(period={"from":"1947-05-01","until":"1947-06-30"},meetings=1,speech_records=1)
             root=d/"public";sizes=public.export_public(result,report,root)
             def get(name):return json.loads((root/name).read_text())
             idx=get("index.json");widx=get("words/index.json");entities=get("entities.json")
             self.assertEqual(idx["word_count"],len(words))
+            self.assertEqual([r[1] for r in idx["top_phrases"]],["安全保障"])
             self.assertEqual(idx["month_tokens"],[40000,0])
             self.assertEqual(sizes["bytes"],sum(p.stat().st_size for p in root.rglob("*.json")))
             for n,row in enumerate(widx):
@@ -65,3 +95,4 @@ class PublicTests(unittest.TestCase):
 
 
 if __name__=="__main__":unittest.main()
+
