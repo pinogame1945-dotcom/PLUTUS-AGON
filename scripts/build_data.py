@@ -155,7 +155,7 @@ def main():
             if sp.get('speechOrder',0)==0 or n<31:continue
             m=members[mid];m['turns']+=1;m['characters']+=n;matched+=1;midset.add(mid)
         for mid in midset:
-            m=members[mid];m['topics'][topic]=m['topics'].get(topic,0)+1;assign(mid,event('m-'+base,'質疑・討論',topic,url,date=date),'meetings')
+            m=members[mid];m['topics'][topic]=m['topics'].get(topic,0)+1;assign(mid,dict(event('m-'+base,'質疑・討論',topic,url,date=date),meetingHouse=h),'meetings')
     counts['meetings']={'records':rawturns,'meetings':len(raw['meetings']),'matchedSubstantiveTurns':matched,'unmatchedNamedSpeakers':len(unmatched)}
     print('Meetings',counts['meetings'],'unmatched sample',unmatched.most_common(8),flush=True)
     for m in members.values():
