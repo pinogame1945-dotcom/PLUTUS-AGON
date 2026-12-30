@@ -1,4 +1,4 @@
-name: Benchmark AGON Diet trends
+name: Backfill AGON Diet trends v3
 on:
   push:
     branches: [benchmark/diet-trends]
@@ -7,12 +7,13 @@ on:
   workflow_dispatch:
     inputs:
       years:
-        description: Calendar years, comma-separated
+        description: Calendar years or comma-separated inclusive ranges
         required: true
-        default: '2006,2007,2008,2009,2010,2011,2012,2013,2014,2015'
+        default: '1947-2026'
         type: string
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: agon-trends-benchmark
   cancel-in-progress: false
@@ -20,36 +21,8 @@ jobs:
   plan:
     runs-on: ubuntu-latest
     outputs:
-      years: ${{ steps.years.outputs.years }}
-    steps:
-      - name: Validate benchmark year selection
-        id: years
-        env:
-          REQUESTED_YEARS: ${{ inputs.years || '2006,2007,2008,2009,2010,2011,2012,2013,2014,2015' }}
-        run: |
-          python3 - <<'PY'
-          import datetime, json, os, re
-          from zoneinfo import ZoneInfo
-          items = [s.strip() for s in os.environ["REQUESTED_YEARS"].split(",")]
-          if not items or any(not re.fullmatch(r"[0-9]{4}",s) for s in items):
-              raise SystemExit("Expected comma-separated four-digit years")
-          years = sorted(set(map(int,items)))
-          if any(not 1947 <= y <= datetime.datetime.now(ZoneInfo("Asia/Tokyo")).year for y in years):
-              raise SystemExit("Year is outside the supported date range")
-          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as out:
-              print("years="+json.dumps(years,separators=(",",":")),file=out)
-          PY
-  benchmark:
-    needs: plan
-    strategy:
-      fail-fast: false
-      max-parallel: 1
-      matrix:
-        year: ${{ fromJSON(needs.plan.outputs.years) }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    env:
-      YEAR: ${{ matrix.year }}
+      matrix: ${{ steps.years.outputs.matrix }}
+      count: ${{ steps.years.outputs.count }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -57,20 +30,69 @@ jobs:
           python-version: '3.12'
       - name: Install pinned morphology dependencies
         run: python -m pip install -r requirements-trends.txt
-      - name: Test pagination and normalization
+      - name: Test pagination, recovery and normalization
         run: python -m unittest discover -s tests -p "test_trends*.py" -v
-      - name: Measure normalized compounds and sharded public JSON
+      - name: Plan independent year jobs (five 16-year blocks)
+        id: years
+        env:
+          REQUESTED_YEARS: ${{ inputs.years || '1947-2026' }}
+        run: python scripts/trends_backfill.py plan
+  benchmark:
+    name: Block ${{ matrix.block }} / ${{ matrix.year }}
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    uses: ./.github/workflows/trends-year.yml
+    with:
+      year: ${{ matrix.year }}
+      until: ${{ matrix.until }}
+      pass: first
+  audit:
+    needs: [plan, benchmark]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.missing.outputs.matrix }}
+      count: ${{ steps.missing.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit completed annual artifacts
+        id: missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
         run: |
-          UNTIL="$YEAR-12-31"
-          TODAY="$(TZ=Asia/Tokyo date +%F)"
-          if [[ "$TODAY" < "$UNTIL" ]]; then UNTIL="$TODAY"; fi
-          echo "NDL collection period: $YEAR-01-01 through $UNTIL (published records only)"
-          python scripts/benchmark_trends_metrics.py --from-date "$YEAR-01-01" --until-date "$UNTIL" --output benchmark
-      - uses: actions/upload-artifact@v4
-        with:
-          name: diet-trends-normalized-v2-${{ env.YEAR }}
-          path: |
-            benchmark/summary.json
-            benchmark/public/
-          if-no-files-found: error
-          retention-days: 30
+          set -euo pipefail
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | .name' > artifacts.txt
+          python scripts/trends_backfill.py audit --names artifacts.txt
+  retry:
+    name: Retry block ${{ matrix.block }} / ${{ matrix.year }}
+    needs: audit
+    if: needs.audit.outputs.count != '0' && needs.audit.outputs.count != ''
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJSON(needs.audit.outputs.matrix) }}
+    uses: ./.github/workflows/trends-year.yml
+    with:
+      year: ${{ matrix.year }}
+      until: ${{ matrix.until }}
+      pass: retry
+  final:
+    needs: [plan, audit, retry]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify final coverage
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | .name' > artifacts.txt
+          python scripts/trends_backfill.py audit --names artifacts.txt --final
