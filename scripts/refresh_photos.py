@@ -15,6 +15,7 @@ import os
 from pathlib import Path
 import re
 import time
+import sys
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -25,6 +26,7 @@ from lxml import html
 from PIL import Image, ImageOps
 
 from sources import ROOT, today_jst
+import official_portraits as official
 
 WP="https://ja.wikipedia.org/w/api.php"
 WD="https://www.wikidata.org/w/api.php"
@@ -756,11 +758,13 @@ def collect_batch(client,members,manifest,state,folder,day,preserve_existing=Fal
 def validate(folder,manifest=None):
     if manifest is None:manifest=read(folder/"manifest.json",{"photos":{}})["photos"]
     for mid,p in manifest.items():
-        if not MEMBER_ID.fullmatch(mid) or p["member_id"]!=mid or not QID.fullmatch(p["wikidata_id"]) or p["review_status"]!="auto_verified":
+        if not MEMBER_ID.fullmatch(mid) or p["member_id"]!=mid or p["review_status"]!="auto_verified":
             raise ValueError(f"Invalid portrait identity: {mid}")
         path=p["local_path"]
         if not IMAGE_FILE.fullmatch(path) or not (folder/path).is_file():raise ValueError(f"Missing image: {mid}")
-        if not p["source_url"].startswith("https://commons.wikimedia.org/wiki/File:") or not p["license_url"].startswith("https://creativecommons.org/") or not p["author"] or p.get("restrictions"):
+        if p.get("source_kind")==official.PROVIDER:
+            if not official.verify_metadata(p):raise ValueError(f"Unverified official portrait metadata: {mid}")
+        elif not QID.fullmatch(p.get("wikidata_id","")) or not p["source_url"].startswith("https://commons.wikimedia.org/wiki/File:") or not p["license_url"].startswith("https://creativecommons.org/") or not p["author"] or p.get("restrictions"):
             raise ValueError(f"Unverified portrait metadata: {mid}")
         digest=hashlib.sha256((folder/path).read_bytes()).hexdigest()
         if digest!=Path(path).stem:raise ValueError(f"Image checksum mismatch: {mid}")
@@ -798,7 +802,7 @@ def refresh(data,folder,state_path,limit,budget,only_no_candidate=False,only_unr
             manifest.pop(m["id"],None);state.pop(m["id"],None)
         if m["id"] not in manifest and state.get(m["id"],{}).get("status")=="ready":
             state.pop(m["id"],None)
-    due=[m for m in members if status_due(state.get(m["id"],{}),m,day)]
+    due=[m for m in members if manifest.get(m["id"],{}).get("source_kind")!=official.PROVIDER and status_due(state.get(m["id"],{}),m,day)]
     if only_no_candidate:
         due=[m for m in due if m["id"] not in manifest and state.get(m["id"],{}).get("status")=="no_unique_person_image"]
     elif only_unresolved:
@@ -835,10 +839,12 @@ def main():
     p.add_argument("--limit",type=int,default=1000)
     p.add_argument("--budget-seconds",type=int,default=1100)
     p.add_argument("--validate-only",action="store_true")
+    p.add_argument("--official-only",action="store_true",help="Collect only verified Kantei official profiles")
     p.add_argument("--only-no-candidate",action="store_true",help="Retry only unresolved photo-candidate records; preserve existing portraits")
     p.add_argument("--only-unresolved",action="store_true",help="Retry due unresolved portraits, preserving all existing assets")
     a=p.parse_args()
     if a.validate_only:validate(a.photo_dir)
+    elif a.official_only:official.collect(sys.modules[__name__],a.data_dir,a.photo_dir,a.state_file,ROOT/"scripts/official_photo_sources.json",max(5,a.budget_seconds))
     else:refresh(a.data_dir,a.photo_dir,a.state_file,max(0,a.limit),max(5,a.budget_seconds),only_no_candidate=a.only_no_candidate,only_unresolved=a.only_unresolved)
 
 
