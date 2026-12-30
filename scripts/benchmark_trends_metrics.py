@@ -13,7 +13,7 @@ from trends_core import NDLClient,archive_bytes,compact,iter_meetings,month_rang
 from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meeting,observed_reading,
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
-from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED
+from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
 def run(start,end,work,output):
@@ -39,13 +39,14 @@ def run(start,end,work,output):
     t=time.monotonic();result=collect_metrics(paths,chosen,readings,[first.strftime("%Y-%m") for first,_ in month_ranges(start,end)]);aggregate_seconds=time.monotonic()-t
     if result["tokens"]!=tokens or any(result["words"][w]["count"]!=counts[w] for w in chosen):
         raise ValueError("Aggregate total divergence")
-    report=summary(result,chosen,p,counts,tokenizer.base)
+    phrase_words=tokenizer.topic_phrases(chosen)
+    report=summary(result,chosen,p,counts,phrase_words=phrase_words)
     report.update({"period":{"from":start.isoformat(),"until":end.isoformat()},"meetings":len(seen),
                    "speech_records":speeches,"analyzed_speeches":analyzed,"internal_cache_gzip_bytes":cache_bytes,
                    "api_requests":client.requests,"tokenize_seconds":round(analyze_seconds,3),
                    "aggregate_seconds":round(aggregate_seconds,3),"elapsed_seconds":round(time.monotonic()-begun,3)})
     output.mkdir(parents=True,exist_ok=True)
-    report["method"]+=" 議事進行・議論の一般語を完全一致で追加除外。除外語を含む複合語は一律には除外しない。"
+    report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
     detail={"version":1,"period":report["period"],"method":report["method"],**result}
     # Measure the verbose research representation without publishing or storing
     # it. The deliverable consists exclusively of compact, bounded JSON files.
@@ -53,11 +54,13 @@ def run(start,end,work,output):
     report["metrics_json_bytes"]=len(verbose_bytes)
     report["metrics_json_gzip_bytes"]=len(gzip.compress(verbose_bytes,compresslevel=6,mtime=0))
     del verbose_bytes,detail
-    report["normalization"]={"version":2,"max_noun_span":MAX_WIDTH,"aliases":ALIASES,
+    report["normalization"]={"version":ANALYSIS_REVISION,"max_noun_span":MAX_WIDTH,"aliases":ALIASES,
+        "orthography":{chr(k):v for k,v in ORTHOGRAPHY.items()}, "surface_variants":SURFACE_VARIANTS,
+        "phrase_count":len(phrase_words),
         "protected_terms":sorted(PROTECTED),"alias_matches":[{"raw":raw,"canonical":word,"matches":n}
             for (raw,word),n in sorted(tokenizer.alias_hits.items())],
         "diagnostics":dict(tokenizer.diagnostics)}
-    focus=set(ALIASES)|set(ALIASES.values())|{"政治資金規正","政治資金","安全保障","子ども家庭","子ども家庭庁","男女共同","男女共同参画","生成AI"}
+    focus=set(ALIASES)|set(ALIASES.values())|{"政治資金規正","政治資金","安全保障","子ども家庭","子ども家庭庁","男女共同","男女共同参画","生成AI","東日本大震災","消費税","原子力発電所","リーマンショック","経済","日本国憲法"}
     report["normalization_focus"]=[{"word":w,"candidates":counts[w],"retained":w in chosen,
         "suppression":p.get(w),"member_count":result["words"][w]["member_count"] if w in chosen else None}
         for w in sorted(focus)]
@@ -78,3 +81,4 @@ def main():
     with tempfile.TemporaryDirectory(prefix="agon-metrics-") as d:
         run(dt.date.fromisoformat(args.from_date),dt.date.fromisoformat(args.until_date),Path(d),args.output)
 if __name__=="__main__":main()
+
