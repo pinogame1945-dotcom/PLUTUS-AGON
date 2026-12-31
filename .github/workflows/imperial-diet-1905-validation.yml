@@ -1,0 +1,155 @@
+name: Imperial Diet 1905 ID cross-era validation
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-1905-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-diet-1905-validation
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reuse completed 1905 archive, no new NDL requests
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1905-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Verify 1905 raw and apply unchanged ID-0.1.0 and ID-0.4.0
+        run: |
+          cat > /tmp/id-validate-1905.py <<'PY'
+          import argparse,datetime as dt,hashlib,json,os,subprocess,sys,tempfile
+          from collections import Counter
+          from pathlib import Path
+          import imperial_runner as runner
+          YEAR=1905
+          FIRST,LAST=dt.date(YEAR,1,1),dt.date(YEAR,12,31)
+          RAW,OUT=Path("raw").resolve(),Path("cross-results").resolve()
+          VERSIONS=("ID-0.1.0","ID-0.4.0")
+          def validate():
+              from trends_archive import load_month
+              from trends_core import month_ranges,SPEECH_ID
+              manifest=json.loads((RAW/"manifest.json").read_text(encoding="utf-8"))
+              assert manifest["calendar_year"]==YEAR
+              assert manifest["period"]=={"from":FIRST.isoformat(),"until":LAST.isoformat()}
+              assert manifest["meetings"]==manifest["expected_calendar_year_meetings"]>0
+              months={m["file"]:m for m in manifest["months"]}
+              assert len(months)==12
+              seen=set();speech_ids=set()
+              for a,b in month_ranges(FIRST,LAST):
+                  fn=a.strftime("%Y-%m")+".json.gz";info=months[fn]
+                  payload=(RAW/fn).read_bytes()
+                  assert len(payload)==info["bytes"] and hashlib.sha256(payload).hexdigest()==info["sha256"]
+                  rows=load_month(RAW,a,b);n=0
+                  for m in rows:
+                      assert m["issueID"] not in seen
+                      seen.add(m["issueID"])
+                      for speech in m.get("speechRecord") or []:
+                          sid=speech["speechID"]
+                          assert SPEECH_ID.fullmatch(sid) and sid.startswith(m["issueID"]+"_") and sid not in speech_ids
+                          speech_ids.add(sid);n+=1
+                  assert (len(rows),n)==(info["meetings"],info["speech_records"])
+              assert (len(seen),len(speech_ids))==(manifest["meetings"],manifest["speech_records"])
+              return manifest
+          def single(version,code):
+              sys.path.insert(0,str(code))
+              os.environ["IMPERIAL_RESEARCH_VERSION"]=version
+              import benchmark_trends_metrics as bench
+              from trends_normalize import ANALYSIS_REVISION
+              assert ANALYSIS_REVISION==version
+              manifest=validate()
+              out=OUT/version
+              excluded=Counter();orig=bench.prepare_meeting
+              def audited(meeting,tokenizer):
+                  result=orig(meeting,tokenizer);excluded.update(result["excluded"]);return result
+              bench.prepare_meeting=audited
+              with tempfile.TemporaryDirectory(prefix="id1905-") as work:
+                  bench.run(FIRST,LAST,Path(work),out,raw_archive=RAW,source_snapshot=manifest)
+              report=json.loads((out/"summary.json").read_text(encoding="utf-8"))
+              index=json.loads((out/"public/index.json").read_text(encoding="utf-8"))
+              assert report["normalization"]["version"]==index["analysis_revision"]==version
+              assert report["source_mode"]=="archive" and report["api_requests"]==0
+              assert (report["meetings"],report["speech_records"])==(manifest["meetings"],manifest["speech_records"])
+              assert report["analyzed_speeches"]+sum(excluded.values())==manifest["speech_records"]
+              words=json.loads((out/"public/words/index.json").read_text(encoding="utf-8"))
+              def overview(rows):
+                  return [{"rank":i+1,"word":r[1],"count":r[2],"members":r[3],"meetings":r[5]} for i,r in enumerate(rows[:40])]
+              # Link meaningful top labels to real source utterances, without publishing text.
+              def sources(rows):
+                  result={}
+                  for item in rows[:25]:
+                      wid,word=item[:2]
+                      shard=json.loads((out/"public/words"/("%04d.json"%(wid//index["word_shard"]))).read_text(encoding="utf-8"))
+                      refs=shard["rows"][wid%index["word_shard"]][-1]
+                      examples=[]
+                      for sid,count in refs[:2]:
+                          ref=shard["sources"][sid]
+                          issue,order=ref[0].rsplit("_",1)
+                          url=ref[3] or "https://teikokugikai-i.ndl.go.jp/txt/"+issue+"/"+str(int(order))
+                          examples.append({"speech_id":ref[0],"date":ref[1],"speaker":ref[2],"url":url,"occurrences":count})
+                      result[word]=examples
+                  return result
+              audit={"year":YEAR,"version":version,"origin_run":53001949129,"origin_artifact":18345186501,
+                     "engine_commit":os.environ.get("GITHUB_SHA"),
+                     "meetings":manifest["meetings"],"speech_records":manifest["speech_records"],
+                     "raw_gzip_bytes":manifest["raw_gzip_bytes"],"analyzed_speeches":report["analyzed_speeches"],
+                     "excluded":dict(excluded),"baseline_tokens":report["baseline_tokens"],"retained_words":index["word_count"],
+                     "blocked_total":sum(runner.BLOCKED.values()),
+                     "blocked_forms":runner.serialize_counter(runner.BLOCKED),
+                     "top_frequent":overview(index["top_frequent"]),"top_phrases":overview(index["top_phrases"]),
+                     "top_widespread_meetings":overview(index["top_widespread_meetings"]),
+                     "top_sources":sources(index["top_frequent"]),"phrase_sources":sources(index["top_phrases"]),
+                     "search_watch":{r[0]:r[1] for r in words if r[0] in runner.SEARCH_WATCH}}
+              runner.write_json(out/"cross-era-audit.json",audit)
+          def main():
+              p=argparse.ArgumentParser();p.add_argument("--single",choices=VERSIONS);p.add_argument("--code",type=Path);args=p.parse_args()
+              if args.single:
+                  single(args.single,args.code);return
+              manifest=validate()
+              OUT.mkdir(exist_ok=True)
+              audits=[]
+              with tempfile.TemporaryDirectory(prefix="id-code-1905-") as work:
+                  for version in VERSIONS:
+                      code=Path(work)/version
+                      runner.stage_code(Path("scripts"),code,version)
+                      subprocess.run([sys.executable,__file__,"--single",version,"--code",str(code)],check=True)
+                      audits.append(json.loads((OUT/version/"cross-era-audit.json").read_text(encoding="utf-8")))
+              a,b=audits
+              assert a["meetings"]==b["meetings"] and a["speech_records"]==b["speech_records"]
+              assert b["blocked_total"]>0
+              assert not (runner.ID3_RANK_ONLY|runner.ID4_RANK_ONLY)&{r["word"] for r in b["top_frequent"]+b["top_phrases"]}
+              comparison={"year":YEAR,"meetings":manifest["meetings"],"speech_records":manifest["speech_records"],
+                          "raw_gzip_bytes":manifest["raw_gzip_bytes"],"months":[{"month":m["file"][:7],"meetings":m["meetings"],"speech_records":m["speech_records"]} for m in manifest["months"]],
+                          "baseline_tokens_before":a["baseline_tokens"],"baseline_tokens_after":b["baseline_tokens"],
+                          "analyzed_before":a["analyzed_speeches"],"analyzed_after":b["analyzed_speeches"],
+                          "excluded_after":b["excluded"],"retained_before":a["retained_words"],"retained_after":b["retained_words"],
+                          "blocked_morphemes":b["blocked_total"],"before":a["top_frequent"][:20],"after":b["top_frequent"][:30],
+                          "phrases":b["top_phrases"][:25],"widespread":b["top_widespread_meetings"][:15],
+                          "top_sources":b["top_sources"],"phrase_sources":b["phrase_sources"],
+                          "note":"Unchanged ID-0.4.0 rules; cross-era holdout test, no additional API collection or publication."}
+              runner.write_json(OUT/"comparison-1905.json",comparison)
+              print("ID_1905_VERIFIED "+json.dumps(comparison,ensure_ascii=False),flush=True)
+          if __name__=="__main__":main()
+          PY
+          PYTHONPATH=scripts:research/imperial-diet python /tmp/id-validate-1905.py
+      - name: Save research-only cross-era results
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-ID-1905-validation
+          path: cross-results/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
