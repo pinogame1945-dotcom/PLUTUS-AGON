@@ -1,0 +1,2264 @@
+name: Imperial Diet full raw archive 1890–1947
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-full-raw.yml']
+  workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: 'Optional previous full archive run ID; recover verified years and incomplete checkpoints'
+        required: false
+        type: string
+        default: ''
+permissions:
+  contents: read
+  actions: read
+# Same concurrency group as the ongoing four-year pilot. Exactly one API stream.
+concurrency:
+  group: agon-imperial-diet-cross-era-raw
+  cancel-in-progress: false
+jobs:
+  years_1890_1899:
+    name: Archive 1890–1899 sequentially
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1890 checkpoint if resuming
+        id: resume_1890
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1890-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1890
+      - name: Reuse already archived 1890 pilot if available
+        id: pilot_1890
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && hashFiles('raw/1890/*.json.gz') == '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1890-pilot
+          run-id: '52999174077'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1890
+      - name: Validate or collect 1890
+        id: y1890
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1890
+      - name: Upload completed or partial 1890 checkpoint
+        id: upload_1890
+        if: ${{ !cancelled() && steps.y1890.outputs.reused != 'true' && hashFiles('raw/1890/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1890-full
+          path: raw/1890/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1891 checkpoint if resuming
+        id: resume_1891
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1891-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1891
+      - name: Validate or collect 1891
+        id: y1891
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1891
+      - name: Upload completed or partial 1891 checkpoint
+        id: upload_1891
+        if: ${{ !cancelled() && steps.y1891.outputs.reused != 'true' && hashFiles('raw/1891/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1891-full
+          path: raw/1891/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1892 checkpoint if resuming
+        id: resume_1892
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1892-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1892
+      - name: Validate or collect 1892
+        id: y1892
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1892
+      - name: Upload completed or partial 1892 checkpoint
+        id: upload_1892
+        if: ${{ !cancelled() && steps.y1892.outputs.reused != 'true' && hashFiles('raw/1892/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1892-full
+          path: raw/1892/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1893 checkpoint if resuming
+        id: resume_1893
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1893-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1893
+      - name: Validate or collect 1893
+        id: y1893
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1893
+      - name: Upload completed or partial 1893 checkpoint
+        id: upload_1893
+        if: ${{ !cancelled() && steps.y1893.outputs.reused != 'true' && hashFiles('raw/1893/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1893-full
+          path: raw/1893/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1894 checkpoint if resuming
+        id: resume_1894
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1894-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1894
+      - name: Validate or collect 1894
+        id: y1894
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1894
+      - name: Upload completed or partial 1894 checkpoint
+        id: upload_1894
+        if: ${{ !cancelled() && steps.y1894.outputs.reused != 'true' && hashFiles('raw/1894/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1894-full
+          path: raw/1894/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1895 checkpoint if resuming
+        id: resume_1895
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1895-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1895
+      - name: Validate or collect 1895
+        id: y1895
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1895
+      - name: Upload completed or partial 1895 checkpoint
+        id: upload_1895
+        if: ${{ !cancelled() && steps.y1895.outputs.reused != 'true' && hashFiles('raw/1895/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1895-full
+          path: raw/1895/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1896 checkpoint if resuming
+        id: resume_1896
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1896-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1896
+      - name: Validate or collect 1896
+        id: y1896
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1896
+      - name: Upload completed or partial 1896 checkpoint
+        id: upload_1896
+        if: ${{ !cancelled() && steps.y1896.outputs.reused != 'true' && hashFiles('raw/1896/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1896-full
+          path: raw/1896/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1897 checkpoint if resuming
+        id: resume_1897
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1897-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1897
+      - name: Validate or collect 1897
+        id: y1897
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1897
+      - name: Upload completed or partial 1897 checkpoint
+        id: upload_1897
+        if: ${{ !cancelled() && steps.y1897.outputs.reused != 'true' && hashFiles('raw/1897/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1897-full
+          path: raw/1897/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1898 checkpoint if resuming
+        id: resume_1898
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1898-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1898
+      - name: Validate or collect 1898
+        id: y1898
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1898
+      - name: Upload completed or partial 1898 checkpoint
+        id: upload_1898
+        if: ${{ !cancelled() && steps.y1898.outputs.reused != 'true' && hashFiles('raw/1898/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1898-full
+          path: raw/1898/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1899 checkpoint if resuming
+        id: resume_1899
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1899-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1899
+      - name: Validate or collect 1899
+        id: y1899
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1899
+      - name: Upload completed or partial 1899 checkpoint
+        id: upload_1899
+        if: ${{ !cancelled() && steps.y1899.outputs.reused != 'true' && hashFiles('raw/1899/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1899-full
+          path: raw/1899/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1890–1899 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1890: ${{ steps.y1890.outputs.reused }}
+          COMPLETE_1890: ${{ steps.y1890.outputs.complete }}
+          RESUMED_1890: ${{ steps.resume_1890.outcome }}
+          UPLOADED_1890: ${{ steps.upload_1890.outcome }}
+          PILOT_1890: ${{ steps.pilot_1890.outcome }}
+          REUSED_1891: ${{ steps.y1891.outputs.reused }}
+          COMPLETE_1891: ${{ steps.y1891.outputs.complete }}
+          RESUMED_1891: ${{ steps.resume_1891.outcome }}
+          UPLOADED_1891: ${{ steps.upload_1891.outcome }}
+          REUSED_1892: ${{ steps.y1892.outputs.reused }}
+          COMPLETE_1892: ${{ steps.y1892.outputs.complete }}
+          RESUMED_1892: ${{ steps.resume_1892.outcome }}
+          UPLOADED_1892: ${{ steps.upload_1892.outcome }}
+          REUSED_1893: ${{ steps.y1893.outputs.reused }}
+          COMPLETE_1893: ${{ steps.y1893.outputs.complete }}
+          RESUMED_1893: ${{ steps.resume_1893.outcome }}
+          UPLOADED_1893: ${{ steps.upload_1893.outcome }}
+          REUSED_1894: ${{ steps.y1894.outputs.reused }}
+          COMPLETE_1894: ${{ steps.y1894.outputs.complete }}
+          RESUMED_1894: ${{ steps.resume_1894.outcome }}
+          UPLOADED_1894: ${{ steps.upload_1894.outcome }}
+          REUSED_1895: ${{ steps.y1895.outputs.reused }}
+          COMPLETE_1895: ${{ steps.y1895.outputs.complete }}
+          RESUMED_1895: ${{ steps.resume_1895.outcome }}
+          UPLOADED_1895: ${{ steps.upload_1895.outcome }}
+          REUSED_1896: ${{ steps.y1896.outputs.reused }}
+          COMPLETE_1896: ${{ steps.y1896.outputs.complete }}
+          RESUMED_1896: ${{ steps.resume_1896.outcome }}
+          UPLOADED_1896: ${{ steps.upload_1896.outcome }}
+          REUSED_1897: ${{ steps.y1897.outputs.reused }}
+          COMPLETE_1897: ${{ steps.y1897.outputs.complete }}
+          RESUMED_1897: ${{ steps.resume_1897.outcome }}
+          UPLOADED_1897: ${{ steps.upload_1897.outcome }}
+          REUSED_1898: ${{ steps.y1898.outputs.reused }}
+          COMPLETE_1898: ${{ steps.y1898.outputs.complete }}
+          RESUMED_1898: ${{ steps.resume_1898.outcome }}
+          UPLOADED_1898: ${{ steps.upload_1898.outcome }}
+          REUSED_1899: ${{ steps.y1899.outputs.reused }}
+          COMPLETE_1899: ${{ steps.y1899.outputs.complete }}
+          RESUMED_1899: ${{ steps.resume_1899.outcome }}
+          UPLOADED_1899: ${{ steps.upload_1899.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1890,1891,1892,1893,1894,1895,1896,1897,1898,1899]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1890–1899
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1890-1899
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  years_1900_1909:
+    name: Archive 1900–1909 sequentially
+    needs: years_1890_1899
+    if: ${{ !cancelled() && needs.years_1890_1899.outputs.go == 'true' && github.ref == 'refs/heads/research/imperial-diet' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1900 checkpoint if resuming
+        id: resume_1900
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1900-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1900
+      - name: Validate or collect 1900
+        id: y1900
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1900
+      - name: Upload completed or partial 1900 checkpoint
+        id: upload_1900
+        if: ${{ !cancelled() && steps.y1900.outputs.reused != 'true' && hashFiles('raw/1900/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1900-full
+          path: raw/1900/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1901 checkpoint if resuming
+        id: resume_1901
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1901-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1901
+      - name: Validate or collect 1901
+        id: y1901
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1901
+      - name: Upload completed or partial 1901 checkpoint
+        id: upload_1901
+        if: ${{ !cancelled() && steps.y1901.outputs.reused != 'true' && hashFiles('raw/1901/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1901-full
+          path: raw/1901/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1902 checkpoint if resuming
+        id: resume_1902
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1902-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1902
+      - name: Validate or collect 1902
+        id: y1902
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1902
+      - name: Upload completed or partial 1902 checkpoint
+        id: upload_1902
+        if: ${{ !cancelled() && steps.y1902.outputs.reused != 'true' && hashFiles('raw/1902/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1902-full
+          path: raw/1902/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1903 checkpoint if resuming
+        id: resume_1903
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1903-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1903
+      - name: Validate or collect 1903
+        id: y1903
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1903
+      - name: Upload completed or partial 1903 checkpoint
+        id: upload_1903
+        if: ${{ !cancelled() && steps.y1903.outputs.reused != 'true' && hashFiles('raw/1903/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1903-full
+          path: raw/1903/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1904 checkpoint if resuming
+        id: resume_1904
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1904-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1904
+      - name: Validate or collect 1904
+        id: y1904
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1904
+      - name: Upload completed or partial 1904 checkpoint
+        id: upload_1904
+        if: ${{ !cancelled() && steps.y1904.outputs.reused != 'true' && hashFiles('raw/1904/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1904-full
+          path: raw/1904/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1905 checkpoint if resuming
+        id: resume_1905
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1905-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1905
+      - name: Reuse already archived 1905 pilot if available
+        id: pilot_1905
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && hashFiles('raw/1905/*.json.gz') == '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1905-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1905
+      - name: Validate or collect 1905
+        id: y1905
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1905
+      - name: Upload completed or partial 1905 checkpoint
+        id: upload_1905
+        if: ${{ !cancelled() && steps.y1905.outputs.reused != 'true' && hashFiles('raw/1905/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1905-full
+          path: raw/1905/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1906 checkpoint if resuming
+        id: resume_1906
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1906-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1906
+      - name: Validate or collect 1906
+        id: y1906
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1906
+      - name: Upload completed or partial 1906 checkpoint
+        id: upload_1906
+        if: ${{ !cancelled() && steps.y1906.outputs.reused != 'true' && hashFiles('raw/1906/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1906-full
+          path: raw/1906/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1907 checkpoint if resuming
+        id: resume_1907
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1907-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1907
+      - name: Validate or collect 1907
+        id: y1907
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1907
+      - name: Upload completed or partial 1907 checkpoint
+        id: upload_1907
+        if: ${{ !cancelled() && steps.y1907.outputs.reused != 'true' && hashFiles('raw/1907/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1907-full
+          path: raw/1907/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1908 checkpoint if resuming
+        id: resume_1908
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1908-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1908
+      - name: Validate or collect 1908
+        id: y1908
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1908
+      - name: Upload completed or partial 1908 checkpoint
+        id: upload_1908
+        if: ${{ !cancelled() && steps.y1908.outputs.reused != 'true' && hashFiles('raw/1908/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1908-full
+          path: raw/1908/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1909 checkpoint if resuming
+        id: resume_1909
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1909-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1909
+      - name: Validate or collect 1909
+        id: y1909
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1909
+      - name: Upload completed or partial 1909 checkpoint
+        id: upload_1909
+        if: ${{ !cancelled() && steps.y1909.outputs.reused != 'true' && hashFiles('raw/1909/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1909-full
+          path: raw/1909/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1900–1909 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1900: ${{ steps.y1900.outputs.reused }}
+          COMPLETE_1900: ${{ steps.y1900.outputs.complete }}
+          RESUMED_1900: ${{ steps.resume_1900.outcome }}
+          UPLOADED_1900: ${{ steps.upload_1900.outcome }}
+          REUSED_1901: ${{ steps.y1901.outputs.reused }}
+          COMPLETE_1901: ${{ steps.y1901.outputs.complete }}
+          RESUMED_1901: ${{ steps.resume_1901.outcome }}
+          UPLOADED_1901: ${{ steps.upload_1901.outcome }}
+          REUSED_1902: ${{ steps.y1902.outputs.reused }}
+          COMPLETE_1902: ${{ steps.y1902.outputs.complete }}
+          RESUMED_1902: ${{ steps.resume_1902.outcome }}
+          UPLOADED_1902: ${{ steps.upload_1902.outcome }}
+          REUSED_1903: ${{ steps.y1903.outputs.reused }}
+          COMPLETE_1903: ${{ steps.y1903.outputs.complete }}
+          RESUMED_1903: ${{ steps.resume_1903.outcome }}
+          UPLOADED_1903: ${{ steps.upload_1903.outcome }}
+          REUSED_1904: ${{ steps.y1904.outputs.reused }}
+          COMPLETE_1904: ${{ steps.y1904.outputs.complete }}
+          RESUMED_1904: ${{ steps.resume_1904.outcome }}
+          UPLOADED_1904: ${{ steps.upload_1904.outcome }}
+          REUSED_1905: ${{ steps.y1905.outputs.reused }}
+          COMPLETE_1905: ${{ steps.y1905.outputs.complete }}
+          RESUMED_1905: ${{ steps.resume_1905.outcome }}
+          UPLOADED_1905: ${{ steps.upload_1905.outcome }}
+          PILOT_1905: ${{ steps.pilot_1905.outcome }}
+          REUSED_1906: ${{ steps.y1906.outputs.reused }}
+          COMPLETE_1906: ${{ steps.y1906.outputs.complete }}
+          RESUMED_1906: ${{ steps.resume_1906.outcome }}
+          UPLOADED_1906: ${{ steps.upload_1906.outcome }}
+          REUSED_1907: ${{ steps.y1907.outputs.reused }}
+          COMPLETE_1907: ${{ steps.y1907.outputs.complete }}
+          RESUMED_1907: ${{ steps.resume_1907.outcome }}
+          UPLOADED_1907: ${{ steps.upload_1907.outcome }}
+          REUSED_1908: ${{ steps.y1908.outputs.reused }}
+          COMPLETE_1908: ${{ steps.y1908.outputs.complete }}
+          RESUMED_1908: ${{ steps.resume_1908.outcome }}
+          UPLOADED_1908: ${{ steps.upload_1908.outcome }}
+          REUSED_1909: ${{ steps.y1909.outputs.reused }}
+          COMPLETE_1909: ${{ steps.y1909.outputs.complete }}
+          RESUMED_1909: ${{ steps.resume_1909.outcome }}
+          UPLOADED_1909: ${{ steps.upload_1909.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1900,1901,1902,1903,1904,1905,1906,1907,1908,1909]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1900–1909
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1900-1909
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  years_1910_1919:
+    name: Archive 1910–1919 sequentially
+    needs: years_1900_1909
+    if: ${{ !cancelled() && needs.years_1900_1909.outputs.go == 'true' && github.ref == 'refs/heads/research/imperial-diet' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1910 checkpoint if resuming
+        id: resume_1910
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1910-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1910
+      - name: Validate or collect 1910
+        id: y1910
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1910
+      - name: Upload completed or partial 1910 checkpoint
+        id: upload_1910
+        if: ${{ !cancelled() && steps.y1910.outputs.reused != 'true' && hashFiles('raw/1910/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1910-full
+          path: raw/1910/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1911 checkpoint if resuming
+        id: resume_1911
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1911-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1911
+      - name: Validate or collect 1911
+        id: y1911
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1911
+      - name: Upload completed or partial 1911 checkpoint
+        id: upload_1911
+        if: ${{ !cancelled() && steps.y1911.outputs.reused != 'true' && hashFiles('raw/1911/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1911-full
+          path: raw/1911/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1912 checkpoint if resuming
+        id: resume_1912
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1912-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1912
+      - name: Validate or collect 1912
+        id: y1912
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1912
+      - name: Upload completed or partial 1912 checkpoint
+        id: upload_1912
+        if: ${{ !cancelled() && steps.y1912.outputs.reused != 'true' && hashFiles('raw/1912/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1912-full
+          path: raw/1912/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1913 checkpoint if resuming
+        id: resume_1913
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1913-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1913
+      - name: Validate or collect 1913
+        id: y1913
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1913
+      - name: Upload completed or partial 1913 checkpoint
+        id: upload_1913
+        if: ${{ !cancelled() && steps.y1913.outputs.reused != 'true' && hashFiles('raw/1913/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1913-full
+          path: raw/1913/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1914 checkpoint if resuming
+        id: resume_1914
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1914-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1914
+      - name: Validate or collect 1914
+        id: y1914
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1914
+      - name: Upload completed or partial 1914 checkpoint
+        id: upload_1914
+        if: ${{ !cancelled() && steps.y1914.outputs.reused != 'true' && hashFiles('raw/1914/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1914-full
+          path: raw/1914/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1915 checkpoint if resuming
+        id: resume_1915
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1915-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1915
+      - name: Validate or collect 1915
+        id: y1915
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1915
+      - name: Upload completed or partial 1915 checkpoint
+        id: upload_1915
+        if: ${{ !cancelled() && steps.y1915.outputs.reused != 'true' && hashFiles('raw/1915/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1915-full
+          path: raw/1915/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1916 checkpoint if resuming
+        id: resume_1916
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1916-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1916
+      - name: Validate or collect 1916
+        id: y1916
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1916
+      - name: Upload completed or partial 1916 checkpoint
+        id: upload_1916
+        if: ${{ !cancelled() && steps.y1916.outputs.reused != 'true' && hashFiles('raw/1916/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1916-full
+          path: raw/1916/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1917 checkpoint if resuming
+        id: resume_1917
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1917-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1917
+      - name: Validate or collect 1917
+        id: y1917
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1917
+      - name: Upload completed or partial 1917 checkpoint
+        id: upload_1917
+        if: ${{ !cancelled() && steps.y1917.outputs.reused != 'true' && hashFiles('raw/1917/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1917-full
+          path: raw/1917/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1918 checkpoint if resuming
+        id: resume_1918
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1918-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1918
+      - name: Validate or collect 1918
+        id: y1918
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1918
+      - name: Upload completed or partial 1918 checkpoint
+        id: upload_1918
+        if: ${{ !cancelled() && steps.y1918.outputs.reused != 'true' && hashFiles('raw/1918/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1918-full
+          path: raw/1918/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1919 checkpoint if resuming
+        id: resume_1919
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1919-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1919
+      - name: Validate or collect 1919
+        id: y1919
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1919
+      - name: Upload completed or partial 1919 checkpoint
+        id: upload_1919
+        if: ${{ !cancelled() && steps.y1919.outputs.reused != 'true' && hashFiles('raw/1919/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1919-full
+          path: raw/1919/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1910–1919 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1910: ${{ steps.y1910.outputs.reused }}
+          COMPLETE_1910: ${{ steps.y1910.outputs.complete }}
+          RESUMED_1910: ${{ steps.resume_1910.outcome }}
+          UPLOADED_1910: ${{ steps.upload_1910.outcome }}
+          REUSED_1911: ${{ steps.y1911.outputs.reused }}
+          COMPLETE_1911: ${{ steps.y1911.outputs.complete }}
+          RESUMED_1911: ${{ steps.resume_1911.outcome }}
+          UPLOADED_1911: ${{ steps.upload_1911.outcome }}
+          REUSED_1912: ${{ steps.y1912.outputs.reused }}
+          COMPLETE_1912: ${{ steps.y1912.outputs.complete }}
+          RESUMED_1912: ${{ steps.resume_1912.outcome }}
+          UPLOADED_1912: ${{ steps.upload_1912.outcome }}
+          REUSED_1913: ${{ steps.y1913.outputs.reused }}
+          COMPLETE_1913: ${{ steps.y1913.outputs.complete }}
+          RESUMED_1913: ${{ steps.resume_1913.outcome }}
+          UPLOADED_1913: ${{ steps.upload_1913.outcome }}
+          REUSED_1914: ${{ steps.y1914.outputs.reused }}
+          COMPLETE_1914: ${{ steps.y1914.outputs.complete }}
+          RESUMED_1914: ${{ steps.resume_1914.outcome }}
+          UPLOADED_1914: ${{ steps.upload_1914.outcome }}
+          REUSED_1915: ${{ steps.y1915.outputs.reused }}
+          COMPLETE_1915: ${{ steps.y1915.outputs.complete }}
+          RESUMED_1915: ${{ steps.resume_1915.outcome }}
+          UPLOADED_1915: ${{ steps.upload_1915.outcome }}
+          REUSED_1916: ${{ steps.y1916.outputs.reused }}
+          COMPLETE_1916: ${{ steps.y1916.outputs.complete }}
+          RESUMED_1916: ${{ steps.resume_1916.outcome }}
+          UPLOADED_1916: ${{ steps.upload_1916.outcome }}
+          REUSED_1917: ${{ steps.y1917.outputs.reused }}
+          COMPLETE_1917: ${{ steps.y1917.outputs.complete }}
+          RESUMED_1917: ${{ steps.resume_1917.outcome }}
+          UPLOADED_1917: ${{ steps.upload_1917.outcome }}
+          REUSED_1918: ${{ steps.y1918.outputs.reused }}
+          COMPLETE_1918: ${{ steps.y1918.outputs.complete }}
+          RESUMED_1918: ${{ steps.resume_1918.outcome }}
+          UPLOADED_1918: ${{ steps.upload_1918.outcome }}
+          REUSED_1919: ${{ steps.y1919.outputs.reused }}
+          COMPLETE_1919: ${{ steps.y1919.outputs.complete }}
+          RESUMED_1919: ${{ steps.resume_1919.outcome }}
+          UPLOADED_1919: ${{ steps.upload_1919.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1910,1911,1912,1913,1914,1915,1916,1917,1918,1919]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1910–1919
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1910-1919
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  years_1920_1929:
+    name: Archive 1920–1929 sequentially
+    needs: years_1910_1919
+    if: ${{ !cancelled() && needs.years_1910_1919.outputs.go == 'true' && github.ref == 'refs/heads/research/imperial-diet' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1920 checkpoint if resuming
+        id: resume_1920
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1920-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1920
+      - name: Validate or collect 1920
+        id: y1920
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1920
+      - name: Upload completed or partial 1920 checkpoint
+        id: upload_1920
+        if: ${{ !cancelled() && steps.y1920.outputs.reused != 'true' && hashFiles('raw/1920/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1920-full
+          path: raw/1920/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1921 checkpoint if resuming
+        id: resume_1921
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1921-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1921
+      - name: Validate or collect 1921
+        id: y1921
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1921
+      - name: Upload completed or partial 1921 checkpoint
+        id: upload_1921
+        if: ${{ !cancelled() && steps.y1921.outputs.reused != 'true' && hashFiles('raw/1921/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1921-full
+          path: raw/1921/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1922 checkpoint if resuming
+        id: resume_1922
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1922-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1922
+      - name: Validate or collect 1922
+        id: y1922
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1922
+      - name: Upload completed or partial 1922 checkpoint
+        id: upload_1922
+        if: ${{ !cancelled() && steps.y1922.outputs.reused != 'true' && hashFiles('raw/1922/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1922-full
+          path: raw/1922/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1923 checkpoint if resuming
+        id: resume_1923
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1923-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1923
+      - name: Validate or collect 1923
+        id: y1923
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1923
+      - name: Upload completed or partial 1923 checkpoint
+        id: upload_1923
+        if: ${{ !cancelled() && steps.y1923.outputs.reused != 'true' && hashFiles('raw/1923/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1923-full
+          path: raw/1923/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1924 checkpoint if resuming
+        id: resume_1924
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1924-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1924
+      - name: Validate or collect 1924
+        id: y1924
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1924
+      - name: Upload completed or partial 1924 checkpoint
+        id: upload_1924
+        if: ${{ !cancelled() && steps.y1924.outputs.reused != 'true' && hashFiles('raw/1924/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1924-full
+          path: raw/1924/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1925 checkpoint if resuming
+        id: resume_1925
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1925-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1925
+      - name: Reuse already archived 1925 pilot if available
+        id: pilot_1925
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && hashFiles('raw/1925/*.json.gz') == '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1925-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1925
+      - name: Validate or collect 1925
+        id: y1925
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1925
+      - name: Upload completed or partial 1925 checkpoint
+        id: upload_1925
+        if: ${{ !cancelled() && steps.y1925.outputs.reused != 'true' && hashFiles('raw/1925/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1925-full
+          path: raw/1925/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1926 checkpoint if resuming
+        id: resume_1926
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1926-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1926
+      - name: Validate or collect 1926
+        id: y1926
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1926
+      - name: Upload completed or partial 1926 checkpoint
+        id: upload_1926
+        if: ${{ !cancelled() && steps.y1926.outputs.reused != 'true' && hashFiles('raw/1926/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1926-full
+          path: raw/1926/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1927 checkpoint if resuming
+        id: resume_1927
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1927-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1927
+      - name: Validate or collect 1927
+        id: y1927
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1927
+      - name: Upload completed or partial 1927 checkpoint
+        id: upload_1927
+        if: ${{ !cancelled() && steps.y1927.outputs.reused != 'true' && hashFiles('raw/1927/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1927-full
+          path: raw/1927/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1928 checkpoint if resuming
+        id: resume_1928
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1928-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1928
+      - name: Validate or collect 1928
+        id: y1928
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1928
+      - name: Upload completed or partial 1928 checkpoint
+        id: upload_1928
+        if: ${{ !cancelled() && steps.y1928.outputs.reused != 'true' && hashFiles('raw/1928/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1928-full
+          path: raw/1928/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1929 checkpoint if resuming
+        id: resume_1929
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1929-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1929
+      - name: Validate or collect 1929
+        id: y1929
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1929
+      - name: Upload completed or partial 1929 checkpoint
+        id: upload_1929
+        if: ${{ !cancelled() && steps.y1929.outputs.reused != 'true' && hashFiles('raw/1929/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1929-full
+          path: raw/1929/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1920–1929 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1920: ${{ steps.y1920.outputs.reused }}
+          COMPLETE_1920: ${{ steps.y1920.outputs.complete }}
+          RESUMED_1920: ${{ steps.resume_1920.outcome }}
+          UPLOADED_1920: ${{ steps.upload_1920.outcome }}
+          REUSED_1921: ${{ steps.y1921.outputs.reused }}
+          COMPLETE_1921: ${{ steps.y1921.outputs.complete }}
+          RESUMED_1921: ${{ steps.resume_1921.outcome }}
+          UPLOADED_1921: ${{ steps.upload_1921.outcome }}
+          REUSED_1922: ${{ steps.y1922.outputs.reused }}
+          COMPLETE_1922: ${{ steps.y1922.outputs.complete }}
+          RESUMED_1922: ${{ steps.resume_1922.outcome }}
+          UPLOADED_1922: ${{ steps.upload_1922.outcome }}
+          REUSED_1923: ${{ steps.y1923.outputs.reused }}
+          COMPLETE_1923: ${{ steps.y1923.outputs.complete }}
+          RESUMED_1923: ${{ steps.resume_1923.outcome }}
+          UPLOADED_1923: ${{ steps.upload_1923.outcome }}
+          REUSED_1924: ${{ steps.y1924.outputs.reused }}
+          COMPLETE_1924: ${{ steps.y1924.outputs.complete }}
+          RESUMED_1924: ${{ steps.resume_1924.outcome }}
+          UPLOADED_1924: ${{ steps.upload_1924.outcome }}
+          REUSED_1925: ${{ steps.y1925.outputs.reused }}
+          COMPLETE_1925: ${{ steps.y1925.outputs.complete }}
+          RESUMED_1925: ${{ steps.resume_1925.outcome }}
+          UPLOADED_1925: ${{ steps.upload_1925.outcome }}
+          PILOT_1925: ${{ steps.pilot_1925.outcome }}
+          REUSED_1926: ${{ steps.y1926.outputs.reused }}
+          COMPLETE_1926: ${{ steps.y1926.outputs.complete }}
+          RESUMED_1926: ${{ steps.resume_1926.outcome }}
+          UPLOADED_1926: ${{ steps.upload_1926.outcome }}
+          REUSED_1927: ${{ steps.y1927.outputs.reused }}
+          COMPLETE_1927: ${{ steps.y1927.outputs.complete }}
+          RESUMED_1927: ${{ steps.resume_1927.outcome }}
+          UPLOADED_1927: ${{ steps.upload_1927.outcome }}
+          REUSED_1928: ${{ steps.y1928.outputs.reused }}
+          COMPLETE_1928: ${{ steps.y1928.outputs.complete }}
+          RESUMED_1928: ${{ steps.resume_1928.outcome }}
+          UPLOADED_1928: ${{ steps.upload_1928.outcome }}
+          REUSED_1929: ${{ steps.y1929.outputs.reused }}
+          COMPLETE_1929: ${{ steps.y1929.outputs.complete }}
+          RESUMED_1929: ${{ steps.resume_1929.outcome }}
+          UPLOADED_1929: ${{ steps.upload_1929.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1920,1921,1922,1923,1924,1925,1926,1927,1928,1929]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1920–1929
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1920-1929
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  years_1930_1939:
+    name: Archive 1930–1939 sequentially
+    needs: years_1920_1929
+    if: ${{ !cancelled() && needs.years_1920_1929.outputs.go == 'true' && github.ref == 'refs/heads/research/imperial-diet' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1930 checkpoint if resuming
+        id: resume_1930
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1930-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1930
+      - name: Validate or collect 1930
+        id: y1930
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1930
+      - name: Upload completed or partial 1930 checkpoint
+        id: upload_1930
+        if: ${{ !cancelled() && steps.y1930.outputs.reused != 'true' && hashFiles('raw/1930/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1930-full
+          path: raw/1930/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1931 checkpoint if resuming
+        id: resume_1931
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1931-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1931
+      - name: Validate or collect 1931
+        id: y1931
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1931
+      - name: Upload completed or partial 1931 checkpoint
+        id: upload_1931
+        if: ${{ !cancelled() && steps.y1931.outputs.reused != 'true' && hashFiles('raw/1931/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1931-full
+          path: raw/1931/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1932 checkpoint if resuming
+        id: resume_1932
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1932-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1932
+      - name: Validate or collect 1932
+        id: y1932
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1932
+      - name: Upload completed or partial 1932 checkpoint
+        id: upload_1932
+        if: ${{ !cancelled() && steps.y1932.outputs.reused != 'true' && hashFiles('raw/1932/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1932-full
+          path: raw/1932/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1933 checkpoint if resuming
+        id: resume_1933
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1933-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1933
+      - name: Validate or collect 1933
+        id: y1933
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1933
+      - name: Upload completed or partial 1933 checkpoint
+        id: upload_1933
+        if: ${{ !cancelled() && steps.y1933.outputs.reused != 'true' && hashFiles('raw/1933/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1933-full
+          path: raw/1933/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1934 checkpoint if resuming
+        id: resume_1934
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1934-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1934
+      - name: Validate or collect 1934
+        id: y1934
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1934
+      - name: Upload completed or partial 1934 checkpoint
+        id: upload_1934
+        if: ${{ !cancelled() && steps.y1934.outputs.reused != 'true' && hashFiles('raw/1934/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1934-full
+          path: raw/1934/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1935 checkpoint if resuming
+        id: resume_1935
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1935-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1935
+      - name: Validate or collect 1935
+        id: y1935
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1935
+      - name: Upload completed or partial 1935 checkpoint
+        id: upload_1935
+        if: ${{ !cancelled() && steps.y1935.outputs.reused != 'true' && hashFiles('raw/1935/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1935-full
+          path: raw/1935/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1936 checkpoint if resuming
+        id: resume_1936
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1936-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1936
+      - name: Validate or collect 1936
+        id: y1936
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1936
+      - name: Upload completed or partial 1936 checkpoint
+        id: upload_1936
+        if: ${{ !cancelled() && steps.y1936.outputs.reused != 'true' && hashFiles('raw/1936/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1936-full
+          path: raw/1936/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1937 checkpoint if resuming
+        id: resume_1937
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1937-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1937
+      - name: Reuse already archived 1937 pilot if available
+        id: pilot_1937
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && hashFiles('raw/1937/*.json.gz') == '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1937-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1937
+      - name: Validate or collect 1937
+        id: y1937
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1937
+      - name: Upload completed or partial 1937 checkpoint
+        id: upload_1937
+        if: ${{ !cancelled() && steps.y1937.outputs.reused != 'true' && hashFiles('raw/1937/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1937-full
+          path: raw/1937/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1938 checkpoint if resuming
+        id: resume_1938
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1938-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1938
+      - name: Validate or collect 1938
+        id: y1938
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1938
+      - name: Upload completed or partial 1938 checkpoint
+        id: upload_1938
+        if: ${{ !cancelled() && steps.y1938.outputs.reused != 'true' && hashFiles('raw/1938/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1938-full
+          path: raw/1938/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1939 checkpoint if resuming
+        id: resume_1939
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1939-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1939
+      - name: Validate or collect 1939
+        id: y1939
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1939
+      - name: Upload completed or partial 1939 checkpoint
+        id: upload_1939
+        if: ${{ !cancelled() && steps.y1939.outputs.reused != 'true' && hashFiles('raw/1939/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1939-full
+          path: raw/1939/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1930–1939 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1930: ${{ steps.y1930.outputs.reused }}
+          COMPLETE_1930: ${{ steps.y1930.outputs.complete }}
+          RESUMED_1930: ${{ steps.resume_1930.outcome }}
+          UPLOADED_1930: ${{ steps.upload_1930.outcome }}
+          REUSED_1931: ${{ steps.y1931.outputs.reused }}
+          COMPLETE_1931: ${{ steps.y1931.outputs.complete }}
+          RESUMED_1931: ${{ steps.resume_1931.outcome }}
+          UPLOADED_1931: ${{ steps.upload_1931.outcome }}
+          REUSED_1932: ${{ steps.y1932.outputs.reused }}
+          COMPLETE_1932: ${{ steps.y1932.outputs.complete }}
+          RESUMED_1932: ${{ steps.resume_1932.outcome }}
+          UPLOADED_1932: ${{ steps.upload_1932.outcome }}
+          REUSED_1933: ${{ steps.y1933.outputs.reused }}
+          COMPLETE_1933: ${{ steps.y1933.outputs.complete }}
+          RESUMED_1933: ${{ steps.resume_1933.outcome }}
+          UPLOADED_1933: ${{ steps.upload_1933.outcome }}
+          REUSED_1934: ${{ steps.y1934.outputs.reused }}
+          COMPLETE_1934: ${{ steps.y1934.outputs.complete }}
+          RESUMED_1934: ${{ steps.resume_1934.outcome }}
+          UPLOADED_1934: ${{ steps.upload_1934.outcome }}
+          REUSED_1935: ${{ steps.y1935.outputs.reused }}
+          COMPLETE_1935: ${{ steps.y1935.outputs.complete }}
+          RESUMED_1935: ${{ steps.resume_1935.outcome }}
+          UPLOADED_1935: ${{ steps.upload_1935.outcome }}
+          REUSED_1936: ${{ steps.y1936.outputs.reused }}
+          COMPLETE_1936: ${{ steps.y1936.outputs.complete }}
+          RESUMED_1936: ${{ steps.resume_1936.outcome }}
+          UPLOADED_1936: ${{ steps.upload_1936.outcome }}
+          REUSED_1937: ${{ steps.y1937.outputs.reused }}
+          COMPLETE_1937: ${{ steps.y1937.outputs.complete }}
+          RESUMED_1937: ${{ steps.resume_1937.outcome }}
+          UPLOADED_1937: ${{ steps.upload_1937.outcome }}
+          PILOT_1937: ${{ steps.pilot_1937.outcome }}
+          REUSED_1938: ${{ steps.y1938.outputs.reused }}
+          COMPLETE_1938: ${{ steps.y1938.outputs.complete }}
+          RESUMED_1938: ${{ steps.resume_1938.outcome }}
+          UPLOADED_1938: ${{ steps.upload_1938.outcome }}
+          REUSED_1939: ${{ steps.y1939.outputs.reused }}
+          COMPLETE_1939: ${{ steps.y1939.outputs.complete }}
+          RESUMED_1939: ${{ steps.resume_1939.outcome }}
+          UPLOADED_1939: ${{ steps.upload_1939.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1930,1931,1932,1933,1934,1935,1936,1937,1938,1939]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1930–1939
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1930-1939
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  years_1940_1947:
+    name: Archive 1940–1947 sequentially
+    needs: years_1930_1939
+    if: ${{ !cancelled() && needs.years_1930_1939.outputs.go == 'true' && github.ref == 'refs/heads/research/imperial-diet' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    outputs:
+      go: ${{ steps.summary.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Point inherited read-only collector at Imperial Diet API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          python -m py_compile scripts/imperial_archive_collect.py
+      - name: Restore 1940 checkpoint if resuming
+        id: resume_1940
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1940-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1940
+      - name: Validate or collect 1940
+        id: y1940
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1940
+      - name: Upload completed or partial 1940 checkpoint
+        id: upload_1940
+        if: ${{ !cancelled() && steps.y1940.outputs.reused != 'true' && hashFiles('raw/1940/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1940-full
+          path: raw/1940/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1941 checkpoint if resuming
+        id: resume_1941
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1941-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1941
+      - name: Validate or collect 1941
+        id: y1941
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1941
+      - name: Upload completed or partial 1941 checkpoint
+        id: upload_1941
+        if: ${{ !cancelled() && steps.y1941.outputs.reused != 'true' && hashFiles('raw/1941/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1941-full
+          path: raw/1941/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1942 checkpoint if resuming
+        id: resume_1942
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1942-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1942
+      - name: Validate or collect 1942
+        id: y1942
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1942
+      - name: Upload completed or partial 1942 checkpoint
+        id: upload_1942
+        if: ${{ !cancelled() && steps.y1942.outputs.reused != 'true' && hashFiles('raw/1942/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1942-full
+          path: raw/1942/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1943 checkpoint if resuming
+        id: resume_1943
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1943-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1943
+      - name: Validate or collect 1943
+        id: y1943
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1943
+      - name: Upload completed or partial 1943 checkpoint
+        id: upload_1943
+        if: ${{ !cancelled() && steps.y1943.outputs.reused != 'true' && hashFiles('raw/1943/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1943-full
+          path: raw/1943/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1944 checkpoint if resuming
+        id: resume_1944
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1944-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1944
+      - name: Reuse already archived 1944 pilot if available
+        id: pilot_1944
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && hashFiles('raw/1944/*.json.gz') == '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1944-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1944
+      - name: Validate or collect 1944
+        id: y1944
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1944
+      - name: Upload completed or partial 1944 checkpoint
+        id: upload_1944
+        if: ${{ !cancelled() && steps.y1944.outputs.reused != 'true' && hashFiles('raw/1944/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1944-full
+          path: raw/1944/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1945 checkpoint if resuming
+        id: resume_1945
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1945-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1945
+      - name: Validate or collect 1945
+        id: y1945
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1945
+      - name: Upload completed or partial 1945 checkpoint
+        id: upload_1945
+        if: ${{ !cancelled() && steps.y1945.outputs.reused != 'true' && hashFiles('raw/1945/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1945-full
+          path: raw/1945/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1946 checkpoint if resuming
+        id: resume_1946
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1946-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1946
+      - name: Validate or collect 1946
+        id: y1946
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1946
+      - name: Upload completed or partial 1946 checkpoint
+        id: upload_1946
+        if: ${{ !cancelled() && steps.y1946.outputs.reused != 'true' && hashFiles('raw/1946/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1946-full
+          path: raw/1946/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Restore 1947 checkpoint if resuming
+        id: resume_1947
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' && (github.run_attempt > 1 || inputs.resume_run_id) }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1947-full
+          run-id: ${{ inputs.resume_run_id || github.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1947
+      - name: Validate or collect 1947
+        id: y1947
+        if: ${{ !cancelled() && hashFiles('raw/STOP') == '' }}
+        continue-on-error: true
+        run: python scripts/imperial_archive_collect.py 1947
+      - name: Upload completed or partial 1947 checkpoint
+        id: upload_1947
+        if: ${{ !cancelled() && steps.y1947.outputs.reused != 'true' && hashFiles('raw/1947/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1947-full
+          path: raw/1947/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Write 1940–1947 coverage and raw artifact provenance
+        id: summary
+        if: ${{ !cancelled() }}
+        env:
+          RESUME_RUN: ${{ inputs.resume_run_id || github.run_id }}
+          REUSED_1940: ${{ steps.y1940.outputs.reused }}
+          COMPLETE_1940: ${{ steps.y1940.outputs.complete }}
+          RESUMED_1940: ${{ steps.resume_1940.outcome }}
+          UPLOADED_1940: ${{ steps.upload_1940.outcome }}
+          REUSED_1941: ${{ steps.y1941.outputs.reused }}
+          COMPLETE_1941: ${{ steps.y1941.outputs.complete }}
+          RESUMED_1941: ${{ steps.resume_1941.outcome }}
+          UPLOADED_1941: ${{ steps.upload_1941.outcome }}
+          REUSED_1942: ${{ steps.y1942.outputs.reused }}
+          COMPLETE_1942: ${{ steps.y1942.outputs.complete }}
+          RESUMED_1942: ${{ steps.resume_1942.outcome }}
+          UPLOADED_1942: ${{ steps.upload_1942.outcome }}
+          REUSED_1943: ${{ steps.y1943.outputs.reused }}
+          COMPLETE_1943: ${{ steps.y1943.outputs.complete }}
+          RESUMED_1943: ${{ steps.resume_1943.outcome }}
+          UPLOADED_1943: ${{ steps.upload_1943.outcome }}
+          REUSED_1944: ${{ steps.y1944.outputs.reused }}
+          COMPLETE_1944: ${{ steps.y1944.outputs.complete }}
+          RESUMED_1944: ${{ steps.resume_1944.outcome }}
+          UPLOADED_1944: ${{ steps.upload_1944.outcome }}
+          PILOT_1944: ${{ steps.pilot_1944.outcome }}
+          REUSED_1945: ${{ steps.y1945.outputs.reused }}
+          COMPLETE_1945: ${{ steps.y1945.outputs.complete }}
+          RESUMED_1945: ${{ steps.resume_1945.outcome }}
+          UPLOADED_1945: ${{ steps.upload_1945.outcome }}
+          REUSED_1946: ${{ steps.y1946.outputs.reused }}
+          COMPLETE_1946: ${{ steps.y1946.outputs.complete }}
+          RESUMED_1946: ${{ steps.resume_1946.outcome }}
+          UPLOADED_1946: ${{ steps.upload_1946.outcome }}
+          REUSED_1947: ${{ steps.y1947.outputs.reused }}
+          COMPLETE_1947: ${{ steps.y1947.outputs.complete }}
+          RESUMED_1947: ${{ steps.resume_1947.outcome }}
+          UPLOADED_1947: ${{ steps.upload_1947.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          years=[1940,1941,1942,1943,1944,1945,1946,1947]
+          known={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          summary=[]
+          out=Path("archive-manifests");out.mkdir(exist_ok=True)
+          for y in years:
+              path=Path("raw")/str(y)/"manifest.json"
+              reused=os.getenv(f"REUSED_{y}")=="true"
+              complete=os.getenv(f"COMPLETE_{y}")=="true" and path.is_file()
+              uploaded=os.getenv(f"UPLOADED_{y}")=="success"
+              run=int(os.environ["GITHUB_RUN_ID"]);name=f"imperial-diet-raw-{y}-full"
+              if reused:
+                  if os.getenv(f"RESUMED_{y}")=="success":run=int(os.environ["RESUME_RUN"])
+                  elif y in known and os.getenv(f"PILOT_{y}")=="success":run,name=known[y]
+                  else:complete=False
+              elif not uploaded:complete=False
+              row={"year":y,"complete":complete,"reused":reused,"raw_run_id":run,"raw_artifact_name":name,
+                   "partial_checkpoint_uploaded":uploaded and not complete}
+              if complete:
+                  raw=path.read_bytes();m=json.loads(raw)
+                  (out/f"{y}-manifest.json").write_bytes(raw)
+                  row.update({k:m[k] for k in ("meetings","speech_records","raw_gzip_bytes")})
+                  row["manifest_sha256"]=hashlib.sha256(raw).hexdigest()
+              summary.append(row)
+          paused=Path("raw/STOP").exists()
+          payload={"from":years[0],"to":years[-1],"paused":paused,"years":summary}
+          (out/"coverage.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:f.write("go="+str(not paused).lower()+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("| Year | Complete | Reused | Meetings | Speeches | Raw bytes |\n|---|---|---|---:|---:|---:|\n")
+              for row in summary:f.write(f"| {row['year']} | {row['complete']} | {row['reused']} | {row.get('meetings','–')} | {row.get('speech_records','–')} | {row.get('raw_gzip_bytes','–')} |\n")
+          print("ID_FULL_BATCH "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert all(r["complete"] for r in summary), "Incomplete batch: resume checkpoints; remaining batches continue unless paused"
+          PY
+      - name: Preserve small coverage manifest for 1940–1947
+        if: ${{ !cancelled() && hashFiles('archive-manifests/coverage.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-full-manifests-1940-1947
+          path: archive-manifests/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
