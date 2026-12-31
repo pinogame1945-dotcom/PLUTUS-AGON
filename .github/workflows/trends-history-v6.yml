@@ -1,0 +1,100 @@
+name: AGON v6 historical analytics and 80 editorial packets
+on:
+  push:
+    branches: [benchmark/diet-history-v6]
+    paths: ['.github/triggers/trends-history-v6.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: agon-history-v6
+  cancel-in-progress: false
+jobs:
+  history:
+    if: github.ref == 'refs/heads/benchmark/diet-history-v6'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: '52944594964'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test ranking and source handling
+        run: python -m unittest discover -s tests -p 'test_trends_history_v6.py' -v
+      - name: Verify exact completed v6 run and 80 unexpired artifacts
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" --jq '.conclusion')" = success
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" --jq '.head_sha')" = 48b441ec7d0c82768d1c43fb9d81e036664526a7
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/artifacts?per_page=100" --jq '.artifacts[] | {id,name,expired,size_in_bytes,digest,expires_at} | @json' > artifact-list.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=[json.loads(l) for l in Path('artifact-list.jsonl').read_text().splitlines() if l]
+          expected={f'diet-trends-normalized-v6-{y}' for y in range(1947,2027)}|{'agon-v6-final-audit'}
+          valid=[r for r in rows if r['name'] in expected and not r['expired']]
+          assert len(valid)==81 and {r['name'] for r in valid}==expected
+          Path('source-artifacts.json').write_text(json.dumps(sorted(valid,key=lambda r:r['name']),indent=2)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: diet-trends-normalized-v6-*
+          path: v6
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52944594964'
+          merge-multiple: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: agon-v6-final-audit
+          path: final-audit
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52944594964'
+      - name: Rebuild historical metrics and independently audit all observations and rankings
+        run: |
+          python scripts/trends_history_v6.py --input v6 --output history
+          python scripts/history_preview_v6.py --history history --v6 v6 --output history-v6
+          python scripts/history_review_packets.py --data history-v6/data --output history-v6/review
+          cp source-artifacts.json final-audit/v6-final-audit.json history-v6/
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          audit=json.loads(Path('history-v6/data/audit.json').read_text())
+          index=json.loads(Path('history-v6/data/index.json').read_text())
+          old=json.loads(Path('final-audit/v6-final-audit.json').read_text())
+          assert old['years']==80
+          for a,b in zip(index['annual'],old['annual']):
+              assert a['year']==b['year'] and a['tokens']==b['v6_baseline_tokens'] and a['word_count']==b['v6_retained'] and a['speech_records']==b['speech_records']
+          packets=json.loads(Path('history-v6/review/index.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              print('## Verified v6 editorial input',file=f)
+              for k,v in audit.items():
+                  if k!='samples': print(f'- {k}: {v:,}',file=f)
+              print(f"- Top-100 rows: {packets['rank_rows']:,}; source links: {packets['source_links']:,}",file=f)
+              for row in packets['annual']:
+                  if row['year'] in (1947,1960,1970,1989,1995,2011,2019,2020,2026):print(f"- {row['year']}: "+', '.join(row['top_words'][:5]),file=f)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agon-history-v6-review
+          path: history-v6/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Persist immutable review data on a separate branch, not production
+        run: |
+          set -euo pipefail
+          branch=history-preview-v6-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            echo "Refusing to overwrite existing data branch" >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add -f history-v6/
+          git commit -m "data: verified v6 historical metrics and 80 editorial work packets"
+          git push origin "HEAD:refs/heads/$branch"
