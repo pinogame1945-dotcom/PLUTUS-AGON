@@ -1,0 +1,148 @@
+name: Imperial Diet ID five-year normalization
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-five-year-id.yml']
+  workflow_dispatch:
+    inputs:
+      first_year:
+        description: 'First year of a five-calendar-year block, starting with 1890'
+        required: true
+        type: number
+        default: 1890
+      raw_run_id:
+        description: 'Full raw archive run ID for non-pilot years'
+        required: true
+        type: string
+        default: '53004426248'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-diet-five-year-id
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      first: ${{ steps.plan.outputs.first }}
+      last: ${{ steps.plan.outputs.last }}
+    steps:
+      - name: Plan exactly one five-year block and resolve verified archive origins
+        id: plan
+        env:
+          FIRST: ${{ inputs.first_year || 1890 }}
+          RAW_RUN: ${{ inputs.raw_run_id || '53004426248' }}
+        run: |
+          python - <<'PY'
+          import json,os
+          first=int(os.environ["FIRST"]);raw_run=int(os.environ["RAW_RUN"])
+          assert 1890<=first<=1947 and (first-1890)%5==0
+          last=min(first+4,1947)
+          pilot={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          include=[]
+          for year in range(first,last+1):
+              run,name=pilot.get(year,(raw_run,f"imperial-diet-raw-{year}-full"))
+              include.append({"year":year,"raw_run":str(run),"raw_artifact":name})
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("matrix="+json.dumps({"include":include},separators=(",",":"))+"\n")
+              f.write(f"first={first}\nlast={last}\n")
+          PY
+  normalize:
+    needs: plan
+    name: ID-0.4.0 — ${{ matrix.year }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download verified archive without new NDL requests
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.raw_artifact }}
+          run-id: ${{ matrix.raw_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Normalize complete year using unchanged ID-0.4.0
+        run: |
+          PYTHONPATH=research/imperial-diet python scripts/imperial_id_batch.py --year ${{ matrix.year }} --raw raw --output normalized --raw-run ${{ matrix.raw_run }} --raw-artifact '${{ matrix.raw_artifact }}'
+      - name: Store year research aggregate and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.4.0-year-${{ matrix.year }}
+          path: normalized/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  compare:
+    needs: [plan,normalize]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.4.0-year-*
+          path: batch
+      - name: Compare yearly outputs and identify orthographic drift for review
+        env:
+          FIRST: ${{ needs.plan.outputs.first }}
+          LAST: ${{ needs.plan.outputs.last }}
+        run: |
+          python - <<'PY'
+          import json,os,re
+          from collections import Counter,defaultdict
+          from pathlib import Path
+          first,last=int(os.environ["FIRST"]),int(os.environ["LAST"])
+          years=[]
+          review=defaultdict(dict)
+          for year in range(first,last+1):
+              path=Path("batch")/f"imperial-diet-id-0.4.0-year-{year}"/"year-audit.json"
+              if not path.exists():continue
+              a=json.loads(path.read_text(encoding="utf-8"))
+              assert a["year"]==year and a["version"]=="ID-0.4.0"
+              frequent=a["top_frequent"];phrases=a["top_phrases"]
+              # Pure katakana or obvious formula endings are *review flags*,
+              # not automatic stopwords. Katakana may be a substantive loanword.
+              def flagged(word):
+                  return bool(re.fullmatch(r"[ァ-ヺー・ヽヾ]+",word) or re.search(r"(マス|マシテ|マシタ|デアル|デアリマス|ゴザイマス|リマス)(カラ|ガ|ハ)?$",word))
+              for row in frequent[:40]+phrases[:30]:
+                  if flagged(row["word"]):
+                      review[row["word"]][year]=max(review[row["word"]].get(year,0),row["count"])
+              years.append({"year":year,"meetings":a["meetings"],"speech_records":a["speech_records"],"analyzed_speeches":a["analyzed_speeches"],
+                            "baseline_tokens":a["baseline_tokens"],"retained_words":a["retained_words"],"blocked_morphemes":a["blocked_morphemes"],
+                            "blocked_share_per_10000":round(a["blocked_morphemes"]*10000/a["baseline_tokens"],2),
+                            "katakana_or_formula_review_top50":sum(flagged(r["word"]) for r in frequent),
+                            "top_frequent":frequent[:20],"top_phrases":phrases[:15]})
+          candidates=[{"word":w,"years":sorted(counts),"total_occurrences_in_flagged_years":sum(counts.values())}
+                      for w,counts in sorted(review.items(),key=lambda kv:(-len(kv[1]),-sum(kv[1].values()),kv[0]))[:60]]
+          payload={"first":first,"last":last,"version":"ID-0.4.0","completed_years":[a["year"] for a in years],
+                   "meetings":sum(a["meetings"] for a in years),"speech_records":sum(a["speech_records"] for a in years),
+                   "analyzed_speeches":sum(a["analyzed_speeches"] for a in years),"baseline_tokens":sum(a["baseline_tokens"] for a in years),
+                   "blocked_morphemes":sum(a["blocked_morphemes"] for a in years),
+                   "years":years,"review_candidates":candidates,
+                   "note":"Review flags are not accuracy judgments. Keep the same rule version for all years; no API collection or Pages publication."}
+          out=Path("batch-review")
+          out.mkdir()
+          (out/"comparison.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print("ID_FIVE_YEAR_VERIFIED "+json.dumps(payload,ensure_ascii=False),flush=True)
+          assert len(years)==last-first+1,"Incomplete five-year block; do not treat missing year as zero"
+          PY
+      - name: Store five-year aggregate comparison
+        if: ${{ !cancelled() && hashFiles('batch-review/comparison.json') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.4.0-batch-${{ needs.plan.outputs.first }}-${{ needs.plan.outputs.last }}
+          path: batch-review/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
