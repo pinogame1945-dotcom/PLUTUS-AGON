@@ -58,6 +58,12 @@ def export_public(result, report, root):
     entity_ids={kind:{tuple(row[k] for k in keys[kind]):i for i,row in enumerate(profiles[kind])} for kind in keys}
     emit("entities.json",{kind:[[r[k] for k in ENTITY_FIELDS[kind]] for r in profiles[kind]] for kind in keys})
     emit("words/index.json",[[words[w][k] for k in INDEX_FIELDS] for w in ordered])
+    if "person_name_candidates" in result:
+        people=result["person_name_candidates"]
+        emit("words/person-names.json",{"fields":["word_id","person_candidate_occurrences"],
+             "meaning":"辞書の人名判定形態素または連続する姓・名の出現回数。人物同定ではなく、組織・地名と重なる場合あり。",
+             "rows":[[word_ids[w],n] for w,n in sorted(people.items(),key=lambda x:(-x[1],x[0]))]})
+
 
     def top_rows(rows, kind):
         return [[entity_ids[kind][tuple(r[k] for k in keys[kind])],r["count"]] for r in rows]
@@ -136,6 +142,8 @@ def export_public(result, report, root):
         "monthly_trends":monthly,
         "entity_count":{kind:len(rows) for kind,rows in profiles.items()},
     }
+    if "person_name_candidates" in result:
+        index["person_name_candidates"]={"path":"words/person-names.json","count":len(result["person_name_candidates"]),"method":"POS-based tokens or adjacent surname+given name; not disambiguated identities"}
     if "source_snapshot" in report:index["source_snapshot"]=report["source_snapshot"]
     emit("index.json",index)
     biggest=max(sizes,key=lambda k:sizes[k][0])
@@ -148,4 +156,5 @@ def export_public(result, report, root):
             "max_file":biggest,"max_file_bytes":sizes[biggest][0],
             "max_detail_bytes":max((v[0] for v in detail_sizes),default=0),
             "max_detail_gzip_bytes":max((v[1] for v in detail_sizes),default=0)}
+
 
