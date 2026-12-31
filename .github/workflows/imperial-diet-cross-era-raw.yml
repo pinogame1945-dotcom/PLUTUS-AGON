@@ -1,0 +1,144 @@
+name: Imperial Diet cross-era raw research
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-cross-era-raw.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: agon-imperial-diet-cross-era-raw
+  cancel-in-progress: false
+jobs:
+  collect-sequentially:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Adapt inherited archive client only to Imperial Diet NDL API
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("scripts/trends_core.py")
+          t=p.read_text(encoding="utf-8")
+          t=t.replace("kokkai.ndl.go.jp","teikokugikai-i.ndl.go.jp").replace("/api/meeting","/api/emp/meeting").replace("/api.html","/teikoku_api.html")
+          assert "kokkai.ndl.go.jp" not in t
+          p.write_text(t,encoding="utf-8")
+          PY
+          cat > /tmp/id-cross-era-collect.py <<'PY'
+          import datetime as dt
+          import hashlib,json,sys,time
+          from pathlib import Path
+          from trends_core import NDLClient, NDL_API, NDL_LIST, SPEECH_ID, month_ranges
+          from trends_archive import collect, load_month, month_path
+          year=int(sys.argv[1]); root=Path("cross-raw")/str(year)
+          root.mkdir(parents=True,exist_ok=True)
+          # Preserve the API interval even across separate year steps.
+          time.sleep(3)
+          first,last=dt.date(year,1,1),dt.date(year,12,31)
+          client=NDLClient(interval=3.0)
+          expected=int(client.page({"from":first.isoformat(),"until":last.isoformat(),"startRecord":1,"maximumRecords":1},listing=True)["numberOfRecords"])
+          assert expected>0
+          try:
+              collect(first,last,root,client)
+              months=[];seen=set();speech_ids=set()
+              for begin,end in month_ranges(first,last):
+                  path=month_path(root,begin);records=load_month(root,begin,end);month_speeches=0
+                  for m in records:
+                      assert m["issueID"] not in seen
+                      seen.add(m["issueID"])
+                      for s in m.get("speechRecord") or []:
+                          sid=s["speechID"]
+                          assert SPEECH_ID.fullmatch(sid) and sid.startswith(m["issueID"]+"_") and sid not in speech_ids, sid
+                          speech_ids.add(sid);month_speeches+=1
+                  payload=path.read_bytes()
+                  months.append({"file":path.name,"bytes":len(payload),"sha256":hashlib.sha256(payload).hexdigest(),"meetings":len(records),"speech_records":month_speeches})
+              assert len(seen)==expected,(year,len(seen),expected)
+              assert len(months)==12 and speech_ids
+              manifest={"source":"Imperial Diet NDL API","api":NDL_API,"list_api":NDL_LIST,"calendar_year":year,
+                        "period":{"from":first.isoformat(),"until":last.isoformat()},"expected_calendar_year_meetings":expected,
+                        "meetings":len(seen),"speech_records":len(speech_ids),"requests":client.requests,
+                        "raw_gzip_bytes":sum(m["bytes"] for m in months),"wire_bytes":client.wire_bytes,
+                        "decoded_bytes":client.decoded_bytes,"months":months}
+              (root/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+              print("ID_CROSS_YEAR_VERIFIED "+json.dumps({k:v for k,v in manifest.items() if k!="months"},ensure_ascii=False),flush=True)
+          except Exception as exc:
+              # The inherited client requests a longer pause when Retry-After
+              # exceeds ten minutes. Stop this whole stream in that case.
+              if "pause longer" in str(exc):Path("cross-raw/STOP").touch()
+              raise
+          PY
+      - name: Collect full 1905 calendar year, validate all months
+        id: y1905
+        if: ${{ !cancelled() && hashFiles('cross-raw/STOP') == '' }}
+        continue-on-error: true
+        run: PYTHONPATH=scripts python /tmp/id-cross-era-collect.py 1905
+      - name: Preserve 1905 research raw checkpoint
+        if: ${{ !cancelled() && hashFiles('cross-raw/1905/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1905-research
+          path: cross-raw/1905/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Collect full 1925 calendar year, validate all months
+        id: y1925
+        if: ${{ !cancelled() && hashFiles('cross-raw/STOP') == '' }}
+        continue-on-error: true
+        run: PYTHONPATH=scripts python /tmp/id-cross-era-collect.py 1925
+      - name: Preserve 1925 research raw checkpoint
+        if: ${{ !cancelled() && hashFiles('cross-raw/1925/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1925-research
+          path: cross-raw/1925/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Collect full 1937 calendar year, validate all months
+        id: y1937
+        if: ${{ !cancelled() && hashFiles('cross-raw/STOP') == '' }}
+        continue-on-error: true
+        run: PYTHONPATH=scripts python /tmp/id-cross-era-collect.py 1937
+      - name: Preserve 1937 research raw checkpoint
+        if: ${{ !cancelled() && hashFiles('cross-raw/1937/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1937-research
+          path: cross-raw/1937/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Collect full 1944 calendar year, validate all months
+        id: y1944
+        if: ${{ !cancelled() && hashFiles('cross-raw/STOP') == '' }}
+        continue-on-error: true
+        run: PYTHONPATH=scripts python /tmp/id-cross-era-collect.py 1944
+      - name: Preserve 1944 research raw checkpoint
+        if: ${{ !cancelled() && hashFiles('cross-raw/1944/*.json.gz') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-raw-1944-research
+          path: cross-raw/1944/
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: true
+      - name: Require complete manifests for every selected year
+        if: always()
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          years=[1905,1925,1937,1944]
+          complete=[y for y in years if (Path("cross-raw")/str(y)/"manifest.json").is_file()]
+          print("Complete years:",complete)
+          assert complete==years, "Missing full year manifest; partial artifacts are not complete data"
+          PY
