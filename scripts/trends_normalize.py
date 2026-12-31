@@ -6,7 +6,7 @@ Do not equate merely related words or globally rewrite a truncated expression.
 """
 from collections import Counter, defaultdict
 
-ANALYSIS_REVISION = 3
+ANALYSIS_REVISION = 4
 MAX_WIDTH = 6
 # Conservative one-to-one kyujitai equivalents, applied only to the analysis
 # text before morphology. No changes to original transcripts, names/metadata,
@@ -181,4 +181,5 @@ def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
             if is_lexical and lexical_nested is not None:
                 lexical_nested[(word,parent)]+=1
     return counts,nested
+
 
