@@ -49,6 +49,12 @@ def export_public(result, report, root):
         raise ValueError("Monthly denominator mismatch")
     keys={"members":("name","reading"),"caucuses":("caucus",),"committees":("house","meeting")}
     profiles={kind:sorted(result[kind],key=lambda r:tuple(r[k] for k in keys[kind])) for kind in keys}
+    expected_counts={"members":result["member_identities"],"caucuses":result["caucus_labels"],
+                     "committees":result["meeting_types"]}
+    expected_tokens={"members":result["member_tokens"],"caucuses":result["caucus_tokens"],"committees":result["tokens"]}
+    for kind,rows in profiles.items():
+        if len(rows)!=expected_counts[kind] or sum(r["tokens"] for r in rows)!=expected_tokens[kind]:
+            raise ValueError("Profile coverage mismatch: "+kind)
     entity_ids={kind:{tuple(row[k] for k in keys[kind]):i for i,row in enumerate(profiles[kind])} for kind in keys}
     emit("entities.json",{kind:[[r[k] for k in ENTITY_FIELDS[kind]] for r in profiles[kind]] for kind in keys})
     emit("words/index.json",[[words[w][k] for k in INDEX_FIELDS] for w in ordered])

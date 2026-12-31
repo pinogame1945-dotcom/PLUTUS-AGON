@@ -6,7 +6,9 @@ Do not equate merely related words or globally rewrite a truncated expression.
 """
 from collections import Counter, defaultdict
 
-ANALYSIS_REVISION = 4
+from trends_stopwords import boundary_filler
+
+ANALYSIS_REVISION = 5
 MAX_WIDTH = 6
 # Conservative one-to-one kyujitai equivalents, applied only to the analysis
 # text before morphology. No changes to original transcripts, names/metadata,
@@ -64,15 +66,18 @@ def canonical(raw, run, start, end):
     return target
 
 
-def candidate(parts, eligible):
-    if not 2 <= len(parts) <= MAX_WIDTH:
+def candidate(parts, eligible, component_eligible=None):
+    if not 2 <= len(parts) <= MAX_WIDTH or any(boundary_filler(p) for p in parts):
         return None
     raw = "".join(parts)
     if raw in ALIASES or raw in PROTECTED:
         return raw
     if not 3 <= len(raw) <= 32 or not eligible(raw):
         return None
-    specific = sum(eligible(p) and (len(p)>1 or p in "税米法費水") for p in parts)
+    # Display eligibility of the whole label is distinct from the evidence
+    # that its components form a meaningful noun span.
+    if component_eligible is None:component_eligible=eligible
+    specific = sum(component_eligible(p) and (len(p)>1 or p in "税米法費水") for p in parts)
     if not specific:
         return None
     if len(parts)>3 and (specific<2 or not raw.endswith(LONG_ENDINGS)):
@@ -115,7 +120,7 @@ def lexical_topic_phrase(word, engine, fine_mode, eligible):
     return bool(nouns and (len(parts)>=2 or named_ending))
 
 
-def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
+def normalized_spans(run, eligible, *, component_eligible=None, alias_hits=None, diagnostics=None,
                      lexical=None, lexical_nested=None, phrase_words=None):
     """Count distinct canonical occurrences; keep semantic nested terms.
 
@@ -138,7 +143,7 @@ def normalized_spans(run, eligible, *, alias_hits=None, diagnostics=None,
         if single and (eligible(single) or single in ALIASES or single in PROTECTED):
             candidates.append((start+1,single,True))
         for width in range(2,min(MAX_WIDTH,len(run)-start)+1):
-            raw=candidate([p for p,_ in run[start:start+width]],eligible)
+            raw=candidate([p for p,_ in run[start:start+width]],eligible,component_eligible)
             if raw:
                 candidates.append((start+width,raw,False))
                 if width>=4 and diagnostics is not None:

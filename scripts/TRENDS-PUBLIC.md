@@ -173,3 +173,37 @@ client; the output records zero NDL API requests and source run/artifact IDs.
 A first pass is followed by an audit and one retry of missing years only.
 No raw transcript or v3 artifact is overwritten, and no Pages deployment
 is performed. The original raw artifacts still have 30-day retention.
+
+## Analysis revision 5: search retention and complete identity export
+
+Full v4 audit (run 52910312297): all 80 years matched the v3 source counts
+and denominators; 1,533,382 retained word-year rows passed detail checks.
+The v4 audit found 10,123 missing non-hard-stop word-year rows compared
+with v3, including 事情聴取, 前年度比, 全部改正, 実態把握 and 調査方法.
+It also found 24 missing public member profiles vs observed identities
+(16 already absent in v3, 8 additional in v4).
+
+V5 separates the exact label predicate from the compound constituent
+predicate. New v4 hard stops are still excluded as standalone labels;
+their pre-v4 eligible components can participate in compound construction.
+Boundary fillers still split runs and cannot form compounds. Generic
+restored compounds and the broad labels 情報 and 環境 are searchable
+when they meet the annual minimum count; default annual, monthly and
+entity rankings omit their exact labels, never specific compound names.
+Search-only labels cannot be pruned by a longer term or act as a
+suppressing parent of an independently rankable term.
+
+All observed member, caucus and committee identities and token
+denominators are emitted, with empty arrays for profiles with no retained
+rankable terms. Public export validates counts and denominator sums.
+Archive reanalysis also verifies the v3 observed identity counts and
+token totals in addition to meeting/speech/noun coverage.
+
+Schema 1 stays compatible; analysis_revision is 5. Research branch
+benchmark/diet-trends-v5 preserves the v4 branch and source snapshots.
+The new workflow trends-reanalysis-v5.yml uses the same saved source
+run 52753397773, emits diet-trends-normalized-v5-YEAR artifacts, preserves
+the 2026-12-30 cutoff and retries missing years. It can be started
+intentionally by changing .github/triggers/trends-reanalysis-v5.txt on
+the v5 branch (or by dispatch where available). Do not create that
+marker until full reanalysis has been authorized. No deployment.

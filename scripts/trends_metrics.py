@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 
 from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic
 from trends_experiment import agenda_eligible, piece_form
-from trends_stopwords import content_term, rankable, boundary_filler, RESTORED_TOPICS
+from trends_stopwords import content_term, rankable, boundary_filler, RESTORED_TOPICS, RANKING_STOP
 from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical,
                               modern_spelling,lexical_topic_phrase,SURFACE_VARIANTS)
 
@@ -45,16 +45,25 @@ NEST_RATIO=0.85
 EXTERNAL_ROLES={"参考人","証人","公述人"}
 
 
+def component_eligible(word):
+    # Reuse the pre-v4 topical constituent gate, plus restored broad topics.
+    # Do not apply new exact-label hard stops to constituents: e.g. 事情
+    # and 前年度 are not standalone topics but can form searchable compounds.
+    return (not boundary_filler(word) and
+            (word in RESTORED_TOPICS or agenda_eligible(word)) and
+            word not in EXTRA_STOP and word not in DEBATE_STOP)
+
+
 def eligible(word):
-    return (word in RESTORED_TOPICS or agenda_eligible(word)) and word not in EXTRA_STOP and word not in DEBATE_STOP and content_term(word)
+    return component_eligible(word) and content_term(word)
 
 
 def compound_candidate(parts):
-    return candidate(parts,eligible)
+    return candidate(parts,eligible,component_eligible)
 
 
 def span_counts(run, **kwargs):
-    return normalized_spans(run,eligible,**kwargs)
+    return normalized_spans(run,eligible,component_eligible=component_eligible,**kwargs)
 
 
 class MetricsTerms(SudachiTerms):
@@ -157,7 +166,9 @@ def prune_nested(counts,nested,base,min_count=MIN_TERM_COUNT,ratio=NEST_RATIO,
     """
     candidates=defaultdict(list)
     for (child,parent),n in nested.items():
-        if child in protected or counts[child]<min_count or counts[parent]<min_count or len(child)>=len(parent):continue
+        if child in protected or child in RANKING_STOP or counts[child]<min_count or counts[parent]<min_count or len(child)>=len(parent):continue
+        # A generic search-only compound cannot suppress a distinct ranked topic.
+        if rankable(child) and not rankable(parent):continue
         if n>counts[child]:raise ValueError("Nesting exceeds candidate occurrence count")
         independent=base[child] if lexical_nested is None else base[child]-lexical_nested[(child,parent)]
         if independent<0:raise ValueError("Lexical nesting exceeds lexical occurrence count")
@@ -288,8 +299,10 @@ def collect_metrics(paths,retained,readings,month_keys=()):
                                for month in sorted(month_tokens)]}
     def profiles(counters,denominators,label,distinctive=False):
         profiles=[]
-        for k,c in sorted(counters.items()):
-            n_tokens=denominators[k]
+        # Every observed identity is exported even if no retained word meets
+        # the annual threshold (or all words are search-only).
+        for k,n_tokens in sorted(denominators.items()):
+            c=counters.get(k,{})
             ranked=sorted(((w,n) for w,n in c.items() if rankable(w)),key=lambda x:(-x[1],x[0]))[:30]
             profile={**label(k),"tokens":n_tokens,
                      "terms":[{"word":w,"count":n,"per_10000":rate(n,n_tokens)} for w,n in ranked]}

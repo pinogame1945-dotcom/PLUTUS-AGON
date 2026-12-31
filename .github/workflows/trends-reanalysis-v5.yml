@@ -1,9 +1,9 @@
-name: AGON 80-year archive-only reanalysis v4
+name: AGON 80-year archive-only reanalysis v5
 on:
   push:
-    branches: [benchmark/diet-trends-v4]
+    branches: [benchmark/diet-trends-v5]
     paths:
-      - '.github/workflows/trends-reanalysis-v4.yml'
+      - '.github/triggers/trends-reanalysis-v5.txt'
   workflow_dispatch:
     inputs:
       years:
@@ -15,10 +15,11 @@ permissions:
   contents: read
   actions: read
 concurrency:
-  group: agon-trends-v4-archive-reanalysis
+  group: agon-trends-v5-archive-reanalysis
   cancel-in-progress: false
 jobs:
   plan:
+    if: github.ref == 'refs/heads/benchmark/diet-trends-v5'
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.years.outputs.matrix }}
@@ -45,7 +46,7 @@ jobs:
             --jq '.artifacts[] | {id, name, expired} | @json' > source-artifacts.jsonl
           python scripts/trends_reanalysis.py plan --artifacts source-artifacts.jsonl
   reanalyze:
-    name: V4 block ${{ matrix.block }} / ${{ matrix.year }}
+    name: V5 block ${{ matrix.block }} / ${{ matrix.year }}
     needs: plan
     strategy:
       fail-fast: false
@@ -67,7 +68,7 @@ jobs:
       count: ${{ steps.missing.outputs.count }}
     steps:
       - uses: actions/checkout@v4
-      - name: Audit verified v4 artifacts
+      - name: Audit verified v5 artifacts
         id: missing
         env:
           GH_TOKEN: ${{ github.token }}
@@ -78,7 +79,7 @@ jobs:
             --jq '.artifacts[] | select(.expired == false) | .name' > artifacts.txt
           python scripts/trends_reanalysis.py audit --names artifacts.txt
   retry:
-    name: Retry V4 block ${{ matrix.block }} / ${{ matrix.year }}
+    name: Retry V5 block ${{ matrix.block }} / ${{ matrix.year }}
     needs: audit
     if: needs.audit.outputs.count != '0' && needs.audit.outputs.count != ''
     strategy:

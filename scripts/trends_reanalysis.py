@@ -17,14 +17,15 @@ from trends_normalize import ANALYSIS_REVISION
 SOURCE_RUN = 52753397773
 SOURCE_AS_OF = dt.date(2026,12,30)
 SOURCE_PREFIX = "diet-trends-normalized-v3-"
-RESULT_PREFIX = "diet-trends-normalized-v4-"
+RESULT_PREFIX = "diet-trends-normalized-v5-"
 RAW_PATTERN = re.compile(r"diet-trends-raw-v1-(\d{4})-\d+-(?:first|retry)$")
 COUNTS = ("meetings","speech_records","analyzed_speeches","baseline_tokens")
+IDENTITY_COUNTS = ("members","caucuses","meeting_types","member_tokens","caucus_tokens")
 
 
 def make_plan(selection,artifacts):
-    if ANALYSIS_REVISION != 4:
-        raise ValueError("Expected revision 4 code")
+    if ANALYSIS_REVISION != 5:
+        raise ValueError("Expected revision 5 code")
     by_name={};raw_by_year={}
     for a in artifacts:
         if a.get("expired"):continue
@@ -68,23 +69,25 @@ def validate_baseline(baseline,year):
         raise ValueError("Source period mismatch")
     if any(type(baseline.get(k)) is not int or baseline[k]<=0 for k in COUNTS):
         raise ValueError("Invalid source coverage counts")
+    if any(type(baseline.get(k)) is not int or baseline[k]<0 for k in IDENTITY_COUNTS):
+        raise ValueError("Invalid source identity coverage")
 
 
 def validate_result(result,baseline,snapshot):
-    if result.get("normalization",{}).get("version")!=4:
+    if result.get("normalization",{}).get("version")!=5:
         raise ValueError("Wrong result revision")
     if result.get("source_mode")!="archive" or result.get("api_requests")!=0:
         raise ValueError("Non-archival requests detected")
     if result.get("period")!=baseline["period"] or result.get("source_snapshot")!=snapshot:
         raise ValueError("Result provenance mismatch")
-    for key in COUNTS:
+    for key in COUNTS+IDENTITY_COUNTS:
         if result.get(key)!=baseline[key]:
             raise ValueError(f"Coverage mismatch {key}: {result.get(key)} != {baseline[key]}")
 
 
 def reanalyze(year,raw,baseline_path,out,raw_id,baseline_id):
     from benchmark_trends_metrics import run
-    if ANALYSIS_REVISION!=4:raise ValueError("Not revision 4")
+    if ANALYSIS_REVISION!=5:raise ValueError("Not revision 5")
     baseline=json.loads(Path(baseline_path).read_text(encoding="utf-8"))
     validate_baseline(baseline,year)
     first=dt.date.fromisoformat(baseline["period"]["from"])
@@ -100,18 +103,20 @@ def reanalyze(year,raw,baseline_path,out,raw_id,baseline_id):
     if out.exists():raise ValueError("Refusing to overwrite existing output")
     # run() uses load_month() exclusively here, validating every date window
     # and ID. Archive mode never constructs an NDL client.
-    with tempfile.TemporaryDirectory(prefix="agon-v4-offline-") as d:
+    with tempfile.TemporaryDirectory(prefix="agon-v5-offline-") as d:
         run(first,last,Path(d),out,raw_archive=raw,source_snapshot=snapshot)
     result=json.loads((out/"summary.json").read_text(encoding="utf-8"))
     validate_result(result,baseline,snapshot)
     manifest=json.loads((out/"public/index.json").read_text(encoding="utf-8"))
-    if (manifest.get("analysis_revision")!=4 or manifest.get("source_snapshot")!=snapshot
+    if (manifest.get("analysis_revision")!=5 or manifest.get("source_snapshot")!=snapshot
         or manifest.get("period")!=baseline["period"]
         or manifest.get("tokens")!=baseline["baseline_tokens"]
         or manifest.get("meetings")!=baseline["meetings"]
-        or manifest.get("speech_records")!=baseline["speech_records"]):
+        or manifest.get("speech_records")!=baseline["speech_records"]
+        or manifest.get("entity_count")!={"members":baseline["members"],"caucuses":baseline["caucuses"],
+                                         "committees":baseline["meeting_types"]}):
         raise ValueError("Public manifest coverage mismatch")
-    print("ARCHIVE_VERIFIED "+json.dumps({"year":year,"api_requests":0,**{k:result[k] for k in COUNTS}}))
+    print("ARCHIVE_VERIFIED "+json.dumps({"year":year,"api_requests":0,**{k:result[k] for k in COUNTS+IDENTITY_COUNTS}}))
 
 
 def main():
@@ -135,7 +140,7 @@ def main():
         remaining=len(missing["include"]);total=len(matrix["include"])
         output("matrix",json.dumps(missing,separators=(",",":")));output("count",remaining)
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
-            print(f"## {'Final' if args.final else 'First pass'} archive-only v4 coverage\n\nCompleted: **{total-remaining}/{total} years**",file=f)
+            print(f"## {'Final' if args.final else 'First pass'} archive-only v5 coverage\n\nCompleted: **{total-remaining}/{total} years**",file=f)
             print(f"\nSource run: {SOURCE_RUN}; NDL requests: 0 in verified years.",file=f)
             if remaining:print("\nMissing: "+", ".join(str(row["year"]) for row in missing["include"]),file=f)
         if args.final and remaining:raise SystemExit(f"{remaining} missing years after retry")

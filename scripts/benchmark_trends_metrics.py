@@ -14,7 +14,7 @@ from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meet
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
 from trends_archive import load_month
-from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORED_TOPICS, content_term
+from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORED_TOPICS, BROAD_TOPICS, COMPOUND_RANK_STOP, content_term
 from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
@@ -55,6 +55,7 @@ def run(start,end,work,output,raw_archive=None,source_snapshot=None):
     output.mkdir(parents=True,exist_ok=True)
     report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
     report["method"]+=" 全80年の実データで確認した口癖・時点表現・議事進行語等を追加除外。特定の名称を壊さず、一般的な制度・手続き語は検索に残して注目・急上昇・議員等のランキングからのみ除外。従来除外されていた環境・情報を復帰。名詞分母は維持。"
+    report["method"]+=" 単独語の除外と複合語の構成判定を分離。監査で確認した一般的な複合語および情報・環境の単独ラベルは検索に残し、標準ランキングから除外。収録上の発言者・会派・会議種別はランキング対象語がなくても空プロフィールとして保持。"
     detail={"version":1,"period":report["period"],"method":report["method"],**result}
     # Measure the verbose research representation without publishing or storing
     # it. The deliverable consists exclusively of compact, bounded JSON files.
@@ -74,7 +75,8 @@ def run(start,end,work,output,raw_archive=None,source_snapshot=None):
         for w in sorted(focus)]
     report["debate_stopwords"]=len(DEBATE_STOP|HARD_NOISE)
     report["stopword_policy"]={"hard_noise":sorted(HARD_NOISE),"boundary_fillers":sorted(BOUNDARY_FILLERS),
-                               "ranking_only":sorted(RANKING_STOP),"restored_topics":sorted(RESTORED_TOPICS)}
+                               "ranking_only":sorted(RANKING_STOP),"restored_topics":sorted(RESTORED_TOPICS),
+                               "broad_topics":sorted(BROAD_TOPICS),"generic_compounds":sorted(COMPOUND_RANK_STOP)}
     report["removed_baseline_words"]=[{"word":w,"count":tokenizer.base[w]} for w in
         sorted(DEBATE_STOP|HARD_NOISE,key=lambda w:(-tokenizer.base[w],w)) if tokenizer.base[w]][:50]
     t=time.monotonic()

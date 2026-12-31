@@ -1,4 +1,4 @@
-"""Revision 4: reviewed exact-label agenda noise, based on the 80-year v3 audit.
+"""Revision 5: separate search retention, compound construction and agenda rank.
 
 Pure discourse/procedure noise is removed from aggregate terms, but never
 from the baseline token denominator. Only the small, unambiguous boundary
@@ -7,6 +7,7 @@ list prevents accidental adjacent-noun compounds. Substrings are NOT banned.
 General procedural/institutional labels remain searchable with their original
 counts, but are omitted from default agenda rankings and entity top lists.
 No statistical frequency-only rule removes substantive policy concepts.
+Broad categories and generic compounds remain searchable but not default highlights.
 """
 # Fillers and deictic expressions that are not topical constituents. Match
 # the normalized *morpheme*, never arbitrary character prefixes/suffixes.
@@ -43,7 +44,20 @@ RESTORED_TOPICS = frozenset({"環境","情報"})
 # these are real terms and remain in word search/details and denominators.
 # A full specific title is NOT excluded (e.g. 中央教育審議会,
 # 宗教法人法改正案, 収支報告書, 医療関係者).
-RANKING_STOP = frozenset("""
+# Broad substantive topics restored in v4: rank their specific subtopics by
+# default, but retain exact-label counts for historical search and detail.
+BROAD_TOPICS = RESTORED_TOPICS
+
+# Audit-confirmed generic compounds that v4 unintentionally dropped. Keep
+# search/details, but avoid letting these generic phrases dominate highlights.
+COMPOUND_RANK_STOP = frozenset("""
+現実問題 相当程度 実態把握 一定程度 事情聴取 対前年度 前年度比 対前年度比
+来年度以降 実施時期 制度自体 政府自体 対象範囲 実情調査 調査方法
+法律自体 一定割合 相当量 相当数 相当額 トン程度 箇月前 箇月半 箇月程度
+年度末現在 前年度当初 全部改正
+""".split())
+
+RANKING_STOP = BROAD_TOPICS | COMPOUND_RANK_STOP | frozenset("""
 法律案 改正案 修正案 改正法案 改正法律案 法改正 法改正案
 法律改正 関連法案 一部改正案 両法案 現行法
 報告書 調査報告書 審査報告書 委員会報告書 同報告書 答申

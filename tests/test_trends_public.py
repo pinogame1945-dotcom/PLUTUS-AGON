@@ -23,7 +23,7 @@ class PublicTests(unittest.TestCase):
         self.assertTrue(metrics.eligible("食料価格"))
 
     @unittest.skipUnless(importlib.util.find_spec("sudachipy"),"pinned Sudachi installed in Actions")
-    def test_revision_four_offline_full_pipeline(self):
+    def test_revision_five_offline_full_pipeline(self):
         import benchmark_trends_metrics as benchmark
         class Client:
             requests=0
@@ -43,7 +43,7 @@ class PublicTests(unittest.TestCase):
                 benchmark.run(day,day,work,out,raw_archive=raw)
             idx=json.loads((out/"public/index.json").read_text())
             rows={r[1]:r[2] for r in idx["top_phrases"]}
-            self.assertEqual(idx["analysis_revision"],4)
+            self.assertEqual(idx["analysis_revision"],5)
             for word,count in {"東日本大震災":25,"消費税":25,"経済政策":50,
                                "日本国憲法":25,"リーマンショック":25}.items():
                 self.assertEqual(rows[word],count)
