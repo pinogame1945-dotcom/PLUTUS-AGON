@@ -32,7 +32,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
   await page.locator('#found-sort').selectOption('asc');
   assert.equal(await visible.first().getAttribute('data-year'),'1947');
   await page.locator('#found-random').click();
-  assert.ok(await page.evaluate(()=>location.hash && document.querySelector(location.hash)?.matches('.found-item:not([hidden])')));
+  assert.ok(await page.evaluate(()=>location.hash && document.getElementById(location.hash.slice(1))?.matches('.found-item:not([hidden])')));
   assert.deepEqual(errors,[]);
   await page.goto('http://127.0.0.1:8765/stories/');
   const nav=page.locator('nav a').filter({hasText:'国会発掘録'});
