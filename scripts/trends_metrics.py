@@ -11,7 +11,7 @@ import re
 import unicodedata
 from urllib.parse import urlsplit
 
-from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic
+from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic, STOP, TOKEN_RE
 from trends_experiment import agenda_eligible, piece_form
 from trends_stopwords import content_term, rankable, boundary_filler, RESTORED_TOPICS, RANKING_STOP
 from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical,
@@ -43,6 +43,18 @@ DEBATE_STOP = frozenset("""
 MIN_TERM_COUNT=20
 NEST_RATIO=0.85
 EXTERNAL_ROLES={"参考人","証人","公述人"}
+# Permitted proper-name compounds: dictionary POS may classify an organization
+# prefix as a surname (森友/加計). Retain meaningful full labels against pruning.
+NAMED_ENDINGS=("学園","学院","大学","学校","高校","中学","小学校","病院",
+               "事件","問題","裁判","訴訟","判決","財団","株式会社","商事",
+               "建設","銀行","研究所","機構","協会","教会","法","条約")
+
+def person_label(value):
+    label=unicodedata.normalize("NFKC",value or "").strip()
+    if not 1<=len(label)<=40 or label in STOP or not TOKEN_RE.search(label):
+        return None
+    return label.upper() if label.isascii() else label
+
 
 
 def component_eligible(word):
@@ -78,6 +90,8 @@ class MetricsTerms(SudachiTerms):
         self.alias_hits=Counter()
         self.diagnostics=Counter()
         self.phrase_words=set()
+        self.person_terms=Counter()
+        self.name_protected=set()
 
     def topic_phrases(self, retained):
         from sudachipy import tokenizer
@@ -88,6 +102,8 @@ class MetricsTerms(SudachiTerms):
         counts=Counter();nested=Counter();base=Counter()
         lexical=Counter();lexical_nested=Counter();alias_hits=Counter();diagnostics=Counter()
         has_baseline=False
+        nonperson_baseline=0
+        person_terms=Counter();name_protected=set()
         modern=modern_spelling(body)
         if modern!=body:
             diagnostics["historical_characters_normalized"]+=sum(a!=b for a,b in zip(body,modern))
@@ -97,15 +113,43 @@ class MetricsTerms(SudachiTerms):
                 modern=modern.replace(raw,replacement)
         phrase_words=set()
         for part in chunks(modern):
-            baseline=[];run=[]
+            baseline=[];run=[];person_positions={}
             def flush():
                 if run:
-                    c,n=span_counts(run,alias_hits=alias_hits,diagnostics=diagnostics,
-                                    lexical=lexical,lexical_nested=lexical_nested,phrase_words=phrase_words)
-                    counts.update(c);nested.update(n);run.clear()
+                    kwargs=dict(alias_hits=alias_hits,diagnostics=diagnostics,
+                                lexical=lexical,lexical_nested=lexical_nested,phrase_words=phrase_words)
+                    if person_positions:
+                        person_labels={run[i][1] for i in person_positions}
+                        is_eligible=lambda w:w in person_labels or eligible(w)
+                        is_component=lambda w:w in person_labels or component_eligible(w)
+                        c,n=normalized_spans(run,is_eligible,component_eligible=is_component,**kwargs)
+                        for i,subtype in person_positions.items():
+                            label=run[i][1]
+                            person_terms[label]+=1;name_protected.add(label)
+                            # Direct adjacent surname + given-name only. Do not
+                            # automatically equate surname references to a person.
+                            if subtype=="姓" and person_positions.get(i+1)=="名":
+                                full=run[i][0]+run[i+1][0]
+                                if len(full)<3 and not candidate([run[i][0],run[i+1][0]],is_eligible,is_component):
+                                    c[full]+=1
+                                    phrase_words.add(full)
+                                if full in c:
+                                    name_protected.add(full);person_terms[full]+=1
+                            # Only protect proper name-shaped spans actually
+                            # emitted by the standard compound counter.
+                            for start in range(max(0,i-MAX_WIDTH+1),i+1):
+                                for end in range(i+1,min(len(run),start+MAX_WIDTH)+1):
+                                    if end-start<2:continue
+                                    label="".join(p for p,_ in run[start:end])
+                                    if label in c and label.endswith(NAMED_ENDINGS):
+                                        name_protected.add(label)
+                    else:
+                        c,n=span_counts(run,**kwargs)
+                    counts.update(c);nested.update(n);run.clear();person_positions.clear()
             for item in self.engine.tokenize(part,self.mode):
                 pos=item.part_of_speech()
-                noun=pos[0]=="名詞" and pos[1]!="数詞" and not(pos[1]=="固有名詞" and pos[2]=="人名")
+                noun=pos[0]=="名詞" and pos[1]!="数詞"
+                is_person=noun and pos[1]=="固有名詞" and pos[2]=="人名"
                 if not noun:
                     # A narrow list of nominal suffixes may complete a law or
                     # entity name, without changing the original baseline.
@@ -115,8 +159,18 @@ class MetricsTerms(SudachiTerms):
                             run.append((suffix,None));continue
                     flush();continue
                 normalized=item.normalized_form()
-                term=normalize_term(normalized)
-                if term is not None:baseline.append(term)
+                # Same non-person baseline as v5; accepted person morphemes
+                # extend the v6 denominator, including one-character surnames.
+                term=person_label(normalized) if is_person else normalize_term(normalized)
+                if term is not None:
+                    baseline.append(term)
+                    if is_person:diagnostics["person_baseline_tokens"]+=1
+                    else:nonperson_baseline+=1
+                if is_person and term is not None:
+                    # Keep surname/given-name at the true token boundary, even
+                    # when C-mode tags an organization name prefix as a surname.
+                    person_positions[len(run)]=pos[3]
+                    run.append((term,term));continue
                 piece=piece_form(normalized)
                 # Do not join a standalone discourse filler to a neighboring
                 # noun (e.g. いま政府). The baseline has already been counted.
@@ -133,6 +187,9 @@ class MetricsTerms(SudachiTerms):
             if baseline:
                 has_baseline=True;base.update(baseline);yield baseline
         if has_baseline:
+            if not nonperson_baseline:diagnostics["person_only_speeches"]+=1
+            self.person_terms.update(person_terms)
+            self.name_protected.update(name_protected)
             self.pending.append(counts)
             self.nested.update(nested)
             self.base.update(base)
@@ -342,5 +399,6 @@ def summary(result,chosen,pruned,counts,*,phrase_words):
             "phrase_candidates":top(["count"],where=lambda word:word in phrase_words),
             "suppressed":sorted(({"word":word,**r} for word,r in pruned.items()),key=lambda x:(-x["count"],x["word"]))[:100],
             "method":"会議録の会派記載がある発言者について氏名・読みで同定。会派名は会議録記載の正式ラベルを区別。未記載・参考人等を議員数に算入しない。会議種別は院と会議名。明示的な略称辞書を用い、同一正規語の重複する形態素範囲は一件に統合。連続名詞2〜6語（4語以上は名称・法令等の語尾で制限）。85%以上が保持される長い語に含まれ、当該長い語の外での単独形態素の出現が5%以下で、保護語でない候補のみ除外。全体20回以上の語の集計。"}
+
 
 
