@@ -7,7 +7,7 @@ Only candidate filtering and analysis-text spelling are changed; never raw recor
 from pathlib import Path
 from imperial_runner import (
     BLOCKED, OBSERVED, ID3_RANK_ONLY, ID4_RANK_ONLY,
-    SEARCH_WATCH as OLD_WATCH, observe, stage_code as stage_id4,
+    SEARCH_WATCH as OLD_WATCH, WATCH as OLD_OBSERVE_WATCH, observe, stage_code as stage_id4,
     replace_once, serialize_counter, write_json,
 )
 
@@ -65,7 +65,7 @@ def observe_for_run(surface, label, pos, following="", preceding=""):
     if observe("ID-0.4.0", surface, label, pos, following, preceding):
         return True
     key = (label,surface)
-    if label in WATCH:
+    if label in WATCH and label not in OLD_OBSERVE_WATCH:
         OBSERVED[(label,surface,"/".join(pos))] += 1
     matched = label == surface and label in FORMS
     matched |= any(preceding.endswith(s) for s in PRECEDING.get(key,()))
