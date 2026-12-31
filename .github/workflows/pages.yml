@@ -98,7 +98,7 @@ jobs:
       - name: Checkout verified standalone history preview
         uses: actions/checkout@v4
         with:
-          ref: 4ffce53e3169b04d5b5a4a20796cc64788903c60
+          ref: f6c4ff1fbbad9d62b5db772c5058e0e6d62b4732
           path: _history_snapshot
           persist-credentials: false
       - name: Prepare static site
@@ -109,7 +109,8 @@ jobs:
           test -f _history_snapshot/preview-site/data/index.json
           cp -r _history_snapshot/preview-site _site/history
           # Unlisted review page; do not invite search engines before editorial review.
-          sed -i '/<meta name="viewport"/a <meta name="robots" content="noindex,nofollow">' _site/history/index.html
+          # All standalone history HTML, including articles, must remain unlisted.
+          find _site/history -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
       - name: Choose unique Pages artifact name
