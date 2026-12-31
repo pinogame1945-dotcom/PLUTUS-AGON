@@ -69,6 +69,38 @@ RANKING_STOP = BROAD_TOPICS | COMPOUND_RANK_STOP | frozenset("""
 """.split())
 
 
+# v6 reviewed rank-only additions; exact full labels, never a substring gate.
+AUDITED_RANK_ONLY = frozenset("""
+さっき そう はじめ ゆえん 一々 一回 一度 一生懸命 一緒 一言 一遍 丁目
+両方 中身 了承 了解 云々 互い 五月 今般 他方 以内 以来 仰せ
+伺い 何事 何回 何度 例え 入り 勘案 十七条 十人 十八条 取り 号台風
+号条約 各方面 向こう 因み 多少 如何 始め 年内 幾つ 幾ら 御免 御手元
+御自身 御苦労 所存 減らし 目下 私自身 積み 箇国 箇年 箇所 箇月単位 納得
+繋ぎ 聞き 自ら 自身 触れ 詰め 辺り 鋭意 いも かぎ かさ かり
+けい さけ しま せん たこ つくり はり ばか ひも ます まち もち
+もん 一時 一面 三条 上げ 両党 両院 乗り 予想 五条 仕方 付け
+代わり 休み 伝え 何分 全面的 八条 具合 出し 割れ 効果的 動き 去年
+参考 取り纏め 各党 各国 各社 各般 合わせ 合理的 四条 売り 学び 定め
+実質的 寄せ 年次 引き 御客様 御母様 想像 意向 意図 所見 払い 技術的
+投げ 抜本的 捌き 改め 普通 替え 最低 最大 最終 有り 期日 条機関
+染め 概念 概要 構え 止め 歩み 毎年 比較的 渡し 渡り 漏れ 無理
+疑問 直接 真剣 社会的 経済的 纏め 老い 育ち 自主的 見込み 詳細 調べ
+貸し 近く 違い 配り 重り 釣り 開き 間違い 隠し 飛ばし 駄目
+""".split())
+RANKING_STOP = RANKING_STOP | AUDITED_RANK_ONLY
+assert len(AUDITED_RANK_ONLY) == 179 and len(RANKING_STOP) == 259
+# Protection from nested-term suppression for explicitly rescued candidates.
+AUDIT_PROTECTED = frozenset("""
+おつ たか のり むつ オウム真理 トン数 一体 一体化 両国 予定 人勧 人工
+伸び 作り 割給付 効率的 各省 国際的 姿勢 局削減 展望 希望 年末 意思
+意識 態度 政治的 最高 根本的 格好 母体行 毎月 流れ 無駄 理念 産投げ
+産投げ会計 総合的 見通し 記憶 話し合い 買い 近年 遣り取り そごう なかつ みずほ りそな
+三池 与謝野 中馬 伊勢 伊東 佐川 児玉 前原 大平 大橋 安住 富士
+小笠原 岡崎 岡田 成田 松代 松尾 池田 籠池 西川 野田 高原 高市
+""".split())
+assert len(AUDIT_PROTECTED) == 72 and not (AUDIT_PROTECTED & RANKING_STOP)
+
+
 def content_term(word):
     return word not in HARD_NOISE
 
@@ -79,3 +111,4 @@ def rankable(word):
 
 def boundary_filler(*forms):
     return any(form in BOUNDARY_FILLERS for form in forms)
+
