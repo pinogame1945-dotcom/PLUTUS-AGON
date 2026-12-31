@@ -1,7 +1,7 @@
 {
   "period": "2007-2016",
   "base_sha": "f1a27341812693024b06fc9b345b1e5a44970b8d",
-  "state": "pending_editor_review",
+  "state": "accepted_and_applied",
   "counts": {
     "total": 118,
     "keep": 100,
@@ -55,7 +55,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-dora-seabed",
@@ -104,7 +105,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-shinchan-tv",
@@ -153,7 +155,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-yokozuna",
@@ -205,7 +208,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2007-ichiro-work",
@@ -254,7 +258,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2007-matsuzaka-diplomacy",
@@ -301,7 +306,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-deep-impact",
@@ -350,7 +356,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-pasmo",
@@ -404,7 +411,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-furusato",
@@ -462,7 +470,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-ips",
@@ -526,7 +535,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-dora-ambassador",
@@ -580,7 +590,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-smap-digital",
@@ -634,7 +645,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-sentokun",
@@ -688,7 +700,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-golf",
@@ -735,7 +748,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2008-beijing",
@@ -782,7 +796,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2008-ganaha",
@@ -836,7 +851,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-school-game",
@@ -885,7 +901,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-smartphone",
@@ -934,7 +951,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-mixi",
@@ -988,7 +1006,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-ecopoints",
@@ -1042,7 +1061,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-kibo",
@@ -1098,7 +1118,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-housing",
@@ -1150,7 +1171,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-okuribito",
@@ -1204,7 +1226,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-wbc",
@@ -1251,7 +1274,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-ichiro",
@@ -1300,7 +1324,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2009-streetview",
@@ -1354,7 +1379,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-iphone-demo",
@@ -1408,7 +1434,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-twitter-politics",
@@ -1460,7 +1487,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-animator",
@@ -1509,7 +1537,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-silent-car",
@@ -1563,7 +1592,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-cash-giveaway",
@@ -1610,7 +1640,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-hayabusa",
@@ -1662,7 +1693,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-ipad",
@@ -1716,7 +1748,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-niconico",
@@ -1765,7 +1798,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-ikumen",
@@ -1812,7 +1846,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-gegege",
@@ -1861,7 +1896,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-golf",
@@ -1908,7 +1944,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-clinic-phone",
@@ -1955,7 +1992,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-postal-twitter",
@@ -2009,7 +2047,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-donate-phone",
@@ -2056,7 +2095,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-africa-tv",
@@ -2105,7 +2145,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-sawa",
@@ -2152,7 +2193,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2011-akb-support",
@@ -2199,7 +2241,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2011-net-friends",
@@ -2248,7 +2291,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-innovators",
@@ -2295,7 +2339,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-nhk-stream",
@@ -2347,7 +2392,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-anime-economy",
@@ -2396,7 +2442,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2011-ips-finance",
@@ -2448,7 +2495,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2012-yoshida",
@@ -2495,7 +2543,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2012-london",
@@ -2544,7 +2593,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2012-gacha",
@@ -2598,7 +2648,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-disaster-sns",
@@ -2645,7 +2696,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-niconico-copyright",
@@ -2694,7 +2746,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-nobel",
@@ -2746,7 +2799,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2012-animator-wage",
@@ -2800,7 +2854,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-ebook-library",
@@ -2854,7 +2909,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-hanzawa",
@@ -2903,7 +2959,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-amachan",
@@ -2950,7 +3007,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-kumamon",
@@ -2999,7 +3057,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2013-line",
@@ -3051,7 +3110,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-net-election",
@@ -3107,7 +3167,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-power-data",
@@ -3159,7 +3220,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-autonomous-road",
@@ -3215,7 +3277,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-printer",
@@ -3262,7 +3325,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-rakuten",
@@ -3309,7 +3373,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-funassyi",
@@ -3358,7 +3423,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-miku",
@@ -3412,7 +3478,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-hanyu",
@@ -3459,7 +3526,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-bitcoin",
@@ -3511,7 +3579,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-line-harassment",
@@ -3565,7 +3634,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-open-data",
@@ -3617,7 +3687,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-amachan-nhk",
@@ -3669,7 +3740,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-animator-work",
@@ -3723,7 +3795,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-gaming-dependence",
@@ -3777,7 +3850,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-carp-women",
@@ -3835,7 +3909,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-nishikori-hair",
@@ -3884,7 +3959,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2015-rugby-stadium",
@@ -3936,7 +4012,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-ai-business",
@@ -3988,7 +4065,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-car-security",
@@ -4040,7 +4118,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-bakugai",
@@ -4087,7 +4166,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-airbnb-style",
@@ -4141,7 +4221,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-kodomo-cafeteria",
@@ -4193,7 +4274,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-fintech",
@@ -4245,7 +4327,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-pokemon",
@@ -4294,7 +4377,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-care-robots",
@@ -4346,7 +4430,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-pokemon-rebuild",
@@ -4402,7 +4487,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-pokemon-road",
@@ -4451,7 +4537,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-your-name",
@@ -4505,7 +4592,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-shin-godzilla",
@@ -4554,7 +4642,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-ppap",
@@ -4603,7 +4692,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-smap",
@@ -4661,7 +4751,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-alphago",
@@ -4715,7 +4806,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-carp",
@@ -4767,7 +4859,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2016-blockchain",
@@ -4814,7 +4907,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-mario",
@@ -4865,7 +4959,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-robot-taxi",
@@ -4921,7 +5016,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-fuyusona",
@@ -4968,7 +5064,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-miyazaki",
@@ -5017,7 +5114,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2007-atom",
@@ -5066,7 +5164,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2007-ultraman-quake",
@@ -5120,7 +5219,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2008-family-anime",
@@ -5174,7 +5274,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-motorbike",
@@ -5228,7 +5329,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2009-konkatsu",
@@ -5275,7 +5377,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2010-herbivore",
@@ -5329,7 +5432,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-gundam",
@@ -5383,7 +5487,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2011-onepiece",
@@ -5432,7 +5537,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-hacker",
@@ -5481,7 +5587,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2012-herbivore",
@@ -5528,7 +5635,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2013-evangelion",
@@ -5582,7 +5690,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-k-on",
@@ -5636,7 +5745,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-db",
@@ -5690,7 +5800,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-puzzle-dragon",
@@ -5739,7 +5850,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2013-kpop",
@@ -5786,7 +5898,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2014-titan-staff",
@@ -5835,7 +5948,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2014-sumo-global",
@@ -5891,7 +6005,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-db-study",
@@ -5940,7 +6055,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2015-titan-tourism",
@@ -5994,7 +6110,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2016-osomatsu",
@@ -6052,7 +6169,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     }
   ]
 }
