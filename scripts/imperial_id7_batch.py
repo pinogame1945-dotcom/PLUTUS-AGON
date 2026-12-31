@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Apply integrated ID-0.7.0 per calendar year; preserve prior baselines."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+import imperial_id7_policy as engine
+
+VERSION="ID-0.7.0"
+ENGINE_BLOB="fa485c4ab7448b2bd07140dc7cbb7b28a9919ddb"
+ID5_BLOB="7a1a906df447fed1f54fd2b2fe73586a650cffe9"
+ID6_BLOB="897d23a766eabe4e1d3a208b4ebba593dbdbacf6"
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def git_blob_hash(path):
+    b=path.read_bytes()
+    return hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()
+
+def overview(rows):
+    return [{"rank":i+1,"word":r[1],"count":r[2],"members":r[3],"caucuses":r[4],"meetings":r[5]}
+            for i,r in enumerate(rows[:50])]
+
+def source_examples(public,index,rows):
+    result={}
+    for item in rows[:30]:
+        wid,word=item[:2]
+        shard=read(public/"words"/("%04d.json"%(wid//index["word_shard"])))
+        refs=shard["rows"][wid%index["word_shard"]][-1]
+        items=[]
+        for source_id,count in refs[:2]:
+            ref=shard["sources"][source_id]
+            issue,order=ref[0].rsplit("_",1)
+            items.append({"speech_id":ref[0],"date":ref[1],"speaker":ref[2],
+                          "url":ref[3] or "https://teikokugikai-i.ndl.go.jp/txt/"+issue+"/"+str(int(order)),
+                          "occurrences":count})
+        result[word]=items
+    return result
+
+def one(year,raw,out,code,raw_run,raw_artifact):
+    sys.path.insert(0,str(code))
+    os.environ["IMPERIAL_RESEARCH_VERSION"]=VERSION
+    from imperial_archive_collect import verify_existing,date_window
+    import benchmark_trends_metrics as bench
+    from trends_normalize import ANALYSIS_REVISION
+    assert ANALYSIS_REVISION==VERSION
+    manifest=verify_existing(raw,year)
+    first,last=date_window(year)
+    excluded=Counter();original=bench.prepare_meeting
+    def audited(meeting,tokenizer):
+        row=original(meeting,tokenizer)
+        excluded.update(row["excluded"])
+        return row
+    bench.prepare_meeting=audited
+    with tempfile.TemporaryDirectory(prefix="imperial-id-batch-") as work:
+        bench.run(first,last,Path(work),out,raw_archive=raw,source_snapshot=manifest)
+    report=read(out/"summary.json");public=out/"public";index=read(public/"index.json")
+    assert index["analysis_revision"]==report["normalization"]["version"]==VERSION
+    assert report["source_mode"]=="archive" and report["api_requests"]==0
+    assert (report["meetings"],report["speech_records"])==(manifest["meetings"],manifest["speech_records"])
+    assert report["analyzed_speeches"]+sum(excluded.values())==manifest["speech_records"]
+    # Only aggregate output and source references are retained.
+    words=read(public/"words/index.json")
+    blocked_by_label=Counter()
+    for (label,surface,pos),count in engine.BLOCKED.items():blocked_by_label[label]+=count
+    provenance={"series":"ID","version":VERSION,"base_rules_blob":ENGINE_BLOB, "previous_rules_blob":ID6_BLOB, "id5_rules_blob":ID5_BLOB, "rules_blob":git_blob_hash(Path(engine.__file__)), "context_audit_run":engine.CONTEXT_AUDIT_RUN,
+                "workflow_commit":os.environ.get("GITHUB_SHA"),"source_run":raw_run,
+                "source_artifact":raw_artifact,"source_manifest_sha256":hashlib.sha256((raw/"manifest.json").read_bytes()).hexdigest()}
+    report["research"]=provenance
+    engine.write_json(out/"summary.json",report)
+    audit={"year":year,"version":VERSION,"meetings":manifest["meetings"],"speech_records":manifest["speech_records"],
+           "raw_gzip_bytes":manifest["raw_gzip_bytes"],"analyzed_speeches":report["analyzed_speeches"],
+           "excluded":dict(excluded),"baseline_tokens":report["baseline_tokens"],"retained_words":index["word_count"],
+           "blocked_morphemes":sum(engine.BLOCKED.values()),"blocked_by_label":dict(blocked_by_label),
+           "blocked_forms":engine.serialize_counter(engine.BLOCKED),"observed_forms":engine.serialize_counter(engine.OBSERVED),
+           "top_frequent":overview(index["top_frequent"]),"top_phrases":overview(index["top_phrases"]),
+           "top_widespread":overview(index["top_widespread_meetings"]),
+           "top_sources":source_examples(public,index,index["top_frequent"]),
+           "phrase_sources":source_examples(public,index,index["top_phrases"]),
+           "search_watch":{r[0]:r[1] for r in words if r[0] in engine.SEARCH_WATCH},
+           "monthly":manifest["months"],"diagnostics":report["normalization"]["diagnostics"],"provenance":provenance}
+    assert not (engine.ID3_RANK_ONLY|engine.ID4_RANK_ONLY|engine.ID5_RANK_ONLY|engine.ID6_RANK_ONLY|engine.ID7_RANK_ONLY)&{r["word"] for r in audit["top_frequent"]+audit["top_phrases"]}
+    engine.write_json(out/"year-audit.json",audit)
+    print("ID_BATCH_YEAR "+json.dumps({k:v for k,v in audit.items() if k in {"year","version","meetings","speech_records","analyzed_speeches","baseline_tokens","retained_words","blocked_morphemes"}},ensure_ascii=False),flush=True)
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--year",type=int,required=True)
+    p.add_argument("--raw",type=Path,required=True)
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--raw-run",type=int,required=True)
+    p.add_argument("--raw-artifact",required=True)
+    p.add_argument("--code",type=Path)
+    args=p.parse_args()
+    assert 1890<=args.year<=1947
+    if args.code:
+        one(args.year,args.raw,args.output,args.code,args.raw_run,args.raw_artifact);return
+    repo=Path(__file__).resolve().parents[1]
+    engine.self_test()
+    rules=repo/"research/imperial-diet/imperial_runner.py"
+    assert git_blob_hash(rules)==ENGINE_BLOB,"Unexpected change to ID-0.4.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id5_policy.py")==ID5_BLOB,"Unexpected change to ID-0.5.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id6_policy.py")==ID6_BLOB,"Unexpected change to ID-0.6.0 rules"
+    with tempfile.TemporaryDirectory(prefix="id-batch-code-") as work:
+        code=Path(work)/VERSION
+        engine.stage_code(repo/"scripts",code,VERSION)
+        subprocess.run([sys.executable,str(Path(__file__).resolve()),"--year",str(args.year),
+                        "--raw",str(args.raw.resolve()),"--output",str(args.output.resolve()),
+                        "--raw-run",str(args.raw_run),"--raw-artifact",args.raw_artifact,"--code",str(code)],check=True)
+
+if __name__=="__main__":
+    main()
