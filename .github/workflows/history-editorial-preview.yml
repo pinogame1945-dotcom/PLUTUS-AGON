@@ -1,0 +1,66 @@
+name: AGON v6 editorial preview
+on:
+  push:
+    branches: [history-editorial-v1]
+    paths:
+      - '.github/triggers/history-editorial-preview.txt'
+permissions:
+  contents: write
+concurrency:
+  group: agon-history-editorial-preview
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build preview from exact v6 data and validate editorial claims' ranking links
+        run: |
+          mkdir -p preview-site
+          cp -r history-v6/data preview-site/
+          cp history-editorial-ui/* preview-site/
+          python history-editorial-tools/history_explore.py --site preview-site
+          python history-editorial-tools/build_editorial.py --site preview-site --source history-v6/explanations
+          node --check preview-site/history.js
+          node --check preview-site/explorer.js
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/agon-ui" --no-save --no-package-lock playwright-core@1.54.2
+      - name: Test all three user-facing flows at four viewport widths
+        env:
+          NODE_PATH: ${{ runner.temp }}/agon-ui/node_modules
+          UI_SCREENSHOT_DIR: ${{ runner.temp }}/agon-editorial-screenshots
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node history-editorial-tools/test_history_preview_browser.js
+          node history-editorial-tools/test_history_explore_browser.js
+          node history-editorial-tools/test_editorial_browser.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agon-v6-editorial-screenshots
+          path: ${{ runner.temp }}/agon-editorial-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Store verified preview (never overwrite)
+        run: |
+          set -euo pipefail
+          branch=history-preview-v6-editorial-v1-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            echo "Refusing to replace existing preview branch" >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add -f preview-site/
+          git commit -m "data: verified AGON v6 editorial preview"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "SNAPSHOT_SHA=$(git rev-parse HEAD)"
