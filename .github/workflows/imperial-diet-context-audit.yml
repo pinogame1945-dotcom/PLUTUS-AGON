@@ -37,11 +37,11 @@ jobs:
           from trends_core import clean_speech, chunks, month_ranges, SudachiTerms
           from trends_archive import load_month
           from trends_normalize import modern_spelling
-          from imperial_runner import check_raw
+          from imperial_runner import check_raw, HISTORICAL_SURFACES
           raw=Path("raw")
           check_raw(raw)
-          targets=set("致 置き 辯 本員 御座 甚 至り 護 說明 賛成 規則 動議 予算 議会 議院 修正 投票 反対 議場 本員ハ 就イテハ 是レハ 併シナガラ 直チニ ニナツテ居 存ジマス ハ如何 於テモ 如キハ 不都合 就イテ".split())
-          literals=set("本員ハ 就イテハ 是レハ 併シナガラ 直チニ ニナツテ居 存ジマス ハ如何 於テモ 如キハ".split())
+          targets=set("馬手 ヘテ 存 ニナツテ イト デモ トシテ カラ レハ ヘマス ンデ イテハ デアルト 問い ニシテ 持ち伝 於キマシテハ 同県同国 望ミマス 於キマシテ 云ヘバ 就キマシテハ 先キニ 答え辯 申シマスガ 座リマスカラ ムヲ得 ノコトニ就 スルコトヲ得 本員蛾 座リマスガ 內務省 説明".split())
+          literals=set("ニナツテ トシテ 於キマシテハ 望ミマス 於キマシテ 云ヘバ 就キマシテハ 先キニ 申シマスガ 座リマスカラ ムヲ得 ノコトニ就 スルコトヲ得 座リマスガ 內務省".split())
           forms=defaultdict(Counter)
           contexts=defaultdict(Counter)
           samples=defaultdict(list)
@@ -49,6 +49,7 @@ jobs:
           literal_counts=Counter()
           literal_samples=defaultdict(list)
           literal_seen=defaultdict(set)
+          span_counts=Counter();span_samples=defaultdict(list);span_seen=defaultdict(set)
           tok=SudachiTerms()
           def snippet(body,a,b):
               return body[max(0,a-15):a]+"【"+body[a:b]+"】"+body[b:b+15]
@@ -60,8 +61,10 @@ jobs:
                       if reason:continue
                       for original in chunks(body):
                           part=modern_spelling(original)
+                          for a,b in HISTORICAL_SURFACES.items():part=part.replace(a,b)
                           assert len(part)==len(original)
-                          for item in tok.engine.tokenize(part,tok.mode):
+                          items=list(tok.engine.tokenize(part,tok.mode))
+                          for item in items:
                               label=item.normalized_form()
                               if label not in targets:continue
                               pos="/".join(item.part_of_speech())
@@ -69,10 +72,22 @@ jobs:
                               a,b=item.begin(),item.end()
                               surface=item.surface()
                               forms[label][(surface,original[a:b],pos)]+=1
-                              contexts[label][(surface,part[b:b+3])]+=1
+                              contexts[label][(surface,part[max(0,a-3):a]+"|"+part[b:b+3])]+=1
                               if m["issueID"] not in meetings[label] and len(samples[label])<4:
                                   meetings[label].add(m["issueID"])
                                   samples[label].append({"source":speech["speechID"],"url":speech.get("speechURL"),"context":snippet(original,a,b),"surface":surface,"pos":pos})
+                          # Diagnostic only: adjacent noun sequences can expose compound artifacts.
+                          for i,item in enumerate(items):
+                              if item.part_of_speech()[0]!="名詞":continue
+                              word=item.normalized_form()
+                              for other in items[i+1:i+6]:
+                                  if other.part_of_speech()[0]!="名詞":break
+                                  word+=other.normalized_form()
+                                  if word not in targets:continue
+                                  span_counts[word]+=1
+                                  if m["issueID"] not in span_seen[word] and len(span_samples[word])<4:
+                                      span_seen[word].add(m["issueID"])
+                                      span_samples[word].append({"source":speech["speechID"],"url":speech.get("speechURL"),"context":snippet(original,item.begin(),other.end()),"form":part[item.begin():other.end()]})
                           for label in literals:
                               start=0
                               while True:
@@ -88,7 +103,8 @@ jobs:
               audit[label]={"noun_occurrences":sum(forms[label].values()),
                             "forms":[{"surface":a,"original":b,"pos":p,"count":n} for (a,b,p),n in forms[label].most_common(12)],
                             "following":[{"surface":s,"next":t,"count":n} for (s,t),n in contexts[label].most_common(12)],
-                            "examples":samples[label],"literal_occurrences":literal_counts[label],"literal_examples":literal_samples[label]}
+                            "examples":samples[label],"literal_occurrences":literal_counts[label],"literal_examples":literal_samples[label],
+                            "adjacent_noun_occurrences":span_counts[label],"adjacent_noun_examples":span_samples[label]}
           Path("context-results").mkdir()
           Path("context-results/audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
           for label,data in audit.items():
@@ -96,7 +112,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: imperial-diet-1890-context-audit
+          name: imperial-diet-1890-context-audit-id4
           path: context-results/
           retention-days: 30
           if-no-files-found: error
