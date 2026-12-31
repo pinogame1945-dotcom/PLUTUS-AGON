@@ -98,7 +98,7 @@ jobs:
       - name: Checkout verified standalone history preview
         uses: actions/checkout@v4
         with:
-          ref: 16d318639bf8fff571e6f3940d0f27a8b063f340
+          ref: f1a27341812693024b06fc9b345b1e5a44970b8d
           path: _history_snapshot
           persist-credentials: false
       - name: Prepare static site
