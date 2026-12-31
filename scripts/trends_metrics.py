@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 
 from trends_core import SudachiTerms, chunks, normalize_term, analyze_meeting, archive_bytes, rate, write_atomic
 from trends_experiment import agenda_eligible, piece_form
+from trends_stopwords import content_term, rankable, boundary_filler, RESTORED_TOPICS
 from trends_normalize import (ALIASES,MAX_WIDTH,PROTECTED,NOMINAL_SUFFIXES,candidate,normalized_spans,canonical,
                               modern_spelling,lexical_topic_phrase,SURFACE_VARIANTS)
 
@@ -45,7 +46,7 @@ EXTERNAL_ROLES={"参考人","証人","公述人"}
 
 
 def eligible(word):
-    return agenda_eligible(word) and word not in EXTRA_STOP and word not in DEBATE_STOP
+    return (word in RESTORED_TOPICS or agenda_eligible(word)) and word not in EXTRA_STOP and word not in DEBATE_STOP and content_term(word)
 
 
 def compound_candidate(parts):
@@ -108,6 +109,10 @@ class MetricsTerms(SudachiTerms):
                 term=normalize_term(normalized)
                 if term is not None:baseline.append(term)
                 piece=piece_form(normalized)
+                # Do not join a standalone discourse filler to a neighboring
+                # noun (e.g. いま政府). The baseline has already been counted.
+                if boundary_filler(normalized,term,piece):
+                    flush();continue
                 if piece is None:
                     flush()
                     if term and eligible(term):
@@ -285,12 +290,14 @@ def collect_metrics(paths,retained,readings,month_keys=()):
         profiles=[]
         for k,c in sorted(counters.items()):
             n_tokens=denominators[k]
+            ranked=sorted(((w,n) for w,n in c.items() if rankable(w)),key=lambda x:(-x[1],x[0]))[:30]
             profile={**label(k),"tokens":n_tokens,
-                     "terms":[{"word":w,"count":n,"per_10000":rate(n,n_tokens)} for w,n in c.most_common(30)]}
+                     "terms":[{"word":w,"count":n,"per_10000":rate(n,n_tokens)} for w,n in ranked]}
             if distinctive:
                 candidates=[]
                 if n_tokens>=1000 and tokens>n_tokens:
                     for w,n in c.items():
+                        if not rankable(w):continue
                         other=rows[w]["count"]-n
                         if n<5 or other<20:continue
                         lift=(n/n_tokens)/(other/(tokens-n_tokens))
@@ -311,7 +318,7 @@ def collect_metrics(paths,retained,readings,month_keys=()):
 def summary(result,chosen,pruned,counts,*,phrase_words):
     rows=result["words"]
     def top(key,limit=50,where=lambda w:True):
-        selected=sorted((r for w,r in rows.items() if where(w)),key=lambda x:tuple(-x[y] for y in key)+(x["word"],))[:limit]
+        selected=sorted((r for w,r in rows.items() if rankable(w) and where(w)),key=lambda x:tuple(-x[y] for y in key)+(x["word"],))[:limit]
         return [{k:r[k] for k in ("word","count","per_10000","speech_count","meeting_count","member_count","caucus_count","meeting_type_count")} for r in selected]
     return {"baseline_tokens":result["tokens"],"candidate_count":len(counts),
             "terms_min_count":MIN_TERM_COUNT,"suppressed_count":len(pruned),"retained_count":len(chosen),
@@ -322,4 +329,5 @@ def summary(result,chosen,pruned,counts,*,phrase_words):
             "phrase_candidates":top(["count"],where=lambda word:word in phrase_words),
             "suppressed":sorted(({"word":word,**r} for word,r in pruned.items()),key=lambda x:(-x["count"],x["word"]))[:100],
             "method":"会議録の会派記載がある発言者について氏名・読みで同定。会派名は会議録記載の正式ラベルを区別。未記載・参考人等を議員数に算入しない。会議種別は院と会議名。明示的な略称辞書を用い、同一正規語の重複する形態素範囲は一件に統合。連続名詞2〜6語（4語以上は名称・法令等の語尾で制限）。85%以上が保持される長い語に含まれ、当該長い語の外での単独形態素の出現が5%以下で、保護語でない候補のみ除外。全体20回以上の語の集計。"}
+
 
