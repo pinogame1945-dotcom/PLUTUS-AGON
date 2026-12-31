@@ -1,0 +1,141 @@
+name: Imperial Diet ID-0.8.0 1920s holdout normalization
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-id8-holdout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id8-holdout
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      first: ${{ steps.plan.outputs.first }}
+      last: ${{ steps.plan.outputs.last }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'aaec5858f5fa63d3758cc9244244e85092ae117b'
+      - name: Preflight policy and staging tests
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python - <<'PY'
+          import tempfile
+          from pathlib import Path
+          import imperial_id8_policy as p
+          import py_compile, subprocess, sys
+          p.self_test()
+          py_compile.compile("scripts/imperial_id8_batch.py",doraise=True)
+          py_compile.compile("scripts/imperial_id8_review.py",doraise=True)
+          with tempfile.TemporaryDirectory() as d:
+              target=Path(d)/"stage"
+              p.stage_code(Path("scripts"),target,p.VERSION)
+              for n in ("trends_normalize.py","trends_metrics.py","trends_stopwords.py","trends_public.py","benchmark_trends_metrics.py"):
+                  py_compile.compile(str(target/n),doraise=True)
+              subprocess.run([sys.executable,"-c", "from trends_stopwords import rankable,display_rankable,content_term,DISPLAY_ONLY_STOP; assert DISPLAY_ONLY_STOP=={\"マス\",\"デモ\"}; assert all(content_term(w) and not display_rankable(w) for w in DISPLAY_ONLY_STOP); assert all(display_rankable(w)==rankable(w) for w in (\"鱒\",\"デモ行進\",\"普通選挙\",\"鉄道\"))"],cwd=target,check=True)
+          PY
+      - name: Plan exactly one ten-year block and resolve verified archive origins
+        id: plan
+        env:
+          FIRST: '1920'
+          RAW_RUN: '53004426248'
+        run: |
+          python - <<'PY'
+          import json,os
+          first=int(os.environ["FIRST"]);raw_run=int(os.environ["RAW_RUN"])
+          assert first==1920
+          last=first+9
+          pilot={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          include=[]
+          for year in range(first,last+1):
+              run,name=pilot.get(year,(raw_run,f"imperial-diet-raw-{year}-full"))
+              include.append({"year":year,"raw_run":str(run),"raw_artifact":name})
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("matrix="+json.dumps({"include":include},separators=(",",":"))+"\n")
+              f.write(f"first={first}\nlast={last}\n")
+          PY
+      - name: Await completed verified archive artifacts if collector is still running
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,json,subprocess,time
+          repo=os.environ["GITHUB_REPOSITORY"]
+          required={53004426248:{f"imperial-diet-raw-{y}-full" for y in range(1920,1930) if y!=1925},
+                    53001949129:{"imperial-diet-raw-1925-research"}}
+          for attempt in range(60):
+              missing=set()
+              for run,names in required.items():
+                  pages=subprocess.check_output(["gh","api","--paginate","--slurp",f"repos/{repo}/actions/runs/{run}/artifacts?per_page=100"],text=True)
+                  found={a["name"] for p in json.loads(pages) for a in p["artifacts"] if not a["expired"] and a["size_in_bytes"]>0}
+                  missing.update(names-found)
+              if not missing:
+                  print("All ten source archives are available",flush=True)
+                  break
+              print("Waiting for verified archive artifacts: "+", ".join(sorted(missing)),flush=True)
+              time.sleep(15)
+          else:
+              raise SystemExit("One or more source archives have not arrived; no partial decade passed off as complete")
+          PY
+  normalize:
+    needs: plan
+    name: ID-0.8.0 — ${{ matrix.year }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'aaec5858f5fa63d3758cc9244244e85092ae117b'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download verified archive without new NDL requests
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.raw_artifact }}
+          run-id: ${{ matrix.raw_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Normalize complete year using integrated ID-0.8.0
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id8_batch.py --year ${{ matrix.year }} --raw raw --output normalized --raw-run ${{ matrix.raw_run }} --raw-artifact '${{ matrix.raw_artifact }}'
+      - name: Store year research aggregate and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.8.0-year-${{ matrix.year }}
+          path: normalized/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  compare:
+    needs: [plan, normalize]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'aaec5858f5fa63d3758cc9244244e85092ae117b'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.8.0-year-*
+          path: batch
+      - name: Verify ten complete same-policy holdout years and summarize rankings
+        run: python scripts/imperial_id8_review.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.8.0-holdout-1920-1929
+          path: batch-review/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
