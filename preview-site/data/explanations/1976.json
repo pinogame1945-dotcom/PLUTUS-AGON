@@ -1,1 +1,1881 @@
-{"year":1976,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"ロッキード事件と政治の説明責任","summary":"ロッキード・捜査・児玉・三木が目立つ。航空機の取引問題を契機に国会の調査と政治倫理が問われた。","period":{"from":"1976-01-01","until":"1976-12-31"},"source_rank_count":100,"themes":[{"title":"ロッキード事件","body":"米国の航空機メーカーの取引に関わるロッキード事件が日本の政治問題となった。国会で追及が続き、刑事捜査も進められた。個人名の多さは結論や責任の認定を意味しない。","ranked_words":[{"word":"ロッキード","rank":1,"count":8851,"lift":41.024724,"source_candidates":[{"date":"1976-09-28","speaker":"上田哲","count":33,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"},{"date":"1976-10-15","speaker":"稻葉修","count":26,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-10-15","speaker":"稻葉修","count":26,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"}]},{"word":"児玉","rank":3,"count":3485,"lift":36.883163,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":16,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-08-04","speaker":"神谷信之助","count":15,"url":"https://kokkai.ndl.go.jp/txt/107713814X02019760804/264"},{"date":"1976-08-10","speaker":"神谷信之助","count":15,"url":"https://kokkai.ndl.go.jp/txt/107713814X02119760810/177"}]},{"word":"三木","rank":4,"count":4281,"lift":16.294738,"source_candidates":[{"date":"1976-09-28","speaker":"春日一幸","count":20,"url":"https://kokkai.ndl.go.jp/txt/107805254X00519760928/17"},{"date":"1976-01-26","speaker":"山口鶴男","count":19,"url":"https://kokkai.ndl.go.jp/txt/107705254X00319760126/9"},{"date":"1976-09-28","speaker":"上田哲","count":18,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"}]},{"word":"全日空","rank":5,"count":3380,"lift":30.031074,"source_candidates":[{"date":"1976-07-08","speaker":"安原美穂","count":15,"url":"https://kokkai.ndl.go.jp/txt/107703814X01419760708/3"},{"date":"1976-07-22","speaker":"近江巳記夫","count":14,"url":"https://kokkai.ndl.go.jp/txt/107703814X01719760722/163"},{"date":"1976-10-15","speaker":"稻葉修","count":13,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"}]},{"word":"丸紅","rank":7,"count":2271,"lift":29.549189,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":14,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-10-15","speaker":"稻葉修","count":13,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-03-03","speaker":"青柳盛雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/107705206X00319760303/28"}]},{"word":"ロッキード問題","rank":14,"count":1686,"lift":25.370438,"source_candidates":[{"date":"1976-04-07","speaker":"三木武夫","count":10,"url":"https://kokkai.ndl.go.jp/txt/107705261X02619760407/2"},{"date":"1976-02-27","speaker":"三木武夫","count":6,"url":"https://kokkai.ndl.go.jp/txt/107705254X00819760227/14"},{"date":"1976-04-08","speaker":"三木武夫","count":6,"url":"https://kokkai.ndl.go.jp/txt/107705261X02719760408/100"}]},{"word":"ロッキード事件","rank":16,"count":2010,"lift":14.379976,"source_candidates":[{"date":"1976-09-24","speaker":"三木武夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/107805254X00319760924/3"},{"date":"1976-09-24","speaker":"三木武夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/107815254X00419760924/6"},{"date":"1976-09-28","speaker":"金子満広","count":9,"url":"https://kokkai.ndl.go.jp/txt/107805254X00519760928/3"}]},{"word":"ロッキード社","rank":20,"count":1561,"lift":17.310312,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":17,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-10-15","speaker":"稻葉修","count":17,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-08-10","speaker":"神谷信之助","count":10,"url":"https://kokkai.ndl.go.jp/txt/107713814X02119760810/177"}]},{"word":"田中","rank":22,"count":3646,"lift":4.183913,"source_candidates":[{"date":"1976-07-21","speaker":"橋本敦","count":15,"url":"https://kokkai.ndl.go.jp/txt/107713814X01619760721/154"},{"date":"1976-09-01","speaker":"神谷信之助","count":12,"url":"https://kokkai.ndl.go.jp/txt/107713814X02719760901/153"},{"date":"1976-01-16","speaker":"久保亘","count":11,"url":"https://kokkai.ndl.go.jp/txt/107714103X00219760116/89"}]},{"word":"事件","rank":34,"count":9672,"lift":1.891378,"source_candidates":[{"date":"1976-10-07","speaker":"平井卓志","count":32,"url":"https://kokkai.ndl.go.jp/txt/107815206X00119761007/12"},{"date":"1976-03-02","speaker":"小澤文雄","count":31,"url":"https://kokkai.ndl.go.jp/txt/107704209X00319760302/11"},{"date":"1976-05-13","speaker":"貞家克己","count":27,"url":"https://kokkai.ndl.go.jp/txt/107704889X00719760513/152"}]},{"word":"疑惑","rank":37,"count":2385,"lift":4.398492,"source_candidates":[{"date":"1976-08-11","speaker":"矢田部理","count":9,"url":"https://kokkai.ndl.go.jp/txt/107713814X02219760811/40"},{"date":"1976-08-25","speaker":"神谷信之助","count":9,"url":"https://kokkai.ndl.go.jp/txt/107713814X02519760825/199"},{"date":"1976-09-28","speaker":"上田哲","count":9,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"}]}],"sources":[{"label":"国会会議録・「ロッキード」の代表発言候補（1976-09-28 上田哲）","url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2","kind":"related_record"},{"label":"国会会議録・「児玉」の代表発言候補（1976-10-15 稻葉修）","url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5","kind":"related_record"}]},{"title":"議会の調査と検察","body":"事件解明をめぐって議会の国政調査権と司法手続の関係が問われた。刑事上の責任と政治家の道義的・政治的責任を区別する議論が目立つ。","ranked_words":[{"word":"捜査","rank":2,"count":9205,"lift":5.389812,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":44,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-10-15","speaker":"稻葉修","count":43,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-09-28","speaker":"上田哲","count":21,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"}]},{"word":"解明","rank":8,"count":3967,"lift":7.071293,"source_candidates":[{"date":"1976-08-11","speaker":"野々山一三","count":14,"url":"https://kokkai.ndl.go.jp/txt/107713814X02219760811/32"},{"date":"1976-09-24","speaker":"三木武夫","count":14,"url":"https://kokkai.ndl.go.jp/txt/107815254X00419760924/6"},{"date":"1976-09-24","speaker":"三木武夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/107805254X00319760924/3"}]},{"word":"証言","rank":10,"count":3754,"lift":6.761048,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":17,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-10-15","speaker":"稻葉修","count":17,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-06-02","speaker":"田中伊三次","count":10,"url":"https://kokkai.ndl.go.jp/txt/107703814X00419760602/37"}]},{"word":"証人","rank":25,"count":3232,"lift":4.425249,"source_candidates":[{"date":"1976-06-24","speaker":"剱木亨弘","count":15,"url":"https://kokkai.ndl.go.jp/txt/107713814X00819760624/3"},{"date":"1976-06-15","speaker":"剱木亨弘","count":14,"url":"https://kokkai.ndl.go.jp/txt/107713814X00519760615/4"},{"date":"1976-06-30","speaker":"剱木亨弘","count":14,"url":"https://kokkai.ndl.go.jp/txt/107713814X01119760630/4"}]},{"word":"捜査当局","rank":26,"count":1450,"lift":15.367549,"source_candidates":[{"date":"1976-09-07","speaker":"黒柳明","count":7,"url":"https://kokkai.ndl.go.jp/txt/107713814X02819760907/7"},{"date":"1976-09-08","speaker":"松浦利尚","count":7,"url":"https://kokkai.ndl.go.jp/txt/107703814X02919760908/42"},{"date":"1976-07-21","speaker":"黒柳明","count":6,"url":"https://kokkai.ndl.go.jp/txt/107713814X01619760721/99"}]},{"word":"真相","rank":29,"count":1960,"lift":7.231732,"source_candidates":[{"date":"1976-09-28","speaker":"上田哲","count":15,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"},{"date":"1976-04-07","speaker":"三木武夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/107705261X02619760407/2"},{"date":"1976-07-07","speaker":"松永光","count":9,"url":"https://kokkai.ndl.go.jp/txt/107703814X01319760707/4"}]},{"word":"検察当局","rank":40,"count":1258,"lift":9.787043,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":7,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/11"},{"date":"1976-08-27","speaker":"久保亘","count":6,"url":"https://kokkai.ndl.go.jp/txt/107713814X02619760827/146"},{"date":"1976-09-07","speaker":"三治重信","count":5,"url":"https://kokkai.ndl.go.jp/txt/107713814X02819760907/92"}]},{"word":"検察","rank":41,"count":2330,"lift":4.112013,"source_candidates":[{"date":"1976-03-04","speaker":"近松昌三","count":11,"url":"https://kokkai.ndl.go.jp/txt/107715206X00319760304/7"},{"date":"1976-10-19","speaker":"橋本敦","count":11,"url":"https://kokkai.ndl.go.jp/txt/107815206X00319761019/147"},{"date":"1976-10-22","speaker":"秦野章","count":11,"url":"https://kokkai.ndl.go.jp/txt/107813814X00419761022/130"}]},{"word":"尋問","rank":45,"count":1116,"lift":10.523536,"source_candidates":[{"date":"1976-10-15","speaker":"稻葉修","count":10,"url":"https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"},{"date":"1976-10-15","speaker":"稻葉修","count":10,"url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"},{"date":"1976-07-07","speaker":"松永光","count":8,"url":"https://kokkai.ndl.go.jp/txt/107703814X01319760707/4"}]},{"word":"道義的責任","rank":49,"count":751,"lift":18.003748,"source_candidates":[{"date":"1976-09-07","speaker":"橋本敦","count":7,"url":"https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"},{"date":"1976-10-12","speaker":"安原美穂","count":7,"url":"https://kokkai.ndl.go.jp/txt/107813814X00219761012/14"},{"date":"1976-08-26","speaker":"松本善明","count":6,"url":"https://kokkai.ndl.go.jp/txt/107703814X02619760826/121"}]},{"word":"喚問","rank":64,"count":1118,"lift":6.742483,"source_candidates":[{"date":"1976-08-26","speaker":"坂井弘一","count":8,"url":"https://kokkai.ndl.go.jp/txt/107703814X02619760826/123"},{"date":"1976-03-04","speaker":"秦野章","count":7,"url":"https://kokkai.ndl.go.jp/txt/107713968X00319760304/40"},{"date":"1976-07-14","speaker":"沖本泰幸","count":7,"url":"https://kokkai.ndl.go.jp/txt/107705206X01519760714/292"}]},{"word":"国政調査権","rank":74,"count":790,"lift":10.173359,"source_candidates":[{"date":"1976-05-20","speaker":"峯山昭範","count":15,"url":"https://kokkai.ndl.go.jp/txt/107714889X00619760520/329"},{"date":"1976-05-04","speaker":"野々山一三","count":9,"url":"https://kokkai.ndl.go.jp/txt/107715261X00819760504/80"},{"date":"1976-09-28","speaker":"上田哲","count":9,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"}]},{"word":"政治的道義的","rank":98,"count":550,"lift":11.563538,"source_candidates":[{"date":"1976-09-07","speaker":"橋本敦","count":7,"url":"https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"},{"date":"1976-08-26","speaker":"松本善明","count":6,"url":"https://kokkai.ndl.go.jp/txt/107703814X02619760826/121"},{"date":"1976-06-23","speaker":"稻葉修","count":5,"url":"https://kokkai.ndl.go.jp/txt/107703814X01019760623/86"}]}],"sources":[{"label":"国会会議録・「捜査」の代表発言候補（1976-10-15 稻葉修）","url":"https://kokkai.ndl.go.jp/txt/107813814X00319761015/5","kind":"related_record"},{"label":"国会会議録・「解明」の代表発言候補（1976-08-11 野々山一三）","url":"https://kokkai.ndl.go.jp/txt/107713814X02219760811/32","kind":"related_record"}]},{"title":"交通・公共料金と経済","body":"大きな政治事件の陰で、国鉄の経営や運賃改定、不況と財政の問題も続いた。事件の年であっても国会の議題は一つではない。","ranked_words":[{"word":"国鉄","rank":6,"count":9614,"lift":3.164298,"source_candidates":[{"date":"1976-05-11","speaker":"松本忠助","count":68,"url":"https://kokkai.ndl.go.jp/txt/107705254X01719760511/49"},{"date":"1976-10-08","speaker":"松本忠助","count":68,"url":"https://kokkai.ndl.go.jp/txt/107803830X00419761008/360"},{"date":"1976-05-18","speaker":"村木啓介","count":48,"url":"https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"}]},{"word":"値上げ","rank":12,"count":5675,"lift":3.757909,"source_candidates":[{"date":"1976-10-07","speaker":"工藤芳郎","count":34,"url":"https://kokkai.ndl.go.jp/txt/107803856X00119761007/12"},{"date":"1976-10-29","speaker":"井上美代","count":24,"url":"https://kokkai.ndl.go.jp/txt/107813856X00119761029/14"},{"date":"1976-05-18","speaker":"村木啓介","count":22,"url":"https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"}]},{"word":"料金","rank":19,"count":6309,"lift":2.908298,"source_candidates":[{"date":"1976-10-25","speaker":"植草益","count":46,"url":"https://kokkai.ndl.go.jp/txt/107814821X00119761025/18"},{"date":"1976-10-07","speaker":"田中昭二","count":38,"url":"https://kokkai.ndl.go.jp/txt/107804816X00319761007/411"},{"date":"1976-03-05","speaker":"阿部未喜男","count":34,"url":"https://kokkai.ndl.go.jp/txt/107705254X01019760305/9"}]},{"word":"赤字","rank":32,"count":5900,"lift":2.460479,"source_candidates":[{"date":"1976-10-07","speaker":"工藤芳郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/107803856X00119761007/12"},{"date":"1976-02-09","speaker":"渡辺佐平","count":19,"url":"https://kokkai.ndl.go.jp/txt/107705262X00219760209/40"},{"date":"1976-10-08","speaker":"松本忠助","count":19,"url":"https://kokkai.ndl.go.jp/txt/107803830X00419761008/154"}]},{"word":"不況","rank":42,"count":2870,"lift":3.407173,"source_candidates":[{"date":"1976-10-14","speaker":"遠藤政夫","count":19,"url":"https://kokkai.ndl.go.jp/txt/107814410X00219761014/114"},{"date":"1976-01-27","speaker":"吉武恵市","count":18,"url":"https://kokkai.ndl.go.jp/txt/107715254X00319760127/9"},{"date":"1976-05-20","speaker":"大平正芳","count":17,"url":"https://kokkai.ndl.go.jp/txt/107714629X01019760520/9"}]},{"word":"公債","rank":43,"count":2934,"lift":3.344855,"source_candidates":[{"date":"1976-02-09","speaker":"渡辺佐平","count":77,"url":"https://kokkai.ndl.go.jp/txt/107705262X00219760209/40"},{"date":"1976-05-22","speaker":"館龍一郎","count":40,"url":"https://kokkai.ndl.go.jp/txt/107714646X00119760522/4"},{"date":"1976-05-14","speaker":"栗林卓司","count":28,"url":"https://kokkai.ndl.go.jp/txt/107715254X01119760514/62"}]},{"word":"景気","rank":48,"count":4088,"lift":2.456838,"source_candidates":[{"date":"1976-04-09","speaker":"山村新治郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/107705254X01219760409/7"},{"date":"1976-01-27","speaker":"小柳勇","count":21,"url":"https://kokkai.ndl.go.jp/txt/107715254X00319760127/2"},{"date":"1976-05-08","speaker":"八木一郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/107715254X00819760508/4"}]},{"word":"運輸","rank":56,"count":5774,"lift":1.956964,"source_candidates":[{"date":"1976-06-02","speaker":"木村睦男","count":18,"url":"https://kokkai.ndl.go.jp/txt/107703814X00419760602/10"},{"date":"1976-02-27","speaker":"阿部昭吾","count":15,"url":"https://kokkai.ndl.go.jp/txt/107705261X01819760227/289"},{"date":"1976-03-02","speaker":"木村睦男","count":12,"url":"https://kokkai.ndl.go.jp/txt/107703830X00219760302/2"}]},{"word":"運賃","rank":63,"count":2997,"lift":2.652027,"source_candidates":[{"date":"1976-10-07","speaker":"高橋秀雄","count":35,"url":"https://kokkai.ndl.go.jp/txt/107803856X00119761007/2"},{"date":"1976-10-29","speaker":"清水義汎","count":35,"url":"https://kokkai.ndl.go.jp/txt/107813856X00119761029/8"},{"date":"1976-05-18","speaker":"村木啓介","count":29,"url":"https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"}]},{"word":"国債","rank":75,"count":3423,"lift":2.319862,"source_candidates":[{"date":"1976-09-28","speaker":"上田哲","count":40,"url":"https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"},{"date":"1976-05-10","speaker":"中村俊男","count":38,"url":"https://kokkai.ndl.go.jp/txt/107704629X01019760510/89"},{"date":"1976-10-13","speaker":"伊部恭之助","count":36,"url":"https://kokkai.ndl.go.jp/txt/107814629X00419761013/2"}]},{"word":"物価","rank":95,"count":5035,"lift":1.768743,"source_candidates":[{"date":"1976-05-13","speaker":"福田赳夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/107705063X00619760513/11"},{"date":"1976-07-13","speaker":"福田赳夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/107705063X01019760713/48"},{"date":"1976-07-16","speaker":"田中寿美子","count":16,"url":"https://kokkai.ndl.go.jp/txt/107715061X00119760716/2"}]}],"sources":[{"label":"国会会議録・「国鉄」の代表発言候補（1976-05-11 松本忠助）","url":"https://kokkai.ndl.go.jp/txt/107705254X01719760511/49","kind":"related_record"},{"label":"国会会議録・「値上げ」の代表発言候補（1976-10-07 工藤芳郎）","url":"https://kokkai.ndl.go.jp/txt/107803856X00119761007/12","kind":"related_record"}]},{"title":"航空政策と海洋","body":"航空産業や防衛の国産化、海洋利用をめぐる制度が独立した議題だった。翌年の領海や漁業水域の変更につながる海洋法の議論も現れる。","ranked_words":[{"word":"防衛庁","rank":33,"count":4942,"lift":2.627428,"source_candidates":[{"date":"1976-06-08","speaker":"久保亘","count":13,"url":"https://kokkai.ndl.go.jp/txt/107713814X00319760608/114"},{"date":"1976-05-27","speaker":"箕輪登","count":10,"url":"https://kokkai.ndl.go.jp/txt/107703814X00319760527/8"},{"date":"1976-06-10","speaker":"大出俊","count":10,"url":"https://kokkai.ndl.go.jp/txt/107704889X01119760610/2"}]},{"word":"国産","rank":36,"count":1835,"lift":6.018596,"source_candidates":[{"date":"1976-05-12","speaker":"岡太直","count":10,"url":"https://kokkai.ndl.go.jp/txt/107714103X00619760512/97"},{"date":"1976-05-27","speaker":"箕輪登","count":9,"url":"https://kokkai.ndl.go.jp/txt/107703814X00319760527/8"},{"date":"1976-06-08","speaker":"神谷信之助","count":9,"url":"https://kokkai.ndl.go.jp/txt/107713814X00319760608/286"}]},{"word":"国産化","rank":38,"count":1124,"lift":13.258047,"source_candidates":[{"date":"1976-05-12","speaker":"坂田道太","count":8,"url":"https://kokkai.ndl.go.jp/txt/107714103X00619760512/241"},{"date":"1976-06-01","speaker":"坂田道太","count":8,"url":"https://kokkai.ndl.go.jp/txt/107713814X00219760601/238"},{"date":"1976-04-26","speaker":"坂田道太","count":7,"url":"https://kokkai.ndl.go.jp/txt/107715261X00419760426/413"}]},{"word":"海洋法","rank":59,"count":1080,"lift":7.504441,"source_candidates":[{"date":"1976-10-26","speaker":"及川孝平","count":21,"url":"https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"},{"date":"1976-05-13","speaker":"亀長友義","count":17,"url":"https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"},{"date":"1976-04-28","speaker":"森澤基吉","count":11,"url":"https://kokkai.ndl.go.jp/txt/107705007X00619760428/6"}]},{"word":"海里","rank":65,"count":1673,"lift":4.091358,"source_candidates":[{"date":"1976-03-03","speaker":"伊達宗起","count":23,"url":"https://kokkai.ndl.go.jp/txt/107705007X00319760303/178"},{"date":"1976-05-13","speaker":"亀長友義","count":16,"url":"https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"},{"date":"1976-10-26","speaker":"及川孝平","count":15,"url":"https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"}]},{"word":"防衛","rank":67,"count":7655,"lift":1.72599,"source_candidates":[{"date":"1976-05-11","speaker":"坂田道太","count":17,"url":"https://kokkai.ndl.go.jp/txt/107714889X00319760511/4"},{"date":"1976-07-15","speaker":"坂田道太","count":16,"url":"https://kokkai.ndl.go.jp/txt/107714889X00119760715/84"},{"date":"1976-05-04","speaker":"坂田道太","count":15,"url":"https://kokkai.ndl.go.jp/txt/107715261X00819760504/415"}]},{"word":"国防","rank":68,"count":1990,"lift":3.461053,"source_candidates":[{"date":"1976-05-04","speaker":"内海倫","count":12,"url":"https://kokkai.ndl.go.jp/txt/107715261X00819760504/363"},{"date":"1976-03-02","speaker":"原茂","count":10,"url":"https://kokkai.ndl.go.jp/txt/107704103X00219760302/17"},{"date":"1976-07-15","speaker":"片岡勝治","count":10,"url":"https://kokkai.ndl.go.jp/txt/107714889X00119760715/207"}]},{"word":"石油","rank":69,"count":4162,"lift":2.179541,"source_candidates":[{"date":"1976-05-07","speaker":"中山正暉","count":30,"url":"https://kokkai.ndl.go.jp/txt/107703968X00619760507/32"},{"date":"1976-05-24","speaker":"増田実","count":28,"url":"https://kokkai.ndl.go.jp/txt/107714461X00719760524/4"},{"date":"1976-05-21","speaker":"増田実","count":23,"url":"https://kokkai.ndl.go.jp/txt/107704461X01419760521/23"}]},{"word":"海洋","rank":70,"count":2286,"lift":3.07749,"source_candidates":[{"date":"1976-10-20","speaker":"嶋崎譲","count":33,"url":"https://kokkai.ndl.go.jp/txt/107805077X00319761020/206"},{"date":"1976-10-26","speaker":"及川孝平","count":21,"url":"https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"},{"date":"1976-05-13","speaker":"亀長友義","count":18,"url":"https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"}]},{"word":"航空","rank":89,"count":2712,"lift":2.354622,"source_candidates":[{"date":"1976-06-02","speaker":"木村睦男","count":20,"url":"https://kokkai.ndl.go.jp/txt/107703814X00419760602/10"},{"date":"1976-03-03","speaker":"中村四郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/107704199X00319760303/21"},{"date":"1976-03-05","speaker":"中村四郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/107714199X00319760305/19"}]}],"sources":[{"label":"国会会議録・「防衛庁」の代表発言候補（1976-06-08 久保亘）","url":"https://kokkai.ndl.go.jp/txt/107713814X00319760608/114","kind":"related_record"},{"label":"国会会議録・「国産」の代表発言候補（1976-05-12 岡太直）","url":"https://kokkai.ndl.go.jp/txt/107714103X00619760512/97","kind":"related_record"}]}],"remaining_review_words":[{"word":"振動","rank":9,"count":2344,"lift":16.498952,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高官","rank":11,"count":1812,"lift":31.044402,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"コーチャン","rank":13,"count":1655,"lift":27.604738,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"電話","rank":15,"count":5284,"lift":3.678934,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"灰色","rank":17,"count":1511,"lift":30.010006,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"PXL","rank":18,"count":1822,"lift":14.183505,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"小佐野","rank":21,"count":1743,"lift":13.062348,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"主任","rank":23,"count":1785,"lift":11.363201,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大庭","rank":24,"count":1038,"lift":40.795254,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"トライスター","rank":27,"count":1228,"lift":21.836552,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"対潜","rank":28,"count":1388,"lift":15.511472,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"機種","rank":30,"count":1541,"lift":10.677807,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"法務","rank":31,"count":4594,"lift":2.932635,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"道義的","rank":35,"count":1211,"lift":13.047296,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"多国籍企業","rank":39,"count":992,"lift":15.984381,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"領収証","rank":44,"count":878,"lift":18.793587,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"専門家会議","rank":46,"count":913,"lift":13.649866,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"DC","rank":47,"count":861,"lift":15.23498,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"灰色高官","rank":50,"count":921,"lift":11.201967,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"サイン","rank":51,"count":858,"lift":12.865112,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"譽士夫","rank":52,"count":826,"lift":13.850817,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"児玉譽士夫","rank":53,"count":824,"lift":13.81728,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"若狭","rank":54,"count":679,"lift":21.862699,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"発行","rank":55,"count":3805,"lift":2.404915,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ルート","rank":57,"count":1935,"lift":3.783059,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"究明","rank":58,"count":1952,"lift":3.744393,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"調査権","rank":60,"count":971,"lift":8.72808,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ユニット","rank":61,"count":709,"lift":15.865872,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"売り込み","rank":62,"count":727,"lift":14.755195,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"稻葉","rank":66,"count":706,"lift":14.587478,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"NHK","rank":71,"count":3511,"lift":2.349042,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大久保","rank":72,"count":783,"lift":11.051187,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"刑事","rank":73,"count":2913,"lift":2.549416,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"鬼頭","rank":76,"count":905,"lift":7.743756,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国防会議","rank":77,"count":1580,"lift":3.91627,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"政府高官","rank":78,"count":572,"lift":18.156868,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"予知","rank":79,"count":1121,"lift":5.489335,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"デシベル","rank":80,"count":555,"lift":17.776194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"刑事局","rank":81,"count":1178,"lift":4.928359,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"追及","rank":82,"count":1815,"lift":3.259959,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"貨物","rank":83,"count":1992,"lift":3.036649,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"哨戒","rank":84,"count":657,"lift":11.200586,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"逮捕","rank":85,"count":1734,"lift":3.247979,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"日本航空","rank":86,"count":971,"lift":5.765306,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"対潜哨戒機","rank":87,"count":551,"lift":14.945968,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"起訴","rank":88,"count":1418,"lift":3.718428,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ミグ","rank":90,"count":610,"lift":10.956116,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"オプション","rank":91,"count":673,"lift":8.858498,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"行政指導","rank":92,"count":1745,"lift":3.038521,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"消化","rank":93,"count":1324,"lift":3.765725,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"三木内閣","rank":94,"count":1042,"lift":4.712909,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"判事補","rank":96,"count":692,"lift":7.771978,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"白紙","rank":97,"count":923,"lift":5.216171,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"輸銀","rank":99,"count":906,"lift":5.209553,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"社長","rank":100,"count":1774,"lift":2.836487,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":45,"remaining":55}}
+{
+  "year": 1976,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "ロッキード事件と国政調査権、揺れる政治への信頼",
+  "summary": "ロッキード・捜査・児玉・三木が上位。航空機購入をめぐる疑惑、国会と検察の役割、鉄道財政、振動規制と海洋法の論点をたどる。",
+  "period": {
+    "from": "1976-01-01",
+    "until": "1976-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "米国から波及したロッキード事件",
+      "body": "1976年2月、米国の議会で航空機メーカーの海外での販売活動と資金の支払いをめぐる問題が明るみに出た。日本では航空会社の機種選定に関わる資金の流れが政治問題となり、ロッキードが特徴語1位に浮上した。\n\nランキングの3位は児玉、5位は全日空、7位は丸紅、13位は米国企業の幹部だったコーチャン、22位は田中。航空機の売込みをめぐる関係者、企業、政治家の名が並ぶ。国会では関係者の証人喚問を進め、資金を誰が受け取り、どのような経緯で機種選定や政治に関わったのかを調査した。\n\n夏には田中角栄前首相が逮捕され、起訴された。8月4日の衆議院法務委員会では、検察側が丸紅関係者を通じた5億円の支払いをめぐる捜査内容を説明している。首相経験者が刑事手続の対象になったことで、ロッキード事件は政治への信頼を根本から問う問題となった。",
+      "ranked_words": [
+        {
+          "word": "ロッキード",
+          "rank": 1,
+          "count": 8851,
+          "lift": 41.024724,
+          "source_candidates": [
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            }
+          ]
+        },
+        {
+          "word": "児玉",
+          "rank": 3,
+          "count": 3485,
+          "lift": 36.883163,
+          "source_candidates": [
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            },
+            {
+              "date": "1976-08-04",
+              "speaker": "神谷信之助",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02019760804/264"
+            },
+            {
+              "date": "1976-08-10",
+              "speaker": "神谷信之助",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02119760810/177"
+            }
+          ]
+        },
+        {
+          "word": "全日空",
+          "rank": 5,
+          "count": 3380,
+          "lift": 30.031074,
+          "source_candidates": [
+            {
+              "date": "1976-07-08",
+              "speaker": "安原美穂",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X01419760708/3"
+            },
+            {
+              "date": "1976-07-22",
+              "speaker": "近江巳記夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X01719760722/163"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            }
+          ]
+        },
+        {
+          "word": "丸紅",
+          "rank": 7,
+          "count": 2271,
+          "lift": 29.549189,
+          "source_candidates": [
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-03-03",
+              "speaker": "青柳盛雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107705206X00319760303/28"
+            }
+          ]
+        },
+        {
+          "word": "コーチャン",
+          "rank": 13,
+          "count": 1655,
+          "lift": 27.604738,
+          "source_candidates": [
+            {
+              "date": "1976-07-07",
+              "speaker": "松永光",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X01319760707/4"
+            },
+            {
+              "date": "1976-08-17",
+              "speaker": "橋本敦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02319760817/184"
+            },
+            {
+              "date": "1976-09-01",
+              "speaker": "野田哲",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02719760901/67"
+            }
+          ]
+        },
+        {
+          "word": "ロッキード事件",
+          "rank": 16,
+          "count": 2010,
+          "lift": 14.379976,
+          "source_candidates": [
+            {
+              "date": "1976-09-24",
+              "speaker": "三木武夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107805254X00319760924/3"
+            },
+            {
+              "date": "1976-09-24",
+              "speaker": "三木武夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00419760924/6"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "金子満広",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107805254X00519760928/3"
+            }
+          ]
+        },
+        {
+          "word": "田中",
+          "rank": 22,
+          "count": 3646,
+          "lift": 4.183913,
+          "source_candidates": [
+            {
+              "date": "1976-07-21",
+              "speaker": "橋本敦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X01619760721/154"
+            },
+            {
+              "date": "1976-09-01",
+              "speaker": "神谷信之助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02719760901/153"
+            },
+            {
+              "date": "1976-01-16",
+              "speaker": "久保亘",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107714103X00219760116/89"
+            }
+          ]
+        },
+        {
+          "word": "証人",
+          "rank": 25,
+          "count": 3232,
+          "lift": 4.425249,
+          "source_candidates": [
+            {
+              "date": "1976-06-24",
+              "speaker": "剱木亨弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00819760624/3"
+            },
+            {
+              "date": "1976-06-15",
+              "speaker": "剱木亨弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00519760615/4"
+            },
+            {
+              "date": "1976-06-30",
+              "speaker": "剱木亨弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X01119760630/4"
+            }
+          ]
+        },
+        {
+          "word": "機種",
+          "rank": 30,
+          "count": 1541,
+          "lift": 10.677807,
+          "source_candidates": [
+            {
+              "date": "1976-06-11",
+              "speaker": "坂井弘一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107704103X01119760611/135"
+            },
+            {
+              "date": "1976-03-03",
+              "speaker": "中村大造",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107703830X00319760303/9"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "小笠原正男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107705007X01119760518/118"
+            }
+          ]
+        },
+        {
+          "word": "法務",
+          "rank": 31,
+          "count": 4594,
+          "lift": 2.932635,
+          "source_candidates": [
+            {
+              "date": "1976-10-27",
+              "speaker": "塩崎潤",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00719761027/3"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "安原美穂",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107704889X00919760518/76"
+            },
+            {
+              "date": "1976-01-28",
+              "speaker": "沓脱タケ子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107715254X00419760128/11"
+            }
+          ]
+        },
+        {
+          "word": "事件",
+          "rank": 34,
+          "count": 9672,
+          "lift": 1.891378,
+          "source_candidates": [
+            {
+              "date": "1976-10-07",
+              "speaker": "平井卓志",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107815206X00119761007/12"
+            },
+            {
+              "date": "1976-03-02",
+              "speaker": "小澤文雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107704209X00319760302/11"
+            },
+            {
+              "date": "1976-05-13",
+              "speaker": "貞家克己",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107704889X00719760513/152"
+            }
+          ]
+        },
+        {
+          "word": "刑事",
+          "rank": 73,
+          "count": 2913,
+          "lift": 2.549416,
+          "source_candidates": [
+            {
+              "date": "1976-05-13",
+              "speaker": "安原美穂",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107715206X00519760513/53"
+            },
+            {
+              "date": "1976-05-07",
+              "speaker": "鈴木義男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107705206X00719760507/15"
+            },
+            {
+              "date": "1976-10-14",
+              "speaker": "原田立",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107815206X00219761014/2"
+            }
+          ]
+        },
+        {
+          "word": "逮捕",
+          "rank": 85,
+          "count": 1734,
+          "lift": 3.247979,
+          "source_candidates": [
+            {
+              "date": "1976-05-19",
+              "speaker": "吉田法晴",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107705206X01319760519/297"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            }
+          ]
+        },
+        {
+          "word": "起訴",
+          "rank": 88,
+          "count": 1418,
+          "lift": 3.718428,
+          "source_candidates": [
+            {
+              "date": "1976-06-08",
+              "speaker": "岡本悟",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00319760608/125"
+            },
+            {
+              "date": "1976-08-04",
+              "speaker": "岡垣勲",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02019760804/160"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "馬場昇",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107704209X01219760518/55"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・米国の議会調査と国内の対応（3月2日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107704889X00319760302",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・検察の捜査説明（8月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107705206X01619760804",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・田中前首相の逮捕・起訴と建設行政（10月19日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107814149X00219761019",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ロッキード」の代表発言候補（1976-09-28 上田哲）",
+          "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「児玉」の代表発言候補（1976-10-15 稻葉修）",
+          "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "真相解明、国会と検察の境界",
+      "body": "捜査が2位、解明が8位、証言が10位に入った。事件の追及では、検察が犯罪の証拠を集める仕事と、国会が行政や政治の責任を確かめる仕事が並行した。捜査中の証拠をどこまで国会に明かすべきか、国政調査権によって関係者を喚問する際に刑事手続との関係をどう考えるかが問われた。\n\n10月14日の参議院大蔵委員会で、三木武夫首相は「道義的、政治的道義的調査というものは国会がすべきものだ」と述べ、行政府には司法上の責任追及を担わせる考えを示した。灰色高官という語が頻出するのも、刑事上の立件とは別に政治家の道義的責任や説明が求められたためだった。検察による刑事責任の追及と、選挙を通じた政治責任の追及の両方が焦点になった。\n\n国会ではさらに、三木首相が検事総長の名をかたった電話を受けた問題も取り上げられた。11月4日の参議院法務委員会で、三木は事件の徹底解明を求める態度に変化はなく、捜査への政治介入の意図はないと答弁した。捜査が政治に左右されることへの警戒が強かったことを示す質疑である。",
+      "ranked_words": [
+        {
+          "word": "捜査",
+          "rank": 2,
+          "count": 9205,
+          "lift": 5.389812,
+          "source_candidates": [
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            }
+          ]
+        },
+        {
+          "word": "三木",
+          "rank": 4,
+          "count": 4281,
+          "lift": 16.294738,
+          "source_candidates": [
+            {
+              "date": "1976-09-28",
+              "speaker": "春日一幸",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107805254X00519760928/17"
+            },
+            {
+              "date": "1976-01-26",
+              "speaker": "山口鶴男",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107705254X00319760126/9"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            }
+          ]
+        },
+        {
+          "word": "解明",
+          "rank": 8,
+          "count": 3967,
+          "lift": 7.071293,
+          "source_candidates": [
+            {
+              "date": "1976-08-11",
+              "speaker": "野々山一三",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02219760811/32"
+            },
+            {
+              "date": "1976-09-24",
+              "speaker": "三木武夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00419760924/6"
+            },
+            {
+              "date": "1976-09-24",
+              "speaker": "三木武夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107805254X00319760924/3"
+            }
+          ]
+        },
+        {
+          "word": "証言",
+          "rank": 10,
+          "count": 3754,
+          "lift": 6.761048,
+          "source_candidates": [
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            },
+            {
+              "date": "1976-06-02",
+              "speaker": "田中伊三次",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X00419760602/37"
+            }
+          ]
+        },
+        {
+          "word": "高官",
+          "rank": 11,
+          "count": 1812,
+          "lift": 31.044402,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "橋本敦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            },
+            {
+              "date": "1976-10-20",
+              "speaker": "塩崎潤",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00519761020/22"
+            }
+          ]
+        },
+        {
+          "word": "電話",
+          "rank": 15,
+          "count": 5284,
+          "lift": 3.678934,
+          "source_candidates": [
+            {
+              "date": "1976-10-07",
+              "speaker": "土橋一吉",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107804816X00319761007/140"
+            },
+            {
+              "date": "1976-08-04",
+              "speaker": "力石定一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107704816X01319760804/10"
+            },
+            {
+              "date": "1976-06-16",
+              "speaker": "平田藤吉",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107704816X01219760616/131"
+            }
+          ]
+        },
+        {
+          "word": "灰色",
+          "rank": 17,
+          "count": 1511,
+          "lift": 30.010006,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "黒柳明",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/7"
+            },
+            {
+              "date": "1976-10-20",
+              "speaker": "塩崎潤",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00519761020/22"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "大出俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107704889X00919760518/51"
+            }
+          ]
+        },
+        {
+          "word": "道義的",
+          "rank": 35,
+          "count": 1211,
+          "lift": 13.047296,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "橋本敦",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"
+            },
+            {
+              "date": "1976-10-04",
+              "speaker": "三木武夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107815261X00119761004/233"
+            },
+            {
+              "date": "1976-10-12",
+              "speaker": "安原美穂",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00219761012/14"
+            }
+          ]
+        },
+        {
+          "word": "検察",
+          "rank": 41,
+          "count": 2330,
+          "lift": 4.112013,
+          "source_candidates": [
+            {
+              "date": "1976-03-04",
+              "speaker": "近松昌三",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107715206X00319760304/7"
+            },
+            {
+              "date": "1976-10-19",
+              "speaker": "橋本敦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107815206X00319761019/147"
+            },
+            {
+              "date": "1976-10-22",
+              "speaker": "秦野章",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00419761022/130"
+            }
+          ]
+        },
+        {
+          "word": "道義的責任",
+          "rank": 49,
+          "count": 751,
+          "lift": 18.003748,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "橋本敦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"
+            },
+            {
+              "date": "1976-10-12",
+              "speaker": "安原美穂",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00219761012/14"
+            },
+            {
+              "date": "1976-08-26",
+              "speaker": "松本善明",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X02619760826/121"
+            }
+          ]
+        },
+        {
+          "word": "灰色高官",
+          "rank": 50,
+          "count": 921,
+          "lift": 11.201967,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "黒柳明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/7"
+            },
+            {
+              "date": "1976-10-20",
+              "speaker": "塩崎潤",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00519761020/22"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            }
+          ]
+        },
+        {
+          "word": "調査権",
+          "rank": 60,
+          "count": 971,
+          "lift": 8.72808,
+          "source_candidates": [
+            {
+              "date": "1976-05-20",
+              "speaker": "峯山昭範",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107714889X00619760520/329"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            },
+            {
+              "date": "1976-05-04",
+              "speaker": "野々山一三",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107715261X00819760504/80"
+            }
+          ]
+        },
+        {
+          "word": "喚問",
+          "rank": 64,
+          "count": 1118,
+          "lift": 6.742483,
+          "source_candidates": [
+            {
+              "date": "1976-08-26",
+              "speaker": "坂井弘一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X02619760826/123"
+            },
+            {
+              "date": "1976-03-04",
+              "speaker": "秦野章",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107713968X00319760304/40"
+            },
+            {
+              "date": "1976-07-14",
+              "speaker": "沖本泰幸",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107705206X01519760714/292"
+            }
+          ]
+        },
+        {
+          "word": "国政調査権",
+          "rank": 74,
+          "count": 790,
+          "lift": 10.173359,
+          "source_candidates": [
+            {
+              "date": "1976-05-20",
+              "speaker": "峯山昭範",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107714889X00619760520/329"
+            },
+            {
+              "date": "1976-05-04",
+              "speaker": "野々山一三",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107715261X00819760504/80"
+            },
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            }
+          ]
+        },
+        {
+          "word": "追及",
+          "rank": 82,
+          "count": 1815,
+          "lift": 3.259959,
+          "source_candidates": [
+            {
+              "date": "1976-07-07",
+              "speaker": "上田耕一郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X01319760707/103"
+            },
+            {
+              "date": "1976-07-13",
+              "speaker": "秦野章",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X01419760713/144"
+            },
+            {
+              "date": "1976-05-12",
+              "speaker": "稻葉修",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107705206X00919760512/299"
+            }
+          ]
+        },
+        {
+          "word": "政治的道義的",
+          "rank": 98,
+          "count": 550,
+          "lift": 11.563538,
+          "source_candidates": [
+            {
+              "date": "1976-09-07",
+              "speaker": "橋本敦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02819760907/9"
+            },
+            {
+              "date": "1976-08-26",
+              "speaker": "松本善明",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X02619760826/121"
+            },
+            {
+              "date": "1976-06-23",
+              "speaker": "稻葉修",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X01019760623/86"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・野々山一三と三木首相の国政調査権に関する質疑（5月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107715261X00819760504",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・三木武夫の政治的・道義的責任に関する答弁（10月14日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/107814629X00519761014/146",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・三木首相の謀略電話事件に関する質疑（11月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107815206X00619761104",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「捜査」の代表発言候補（1976-10-15 稻葉修）",
+          "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「三木」の代表発言候補（1976-09-28 春日一幸）",
+          "url": "https://kokkai.ndl.go.jp/txt/107805254X00519760928/17",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "政府の航空機調達をどう決めるか",
+      "body": "民間航空機の取引に加えて、政府が航空機を選定する際の過程にも強い関心が集まった。特徴語18位のPXLは次期対潜哨戒機の計画を指す。防衛庁は1970年代初めから国内開発や外国機導入などの選択肢を比較し、国内での調達を進めるための予算を要求していた。\n\n5月4日の参議院予算委員会では坂田道太防衛庁長官が、国産化に要する多額の経費を理由として大蔵省が開発着手に反対してきた経緯を説明した。国産の技術を育てる方針と財政上の負担が対立するなか、ロッキード問題の発覚を受けて意思決定過程の透明性も問われた。調達の合理性に加えて、選定の理由を国民に説明できるかが重要になった。",
+      "ranked_words": [
+        {
+          "word": "ロッキード",
+          "rank": 1,
+          "count": 8851,
+          "lift": 41.024724,
+          "source_candidates": [
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107803814X00419761015/2"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "稻葉修",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/5"
+            }
+          ]
+        },
+        {
+          "word": "ロッキード問題",
+          "rank": 14,
+          "count": 1686,
+          "lift": 25.370438,
+          "source_candidates": [
+            {
+              "date": "1976-04-07",
+              "speaker": "三木武夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107705261X02619760407/2"
+            },
+            {
+              "date": "1976-02-27",
+              "speaker": "三木武夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107705254X00819760227/14"
+            },
+            {
+              "date": "1976-04-08",
+              "speaker": "三木武夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107705261X02719760408/100"
+            }
+          ]
+        },
+        {
+          "word": "PXL",
+          "rank": 18,
+          "count": 1822,
+          "lift": 14.183505,
+          "source_candidates": [
+            {
+              "date": "1976-09-28",
+              "speaker": "上田哲",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2"
+            },
+            {
+              "date": "1976-08-11",
+              "speaker": "矢田部理",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X02219760811/40"
+            },
+            {
+              "date": "1976-10-15",
+              "speaker": "上田哲",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107813814X00319761015/58"
+            }
+          ]
+        },
+        {
+          "word": "対潜",
+          "rank": 28,
+          "count": 1388,
+          "lift": 15.511472,
+          "source_candidates": [
+            {
+              "date": "1976-03-03",
+              "speaker": "田中敬",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107704629X00319760303/63"
+            },
+            {
+              "date": "1976-06-01",
+              "speaker": "坂田道太",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00219760601/238"
+            },
+            {
+              "date": "1976-05-12",
+              "speaker": "坂田道太",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107714103X00619760512/241"
+            }
+          ]
+        },
+        {
+          "word": "防衛庁",
+          "rank": 33,
+          "count": 4942,
+          "lift": 2.627428,
+          "source_candidates": [
+            {
+              "date": "1976-06-08",
+              "speaker": "久保亘",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00319760608/114"
+            },
+            {
+              "date": "1976-05-27",
+              "speaker": "箕輪登",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X00319760527/8"
+            },
+            {
+              "date": "1976-06-10",
+              "speaker": "大出俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107704889X01119760610/2"
+            }
+          ]
+        },
+        {
+          "word": "国産",
+          "rank": 36,
+          "count": 1835,
+          "lift": 6.018596,
+          "source_candidates": [
+            {
+              "date": "1976-05-12",
+              "speaker": "岡太直",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107714103X00619760512/97"
+            },
+            {
+              "date": "1976-05-27",
+              "speaker": "箕輪登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X00319760527/8"
+            },
+            {
+              "date": "1976-06-08",
+              "speaker": "神谷信之助",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00319760608/286"
+            }
+          ]
+        },
+        {
+          "word": "国産化",
+          "rank": 38,
+          "count": 1124,
+          "lift": 13.258047,
+          "source_candidates": [
+            {
+              "date": "1976-05-12",
+              "speaker": "坂田道太",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107714103X00619760512/241"
+            },
+            {
+              "date": "1976-06-01",
+              "speaker": "坂田道太",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00219760601/238"
+            },
+            {
+              "date": "1976-04-26",
+              "speaker": "坂田道太",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107715261X00419760426/413"
+            }
+          ]
+        },
+        {
+          "word": "防衛",
+          "rank": 67,
+          "count": 7655,
+          "lift": 1.72599,
+          "source_candidates": [
+            {
+              "date": "1976-05-11",
+              "speaker": "坂田道太",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107714889X00319760511/4"
+            },
+            {
+              "date": "1976-07-15",
+              "speaker": "坂田道太",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107714889X00119760715/84"
+            },
+            {
+              "date": "1976-05-04",
+              "speaker": "坂田道太",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107715261X00819760504/415"
+            }
+          ]
+        },
+        {
+          "word": "哨戒",
+          "rank": 84,
+          "count": 657,
+          "lift": 11.200586,
+          "source_candidates": [
+            {
+              "date": "1976-03-03",
+              "speaker": "田中敬",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107704629X00319760303/63"
+            },
+            {
+              "date": "1976-06-15",
+              "speaker": "石破二朗",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00519760615/37"
+            },
+            {
+              "date": "1976-06-01",
+              "speaker": "野田哲",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00219760601/11"
+            }
+          ]
+        },
+        {
+          "word": "対潜哨戒機",
+          "rank": 87,
+          "count": 551,
+          "lift": 14.945968,
+          "source_candidates": [
+            {
+              "date": "1976-06-15",
+              "speaker": "石破二朗",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107713814X00519760615/37"
+            },
+            {
+              "date": "1976-02-06",
+              "speaker": "小川新一郎",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/107705261X00919760206/329"
+            },
+            {
+              "date": "1976-03-02",
+              "speaker": "佐藤観樹",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/107705261X02119760302/95"
+            }
+          ]
+        },
+        {
+          "word": "航空",
+          "rank": 89,
+          "count": 2712,
+          "lift": 2.354622,
+          "source_candidates": [
+            {
+              "date": "1976-06-02",
+              "speaker": "木村睦男",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107703814X00419760602/10"
+            },
+            {
+              "date": "1976-03-03",
+              "speaker": "中村四郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107704199X00319760303/21"
+            },
+            {
+              "date": "1976-03-05",
+              "speaker": "中村四郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107714199X00319760305/19"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・坂田道太のPXL開発経緯に関する答弁（5月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107715261X00819760504",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ロッキード」の代表発言候補（1976-09-28 上田哲）",
+          "url": "https://kokkai.ndl.go.jp/txt/107815254X00519760928/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ロッキード問題」の代表発言候補（1976-04-07 三木武夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/107705261X02619760407/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "国鉄運賃の大幅な値上げ",
+      "body": "事件が国会を席巻する一方、国鉄は特徴語6位に残った。1970年代に入ってから財政再建策が繰り返されても、経営は悪化を続けた。10月15日の参議院本会議で政府は、1975年度に約9,100億円の減価償却後損失を生じ、繰越欠損金が3兆1,000億円を超えたと説明した。\n\n既存債務への支援などの措置とあわせ、11月に運賃がおおむね50％引き上げられた。通学、通勤、帰省、旅行に使う交通機関の大幅な値上げは、利用者の家計と物価にも影響する。石油危機の後、企業の経営再建や公共料金の改定、景気・財政への対応は依然として重大な問題だった。",
+      "ranked_words": [
+        {
+          "word": "国鉄",
+          "rank": 6,
+          "count": 9614,
+          "lift": 3.164298,
+          "source_candidates": [
+            {
+              "date": "1976-05-11",
+              "speaker": "松本忠助",
+              "count": 68,
+              "url": "https://kokkai.ndl.go.jp/txt/107705254X01719760511/49"
+            },
+            {
+              "date": "1976-10-08",
+              "speaker": "松本忠助",
+              "count": 68,
+              "url": "https://kokkai.ndl.go.jp/txt/107803830X00419761008/360"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "村木啓介",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"
+            }
+          ]
+        },
+        {
+          "word": "値上げ",
+          "rank": 12,
+          "count": 5675,
+          "lift": 3.757909,
+          "source_candidates": [
+            {
+              "date": "1976-10-07",
+              "speaker": "工藤芳郎",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107803856X00119761007/12"
+            },
+            {
+              "date": "1976-10-29",
+              "speaker": "井上美代",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107813856X00119761029/14"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "村木啓介",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"
+            }
+          ]
+        },
+        {
+          "word": "料金",
+          "rank": 19,
+          "count": 6309,
+          "lift": 2.908298,
+          "source_candidates": [
+            {
+              "date": "1976-10-25",
+              "speaker": "植草益",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/107814821X00119761025/18"
+            },
+            {
+              "date": "1976-10-07",
+              "speaker": "田中昭二",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/107804816X00319761007/411"
+            },
+            {
+              "date": "1976-03-05",
+              "speaker": "阿部未喜男",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107705254X01019760305/9"
+            }
+          ]
+        },
+        {
+          "word": "景気",
+          "rank": 48,
+          "count": 4088,
+          "lift": 2.456838,
+          "source_candidates": [
+            {
+              "date": "1976-04-09",
+              "speaker": "山村新治郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107705254X01219760409/7"
+            },
+            {
+              "date": "1976-01-27",
+              "speaker": "小柳勇",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107715254X00319760127/2"
+            },
+            {
+              "date": "1976-05-08",
+              "speaker": "八木一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107715254X00819760508/4"
+            }
+          ]
+        },
+        {
+          "word": "運賃",
+          "rank": 63,
+          "count": 2997,
+          "lift": 2.652027,
+          "source_candidates": [
+            {
+              "date": "1976-10-07",
+              "speaker": "高橋秀雄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107803856X00119761007/2"
+            },
+            {
+              "date": "1976-10-29",
+              "speaker": "清水義汎",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107813856X00119761029/8"
+            },
+            {
+              "date": "1976-05-18",
+              "speaker": "村木啓介",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/107703830X01119760518/8"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 95,
+          "count": 5035,
+          "lift": 1.768743,
+          "source_candidates": [
+            {
+              "date": "1976-05-13",
+              "speaker": "福田赳夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107705063X00619760513/11"
+            },
+            {
+              "date": "1976-07-13",
+              "speaker": "福田赳夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107705063X01019760713/48"
+            },
+            {
+              "date": "1976-07-16",
+              "speaker": "田中寿美子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107715061X00119760716/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・国鉄の財政事情と再建策（10月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107815254X00819761015",
+          "kind": "related_record"
+        },
+        {
+          "label": "運輸省・昭和51年運輸白書（運賃改定）",
+          "url": "https://www.mlit.go.jp/hakusyo/transport/shouwa51/ind020502/002.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「国鉄」の代表発言候補（1976-05-11 松本忠助）",
+          "url": "https://kokkai.ndl.go.jp/txt/107705254X01719760511/49",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「値上げ」の代表発言候補（1976-10-07 工藤芳郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/107803856X00119761007/12",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "振動規制法と暮らしの環境",
+      "body": "特徴語9位の振動はロッキード事件とは異なる生活上の争点だった。工場や建設作業、車両の通行で生じる揺れは、住居での生活を妨げ、睡眠や健康などにも影響を及ぼす。特に工場や住宅、道路が近接した都市部では、産業や交通の活動によって住民が負う環境上の負担が問題だった。\n\n6月に振動規制法が公布され、12月に施行された。工場・事業場や建設作業などの振動に対する基準や道路交通振動への対策が設けられた。騒音や大気汚染などに加え、住民が毎日感じる揺れも国の法制度の対象になった。1970年の公害国会で進んだ環境行政が、その後も具体的な生活問題へと広がっていたことがわかる。",
+      "ranked_words": [
+        {
+          "word": "振動",
+          "rank": 9,
+          "count": 2344,
+          "lift": 16.498952,
+          "source_candidates": [
+            {
+              "date": "1976-05-07",
+              "speaker": "亘理厚",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/107704209X00819760507/2"
+            },
+            {
+              "date": "1976-05-21",
+              "speaker": "五十嵐壽一",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/107714205X00619760521/3"
+            },
+            {
+              "date": "1976-05-14",
+              "speaker": "木下元二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107704209X01119760514/5"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境庁・振動規制法施行通達",
+          "url": "https://www.env.go.jp/hourei/08/000006.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「振動」の代表発言候補（1976-05-07 亘理厚）",
+          "url": "https://kokkai.ndl.go.jp/txt/107704209X00819760507/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "海洋法と200海里の時代",
+      "body": "海洋法が59位、海里が65位に登場する。1970年代には国連の海洋法会議で、それまでの領海、公海、漁業資源の利用に関する国際秩序を組み直す交渉が進んでいた。沿岸国が広い範囲で水産資源の利用を管理したいという要求が強まる中、日本は遠洋漁業の操業を維持する必要があった。\n\n12月にはソ連が200海里の漁業水域の設定を公布し、翌年の日本側との交渉につながった。また海底の石油などの開発や環境保全も国際的な課題となっていた。海洋の利用をめぐる世界的な制度変更は、海に囲まれた日本の漁業と資源政策に長期的な影響を与えることになる。",
+      "ranked_words": [
+        {
+          "word": "海洋法",
+          "rank": 59,
+          "count": 1080,
+          "lift": 7.504441,
+          "source_candidates": [
+            {
+              "date": "1976-10-26",
+              "speaker": "及川孝平",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"
+            },
+            {
+              "date": "1976-05-13",
+              "speaker": "亀長友義",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"
+            },
+            {
+              "date": "1976-04-28",
+              "speaker": "森澤基吉",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107705007X00619760428/6"
+            }
+          ]
+        },
+        {
+          "word": "海里",
+          "rank": 65,
+          "count": 1673,
+          "lift": 4.091358,
+          "source_candidates": [
+            {
+              "date": "1976-03-03",
+              "speaker": "伊達宗起",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107705007X00319760303/178"
+            },
+            {
+              "date": "1976-05-13",
+              "speaker": "亀長友義",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"
+            },
+            {
+              "date": "1976-10-26",
+              "speaker": "及川孝平",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 69,
+          "count": 4162,
+          "lift": 2.179541,
+          "source_candidates": [
+            {
+              "date": "1976-05-07",
+              "speaker": "中山正暉",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107703968X00619760507/32"
+            },
+            {
+              "date": "1976-05-24",
+              "speaker": "増田実",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/107714461X00719760524/4"
+            },
+            {
+              "date": "1976-05-21",
+              "speaker": "増田実",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107704461X01419760521/23"
+            }
+          ]
+        },
+        {
+          "word": "海洋",
+          "rank": 70,
+          "count": 2286,
+          "lift": 3.07749,
+          "source_candidates": [
+            {
+              "date": "1976-10-20",
+              "speaker": "嶋崎譲",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107805077X00319761020/206"
+            },
+            {
+              "date": "1976-10-26",
+              "speaker": "及川孝平",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107805007X00619761026/2"
+            },
+            {
+              "date": "1976-05-13",
+              "speaker": "亀長友義",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107715007X00719760513/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1978年版（海洋法）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1978/s53-2-2-6.htm",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・1977年外交青書（日ソ漁業交渉）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1977_1/s52-1-3-1.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「海洋法」の代表発言候補（1976-10-26 及川孝平）",
+          "url": "https://kokkai.ndl.go.jp/txt/107805007X00619761026/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「海里」の代表発言候補（1976-03-03 伊達宗起）",
+          "url": "https://kokkai.ndl.go.jp/txt/107705007X00319760303/178",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "ロッキード社",
+      "rank": 20,
+      "count": 1561,
+      "lift": 17.310312,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小佐野",
+      "rank": 21,
+      "count": 1743,
+      "lift": 13.062348,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "主任",
+      "rank": 23,
+      "count": 1785,
+      "lift": 11.363201,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大庭",
+      "rank": 24,
+      "count": 1038,
+      "lift": 40.795254,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "捜査当局",
+      "rank": 26,
+      "count": 1450,
+      "lift": 15.367549,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トライスター",
+      "rank": 27,
+      "count": 1228,
+      "lift": 21.836552,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "真相",
+      "rank": 29,
+      "count": 1960,
+      "lift": 7.231732,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "赤字",
+      "rank": 32,
+      "count": 5900,
+      "lift": 2.460479,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "疑惑",
+      "rank": 37,
+      "count": 2385,
+      "lift": 4.398492,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "多国籍企業",
+      "rank": 39,
+      "count": 992,
+      "lift": 15.984381,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検察当局",
+      "rank": 40,
+      "count": 1258,
+      "lift": 9.787043,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "不況",
+      "rank": 42,
+      "count": 2870,
+      "lift": 3.407173,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公債",
+      "rank": 43,
+      "count": 2934,
+      "lift": 3.344855,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "領収証",
+      "rank": 44,
+      "count": 878,
+      "lift": 18.793587,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "尋問",
+      "rank": 45,
+      "count": 1116,
+      "lift": 10.523536,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専門家会議",
+      "rank": 46,
+      "count": 913,
+      "lift": 13.649866,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "DC",
+      "rank": 47,
+      "count": 861,
+      "lift": 15.23498,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サイン",
+      "rank": 51,
+      "count": 858,
+      "lift": 12.865112,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "譽士夫",
+      "rank": 52,
+      "count": 826,
+      "lift": 13.850817,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "児玉譽士夫",
+      "rank": 53,
+      "count": 824,
+      "lift": 13.81728,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "若狭",
+      "rank": 54,
+      "count": 679,
+      "lift": 21.862699,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "発行",
+      "rank": 55,
+      "count": 3805,
+      "lift": 2.404915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 56,
+      "count": 5774,
+      "lift": 1.956964,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ルート",
+      "rank": 57,
+      "count": 1935,
+      "lift": 3.783059,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "究明",
+      "rank": 58,
+      "count": 1952,
+      "lift": 3.744393,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ユニット",
+      "rank": 61,
+      "count": 709,
+      "lift": 15.865872,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売り込み",
+      "rank": 62,
+      "count": 727,
+      "lift": 14.755195,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "稻葉",
+      "rank": 66,
+      "count": 706,
+      "lift": 14.587478,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国防",
+      "rank": 68,
+      "count": 1990,
+      "lift": 3.461053,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NHK",
+      "rank": 71,
+      "count": 3511,
+      "lift": 2.349042,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大久保",
+      "rank": 72,
+      "count": 783,
+      "lift": 11.051187,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国債",
+      "rank": 75,
+      "count": 3423,
+      "lift": 2.319862,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鬼頭",
+      "rank": 76,
+      "count": 905,
+      "lift": 7.743756,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国防会議",
+      "rank": 77,
+      "count": 1580,
+      "lift": 3.91627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政府高官",
+      "rank": 78,
+      "count": 572,
+      "lift": 18.156868,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "予知",
+      "rank": 79,
+      "count": 1121,
+      "lift": 5.489335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "デシベル",
+      "rank": 80,
+      "count": 555,
+      "lift": 17.776194,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "刑事局",
+      "rank": 81,
+      "count": 1178,
+      "lift": 4.928359,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "貨物",
+      "rank": 83,
+      "count": 1992,
+      "lift": 3.036649,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本航空",
+      "rank": 86,
+      "count": 971,
+      "lift": 5.765306,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ミグ",
+      "rank": 90,
+      "count": 610,
+      "lift": 10.956116,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オプション",
+      "rank": 91,
+      "count": 673,
+      "lift": 8.858498,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政指導",
+      "rank": 92,
+      "count": 1745,
+      "lift": 3.038521,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消化",
+      "rank": 93,
+      "count": 1324,
+      "lift": 3.765725,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "三木内閣",
+      "rank": 94,
+      "count": 1042,
+      "lift": 4.712909,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "判事補",
+      "rank": 96,
+      "count": 692,
+      "lift": 7.771978,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "白紙",
+      "rank": 97,
+      "count": 923,
+      "lift": 5.216171,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "輸銀",
+      "rank": 99,
+      "count": 906,
+      "lift": 5.209553,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社長",
+      "rank": 100,
+      "count": 1774,
+      "lift": 2.836487,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 51,
+    "remaining": 49
+  }
+}

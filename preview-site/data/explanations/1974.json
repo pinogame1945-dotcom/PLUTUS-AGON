@@ -1,1 +1,1813 @@
-{"year":1974,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"狂乱物価と景気抑制、環境規制","summary":"石油・物価・価格・値上げが突出。エネルギー価格の上昇が生活と産業の方針を変えた。","period":{"from":"1974-01-01","until":"1974-12-31"},"source_rank_count":100,"themes":[{"title":"石油危機への対応","body":"前年の石油危機を受け、需要抑制や価格安定策が続いた。高度成長を支えた安価なエネルギーに依存する経済の弱点が明らかになった。","ranked_words":[{"word":"石油","rank":1,"count":14012,"lift":5.598028,"source_candidates":[{"date":"1974-03-27","speaker":"稲葉秀三","count":40,"url":"https://kokkai.ndl.go.jp/txt/107203913X00819740327/8"},{"date":"1974-10-24","speaker":"増田実","count":34,"url":"https://kokkai.ndl.go.jp/txt/107314499X00119741024/2"},{"date":"1974-05-22","speaker":"有澤廣巳","count":33,"url":"https://kokkai.ndl.go.jp/txt/107204461X03819740522/2"}]},{"word":"物価","rank":2,"count":16961,"lift":4.49486,"source_candidates":[{"date":"1974-01-24","speaker":"郡祐一","count":41,"url":"https://kokkai.ndl.go.jp/txt/107215254X00719740124/26"},{"date":"1974-08-28","speaker":"内田常雄","count":30,"url":"https://kokkai.ndl.go.jp/txt/107305063X00219740828/2"},{"date":"1974-04-10","speaker":"小野明","count":28,"url":"https://kokkai.ndl.go.jp/txt/107215254X01719740410/5"}]},{"word":"価格","rank":3,"count":23701,"lift":2.844912,"source_candidates":[{"date":"1974-03-27","speaker":"小島英敏","count":70,"url":"https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"},{"date":"1974-07-15","speaker":"杉山克己","count":47,"url":"https://kokkai.ndl.go.jp/txt/107205007X04519740715/2"},{"date":"1974-02-21","speaker":"芳賀貢","count":40,"url":"https://kokkai.ndl.go.jp/txt/107205007X01219740221/119"}]},{"word":"値上げ","rank":4,"count":9161,"lift":4.479346,"source_candidates":[{"date":"1974-03-29","speaker":"板川正吾","count":32,"url":"https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"},{"date":"1974-01-29","speaker":"矢野絢也","count":23,"url":"https://kokkai.ndl.go.jp/txt/107205261X00819740129/191"},{"date":"1974-03-11","speaker":"小林進","count":20,"url":"https://kokkai.ndl.go.jp/txt/107205261X03019740311/181"}]},{"word":"抑制","rank":7,"count":6163,"lift":4.440817,"source_candidates":[{"date":"1974-03-29","speaker":"新田俊三","count":23,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/5"},{"date":"1974-03-27","speaker":"小島英敏","count":21,"url":"https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"},{"date":"1974-02-15","speaker":"川口弘","count":19,"url":"https://kokkai.ndl.go.jp/txt/107205262X00219740215/32"}]},{"word":"需要抑制","rank":11,"count":2557,"lift":13.205048,"source_candidates":[{"date":"1974-03-29","speaker":"新田俊三","count":20,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/5"},{"date":"1974-04-03","speaker":"吉岡健次","count":10,"url":"https://kokkai.ndl.go.jp/txt/107204720X02219740403/10"},{"date":"1974-04-10","speaker":"小野明","count":10,"url":"https://kokkai.ndl.go.jp/txt/107215254X01719740410/5"}]},{"word":"インフレ","rank":12,"count":4256,"lift":5.058943,"source_candidates":[{"date":"1974-02-15","speaker":"川口弘","count":38,"url":"https://kokkai.ndl.go.jp/txt/107205262X00219740215/32"},{"date":"1974-03-29","speaker":"藤野正三郎","count":32,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/8"},{"date":"1974-02-14","speaker":"土屋清","count":24,"url":"https://kokkai.ndl.go.jp/txt/107205262X00119740214/2"}]},{"word":"通産省","rank":14,"count":7275,"lift":2.787877,"source_candidates":[{"date":"1974-03-05","speaker":"板川正吾","count":13,"url":"https://kokkai.ndl.go.jp/txt/107204461X01319740305/66"},{"date":"1974-03-29","speaker":"板川正吾","count":11,"url":"https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"},{"date":"1974-05-10","speaker":"岡田春夫","count":11,"url":"https://kokkai.ndl.go.jp/txt/107204461X03319740510/71"}]},{"word":"狂乱","rank":28,"count":1380,"lift":8.616901,"source_candidates":[{"date":"1974-04-10","speaker":"阿部憲一","count":9,"url":"https://kokkai.ndl.go.jp/txt/107215254X01719740410/9"},{"date":"1974-03-29","speaker":"栗林卓司","count":7,"url":"https://kokkai.ndl.go.jp/txt/107214629X01519740329/56"},{"date":"1974-12-24","speaker":"和田耕作","count":7,"url":"https://kokkai.ndl.go.jp/txt/107405063X00219741224/48"}]},{"word":"石油危機","rank":31,"count":1450,"lift":7.575498,"source_candidates":[{"date":"1974-03-29","speaker":"下村治","count":10,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"},{"date":"1974-02-08","speaker":"中曽根康弘","count":7,"url":"https://kokkai.ndl.go.jp/txt/107204461X00919740208/4"},{"date":"1974-03-08","speaker":"折小野良一","count":7,"url":"https://kokkai.ndl.go.jp/txt/107204209X00819740308/66"}]},{"word":"原油","rank":40,"count":2153,"lift":3.951602,"source_candidates":[{"date":"1974-03-29","speaker":"板川正吾","count":18,"url":"https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"},{"date":"1974-01-29","speaker":"不破哲三","count":12,"url":"https://kokkai.ndl.go.jp/txt/107205261X00819740129/50"},{"date":"1974-03-26","speaker":"大蔵公雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/107214629X01219740326/54"}]},{"word":"高騰","rank":44,"count":2341,"lift":3.412177,"source_candidates":[{"date":"1974-03-14","speaker":"三富榮司","count":8,"url":"https://kokkai.ndl.go.jp/txt/107204103X00519740314/11"},{"date":"1974-11-12","speaker":"愛野興一郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/107305007X00419741112/2"},{"date":"1974-03-28","speaker":"倉石忠雄","count":6,"url":"https://kokkai.ndl.go.jp/txt/107205007X02619740328/69"}]},{"word":"灯油","rank":64,"count":1193,"lift":5.370643,"source_candidates":[{"date":"1974-05-15","speaker":"松村克之","count":12,"url":"https://kokkai.ndl.go.jp/txt/107214205X01119740515/29"},{"date":"1974-09-18","speaker":"増田実","count":11,"url":"https://kokkai.ndl.go.jp/txt/107314461X00119740918/178"},{"date":"1974-02-25","speaker":"神崎敏雄","count":9,"url":"https://kokkai.ndl.go.jp/txt/107205261X02219740225/134"}]},{"word":"消費者物価","rank":65,"count":1513,"lift":4.137454,"source_candidates":[{"date":"1974-02-14","speaker":"小島英敏","count":13,"url":"https://kokkai.ndl.go.jp/txt/107205063X01119740214/48"},{"date":"1974-04-04","speaker":"内田常雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/107215272X00119740404/35"},{"date":"1974-03-29","speaker":"下村治","count":10,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"}]}],"sources":[{"label":"資源エネルギー庁・第一次オイルショックへの対応","url":"https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/2023/054/054_004.pdf#page=5","kind":"background"},{"label":"国会会議録・「石油」の代表発言候補（1974-03-27 稲葉秀三）","url":"https://kokkai.ndl.go.jp/txt/107203913X00819740327/8","kind":"related_record"},{"label":"国会会議録・「物価」の代表発言候補（1974-01-24 郡祐一）","url":"https://kokkai.ndl.go.jp/txt/107215254X00719740124/26","kind":"related_record"}]},{"title":"流通・企業と価格","body":"価格上昇の中で便乗値上げや取引慣行、企業の競争が問題となった。公正な市場を維持しつつ物資を確保する政策が議論された。","ranked_words":[{"word":"商社","rank":13,"count":3556,"lift":6.266539,"source_candidates":[{"date":"1974-05-09","speaker":"松浦利尚","count":32,"url":"https://kokkai.ndl.go.jp/txt/107205063X02419740509/3"},{"date":"1974-02-08","speaker":"佐藤観樹","count":18,"url":"https://kokkai.ndl.go.jp/txt/107204629X00519740208/23"},{"date":"1974-02-15","speaker":"加藤清政","count":17,"url":"https://kokkai.ndl.go.jp/txt/107204461X01019740215/113"}]},{"word":"行政指導","rank":21,"count":3337,"lift":4.318378,"source_candidates":[{"date":"1974-03-14","speaker":"吉國一郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/107215261X00819740314/34"},{"date":"1974-11-07","speaker":"対馬孝且","count":11,"url":"https://kokkai.ndl.go.jp/txt/107314461X00319741107/219"},{"date":"1974-02-19","speaker":"竹田四郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/107213830X00519740219/72"}]},{"word":"標準価格","rank":22,"count":1592,"lift":10.323916,"source_candidates":[{"date":"1974-03-29","speaker":"板川正吾","count":15,"url":"https://kokkai.ndl.go.jp/txt/107204461X02219740329/115"},{"date":"1974-03-26","speaker":"高橋俊英","count":12,"url":"https://kokkai.ndl.go.jp/txt/107204461X02019740326/144"},{"date":"1974-02-25","speaker":"松浦利尚","count":9,"url":"https://kokkai.ndl.go.jp/txt/107205261X02219740225/108"}]},{"word":"メーカー","rank":24,"count":3726,"lift":3.163259,"source_candidates":[{"date":"1974-09-20","speaker":"石原荘一","count":13,"url":"https://kokkai.ndl.go.jp/txt/107314205X00219740920/12"},{"date":"1974-12-06","speaker":"西村肇","count":12,"url":"https://kokkai.ndl.go.jp/txt/107314205X00619741206/14"},{"date":"1974-03-08","speaker":"兵藤節郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/107205270X00419740308/354"}]},{"word":"公取","rank":35,"count":2102,"lift":4.353754,"source_candidates":[{"date":"1974-10-18","speaker":"板川正吾","count":14,"url":"https://kokkai.ndl.go.jp/txt/107304461X00319741018/114"},{"date":"1974-02-14","speaker":"藤井恒男","count":11,"url":"https://kokkai.ndl.go.jp/txt/107214461X00719740214/130"},{"date":"1974-10-25","speaker":"山田徹一","count":8,"url":"https://kokkai.ndl.go.jp/txt/107315061X00219741025/76"}]},{"word":"便乗値上げ","rank":52,"count":1012,"lift":7.651603,"source_candidates":[{"date":"1974-03-29","speaker":"下村治","count":9,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"},{"date":"1974-02-27","speaker":"正森成二","count":7,"url":"https://kokkai.ndl.go.jp/txt/107205261X02419740227/434"},{"date":"1974-03-06","speaker":"林孝矩","count":7,"url":"https://kokkai.ndl.go.jp/txt/107205270X00219740306/16"}]},{"word":"買い占め","rank":59,"count":1117,"lift":6.112128,"source_candidates":[{"date":"1974-05-14","speaker":"天野光晴","count":11,"url":"https://kokkai.ndl.go.jp/txt/107214149X01019740514/35"},{"date":"1974-02-01","speaker":"有松晃","count":9,"url":"https://kokkai.ndl.go.jp/txt/107205063X01019740201/4"},{"date":"1974-05-16","speaker":"春日正一","count":8,"url":"https://kokkai.ndl.go.jp/txt/107214149X01119740516/96"}]},{"word":"カルテル","rank":61,"count":1562,"lift":4.101421,"source_candidates":[{"date":"1974-02-02","speaker":"高橋俊英","count":14,"url":"https://kokkai.ndl.go.jp/txt/107205261X01019740202/134"},{"date":"1974-02-27","speaker":"高橋俊英","count":14,"url":"https://kokkai.ndl.go.jp/txt/107215061X00619740227/79"},{"date":"1974-02-27","speaker":"楢崎弥之助","count":13,"url":"https://kokkai.ndl.go.jp/txt/107205261X02419740227/365"}]},{"word":"卸売り","rank":68,"count":1506,"lift":4.085356,"source_candidates":[{"date":"1974-02-14","speaker":"松浦利尚","count":14,"url":"https://kokkai.ndl.go.jp/txt/107205063X01119740214/41"},{"date":"1974-03-07","speaker":"内田常雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/107205063X01419740307/75"},{"date":"1974-04-03","speaker":"岡田覚夫","count":10,"url":"https://kokkai.ndl.go.jp/txt/107215261X02219740403/53"}]},{"word":"公共料金","rank":78,"count":1611,"lift":3.523803,"source_candidates":[{"date":"1974-12-18","speaker":"田中寿美子","count":13,"url":"https://kokkai.ndl.go.jp/txt/107415254X00419741218/28"},{"date":"1974-03-28","speaker":"内田常雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/107213830X01119740328/71"},{"date":"1974-02-15","speaker":"塚本スミ子","count":9,"url":"https://kokkai.ndl.go.jp/txt/107205262X00219740215/30"}]}],"sources":[{"label":"国会会議録・「商社」の代表発言候補（1974-05-09 松浦利尚）","url":"https://kokkai.ndl.go.jp/txt/107205063X02419740509/3","kind":"related_record"},{"label":"国会会議録・「行政指導」の代表発言候補（1974-03-14 吉國一郎）","url":"https://kokkai.ndl.go.jp/txt/107215261X00819740314/34","kind":"related_record"}]},{"title":"公害・都市緑地","body":"公害規制の強化と併せて、生産緑地法が制定された。土地利用の変化は環境や住民の生活条件に関わる問題になった。","ranked_words":[{"word":"公害","rank":8,"count":8400,"lift":3.239429,"source_candidates":[{"date":"1974-02-19","speaker":"伊東正雄","count":45,"url":"https://kokkai.ndl.go.jp/txt/107203830X00819740219/10"},{"date":"1974-02-14","speaker":"小澤文雄","count":39,"url":"https://kokkai.ndl.go.jp/txt/107214205X00319740214/15"},{"date":"1974-02-19","speaker":"小澤文雄","count":38,"url":"https://kokkai.ndl.go.jp/txt/107204209X00419740219/7"}]},{"word":"騒音","rank":15,"count":3502,"lift":5.074075,"source_candidates":[{"date":"1974-02-19","speaker":"小坂宏","count":30,"url":"https://kokkai.ndl.go.jp/txt/107203830X00819740219/12"},{"date":"1974-03-06","speaker":"松本忠助","count":23,"url":"https://kokkai.ndl.go.jp/txt/107203830X01219740306/8"},{"date":"1974-03-22","speaker":"伊藤竜太郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/107213830X00919740322/30"}]},{"word":"保安林","rank":26,"count":1518,"lift":7.559288,"source_candidates":[{"date":"1974-04-03","speaker":"福田省一","count":18,"url":"https://kokkai.ndl.go.jp/txt/107205007X02819740403/204"},{"date":"1974-04-23","speaker":"福田省一","count":18,"url":"https://kokkai.ndl.go.jp/txt/107215007X01719740423/4"},{"date":"1974-04-10","speaker":"仮谷忠男","count":16,"url":"https://kokkai.ndl.go.jp/txt/107205007X03119740410/190"}]},{"word":"緑地","rank":27,"count":1676,"lift":6.520224,"source_candidates":[{"date":"1974-04-09","speaker":"佐藤昌","count":53,"url":"https://kokkai.ndl.go.jp/txt/107204149X01219740409/6"},{"date":"1974-04-03","speaker":"中村茂","count":24,"url":"https://kokkai.ndl.go.jp/txt/107204149X01019740403/59"},{"date":"1974-05-08","speaker":"浦井洋","count":20,"url":"https://kokkai.ndl.go.jp/txt/107204149X01519740508/132"}]},{"word":"測定","rank":32,"count":2141,"lift":4.5699,"source_candidates":[{"date":"1974-04-12","speaker":"長谷川峻","count":26,"url":"https://kokkai.ndl.go.jp/txt/107204410X01819740412/2"},{"date":"1974-05-30","speaker":"長谷川峻","count":26,"url":"https://kokkai.ndl.go.jp/txt/107214410X01419740530/7"},{"date":"1974-05-14","speaker":"渡邊健二","count":25,"url":"https://kokkai.ndl.go.jp/txt/107204410X02419740514/42"}]},{"word":"ヘクタール","rank":33,"count":3401,"lift":2.952723,"source_candidates":[{"date":"1974-05-21","speaker":"吉田泰夫","count":20,"url":"https://kokkai.ndl.go.jp/txt/107214149X01219740521/15"},{"date":"1974-03-28","speaker":"河田賢治","count":19,"url":"https://kokkai.ndl.go.jp/txt/107214720X00719740328/124"},{"date":"1974-04-12","speaker":"鶴園哲夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/107215007X01619740412/4"}]},{"word":"環境庁","rank":42,"count":4565,"lift":2.280486,"source_candidates":[{"date":"1974-12-24","speaker":"馬場昇","count":13,"url":"https://kokkai.ndl.go.jp/txt/107404209X00319741224/282"},{"date":"1974-05-23","speaker":"受田新吉","count":12,"url":"https://kokkai.ndl.go.jp/txt/107204889X03319740523/257"},{"date":"1974-12-06","speaker":"久保亘","count":11,"url":"https://kokkai.ndl.go.jp/txt/107314205X00619741206/84"}]},{"word":"総量","rank":49,"count":1316,"lift":5.643486,"source_candidates":[{"date":"1974-05-22","speaker":"横山長之","count":19,"url":"https://kokkai.ndl.go.jp/txt/107204209X02619740522/6"},{"date":"1974-05-10","speaker":"寺部本次","count":15,"url":"https://kokkai.ndl.go.jp/txt/107214205X01019740510/6"},{"date":"1974-05-15","speaker":"沓脱タケ子","count":15,"url":"https://kokkai.ndl.go.jp/txt/107214205X01119740515/137"}]},{"word":"汚染","rank":57,"count":3610,"lift":2.325799,"source_candidates":[{"date":"1974-05-22","speaker":"大塩敏樹","count":27,"url":"https://kokkai.ndl.go.jp/txt/107204209X02619740522/2"},{"date":"1974-09-20","speaker":"中川和雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/107314205X00219740920/18"},{"date":"1974-04-04","speaker":"久米三四郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/107215270X00119740404/45"}]},{"word":"生産緑地","rank":58,"count":1001,"lift":7.275045,"source_candidates":[{"date":"1974-04-09","speaker":"梅原昭","count":24,"url":"https://kokkai.ndl.go.jp/txt/107204149X01219740409/4"},{"date":"1974-05-08","speaker":"浦井洋","count":19,"url":"https://kokkai.ndl.go.jp/txt/107204149X01519740508/132"},{"date":"1974-03-27","speaker":"亀岡高夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/107204149X00819740327/3"}]},{"word":"酸化物","rank":93,"count":968,"lift":5.340577,"source_candidates":[{"date":"1974-09-11","speaker":"松田耕平","count":17,"url":"https://kokkai.ndl.go.jp/txt/107304209X00319740911/8"},{"date":"1974-04-24","speaker":"沓脱タケ子","count":15,"url":"https://kokkai.ndl.go.jp/txt/107214205X00919740424/143"},{"date":"1974-09-20","speaker":"松田耕平","count":13,"url":"https://kokkai.ndl.go.jp/txt/107314205X00219740920/4"}]},{"word":"環境基準","rank":100,"count":1360,"lift":3.503371,"source_candidates":[{"date":"1974-10-18","speaker":"大場敏彦","count":14,"url":"https://kokkai.ndl.go.jp/txt/107314205X00319741018/392"},{"date":"1974-09-20","speaker":"上田涼一","count":10,"url":"https://kokkai.ndl.go.jp/txt/107314205X00219740920/16"},{"date":"1974-03-14","speaker":"三木武夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/107215261X00819740314/125"}]}],"sources":[{"label":"国会会議録・「公害」の代表発言候補（1974-02-19 伊東正雄）","url":"https://kokkai.ndl.go.jp/txt/107203830X00819740219/10","kind":"related_record"},{"label":"国会会議録・「騒音」の代表発言候補（1974-02-19 小坂宏）","url":"https://kokkai.ndl.go.jp/txt/107203830X00819740219/12","kind":"related_record"}]},{"title":"労働と雇用保険","body":"雇用保険法が成立し翌年施行された。インフレと景気の減速の中で賃金・雇用の安定が問われ、経済政策の変化が働く人の生活に直結した。","ranked_words":[{"word":"調停","rank":5,"count":5498,"lift":7.802442,"source_candidates":[{"date":"1974-02-12","speaker":"勝見嘉美","count":95,"url":"https://kokkai.ndl.go.jp/txt/107205206X00319740212/9"},{"date":"1974-04-25","speaker":"勝見嘉美","count":95,"url":"https://kokkai.ndl.go.jp/txt/107215206X01119740425/4"},{"date":"1974-05-09","speaker":"竹下守夫","count":95,"url":"https://kokkai.ndl.go.jp/txt/107215206X01219740509/9"}]},{"word":"出稼ぎ","rank":23,"count":1698,"lift":7.649905,"source_candidates":[{"date":"1974-05-16","speaker":"遠藤政夫","count":26,"url":"https://kokkai.ndl.go.jp/txt/107214410X01219740516/136"},{"date":"1974-05-08","speaker":"遠藤政夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/107204433X00119740508/72"},{"date":"1974-03-22","speaker":"大橋敏雄","count":17,"url":"https://kokkai.ndl.go.jp/txt/107205254X01919740322/34"}]},{"word":"春闘","rank":47,"count":1335,"lift":5.860478,"source_candidates":[{"date":"1974-01-28","speaker":"赤松勇","count":14,"url":"https://kokkai.ndl.go.jp/txt/107205261X00719740128/289"},{"date":"1974-04-08","speaker":"中曽根康弘","count":8,"url":"https://kokkai.ndl.go.jp/txt/107215272X00419740408/276"},{"date":"1974-03-05","speaker":"枝村要作","count":7,"url":"https://kokkai.ndl.go.jp/txt/107204410X01019740305/50"}]},{"word":"雇用保険法","rank":62,"count":995,"lift":6.989468,"source_candidates":[{"date":"1974-12-19","speaker":"石母田達","count":13,"url":"https://kokkai.ndl.go.jp/txt/107404410X00119741219/123"},{"date":"1974-03-22","speaker":"長谷川峻","count":11,"url":"https://kokkai.ndl.go.jp/txt/107205254X01919740322/20"},{"date":"1974-03-26","speaker":"長谷川峻","count":11,"url":"https://kokkai.ndl.go.jp/txt/107204410X01119740326/2"}]},{"word":"目減り","rank":84,"count":786,"lift":7.510584,"source_candidates":[{"date":"1974-03-06","speaker":"辻一彦","count":9,"url":"https://kokkai.ndl.go.jp/txt/107215254X01219740306/7"},{"date":"1974-05-08","speaker":"広沢直樹","count":9,"url":"https://kokkai.ndl.go.jp/txt/107204629X02919740508/70"},{"date":"1974-09-03","speaker":"佐藤観樹","count":9,"url":"https://kokkai.ndl.go.jp/txt/107304629X00219740903/111"}]},{"word":"失業","rank":90,"count":2380,"lift":2.523124,"source_candidates":[{"date":"1974-04-24","speaker":"谷正水","count":29,"url":"https://kokkai.ndl.go.jp/txt/107204410X02019740424/8"},{"date":"1974-12-24","speaker":"遠藤政夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/107414410X00319741224/3"},{"date":"1974-03-22","speaker":"川俣健二郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/107205254X01919740322/22"}]},{"word":"賃金","rank":92,"count":5051,"lift":1.799487,"source_candidates":[{"date":"1974-03-29","speaker":"下村治","count":35,"url":"https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"},{"date":"1974-03-30","speaker":"田中角榮","count":24,"url":"https://kokkai.ndl.go.jp/txt/107215261X02019740330/102"},{"date":"1974-07-15","speaker":"渡辺美智雄","count":22,"url":"https://kokkai.ndl.go.jp/txt/107205007X04519740715/54"}]}],"sources":[{"label":"国会会議録・「調停」の代表発言候補（1974-02-12 勝見嘉美）","url":"https://kokkai.ndl.go.jp/txt/107205206X00319740212/9","kind":"related_record"},{"label":"国会会議録・「出稼ぎ」の代表発言候補（1974-05-16 遠藤政夫）","url":"https://kokkai.ndl.go.jp/txt/107214410X01219740516/136","kind":"related_record"}]}],"remaining_review_words":[{"word":"四十八","rank":6,"count":3589,"lift":12.554666,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通産","rank":9,"count":10683,"lift":2.6099,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"田中","rank":10,"count":5297,"lift":4.467517,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"開発","rank":16,"count":15708,"lift":1.846453,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"指導","rank":17,"count":15879,"lift":1.816133,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"教頭","rank":18,"count":1621,"lift":15.115877,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"値上がり","rank":19,"count":3162,"lift":4.96586,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"需要","rank":20,"count":9193,"lift":2.191502,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"繊維","rank":25,"count":2671,"lift":3.882449,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"富士","rank":29,"count":1526,"lift":7.176144,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"便乗","rank":30,"count":1409,"lift":8.117399,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"電力","rank":34,"count":5145,"lift":2.300004,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"異常","rank":36,"count":3023,"lift":3.156164,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林省","rank":37,"count":5133,"lift":2.255391,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土地","rank":38,"count":11342,"lift":1.659359,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"放射能","rank":39,"count":1788,"lift":4.865402,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大企業","rank":41,"count":3562,"lift":2.656132,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改定","rank":43,"count":4605,"lift":2.240431,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"住民","rank":45,"count":7327,"lift":1.831771,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通達","rank":46,"count":3332,"lift":2.627919,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林","rank":48,"count":8810,"lift":1.705288,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"料金","rank":50,"count":5789,"lift":1.915467,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"飼料","rank":51,"count":2495,"lift":2.966033,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公団","rank":53,"count":5660,"lift":1.925122,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"演習場","rank":54,"count":1110,"lift":6.540393,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"航空","rank":55,"count":3669,"lift":2.313646,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"スライド","rank":56,"count":1597,"lift":4.196193,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"単価","rank":60,"count":2710,"lift":2.678099,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"鎮静","rank":63,"count":1001,"lift":6.879497,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"管制","rank":66,"count":1176,"lift":5.428488,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"資源","rank":67,"count":5003,"lift":1.94344,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"計算","rank":69,"count":6635,"lift":1.739261,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"メジャー","rank":70,"count":891,"lift":7.280302,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"触媒","rank":71,"count":648,"lift":12.798974,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"利得","rank":72,"count":902,"lift":7.071858,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"規制","rank":73,"count":10118,"lift":1.535813,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"標準","rank":74,"count":2931,"lift":2.409357,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"周辺","rank":75,"count":4327,"lift":2.003302,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"三木","rank":76,"count":1539,"lift":3.773646,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"上昇","rank":77,"count":3276,"lift":2.247477,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"キロワット","rank":79,"count":1321,"lift":4.195684,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"発電所","rank":80,"count":1713,"lift":3.326603,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"畜産","rank":81,"count":2229,"lift":2.723459,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"製品","rank":82,"count":2987,"lift":2.294545,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"小売り","rank":83,"count":1992,"lift":2.91081,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"超過","rank":85,"count":2088,"lift":2.776628,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"日台","rank":86,"count":656,"lift":9.951172,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"内申","rank":87,"count":590,"lift":12.136389,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"航空協定","rank":88,"count":792,"lift":7.208883,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"新幹線","rank":89,"count":2284,"lift":2.592983,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"凍結","rank":91,"count":1444,"lift":3.576517,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"キロリットル","rank":94,"count":987,"lift":5.122067,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"危機","rank":95,"count":2931,"lift":2.226203,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"値段","rank":96,"count":2612,"lift":2.356241,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"割増金","rank":97,"count":542,"lift":13.109514,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"引き締め","rank":98,"count":1015,"lift":4.822338,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"アップ","rank":99,"count":1866,"lift":2.802159,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":43,"remaining":57}}
+{
+  "year": 1974,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "狂乱物価と不況、労働・生活を支える制度",
+  "summary": "石油・物価・価格・値上げが1〜4位、調停が5位。第一次石油危機の余波、企業間取引、雇用と司法・教育・環境の制度改革を追う。",
+  "period": {
+    "from": "1974-01-01",
+    "until": "1974-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "石油危機と狂乱物価",
+      "body": "前年秋に起きた第一次石油危機の影響が、本格的に家計と企業の収支に及んだ。原材料や燃料の費用が増え、企業は製品価格を引き上げた。家計では食費、交通費、暖房用の灯油など日々の支出が上がり、収入が増えても買えるものが少なくなる。特徴語1位は石油、2位は物価、3位は価格、4位は値上げである。\n\n政府は原油の供給確保とともに、需要抑制によって物価の高騰を抑えようとした。だが公共投資や消費を抑制すれば、売上が落ちる企業や雇用への影響も大きくなる。「狂乱」という語が28位に入ったのは、こうした異常な物価上昇を象徴する。この年、日本経済は戦後の高度成長の軌道から外れ、物価と景気を同時に安定させる難題を抱えることになった。\n\n物価上昇と景気減速が重なったこの年の12月、田中角栄内閣に代わって三木武夫内閣が発足した。高度成長期の拡大を前提にした政策から、物価・財政・企業活動の安定を図る政策への移行が新内閣の課題になった。",
+      "ranked_words": [
+        {
+          "word": "石油",
+          "rank": 1,
+          "count": 14012,
+          "lift": 5.598028,
+          "source_candidates": [
+            {
+              "date": "1974-03-27",
+              "speaker": "稲葉秀三",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107203913X00819740327/8"
+            },
+            {
+              "date": "1974-10-24",
+              "speaker": "増田実",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107314499X00119741024/2"
+            },
+            {
+              "date": "1974-05-22",
+              "speaker": "有澤廣巳",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X03819740522/2"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 2,
+          "count": 16961,
+          "lift": 4.49486,
+          "source_candidates": [
+            {
+              "date": "1974-01-24",
+              "speaker": "郡祐一",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X00719740124/26"
+            },
+            {
+              "date": "1974-08-28",
+              "speaker": "内田常雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107305063X00219740828/2"
+            },
+            {
+              "date": "1974-04-10",
+              "speaker": "小野明",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X01719740410/5"
+            }
+          ]
+        },
+        {
+          "word": "価格",
+          "rank": 3,
+          "count": 23701,
+          "lift": 2.844912,
+          "source_candidates": [
+            {
+              "date": "1974-03-27",
+              "speaker": "小島英敏",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"
+            },
+            {
+              "date": "1974-07-15",
+              "speaker": "杉山克己",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X04519740715/2"
+            },
+            {
+              "date": "1974-02-21",
+              "speaker": "芳賀貢",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X01219740221/119"
+            }
+          ]
+        },
+        {
+          "word": "値上げ",
+          "rank": 4,
+          "count": 9161,
+          "lift": 4.479346,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"
+            },
+            {
+              "date": "1974-01-29",
+              "speaker": "矢野絢也",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00819740129/191"
+            },
+            {
+              "date": "1974-03-11",
+              "speaker": "小林進",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X03019740311/181"
+            }
+          ]
+        },
+        {
+          "word": "抑制",
+          "rank": 7,
+          "count": 6163,
+          "lift": 4.440817,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "新田俊三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/5"
+            },
+            {
+              "date": "1974-03-27",
+              "speaker": "小島英敏",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"
+            },
+            {
+              "date": "1974-02-15",
+              "speaker": "川口弘",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107205262X00219740215/32"
+            }
+          ]
+        },
+        {
+          "word": "田中",
+          "rank": 10,
+          "count": 5297,
+          "lift": 4.467517,
+          "source_candidates": [
+            {
+              "date": "1974-07-31",
+              "speaker": "藤田進",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/107315254X00519740731/3"
+            },
+            {
+              "date": "1974-07-31",
+              "speaker": "下平正一",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/107305254X00319740731/13"
+            },
+            {
+              "date": "1974-05-27",
+              "speaker": "片岡勝治",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X02319740527/91"
+            }
+          ]
+        },
+        {
+          "word": "需要抑制",
+          "rank": 11,
+          "count": 2557,
+          "lift": 13.205048,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "新田俊三",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/5"
+            },
+            {
+              "date": "1974-04-03",
+              "speaker": "吉岡健次",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107204720X02219740403/10"
+            },
+            {
+              "date": "1974-04-10",
+              "speaker": "小野明",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X01719740410/5"
+            }
+          ]
+        },
+        {
+          "word": "需要",
+          "rank": 20,
+          "count": 9193,
+          "lift": 2.191502,
+          "source_candidates": [
+            {
+              "date": "1974-03-06",
+              "speaker": "松下省二",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00719740306/5"
+            },
+            {
+              "date": "1974-03-29",
+              "speaker": "新田俊三",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/5"
+            },
+            {
+              "date": "1974-03-20",
+              "speaker": "肥後和夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107214629X01119740320/5"
+            }
+          ]
+        },
+        {
+          "word": "狂乱",
+          "rank": 28,
+          "count": 1380,
+          "lift": 8.616901,
+          "source_candidates": [
+            {
+              "date": "1974-04-10",
+              "speaker": "阿部憲一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X01719740410/9"
+            },
+            {
+              "date": "1974-03-29",
+              "speaker": "栗林卓司",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107214629X01519740329/56"
+            },
+            {
+              "date": "1974-12-24",
+              "speaker": "和田耕作",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107405063X00219741224/48"
+            }
+          ]
+        },
+        {
+          "word": "石油危機",
+          "rank": 31,
+          "count": 1450,
+          "lift": 7.575498,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "下村治",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"
+            },
+            {
+              "date": "1974-02-08",
+              "speaker": "中曽根康弘",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00919740208/4"
+            },
+            {
+              "date": "1974-03-08",
+              "speaker": "折小野良一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107204209X00819740308/66"
+            }
+          ]
+        },
+        {
+          "word": "異常",
+          "rank": 36,
+          "count": 3023,
+          "lift": 3.156164,
+          "source_candidates": [
+            {
+              "date": "1974-02-15",
+              "speaker": "竹本孫一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107204629X00719740215/14"
+            },
+            {
+              "date": "1974-03-20",
+              "speaker": "内村良英",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X02319740320/236"
+            },
+            {
+              "date": "1974-09-10",
+              "speaker": "田中美智子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107304410X00219740910/247"
+            }
+          ]
+        },
+        {
+          "word": "原油",
+          "rank": 40,
+          "count": 2153,
+          "lift": 3.951602,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"
+            },
+            {
+              "date": "1974-01-29",
+              "speaker": "不破哲三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00819740129/50"
+            },
+            {
+              "date": "1974-03-26",
+              "speaker": "大蔵公雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107214629X01219740326/54"
+            }
+          ]
+        },
+        {
+          "word": "高騰",
+          "rank": 44,
+          "count": 2341,
+          "lift": 3.412177,
+          "source_candidates": [
+            {
+              "date": "1974-03-14",
+              "speaker": "三富榮司",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107204103X00519740314/11"
+            },
+            {
+              "date": "1974-11-12",
+              "speaker": "愛野興一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107305007X00419741112/2"
+            },
+            {
+              "date": "1974-03-28",
+              "speaker": "倉石忠雄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X02619740328/69"
+            }
+          ]
+        },
+        {
+          "word": "灯油",
+          "rank": 64,
+          "count": 1193,
+          "lift": 5.370643,
+          "source_candidates": [
+            {
+              "date": "1974-05-15",
+              "speaker": "松村克之",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107214205X01119740515/29"
+            },
+            {
+              "date": "1974-09-18",
+              "speaker": "増田実",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107314461X00119740918/178"
+            },
+            {
+              "date": "1974-02-25",
+              "speaker": "神崎敏雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X02219740225/134"
+            }
+          ]
+        },
+        {
+          "word": "三木",
+          "rank": 76,
+          "count": 1539,
+          "lift": 3.773646,
+          "source_candidates": [
+            {
+              "date": "1974-12-17",
+              "speaker": "浅井美幸",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107405254X00419741217/9"
+            },
+            {
+              "date": "1974-12-16",
+              "speaker": "石橋政嗣",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107405254X00319741216/3"
+            },
+            {
+              "date": "1974-12-18",
+              "speaker": "小平芳平",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107415254X00419741218/2"
+            }
+          ]
+        },
+        {
+          "word": "製品",
+          "rank": 82,
+          "count": 2987,
+          "lift": 2.294545,
+          "source_candidates": [
+            {
+              "date": "1974-02-21",
+              "speaker": "内田常雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01219740221/14"
+            },
+            {
+              "date": "1974-11-27",
+              "speaker": "野間友一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107305063X00619741127/41"
+            },
+            {
+              "date": "1974-05-14",
+              "speaker": "小口賢三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107214461X01419740514/18"
+            }
+          ]
+        },
+        {
+          "word": "危機",
+          "rank": 95,
+          "count": 2931,
+          "lift": 2.226203,
+          "source_candidates": [
+            {
+              "date": "1974-01-24",
+              "speaker": "金子満広",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X01019740124/3"
+            },
+            {
+              "date": "1974-03-13",
+              "speaker": "正田誠一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107204589X00619740313/4"
+            },
+            {
+              "date": "1974-12-20",
+              "speaker": "荒木宏",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107405254X00519741220/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "資源エネルギー庁・石油危機と需給対策",
+          "url": "https://www.enecho.meti.go.jp/about/whitepaper/2018html/1-1-4.html",
+          "kind": "background"
+        },
+        {
+          "label": "総務省統計局・消費者物価の長期推移",
+          "url": "https://www.stat.go.jp/info/guide/pamphlet/pdf/s-pamphlet.pdf#page=27",
+          "kind": "background"
+        },
+        {
+          "label": "首相官邸・歴代内閣（田中角栄・三木武夫）",
+          "url": "https://japan.kantei.go.jp/past_cabinet/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "資源エネルギー庁・第一次オイルショックへの対応",
+          "url": "https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/2023/054/054_004.pdf#page=5",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「石油」の代表発言候補（1974-03-27 稲葉秀三）",
+          "url": "https://kokkai.ndl.go.jp/txt/107203913X00819740327/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「物価」の代表発言候補（1974-01-24 郡祐一）",
+          "url": "https://kokkai.ndl.go.jp/txt/107215254X00719740124/26",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "便乗値上げと企業の競争",
+      "body": "原油や輸入原材料の高騰に伴う値上げの中には、実際に費用が増えた分を価格に反映するものもあれば、供給不安を利用した便乗値上げが疑われるものもあった。消費者からは商品の原価や流通の実態が見えにくく、適正な価格を判断しにくい。\n\n商社、メーカー、卸売り、小売りといった流通段階や企業の行動が国会で問われた。通産省などの行政指導や標準価格の運用、公正取引委員会（公取）による競争の監督、企業間で価格を調整するカルテルなどが議題になった。物価高に際して、事業者に協力を求める行政の権限と公正な市場競争、消費者の利益をどのように両立させるかが政策課題となった。",
+      "ranked_words": [
+        {
+          "word": "価格",
+          "rank": 3,
+          "count": 23701,
+          "lift": 2.844912,
+          "source_candidates": [
+            {
+              "date": "1974-03-27",
+              "speaker": "小島英敏",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"
+            },
+            {
+              "date": "1974-07-15",
+              "speaker": "杉山克己",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X04519740715/2"
+            },
+            {
+              "date": "1974-02-21",
+              "speaker": "芳賀貢",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X01219740221/119"
+            }
+          ]
+        },
+        {
+          "word": "値上げ",
+          "rank": 4,
+          "count": 9161,
+          "lift": 4.479346,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"
+            },
+            {
+              "date": "1974-01-29",
+              "speaker": "矢野絢也",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00819740129/191"
+            },
+            {
+              "date": "1974-03-11",
+              "speaker": "小林進",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X03019740311/181"
+            }
+          ]
+        },
+        {
+          "word": "通産",
+          "rank": 9,
+          "count": 10683,
+          "lift": 2.6099,
+          "source_candidates": [
+            {
+              "date": "1974-03-05",
+              "speaker": "板川正吾",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X01319740305/66"
+            },
+            {
+              "date": "1974-11-27",
+              "speaker": "渡辺武",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107314103X01419741127/284"
+            },
+            {
+              "date": "1974-02-27",
+              "speaker": "鬼木勝利",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107204889X00919740227/21"
+            }
+          ]
+        },
+        {
+          "word": "商社",
+          "rank": 13,
+          "count": 3556,
+          "lift": 6.266539,
+          "source_candidates": [
+            {
+              "date": "1974-05-09",
+              "speaker": "松浦利尚",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X02419740509/3"
+            },
+            {
+              "date": "1974-02-08",
+              "speaker": "佐藤観樹",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107204629X00519740208/23"
+            },
+            {
+              "date": "1974-02-15",
+              "speaker": "加藤清政",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X01019740215/113"
+            }
+          ]
+        },
+        {
+          "word": "通産省",
+          "rank": 14,
+          "count": 7275,
+          "lift": 2.787877,
+          "source_candidates": [
+            {
+              "date": "1974-03-05",
+              "speaker": "板川正吾",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X01319740305/66"
+            },
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/127"
+            },
+            {
+              "date": "1974-05-10",
+              "speaker": "岡田春夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X03319740510/71"
+            }
+          ]
+        },
+        {
+          "word": "指導",
+          "rank": 17,
+          "count": 15879,
+          "lift": 1.816133,
+          "source_candidates": [
+            {
+              "date": "1974-03-27",
+              "speaker": "小島英敏",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00819740327/8"
+            },
+            {
+              "date": "1974-03-14",
+              "speaker": "吉國一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107215261X00819740314/34"
+            },
+            {
+              "date": "1974-09-11",
+              "speaker": "安嶋彌",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107315077X00119740911/147"
+            }
+          ]
+        },
+        {
+          "word": "行政指導",
+          "rank": 21,
+          "count": 3337,
+          "lift": 4.318378,
+          "source_candidates": [
+            {
+              "date": "1974-03-14",
+              "speaker": "吉國一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107215261X00819740314/34"
+            },
+            {
+              "date": "1974-11-07",
+              "speaker": "対馬孝且",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107314461X00319741107/219"
+            },
+            {
+              "date": "1974-02-19",
+              "speaker": "竹田四郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107213830X00519740219/72"
+            }
+          ]
+        },
+        {
+          "word": "標準価格",
+          "rank": 22,
+          "count": 1592,
+          "lift": 10.323916,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/115"
+            },
+            {
+              "date": "1974-03-26",
+              "speaker": "高橋俊英",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02019740326/144"
+            },
+            {
+              "date": "1974-02-25",
+              "speaker": "松浦利尚",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X02219740225/108"
+            }
+          ]
+        },
+        {
+          "word": "メーカー",
+          "rank": 24,
+          "count": 3726,
+          "lift": 3.163259,
+          "source_candidates": [
+            {
+              "date": "1974-09-20",
+              "speaker": "石原荘一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107314205X00219740920/12"
+            },
+            {
+              "date": "1974-12-06",
+              "speaker": "西村肇",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107314205X00619741206/14"
+            },
+            {
+              "date": "1974-03-08",
+              "speaker": "兵藤節郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107205270X00419740308/354"
+            }
+          ]
+        },
+        {
+          "word": "便乗",
+          "rank": 30,
+          "count": 1409,
+          "lift": 8.117399,
+          "source_candidates": [
+            {
+              "date": "1974-01-29",
+              "speaker": "矢野絢也",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00819740129/191"
+            },
+            {
+              "date": "1974-03-29",
+              "speaker": "下村治",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"
+            },
+            {
+              "date": "1974-02-27",
+              "speaker": "近江巳記夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X02419740227/499"
+            }
+          ]
+        },
+        {
+          "word": "公取",
+          "rank": 35,
+          "count": 2102,
+          "lift": 4.353754,
+          "source_candidates": [
+            {
+              "date": "1974-10-18",
+              "speaker": "板川正吾",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107304461X00319741018/114"
+            },
+            {
+              "date": "1974-02-14",
+              "speaker": "藤井恒男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107214461X00719740214/130"
+            },
+            {
+              "date": "1974-10-25",
+              "speaker": "山田徹一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107315061X00219741025/76"
+            }
+          ]
+        },
+        {
+          "word": "便乗値上げ",
+          "rank": 52,
+          "count": 1012,
+          "lift": 7.651603,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "下村治",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"
+            },
+            {
+              "date": "1974-02-27",
+              "speaker": "正森成二",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X02419740227/434"
+            },
+            {
+              "date": "1974-03-06",
+              "speaker": "林孝矩",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107205270X00219740306/16"
+            }
+          ]
+        },
+        {
+          "word": "カルテル",
+          "rank": 61,
+          "count": 1562,
+          "lift": 4.101421,
+          "source_candidates": [
+            {
+              "date": "1974-02-02",
+              "speaker": "高橋俊英",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X01019740202/134"
+            },
+            {
+              "date": "1974-02-27",
+              "speaker": "高橋俊英",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00619740227/79"
+            },
+            {
+              "date": "1974-02-27",
+              "speaker": "楢崎弥之助",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X02419740227/365"
+            }
+          ]
+        },
+        {
+          "word": "卸売り",
+          "rank": 68,
+          "count": 1506,
+          "lift": 4.085356,
+          "source_candidates": [
+            {
+              "date": "1974-02-14",
+              "speaker": "松浦利尚",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01119740214/41"
+            },
+            {
+              "date": "1974-03-07",
+              "speaker": "内田常雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01419740307/75"
+            },
+            {
+              "date": "1974-04-03",
+              "speaker": "岡田覚夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107215261X02219740403/53"
+            }
+          ]
+        },
+        {
+          "word": "標準",
+          "rank": 74,
+          "count": 2931,
+          "lift": 2.409357,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "板川正吾",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/115"
+            },
+            {
+              "date": "1974-05-30",
+              "speaker": "奥野誠亮",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107215077X01719740530/3"
+            },
+            {
+              "date": "1974-04-10",
+              "speaker": "藤波孝生",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107205077X01919740410/14"
+            }
+          ]
+        },
+        {
+          "word": "小売り",
+          "rank": 83,
+          "count": 1992,
+          "lift": 2.91081,
+          "source_candidates": [
+            {
+              "date": "1974-03-28",
+              "speaker": "新木精之助",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01919740328/6"
+            },
+            {
+              "date": "1974-03-27",
+              "speaker": "高丘季昭",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01819740327/8"
+            },
+            {
+              "date": "1974-02-01",
+              "speaker": "黒田明雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X01019740201/57"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "資源エネルギー庁・物不足と便乗値上げ",
+          "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/history4shouwa2.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「価格」の代表発言候補（1974-03-27 小島英敏）",
+          "url": "https://kokkai.ndl.go.jp/txt/107215061X00819740327/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「値上げ」の代表発言候補（1974-03-29 板川正吾）",
+          "url": "https://kokkai.ndl.go.jp/txt/107204461X02219740329/127",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "賃金の目減りと雇用保険",
+      "body": "インフレが進むと、賃金や預貯金の名目額が変わらなくても生活の購買力は目減りする。このため春闘では賃金を引き上げる要求が強まった。他方で景気が減速すれば、企業は新規採用や操業を減らすことになり、働き手には失業の不安が広がる。\n\n12月に雇用保険法が成立し、従来の失業保険から、失業後の生活保障と職業能力の開発、雇用の維持などを含む制度へ改める方針が示された。翌年4月に施行される。この年の労働白書は、特に高年齢層に厳しい雇用情勢が及んでいると指摘した。成長期には労働力不足が問題だった国会で、雇用を守る仕組みの必要性が増していた。",
+      "ranked_words": [
+        {
+          "word": "インフレ",
+          "rank": 12,
+          "count": 4256,
+          "lift": 5.058943,
+          "source_candidates": [
+            {
+              "date": "1974-02-15",
+              "speaker": "川口弘",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/107205262X00219740215/32"
+            },
+            {
+              "date": "1974-03-29",
+              "speaker": "藤野正三郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/8"
+            },
+            {
+              "date": "1974-02-14",
+              "speaker": "土屋清",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107205262X00119740214/2"
+            }
+          ]
+        },
+        {
+          "word": "春闘",
+          "rank": 47,
+          "count": 1335,
+          "lift": 5.860478,
+          "source_candidates": [
+            {
+              "date": "1974-01-28",
+              "speaker": "赤松勇",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00719740128/289"
+            },
+            {
+              "date": "1974-04-08",
+              "speaker": "中曽根康弘",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107215272X00419740408/276"
+            },
+            {
+              "date": "1974-03-05",
+              "speaker": "枝村要作",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/107204410X01019740305/50"
+            }
+          ]
+        },
+        {
+          "word": "雇用保険法",
+          "rank": 62,
+          "count": 995,
+          "lift": 6.989468,
+          "source_candidates": [
+            {
+              "date": "1974-12-19",
+              "speaker": "石母田達",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107404410X00119741219/123"
+            },
+            {
+              "date": "1974-03-22",
+              "speaker": "長谷川峻",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X01919740322/20"
+            },
+            {
+              "date": "1974-03-26",
+              "speaker": "長谷川峻",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107204410X01119740326/2"
+            }
+          ]
+        },
+        {
+          "word": "目減り",
+          "rank": 84,
+          "count": 786,
+          "lift": 7.510584,
+          "source_candidates": [
+            {
+              "date": "1974-03-06",
+              "speaker": "辻一彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X01219740306/7"
+            },
+            {
+              "date": "1974-05-08",
+              "speaker": "広沢直樹",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107204629X02919740508/70"
+            },
+            {
+              "date": "1974-09-03",
+              "speaker": "佐藤観樹",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107304629X00219740903/111"
+            }
+          ]
+        },
+        {
+          "word": "失業",
+          "rank": 90,
+          "count": 2380,
+          "lift": 2.523124,
+          "source_candidates": [
+            {
+              "date": "1974-04-24",
+              "speaker": "谷正水",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/107204410X02019740424/8"
+            },
+            {
+              "date": "1974-12-24",
+              "speaker": "遠藤政夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/107414410X00319741224/3"
+            },
+            {
+              "date": "1974-03-22",
+              "speaker": "川俣健二郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X01919740322/22"
+            }
+          ]
+        },
+        {
+          "word": "賃金",
+          "rank": 92,
+          "count": 5051,
+          "lift": 1.799487,
+          "source_candidates": [
+            {
+              "date": "1974-03-29",
+              "speaker": "下村治",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107215262X00119740329/2"
+            },
+            {
+              "date": "1974-03-30",
+              "speaker": "田中角榮",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107215261X02019740330/102"
+            },
+            {
+              "date": "1974-07-15",
+              "speaker": "渡辺美智雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X04519740715/54"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・昭和49年労働経済の分析",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1974/dl/05.pdf#page=10",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・雇用保険法の施行通達",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb2526&dataType=1&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「インフレ」の代表発言候補（1974-02-15 川口弘）",
+          "url": "https://kokkai.ndl.go.jp/txt/107205262X00219740215/32",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「春闘」の代表発言候補（1974-01-28 赤松勇）",
+          "url": "https://kokkai.ndl.go.jp/txt/107205261X00719740128/289",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "調停と教頭の法制化",
+      "body": "特徴語5位の調停は、民事調停法と家事審判法の改正をめぐる審議にも現れた。借地・借家や家庭などの身近な紛争を、当事者の合意を通じて解決する制度をどう運用するかが論じられた。経済的な変化の激しい時期にも、日常生活での争いを扱う司法の仕組みは重要である。\n\n18位の教頭も見落としやすい特徴語だ。当時、教頭の職務は省令で規定されていたが、教諭とは独立した職として学校教育法上の位置づけを明確にすることを求める動きが続いていた。教職員の人事や学校の管理体制をどのように定めるかという対立を経て、1974年に教頭職の法制化が実現した。経済危機の年にも、司法や教育という生活を支える制度の整備が続いていたのである。",
+      "ranked_words": [
+        {
+          "word": "調停",
+          "rank": 5,
+          "count": 5498,
+          "lift": 7.802442,
+          "source_candidates": [
+            {
+              "date": "1974-02-12",
+              "speaker": "勝見嘉美",
+              "count": 95,
+              "url": "https://kokkai.ndl.go.jp/txt/107205206X00319740212/9"
+            },
+            {
+              "date": "1974-04-25",
+              "speaker": "勝見嘉美",
+              "count": 95,
+              "url": "https://kokkai.ndl.go.jp/txt/107215206X01119740425/4"
+            },
+            {
+              "date": "1974-05-09",
+              "speaker": "竹下守夫",
+              "count": 95,
+              "url": "https://kokkai.ndl.go.jp/txt/107215206X01219740509/9"
+            }
+          ]
+        },
+        {
+          "word": "教頭",
+          "rank": 18,
+          "count": 1621,
+          "lift": 15.115877,
+          "source_candidates": [
+            {
+              "date": "1974-05-27",
+              "speaker": "片岡勝治",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X02319740527/91"
+            },
+            {
+              "date": "1974-05-22",
+              "speaker": "受田新吉",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/107215077X01619740522/17"
+            },
+            {
+              "date": "1974-05-16",
+              "speaker": "加瀬完",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107215077X01419740516/327"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・民事調停法及び家事審判法の改正（3月19日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107205206X01719740319",
+          "kind": "related_record"
+        },
+        {
+          "label": "文部科学省・教頭職の法制化",
+          "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318371.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「調停」の代表発言候補（1974-02-12 勝見嘉美）",
+          "url": "https://kokkai.ndl.go.jp/txt/107205206X00319740212/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「教頭」の代表発言候補（1974-05-27 片岡勝治）",
+          "url": "https://kokkai.ndl.go.jp/txt/107215254X02319740527/91",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "公害と都市の緑地",
+      "body": "物価・景気問題の中でも公害が8位に現れ、健康や住環境への関心は続いた。騒音や大気汚染に対しては、発生源の監視や測定、各地域の環境基準をどう適用するかが課題となった。\n\n都市の拡大に伴って、住宅を建てるための土地が必要になる一方、農地をすべて宅地に変えると生活環境や緑が失われてしまう。1974年の生産緑地法は、市街化区域内の農地などを保全する制度を設けた。土地利用は、今すぐ建てられる住宅の量と、都市で長く暮らすために残すべき環境を調整する政策になっていた。",
+      "ranked_words": [
+        {
+          "word": "公害",
+          "rank": 8,
+          "count": 8400,
+          "lift": 3.239429,
+          "source_candidates": [
+            {
+              "date": "1974-02-19",
+              "speaker": "伊東正雄",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/107203830X00819740219/10"
+            },
+            {
+              "date": "1974-02-14",
+              "speaker": "小澤文雄",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/107214205X00319740214/15"
+            },
+            {
+              "date": "1974-02-19",
+              "speaker": "小澤文雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/107204209X00419740219/7"
+            }
+          ]
+        },
+        {
+          "word": "騒音",
+          "rank": 15,
+          "count": 3502,
+          "lift": 5.074075,
+          "source_candidates": [
+            {
+              "date": "1974-02-19",
+              "speaker": "小坂宏",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107203830X00819740219/12"
+            },
+            {
+              "date": "1974-03-06",
+              "speaker": "松本忠助",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107203830X01219740306/8"
+            },
+            {
+              "date": "1974-03-22",
+              "speaker": "伊藤竜太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107213830X00919740322/30"
+            }
+          ]
+        },
+        {
+          "word": "緑地",
+          "rank": 27,
+          "count": 1676,
+          "lift": 6.520224,
+          "source_candidates": [
+            {
+              "date": "1974-04-09",
+              "speaker": "佐藤昌",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01219740409/6"
+            },
+            {
+              "date": "1974-04-03",
+              "speaker": "中村茂",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01019740403/59"
+            },
+            {
+              "date": "1974-05-08",
+              "speaker": "浦井洋",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01519740508/132"
+            }
+          ]
+        },
+        {
+          "word": "測定",
+          "rank": 32,
+          "count": 2141,
+          "lift": 4.5699,
+          "source_candidates": [
+            {
+              "date": "1974-04-12",
+              "speaker": "長谷川峻",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107204410X01819740412/2"
+            },
+            {
+              "date": "1974-05-30",
+              "speaker": "長谷川峻",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107214410X01419740530/7"
+            },
+            {
+              "date": "1974-05-14",
+              "speaker": "渡邊健二",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107204410X02419740514/42"
+            }
+          ]
+        },
+        {
+          "word": "土地",
+          "rank": 38,
+          "count": 11342,
+          "lift": 1.659359,
+          "source_candidates": [
+            {
+              "date": "1974-05-08",
+              "speaker": "天野光晴",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01519740508/2"
+            },
+            {
+              "date": "1974-05-21",
+              "speaker": "野々山一三",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107214024X01919740521/3"
+            },
+            {
+              "date": "1974-05-27",
+              "speaker": "野々山一三",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X02319740527/14"
+            }
+          ]
+        },
+        {
+          "word": "汚染",
+          "rank": 57,
+          "count": 3610,
+          "lift": 2.325799,
+          "source_candidates": [
+            {
+              "date": "1974-05-22",
+              "speaker": "大塩敏樹",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107204209X02619740522/2"
+            },
+            {
+              "date": "1974-09-20",
+              "speaker": "中川和雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107314205X00219740920/18"
+            },
+            {
+              "date": "1974-04-04",
+              "speaker": "久米三四郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107215270X00119740404/45"
+            }
+          ]
+        },
+        {
+          "word": "生産緑地",
+          "rank": 58,
+          "count": 1001,
+          "lift": 7.275045,
+          "source_candidates": [
+            {
+              "date": "1974-04-09",
+              "speaker": "梅原昭",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01219740409/4"
+            },
+            {
+              "date": "1974-05-08",
+              "speaker": "浦井洋",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X01519740508/132"
+            },
+            {
+              "date": "1974-03-27",
+              "speaker": "亀岡高夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107204149X00819740327/3"
+            }
+          ]
+        },
+        {
+          "word": "環境基準",
+          "rank": 100,
+          "count": 1360,
+          "lift": 3.503371,
+          "source_candidates": [
+            {
+              "date": "1974-10-18",
+              "speaker": "大場敏彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107314205X00319741018/392"
+            },
+            {
+              "date": "1974-09-20",
+              "speaker": "上田涼一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107314205X00219740920/16"
+            },
+            {
+              "date": "1974-03-14",
+              "speaker": "三木武夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107215261X00819740314/125"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・公害関連法制の推移",
+          "url": "https://www.env.go.jp/policy/hakusyo/h11/10932.html",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・都市農地政策の変遷",
+          "url": "https://www.mlit.go.jp/toshi/park/content/001999178.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「公害」の代表発言候補（1974-02-19 伊東正雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/107203830X00819740219/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「騒音」の代表発言候補（1974-02-19 小坂宏）",
+          "url": "https://kokkai.ndl.go.jp/txt/107203830X00819740219/12",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "四十八",
+      "rank": 6,
+      "count": 3589,
+      "lift": 12.554666,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発",
+      "rank": 16,
+      "count": 15708,
+      "lift": 1.846453,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値上がり",
+      "rank": 19,
+      "count": 3162,
+      "lift": 4.96586,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出稼ぎ",
+      "rank": 23,
+      "count": 1698,
+      "lift": 7.649905,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "繊維",
+      "rank": 25,
+      "count": 2671,
+      "lift": 3.882449,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保安林",
+      "rank": 26,
+      "count": 1518,
+      "lift": 7.559288,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "富士",
+      "rank": 29,
+      "count": 1526,
+      "lift": 7.176144,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ヘクタール",
+      "rank": 33,
+      "count": 3401,
+      "lift": 2.952723,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "電力",
+      "rank": 34,
+      "count": 5145,
+      "lift": 2.300004,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 37,
+      "count": 5133,
+      "lift": 2.255391,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放射能",
+      "rank": 39,
+      "count": 1788,
+      "lift": 4.865402,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大企業",
+      "rank": 41,
+      "count": 3562,
+      "lift": 2.656132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境庁",
+      "rank": 42,
+      "count": 4565,
+      "lift": 2.280486,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改定",
+      "rank": 43,
+      "count": 4605,
+      "lift": 2.240431,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "住民",
+      "rank": 45,
+      "count": 7327,
+      "lift": 1.831771,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通達",
+      "rank": 46,
+      "count": 3332,
+      "lift": 2.627919,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林",
+      "rank": 48,
+      "count": 8810,
+      "lift": 1.705288,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "総量",
+      "rank": 49,
+      "count": 1316,
+      "lift": 5.643486,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "料金",
+      "rank": 50,
+      "count": 5789,
+      "lift": 1.915467,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "飼料",
+      "rank": 51,
+      "count": 2495,
+      "lift": 2.966033,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公団",
+      "rank": 53,
+      "count": 5660,
+      "lift": 1.925122,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "演習場",
+      "rank": 54,
+      "count": 1110,
+      "lift": 6.540393,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "航空",
+      "rank": 55,
+      "count": 3669,
+      "lift": 2.313646,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スライド",
+      "rank": 56,
+      "count": 1597,
+      "lift": 4.196193,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "買い占め",
+      "rank": 59,
+      "count": 1117,
+      "lift": 6.112128,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "単価",
+      "rank": 60,
+      "count": 2710,
+      "lift": 2.678099,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鎮静",
+      "rank": 63,
+      "count": 1001,
+      "lift": 6.879497,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費者物価",
+      "rank": 65,
+      "count": 1513,
+      "lift": 4.137454,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "管制",
+      "rank": 66,
+      "count": 1176,
+      "lift": 5.428488,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資源",
+      "rank": 67,
+      "count": 5003,
+      "lift": 1.94344,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "計算",
+      "rank": 69,
+      "count": 6635,
+      "lift": 1.739261,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "メジャー",
+      "rank": 70,
+      "count": 891,
+      "lift": 7.280302,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "触媒",
+      "rank": 71,
+      "count": 648,
+      "lift": 12.798974,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "利得",
+      "rank": 72,
+      "count": 902,
+      "lift": 7.071858,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "規制",
+      "rank": 73,
+      "count": 10118,
+      "lift": 1.535813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "周辺",
+      "rank": 75,
+      "count": 4327,
+      "lift": 2.003302,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "上昇",
+      "rank": 77,
+      "count": 3276,
+      "lift": 2.247477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共料金",
+      "rank": 78,
+      "count": 1611,
+      "lift": 3.523803,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "キロワット",
+      "rank": 79,
+      "count": 1321,
+      "lift": 4.195684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "発電所",
+      "rank": 80,
+      "count": 1713,
+      "lift": 3.326603,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "畜産",
+      "rank": 81,
+      "count": 2229,
+      "lift": 2.723459,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "超過",
+      "rank": 85,
+      "count": 2088,
+      "lift": 2.776628,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日台",
+      "rank": 86,
+      "count": 656,
+      "lift": 9.951172,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "内申",
+      "rank": 87,
+      "count": 590,
+      "lift": 12.136389,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "航空協定",
+      "rank": 88,
+      "count": 792,
+      "lift": 7.208883,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新幹線",
+      "rank": 89,
+      "count": 2284,
+      "lift": 2.592983,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "凍結",
+      "rank": 91,
+      "count": 1444,
+      "lift": 3.576517,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "酸化物",
+      "rank": 93,
+      "count": 968,
+      "lift": 5.340577,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "キロリットル",
+      "rank": 94,
+      "count": 987,
+      "lift": 5.122067,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値段",
+      "rank": 96,
+      "count": 2612,
+      "lift": 2.356241,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "割増金",
+      "rank": 97,
+      "count": 542,
+      "lift": 13.109514,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "引き締め",
+      "rank": 98,
+      "count": 1015,
+      "lift": 4.822338,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アップ",
+      "rank": 99,
+      "count": 1866,
+      "lift": 2.802159,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 47,
+    "remaining": 53
+  }
+}
