@@ -1,0 +1,56 @@
+name: Imperial Diet ID ten-year context audit
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-ten-year-context.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-ten-year-context
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1890-pilot
+          run-id: '52999174077'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1890
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-raw-18*-full
+          run-id: '53004426248'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.4.0-year-*
+          run-id: '53006630563'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: norm/first
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.4.0-year-*
+          run-id: '53008186903'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: norm/second
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Verify ten-year original archive contexts for candidate refinement
+        run: PYTHONPATH=research/imperial-diet python scripts/imperial_id_context_ten.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id5-context-1890-1899
+          path: context-ten/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
