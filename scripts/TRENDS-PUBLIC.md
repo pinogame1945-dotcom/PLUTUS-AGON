@@ -158,7 +158,18 @@ The 51 ranking-only labels had 8,027,113 aggregate mentions.
 Keep schema 1, mark analysis_revision 4, and retain the existing v3
 branch and all v3 artifacts unchanged. This revision is prepared in
 benchmark/diet-trends-v4; do not run the old v3 collection workflow with
-v4 code. The next deployment step must configure an **archive-only**
-reanalysis workflow, validate dates and source partitions, and upload v4
-artifacts separately. The previous raw run has 30-day retention; no
-NDL source recollection is necessary if those raw artifacts are available.
+v4 code.
+
+## Archive-only v4 reanalysis
+
+The workflow trends-reanalysis-v4.yml reads only the raw checkpoints and
+v3 coverage summaries from the completed source run 52753397773. The
+1947–2026 source dates remain fixed, including 2026 through 2026-12-30.
+It validates the exact raw month set and all archived partitions, processes
+up to five years concurrently, compares all meeting/speech/analyzed-speech
+and baseline-token counts against v3, and publishes only verified v4
+aggregate artifacts. The archived-source path does not construct an NDL
+client; the output records zero NDL API requests and source run/artifact IDs.
+A first pass is followed by an audit and one retry of missing years only.
+No raw transcript or v3 artifact is overwritten, and no Pages deployment
+is performed. The original raw artifacts still have 30-day retention.
