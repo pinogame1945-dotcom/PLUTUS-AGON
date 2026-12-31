@@ -1,0 +1,73 @@
+name: Imperial Diet ID-0.9.0 1920s source context audit
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-id9-context.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id9-context
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '3b11c94e2b599083913e995d7cfa1c9c17be9f45'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1919-full
+          run-id: '53004426248'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/imperial-diet-raw-1919-full
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1925-research
+          run-id: '53001949129'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw/1925
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-raw-192*-full
+          run-id: '53004426248'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-id-0.7.0-year-1919
+          run-id: '53020909741'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: norm/imperial-diet-id-0.7.0-year-1919
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.8.0-year-*
+          run-id: '53024910747'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: norm
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-id-0.8.0-holdout-1920-1929
+          run-id: '53024910747'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: comparison
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Audit raw contexts under frozen ID-0.8.0
+        run: |
+          test "$(git rev-parse HEAD:scripts/imperial_id8_policy.py)" = '8997538a57fe20ecc550c25ef691e2887d5261bb'
+          test "$(git rev-parse HEAD:scripts/imperial_id7_policy.py)" = 'd23454994ccc5da851bcc5786f824a0f85b9e4f6'
+          PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id9_context.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id9-context-1919-1929
+          path: context-id9/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
