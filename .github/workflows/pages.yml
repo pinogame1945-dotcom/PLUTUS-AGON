@@ -95,11 +95,21 @@ jobs:
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
+      - name: Checkout verified standalone history preview
+        uses: actions/checkout@v4
+        with:
+          ref: b4c0efdab8b7c0561487bacf0e76ca85e20a6b6c
+          path: _history_snapshot
+          persist-credentials: false
       - name: Prepare static site
         run: |
           mkdir -p _site
           cp index.html app.js analysis.js style.css .nojekyll _site/
           cp -r data photos _site/
+          test -f _history_snapshot/preview-site/data/index.json
+          cp -r _history_snapshot/preview-site _site/history
+          # Unlisted review page; do not invite search engines before editorial review.
+          sed -i '/<meta name="viewport"/a <meta name="robots" content="noindex,nofollow">' _site/history/index.html
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
       - name: Choose unique Pages artifact name
