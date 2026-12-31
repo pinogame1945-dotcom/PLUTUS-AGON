@@ -1,1 +1,1974 @@
-{"year":1997,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"金融ビッグバンと介護保険、臓器移植","summary":"改革・構造改革・脳死・持ち株会社が上位。経済構造と生命・福祉の制度が同時に変わった。","period":{"from":"1997-01-01","until":"1997-12-31"},"source_rank_count":100,"themes":[{"title":"金融制度と経営破綻","body":"金融制度改革が進む中、北海道拓殖銀行や山一證券の経営破綻が金融不安を拡大させた。市場開放と金融監督体制の強化が議論された。","ranked_words":[{"word":"持ち株会社","rank":4,"count":4119,"lift":23.249393,"source_candidates":[{"date":"1997-11-06","speaker":"佐々木陸海","count":34,"url":"https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"},{"date":"1997-05-09","speaker":"鈴木淑夫","count":33,"url":"https://kokkai.ndl.go.jp/txt/114004461X01319970509/4"},{"date":"1997-05-30","speaker":"木庭健太郎","count":32,"url":"https://kokkai.ndl.go.jp/txt/114015254X03019970530/5"}]},{"word":"金融","rank":6,"count":16857,"lift":2.707837,"source_candidates":[{"date":"1997-06-02","speaker":"広中和歌子","count":60,"url":"https://kokkai.ndl.go.jp/txt/114015254X03119970602/9"},{"date":"1997-05-26","speaker":"柳沢伯夫","count":55,"url":"https://kokkai.ndl.go.jp/txt/114004278X00919970526/8"},{"date":"1997-02-21","speaker":"蝋山昌一","count":54,"url":"https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"}]},{"word":"総会屋","rank":13,"count":2270,"lift":19.98648,"source_candidates":[{"date":"1997-11-07","speaker":"久保利英明","count":40,"url":"https://kokkai.ndl.go.jp/txt/114105206X00519971107/60"},{"date":"1997-11-14","speaker":"大森礼子","count":25,"url":"https://kokkai.ndl.go.jp/txt/114115254X00519971114/5"},{"date":"1997-11-27","speaker":"宮脇磊介","count":24,"url":"https://kokkai.ndl.go.jp/txt/114115206X00619971127/5"}]},{"word":"証券","rank":14,"count":4280,"lift":5.526269,"source_candidates":[{"date":"1997-11-06","speaker":"佐々木陸海","count":16,"url":"https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"},{"date":"1997-02-21","speaker":"蝋山昌一","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"},{"date":"1997-11-25","speaker":"佐々木陸海","count":14,"url":"https://kokkai.ndl.go.jp/txt/114104629X00519971125/217"}]},{"word":"銀行","rank":19,"count":8921,"lift":2.365772,"source_candidates":[{"date":"1997-11-06","speaker":"佐々木陸海","count":55,"url":"https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"},{"date":"1997-06-06","speaker":"田尻嗣夫","count":38,"url":"https://kokkai.ndl.go.jp/txt/114014629X01819970606/9"},{"date":"1997-04-15","speaker":"工藤長義","count":34,"url":"https://kokkai.ndl.go.jp/txt/114004629X01319970415/2"}]},{"word":"金融機関","rank":22,"count":6832,"lift":2.622758,"source_candidates":[{"date":"1997-12-10","speaker":"上山和人","count":25,"url":"https://kokkai.ndl.go.jp/txt/114115254X01019971210/8"},{"date":"1997-11-13","speaker":"谷口隆義","count":22,"url":"https://kokkai.ndl.go.jp/txt/114105254X01119971113/7"},{"date":"1997-05-09","speaker":"佐伯尚孝","count":21,"url":"https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"}]},{"word":"ビッグバン","rank":23,"count":2101,"lift":8.866057,"source_candidates":[{"date":"1997-05-07","speaker":"海野義孝","count":15,"url":"https://kokkai.ndl.go.jp/txt/114015254X02219970507/11"},{"date":"1997-06-12","speaker":"植田和男","count":15,"url":"https://kokkai.ndl.go.jp/txt/114004587X00619970612/4"},{"date":"1997-02-21","speaker":"蝋山昌一","count":14,"url":"https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"}]},{"word":"日銀","rank":28,"count":3562,"lift":3.932267,"source_candidates":[{"date":"1997-05-28","speaker":"岩瀬良三","count":39,"url":"https://kokkai.ndl.go.jp/txt/114015254X02919970528/5"},{"date":"1997-04-17","speaker":"北脇保之","count":18,"url":"https://kokkai.ndl.go.jp/txt/114005254X02719970417/25"},{"date":"1997-06-06","speaker":"立脇和夫","count":15,"url":"https://kokkai.ndl.go.jp/txt/114014629X01819970606/7"}]},{"word":"破綻","rank":36,"count":2672,"lift":4.965822,"source_candidates":[{"date":"1997-03-24","speaker":"松田昇","count":19,"url":"https://kokkai.ndl.go.jp/txt/114015261X01419970324/6"},{"date":"1997-12-11","speaker":"西崎哲郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/114114629X01019971211/60"},{"date":"1997-06-11","speaker":"濱崎恭生","count":12,"url":"https://kokkai.ndl.go.jp/txt/114005206X01019970611/134"}]},{"word":"野村","rank":42,"count":1335,"lift":12.115499,"source_candidates":[{"date":"1997-05-28","speaker":"寺前巖","count":15,"url":"https://kokkai.ndl.go.jp/txt/114003830X01719970528/91"},{"date":"1997-05-16","speaker":"佐々木秀典","count":11,"url":"https://kokkai.ndl.go.jp/txt/114005206X00819970516/135"},{"date":"1997-05-09","speaker":"木島日出夫","count":8,"url":"https://kokkai.ndl.go.jp/txt/114004278X00419970509/116"}]},{"word":"市場","rank":52,"count":5998,"lift":2.134977,"source_candidates":[{"date":"1997-05-09","speaker":"川添允雄","count":32,"url":"https://kokkai.ndl.go.jp/txt/114014629X01119970509/7"},{"date":"1997-04-15","speaker":"米山幸治","count":23,"url":"https://kokkai.ndl.go.jp/txt/114004629X01319970415/8"},{"date":"1997-05-06","speaker":"鈴木淑夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/114004278X00319970506/42"}]},{"word":"金融システム","rank":57,"count":2033,"lift":4.177312,"source_candidates":[{"date":"1997-05-09","speaker":"佐伯尚孝","count":16,"url":"https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"},{"date":"1997-06-06","speaker":"佐伯尚孝","count":14,"url":"https://kokkai.ndl.go.jp/txt/114014629X01819970606/5"},{"date":"1997-12-03","speaker":"橋本龍太郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/114115254X00819971203/32"}]},{"word":"山一","rank":67,"count":1255,"lift":6.472599,"source_candidates":[{"date":"1997-12-05","speaker":"大森猛","count":9,"url":"https://kokkai.ndl.go.jp/txt/114105289X00319971205/125"},{"date":"1997-12-04","speaker":"本間忠世","count":8,"url":"https://kokkai.ndl.go.jp/txt/114104629X01019971204/15"},{"date":"1997-12-11","speaker":"紺谷典子","count":8,"url":"https://kokkai.ndl.go.jp/txt/114114629X01019971211/62"}]},{"word":"金融監督庁","rank":69,"count":2059,"lift":3.710617,"source_candidates":[{"date":"1997-04-24","speaker":"梶山静六","count":29,"url":"https://kokkai.ndl.go.jp/txt/114005254X03019970424/52"},{"date":"1997-06-02","speaker":"梶山静六","count":27,"url":"https://kokkai.ndl.go.jp/txt/114015254X03119970602/2"},{"date":"1997-04-24","speaker":"梶山静六","count":25,"url":"https://kokkai.ndl.go.jp/txt/114004278X00219970424/2"}]},{"word":"金融行政","rank":70,"count":962,"lift":9.747217,"source_candidates":[{"date":"1997-04-24","speaker":"橋本龍太郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/114005254X03019970424/59"},{"date":"1997-06-02","speaker":"広中和歌子","count":12,"url":"https://kokkai.ndl.go.jp/txt/114015254X03119970602/9"},{"date":"1997-05-06","speaker":"鈴木淑夫","count":11,"url":"https://kokkai.ndl.go.jp/txt/114004278X00319970506/42"}]}],"sources":[{"label":"国会会議録・「持ち株会社」の代表発言候補（1997-11-06 佐々木陸海）","url":"https://kokkai.ndl.go.jp/txt/114105254X00919971106/49","kind":"related_record"},{"label":"国会会議録・「金融」の代表発言候補（1997-06-02 広中和歌子）","url":"https://kokkai.ndl.go.jp/txt/114015254X03119970602/9","kind":"related_record"}]},{"title":"臓器移植法","body":"臓器移植法が成立した。脳死と人の死の関係、本人意思、臓器提供の条件など、生命倫理に関わる議論が特徴語に強く表れた。","ranked_words":[{"word":"脳死","rank":3,"count":5387,"lift":14.592138,"source_candidates":[{"date":"1997-06-16","speaker":"岩田研二郎","count":79,"url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/353"},{"date":"1997-04-08","speaker":"柳田邦男","count":46,"url":"https://kokkai.ndl.go.jp/txt/114004237X01319970408/85"},{"date":"1997-04-22","speaker":"町村信孝","count":46,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"}]},{"word":"移植","rank":5,"count":4473,"lift":16.177078,"source_candidates":[{"date":"1997-06-16","speaker":"高橋公太","count":75,"url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/434"},{"date":"1997-04-08","speaker":"山口洋","count":67,"url":"https://kokkai.ndl.go.jp/txt/114004237X01319970408/10"},{"date":"1997-04-22","speaker":"町村信孝","count":55,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"}]},{"word":"臓器","rank":9,"count":3589,"lift":16.140078,"source_candidates":[{"date":"1997-04-22","speaker":"町村信孝","count":62,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"},{"date":"1997-06-16","speaker":"向井承子","count":51,"url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/440"},{"date":"1997-06-13","speaker":"玉置勲","count":31,"url":"https://kokkai.ndl.go.jp/txt/114014605X00119970613/10"}]},{"word":"医療","rank":26,"count":10378,"lift":2.046756,"source_candidates":[{"date":"1997-06-06","speaker":"糸氏英吉","count":36,"url":"https://kokkai.ndl.go.jp/txt/114014244X00119970606/2"},{"date":"1997-04-08","speaker":"山口洋","count":32,"url":"https://kokkai.ndl.go.jp/txt/114004237X01319970408/10"},{"date":"1997-04-22","speaker":"広井良典","count":30,"url":"https://kokkai.ndl.go.jp/txt/114004237X01919970422/16"}]},{"word":"臓器移植","rank":38,"count":1530,"lift":11.162691,"source_candidates":[{"date":"1997-06-16","speaker":"岩田研二郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/353"},{"date":"1997-04-22","speaker":"町村信孝","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"},{"date":"1997-05-19","speaker":"関根則之","count":14,"url":"https://kokkai.ndl.go.jp/txt/114015254X02619970519/6"}]},{"word":"判定","rank":50,"count":2489,"lift":4.078149,"source_candidates":[{"date":"1997-06-16","speaker":"岩田研二郎","count":40,"url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/353"},{"date":"1997-04-08","speaker":"林成之","count":15,"url":"https://kokkai.ndl.go.jp/txt/114004237X01319970408/4"},{"date":"1997-04-22","speaker":"町村信孝","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"}]},{"word":"摘出","rank":56,"count":849,"lift":16.537532,"source_candidates":[{"date":"1997-04-22","speaker":"町村信孝","count":27,"url":"https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"},{"date":"1997-04-01","speaker":"山本孝史","count":24,"url":"https://kokkai.ndl.go.jp/txt/114004237X01019970401/66"},{"date":"1997-05-19","speaker":"猪熊重二","count":19,"url":"https://kokkai.ndl.go.jp/txt/114015254X02619970519/4"}]}],"sources":[{"label":"国会会議録・「脳死」の代表発言候補（1997-06-16 岩田研二郎）","url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/353","kind":"related_record"},{"label":"国会会議録・「移植」の代表発言候補（1997-06-16 高橋公太）","url":"https://kokkai.ndl.go.jp/txt/114014604X00719970616/434","kind":"related_record"}]},{"title":"介護保険の制度化","body":"介護保険法が成立し、2000年からの制度実施が決まった。家族による介護を社会で支える仕組みへ向け、保険料やサービス提供のあり方が問われた。","ranked_words":[{"word":"介護","rank":10,"count":7777,"lift":3.821785,"source_candidates":[{"date":"1997-11-25","speaker":"佐藤済江","count":53,"url":"https://kokkai.ndl.go.jp/txt/114114237X00919971125/202"},{"date":"1997-05-14","speaker":"北側一雄","count":32,"url":"https://kokkai.ndl.go.jp/txt/114004237X02519970514/117"},{"date":"1997-03-19","speaker":"津島雄二","count":30,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/2"}]},{"word":"サービス","rank":16,"count":8192,"lift":2.701875,"source_candidates":[{"date":"1997-06-03","speaker":"中西正司","count":35,"url":"https://kokkai.ndl.go.jp/txt/114004914X00119970603/10"},{"date":"1997-03-19","speaker":"対馬徳昭","count":30,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/452"},{"date":"1997-04-04","speaker":"池田省三","count":26,"url":"https://kokkai.ndl.go.jp/txt/114004237X01219970404/12"}]},{"word":"保険制度","rank":18,"count":3222,"lift":5.651346,"source_candidates":[{"date":"1997-03-19","speaker":"小川竹二","count":12,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/509"},{"date":"1997-02-12","speaker":"中西明典","count":10,"url":"https://kokkai.ndl.go.jp/txt/114014324X00219970212/57"},{"date":"1997-04-22","speaker":"中村仁","count":10,"url":"https://kokkai.ndl.go.jp/txt/114004237X01919970422/2"}]},{"word":"介護保険","rank":25,"count":3278,"lift":4.699635,"source_candidates":[{"date":"1997-04-04","speaker":"池田省三","count":21,"url":"https://kokkai.ndl.go.jp/txt/114004237X01219970404/12"},{"date":"1997-03-19","speaker":"町村信孝","count":15,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/1"},{"date":"1997-06-13","speaker":"小泉純一郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/114014237X01919970613/5"}]},{"word":"医療保険","rank":37,"count":1871,"lift":7.889539,"source_candidates":[{"date":"1997-01-23","speaker":"不破哲三","count":13,"url":"https://kokkai.ndl.go.jp/txt/114005254X00319970123/13"},{"date":"1997-02-19","speaker":"五島正規","count":8,"url":"https://kokkai.ndl.go.jp/txt/114004237X00219970219/152"},{"date":"1997-04-08","speaker":"根本匠","count":8,"url":"https://kokkai.ndl.go.jp/txt/114005254X02319970408/5"}]},{"word":"薬価","rank":40,"count":1827,"lift":7.084795,"source_candidates":[{"date":"1997-04-09","speaker":"鴨下一郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/114004237X01419970409/88"},{"date":"1997-02-19","speaker":"根本匠","count":14,"url":"https://kokkai.ndl.go.jp/txt/114004237X00219970219/10"},{"date":"1997-05-26","speaker":"根本匠","count":14,"url":"https://kokkai.ndl.go.jp/txt/114004121X00119970526/106"}]},{"word":"厚生","rank":46,"count":9208,"lift":1.909119,"source_candidates":[{"date":"1997-05-26","speaker":"根本匠","count":23,"url":"https://kokkai.ndl.go.jp/txt/114004121X00119970526/79"},{"date":"1997-09-04","speaker":"神山美智子","count":23,"url":"https://kokkai.ndl.go.jp/txt/114004539X00419970904/2"},{"date":"1997-11-10","speaker":"田中泰弘","count":20,"url":"https://kokkai.ndl.go.jp/txt/114114324X00219971110/32"}]},{"word":"厚生省","rank":49,"count":6476,"lift":2.176931,"source_candidates":[{"date":"1997-05-26","speaker":"根本匠","count":19,"url":"https://kokkai.ndl.go.jp/txt/114004121X00119970526/79"},{"date":"1997-09-04","speaker":"神山美智子","count":19,"url":"https://kokkai.ndl.go.jp/txt/114004539X00419970904/2"},{"date":"1997-11-10","speaker":"田中泰弘","count":15,"url":"https://kokkai.ndl.go.jp/txt/114114324X00219971110/32"}]},{"word":"医療保険制度","rank":63,"count":1242,"lift":7.258524,"source_candidates":[{"date":"1997-02-20","speaker":"塩野谷祐一","count":9,"url":"https://kokkai.ndl.go.jp/txt/114005262X00119970220/2"},{"date":"1997-04-22","speaker":"中村仁","count":8,"url":"https://kokkai.ndl.go.jp/txt/114004237X01919970422/2"},{"date":"1997-05-23","speaker":"佐々木満","count":7,"url":"https://kokkai.ndl.go.jp/txt/114015254X02719970523/7"}]},{"word":"介護保険法","rank":64,"count":1017,"lift":9.802989,"source_candidates":[{"date":"1997-12-03","speaker":"山本正和","count":18,"url":"https://kokkai.ndl.go.jp/txt/114115254X00819971203/49"},{"date":"1997-06-13","speaker":"小泉純一郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/114014237X01919970613/5"},{"date":"1997-03-19","speaker":"福島功","count":9,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/288"}]},{"word":"在宅","rank":66,"count":1688,"lift":4.671074,"source_candidates":[{"date":"1997-03-19","speaker":"黒岩卓夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/114004237X00619970319/511"},{"date":"1997-11-13","speaker":"溝部孝二","count":12,"url":"https://kokkai.ndl.go.jp/txt/114114237X00719971113/356"},{"date":"1997-05-26","speaker":"根本匠","count":10,"url":"https://kokkai.ndl.go.jp/txt/114004121X00119970526/79"}]}],"sources":[{"label":"国会会議録・「介護」の代表発言候補（1997-11-25 佐藤済江）","url":"https://kokkai.ndl.go.jp/txt/114114237X00919971125/202","kind":"related_record"},{"label":"国会会議録・「サービス」の代表発言候補（1997-06-03 中西正司）","url":"https://kokkai.ndl.go.jp/txt/114004914X00119970603/10","kind":"related_record"}]},{"title":"財政構造・環境影響","body":"財政構造改革法や環境影響評価法が成立した。財政再建と公共事業の見直しは、経済・環境・行政の各政策をつなぐテーマだった。","ranked_words":[{"word":"財政構造改革","rank":11,"count":4190,"lift":6.810621,"source_candidates":[{"date":"1997-10-17","speaker":"小杉隆","count":13,"url":"https://kokkai.ndl.go.jp/txt/114105254X00519971017/17"},{"date":"1997-11-07","speaker":"広中和歌子","count":13,"url":"https://kokkai.ndl.go.jp/txt/114115254X00419971107/21"},{"date":"1997-11-06","speaker":"白川勝彦","count":12,"url":"https://kokkai.ndl.go.jp/txt/114105254X00919971106/10"}]},{"word":"行政改革","rank":21,"count":3551,"lift":4.615181,"source_candidates":[{"date":"1997-02-20","speaker":"片岡寛光","count":24,"url":"https://kokkai.ndl.go.jp/txt/114005262X00119970220/57"},{"date":"1997-01-23","speaker":"神崎武法","count":20,"url":"https://kokkai.ndl.go.jp/txt/114005254X00319970123/10"},{"date":"1997-02-14","speaker":"武藤嘉文","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005261X01319970214/170"}]},{"word":"財政","rank":32,"count":19551,"lift":1.614147,"source_candidates":[{"date":"1997-10-29","speaker":"嶋津昭","count":46,"url":"https://kokkai.ndl.go.jp/txt/114114324X00119971029/10"},{"date":"1997-10-17","speaker":"横光克彦","count":36,"url":"https://kokkai.ndl.go.jp/txt/114105254X00519971017/30"},{"date":"1997-10-30","speaker":"石弘光","count":35,"url":"https://kokkai.ndl.go.jp/txt/114104375X01119971030/86"}]},{"word":"規制緩和","rank":33,"count":3690,"lift":3.645476,"source_candidates":[{"date":"1997-04-02","speaker":"島聡","count":11,"url":"https://kokkai.ndl.go.jp/txt/114004461X00719970402/73"},{"date":"1997-10-30","speaker":"小野善康","count":11,"url":"https://kokkai.ndl.go.jp/txt/114104375X01119971030/132"},{"date":"1997-06-10","speaker":"佐藤剛男","count":10,"url":"https://kokkai.ndl.go.jp/txt/114004538X00519970610/2"}]},{"word":"アセス","rank":34,"count":1731,"lift":9.318962,"source_candidates":[{"date":"1997-05-30","speaker":"猿田勝美","count":32,"url":"https://kokkai.ndl.go.jp/txt/114014010X00119970530/6"},{"date":"1997-05-14","speaker":"山下栄一","count":28,"url":"https://kokkai.ndl.go.jp/txt/114015254X02419970514/7"},{"date":"1997-04-22","speaker":"島津康男","count":27,"url":"https://kokkai.ndl.go.jp/txt/114004006X00619970422/324"}]},{"word":"環境影響","rank":45,"count":1712,"lift":7.100779,"source_candidates":[{"date":"1997-05-30","speaker":"浅野直人","count":40,"url":"https://kokkai.ndl.go.jp/txt/114014010X00119970530/2"},{"date":"1997-04-11","speaker":"石井道子","count":30,"url":"https://kokkai.ndl.go.jp/txt/114004006X00319970411/2"},{"date":"1997-05-14","speaker":"石井道子","count":30,"url":"https://kokkai.ndl.go.jp/txt/114014009X00719970514/3"}]},{"word":"アセスメント","rank":53,"count":1642,"lift":5.752059,"source_candidates":[{"date":"1997-05-30","speaker":"小島延夫","count":38,"url":"https://kokkai.ndl.go.jp/txt/114014010X00119970530/10"},{"date":"1997-04-22","speaker":"村松昭夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/114004006X00619970422/322"},{"date":"1997-04-10","speaker":"長内順一","count":17,"url":"https://kokkai.ndl.go.jp/txt/114005254X02419970410/14"}]},{"word":"地方分権","rank":54,"count":2483,"lift":3.684783,"source_candidates":[{"date":"1997-02-18","speaker":"葉山峻","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005254X00819970218/11"},{"date":"1997-02-28","speaker":"石川要三","count":15,"url":"https://kokkai.ndl.go.jp/txt/114005261X02119970228/172"},{"date":"1997-11-12","speaker":"諸井虔","count":15,"url":"https://kokkai.ndl.go.jp/txt/114104720X00319971112/4"}]},{"word":"削減","rank":55,"count":5000,"lift":2.278734,"source_candidates":[{"date":"1997-11-14","speaker":"浅岡美恵","count":21,"url":"https://kokkai.ndl.go.jp/txt/114104006X00419971114/6"},{"date":"1997-01-23","speaker":"平井卓志","count":16,"url":"https://kokkai.ndl.go.jp/txt/114015254X00219970123/8"},{"date":"1997-10-02","speaker":"坂口力","count":16,"url":"https://kokkai.ndl.go.jp/txt/114105254X00319971002/5"}]},{"word":"歳出","rank":59,"count":3974,"lift":2.475573,"source_candidates":[{"date":"1997-05-26","speaker":"根本匠","count":64,"url":"https://kokkai.ndl.go.jp/txt/114004121X00119970526/8"},{"date":"1997-05-26","speaker":"浜田靖一","count":52,"url":"https://kokkai.ndl.go.jp/txt/114004119X00119970526/9"},{"date":"1997-05-26","speaker":"栗本慎一郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/114004118X00119970526/10"}]}],"sources":[{"label":"国会会議録・「財政構造改革」の代表発言候補（1997-10-17 小杉隆）","url":"https://kokkai.ndl.go.jp/txt/114105254X00519971017/17","kind":"related_record"},{"label":"国会会議録・「行政改革」の代表発言候補（1997-02-20 片岡寛光）","url":"https://kokkai.ndl.go.jp/txt/114005262X00119970220/57","kind":"related_record"}]}],"remaining_review_words":[{"word":"改革","rank":1,"count":21182,"lift":3.403831,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"構造改革","rank":2,"count":7219,"lift":8.832955,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"構造","rank":7,"count":11386,"lift":3.430318,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"沖縄","rank":8,"count":8898,"lift":4.048321,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"橋本","rank":12,"count":3489,"lift":9.028972,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"監督庁","rank":15,"count":2529,"lift":11.783983,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"動燃","rank":17,"count":2344,"lift":9.682755,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"システム","rank":20,"count":7268,"lift":2.634722,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ペルー","rank":24,"count":1415,"lift":19.931051,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"任期制","rank":27,"count":1222,"lift":23.193778,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"経済構造","rank":29,"count":1602,"lift":11.897451,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世紀","rank":30,"count":3539,"lift":3.938184,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"監督","rank":31,"count":6489,"lift":2.511578,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"薬剤","rank":35,"count":1689,"lift":9.594682,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"検査監督","rank":39,"count":1086,"lift":23.817998,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"NTT","rank":41,"count":2842,"lift":4.139161,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"新進","rank":43,"count":2415,"lift":4.824909,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"女性","rank":44,"count":5035,"lift":2.620955,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"検査","rank":47,"count":8792,"lift":1.932771,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"預金","rank":48,"count":3947,"lift":2.92645,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"新進党","rank":51,"count":2282,"lift":4.105911,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共事業","rank":58,"count":3647,"lift":2.626708,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":60,"count":7080,"lift":1.896114,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"独立性","rank":61,"count":1396,"lift":6.162148,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通信","rank":62,"count":5324,"lift":2.125157,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"債務","rank":65,"count":3657,"lift":2.536692,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中央銀行","rank":68,"count":1113,"lift":7.681654,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"不良債権","rank":71,"count":2543,"lift":3.116412,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"環境影響評価","rank":72,"count":1179,"lift":6.960805,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公開","rank":73,"count":3804,"lift":2.396917,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"子会社","rank":74,"count":1450,"lift":5.134398,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"競争","rank":75,"count":4825,"lift":2.111687,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"アジア","rank":76,"count":5040,"lift":2.071098,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"スポーツ","rank":77,"count":2140,"lift":3.436939,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"介護保険制度","rank":78,"count":1272,"lift":5.886129,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"野村証券","rank":79,"count":915,"lift":9.748553,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"収用委員会","rank":80,"count":982,"lift":8.524661,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"組み替え","rank":81,"count":1007,"lift":8.139009,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地球","rank":82,"count":2553,"lift":2.939419,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地雷","rank":83,"count":1210,"lift":6.030558,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"福祉","rank":84,"count":6516,"lift":1.834405,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"省庁","rank":85,"count":5863,"lift":1.905492,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"行革","rank":86,"count":2036,"lift":3.450431,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"香港","rank":87,"count":1125,"lift":6.333936,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"法人","rank":88,"count":7086,"lift":1.760461,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ODA","rank":89,"count":2492,"lift":2.837418,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"市民","rank":90,"count":2699,"lift":2.68456,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"介護サービス","rank":91,"count":1159,"lift":5.70242,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"男女","rank":92,"count":1923,"lift":3.331647,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"環境庁","rank":93,"count":3926,"lift":2.141399,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"日本銀行","rank":94,"count":1880,"lift":3.348096,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ガイドライン","rank":95,"count":3028,"lift":2.399966,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"合併","rank":96,"count":3277,"lift":2.301658,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"解禁","rank":97,"count":1094,"lift":5.534103,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"金融政策","rank":98,"count":1509,"lift":3.911088,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"心臓","rank":99,"count":840,"lift":8.000354,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵","rank":100,"count":6073,"lift":1.758866,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":43,"remaining":57}}
+{
+  "year": 1997,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "金融危機と構造改革、介護保険と臓器移植",
+  "summary": "改革・構造改革・脳死・持ち株会社が上位。金融機関の破綻が相次ぐ一方、財政・企業制度の改革、介護と生命倫理の制度化が進んだ。",
+  "period": {
+    "from": "1997-01-01",
+    "until": "1997-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "金融危機、銀行と証券会社が倒れる",
+      "body": "バブル崩壊から数年を経ても、金融機関の抱える不良債権は十分に処理されていなかった。11月には三洋証券、北海道拓殖銀行、山一証券の経営破綻が相次いだ。三洋証券の破綻は短期の金融市場にも混乱をもたらし、預金者や取引先の不安が広がった。\n\n従来の監督行政では問題の早期発見と処理が不十分だったという批判から、大蔵省の検査・監督機能を分離する金融監督庁の設置法が成立した。日本銀行法も改正され、中央銀行の独立性と政策決定の透明性を高める枠組みが整えられた。金融システムを守る責任をどの機関が担うのかが問われた。",
+      "ranked_words": [
+        {
+          "word": "金融",
+          "rank": 6,
+          "count": 16857,
+          "lift": 2.707837,
+          "source_candidates": [
+            {
+              "date": "1997-06-02",
+              "speaker": "広中和歌子",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/9"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "柳沢伯夫",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00919970526/8"
+            },
+            {
+              "date": "1997-02-21",
+              "speaker": "蝋山昌一",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"
+            }
+          ]
+        },
+        {
+          "word": "証券",
+          "rank": 14,
+          "count": 4280,
+          "lift": 5.526269,
+          "source_candidates": [
+            {
+              "date": "1997-11-06",
+              "speaker": "佐々木陸海",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"
+            },
+            {
+              "date": "1997-02-21",
+              "speaker": "蝋山昌一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"
+            },
+            {
+              "date": "1997-11-25",
+              "speaker": "佐々木陸海",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114104629X00519971125/217"
+            }
+          ]
+        },
+        {
+          "word": "監督庁",
+          "rank": 15,
+          "count": 2529,
+          "lift": 11.783983,
+          "source_candidates": [
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X03019970424/52"
+            },
+            {
+              "date": "1997-06-02",
+              "speaker": "梶山静六",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/2"
+            },
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00219970424/2"
+            }
+          ]
+        },
+        {
+          "word": "銀行",
+          "rank": 19,
+          "count": 8921,
+          "lift": 2.365772,
+          "source_candidates": [
+            {
+              "date": "1997-11-06",
+              "speaker": "佐々木陸海",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"
+            },
+            {
+              "date": "1997-06-06",
+              "speaker": "田尻嗣夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01819970606/9"
+            },
+            {
+              "date": "1997-04-15",
+              "speaker": "工藤長義",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01319970415/2"
+            }
+          ]
+        },
+        {
+          "word": "システム",
+          "rank": 20,
+          "count": 7268,
+          "lift": 2.634722,
+          "source_candidates": [
+            {
+              "date": "1997-05-09",
+              "speaker": "佐伯尚孝",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"
+            },
+            {
+              "date": "1997-06-06",
+              "speaker": "佐伯尚孝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01819970606/5"
+            },
+            {
+              "date": "1997-05-30",
+              "speaker": "浅野直人",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114014010X00119970530/2"
+            }
+          ]
+        },
+        {
+          "word": "金融機関",
+          "rank": 22,
+          "count": 6832,
+          "lift": 2.622758,
+          "source_candidates": [
+            {
+              "date": "1997-12-10",
+              "speaker": "上山和人",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X01019971210/8"
+            },
+            {
+              "date": "1997-11-13",
+              "speaker": "谷口隆義",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X01119971113/7"
+            },
+            {
+              "date": "1997-05-09",
+              "speaker": "佐伯尚孝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"
+            }
+          ]
+        },
+        {
+          "word": "監督",
+          "rank": 31,
+          "count": 6489,
+          "lift": 2.511578,
+          "source_candidates": [
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X03019970424/52"
+            },
+            {
+              "date": "1997-06-02",
+              "speaker": "梶山静六",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/2"
+            },
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00219970424/2"
+            }
+          ]
+        },
+        {
+          "word": "金融システム",
+          "rank": 57,
+          "count": 2033,
+          "lift": 4.177312,
+          "source_candidates": [
+            {
+              "date": "1997-05-09",
+              "speaker": "佐伯尚孝",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"
+            },
+            {
+              "date": "1997-06-06",
+              "speaker": "佐伯尚孝",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01819970606/5"
+            },
+            {
+              "date": "1997-12-03",
+              "speaker": "橋本龍太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00819971203/32"
+            }
+          ]
+        },
+        {
+          "word": "大蔵省",
+          "rank": 60,
+          "count": 7080,
+          "lift": 1.896114,
+          "source_candidates": [
+            {
+              "date": "1997-06-02",
+              "speaker": "峰崎直樹",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/18"
+            },
+            {
+              "date": "1997-04-24",
+              "speaker": "生方幸夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X03019970424/64"
+            },
+            {
+              "date": "1997-02-20",
+              "speaker": "佐高信",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00119970220/61"
+            }
+          ]
+        },
+        {
+          "word": "独立性",
+          "rank": 61,
+          "count": 1396,
+          "lift": 6.162148,
+          "source_candidates": [
+            {
+              "date": "1997-05-07",
+              "speaker": "北側一雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01819970507/117"
+            },
+            {
+              "date": "1997-06-05",
+              "speaker": "千葉景子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01719970605/157"
+            },
+            {
+              "date": "1997-06-06",
+              "speaker": "館龍一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01819970606/3"
+            }
+          ]
+        },
+        {
+          "word": "山一",
+          "rank": 67,
+          "count": 1255,
+          "lift": 6.472599,
+          "source_candidates": [
+            {
+              "date": "1997-12-05",
+              "speaker": "大森猛",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114105289X00319971205/125"
+            },
+            {
+              "date": "1997-12-04",
+              "speaker": "本間忠世",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114104629X01019971204/15"
+            },
+            {
+              "date": "1997-12-11",
+              "speaker": "紺谷典子",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114114629X01019971211/62"
+            }
+          ]
+        },
+        {
+          "word": "金融監督庁",
+          "rank": 69,
+          "count": 2059,
+          "lift": 3.710617,
+          "source_candidates": [
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X03019970424/52"
+            },
+            {
+              "date": "1997-06-02",
+              "speaker": "梶山静六",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/2"
+            },
+            {
+              "date": "1997-04-24",
+              "speaker": "梶山静六",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00219970424/2"
+            }
+          ]
+        },
+        {
+          "word": "不良債権",
+          "rank": 71,
+          "count": 2543,
+          "lift": 3.116412,
+          "source_candidates": [
+            {
+              "date": "1997-11-07",
+              "speaker": "広中和歌子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00419971107/21"
+            },
+            {
+              "date": "1997-11-25",
+              "speaker": "山口公生",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114104629X00519971125/30"
+            },
+            {
+              "date": "1997-12-09",
+              "speaker": "佐々木憲昭",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X01819971209/13"
+            }
+          ]
+        },
+        {
+          "word": "日本銀行",
+          "rank": 94,
+          "count": 1880,
+          "lift": 3.348096,
+          "source_candidates": [
+            {
+              "date": "1997-05-09",
+              "speaker": "佐伯尚孝",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01919970509/2"
+            },
+            {
+              "date": "1997-06-06",
+              "speaker": "佐伯尚孝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114014629X01819970606/5"
+            },
+            {
+              "date": "1997-04-25",
+              "speaker": "渡辺喜美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01719970425/104"
+            }
+          ]
+        },
+        {
+          "word": "大蔵",
+          "rank": 100,
+          "count": 6073,
+          "lift": 1.758866,
+          "source_candidates": [
+            {
+              "date": "1997-02-20",
+              "speaker": "佐高信",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00119970220/61"
+            },
+            {
+              "date": "1997-12-05",
+              "speaker": "村上誠一郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114104629X01119971205/276"
+            },
+            {
+              "date": "1997-05-07",
+              "speaker": "北側一雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01819970507/123"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本銀行・2つの金融危機の教訓",
+          "url": "https://www.boj.or.jp/finsys/c_aft/basic_seminar/data/rel190816b1.pdf#page=4",
+          "kind": "background"
+        },
+        {
+          "label": "金融庁・金融監督庁の組織及び運営",
+          "url": "https://www.fsa.go.jp/p_fsa/news/newsj/f-19990811-0-b/01.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "日本銀行・1997年の日本銀行法改正",
+          "url": "https://www.boj.or.jp/about/education/oshiete/outline/a05.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「金融」の代表発言候補（1997-06-02 広中和歌子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「証券」の代表発言候補（1997-11-06 佐々木陸海）",
+          "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "財政再建と、景気への負担",
+      "body": "4月、1994年の税制改革で決められていた消費税率の引上げが実施され、3％から5％となった。橋本内閣は長年の国債発行で膨らむ債務を抑えるため、財政構造改革を進めた。11月に成立した財政構造改革法は、財政赤字の削減目標と分野別の歳出削減の枠組みを定めた。\n\nしかし家計の負担が増す中、夏からアジア通貨危機が広がり、秋には国内の金融危機も深刻化した。公共事業や社会保障への支出を抑える方針と、低迷する需要を支える必要が衝突する。財政再建のための法律は翌年、早くも見直しを迫られた。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 1,
+          "count": 21182,
+          "lift": 3.403831,
+          "source_candidates": [
+            {
+              "date": "1997-01-22",
+              "speaker": "山崎拓",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00219970122/14"
+            },
+            {
+              "date": "1997-01-23",
+              "speaker": "神崎武法",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00319970123/10"
+            },
+            {
+              "date": "1997-01-23",
+              "speaker": "平井卓志",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X00219970123/8"
+            }
+          ]
+        },
+        {
+          "word": "構造改革",
+          "rank": 2,
+          "count": 7219,
+          "lift": 8.832955,
+          "source_candidates": [
+            {
+              "date": "1997-01-20",
+              "speaker": "麻生太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00119970120/19"
+            },
+            {
+              "date": "1997-01-20",
+              "speaker": "麻生太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X00119970120/17"
+            },
+            {
+              "date": "1997-11-07",
+              "speaker": "橋本龍太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00419971107/22"
+            }
+          ]
+        },
+        {
+          "word": "構造",
+          "rank": 7,
+          "count": 11386,
+          "lift": 3.430318,
+          "source_candidates": [
+            {
+              "date": "1997-01-20",
+              "speaker": "麻生太郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00119970120/19"
+            },
+            {
+              "date": "1997-01-20",
+              "speaker": "麻生太郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X00119970120/17"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "上田清司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114004119X00119970526/189"
+            }
+          ]
+        },
+        {
+          "word": "財政構造改革",
+          "rank": 11,
+          "count": 4190,
+          "lift": 6.810621,
+          "source_candidates": [
+            {
+              "date": "1997-10-17",
+              "speaker": "小杉隆",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00519971017/17"
+            },
+            {
+              "date": "1997-11-07",
+              "speaker": "広中和歌子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00419971107/21"
+            },
+            {
+              "date": "1997-11-06",
+              "speaker": "白川勝彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/10"
+            }
+          ]
+        },
+        {
+          "word": "橋本",
+          "rank": 12,
+          "count": 3489,
+          "lift": 9.028972,
+          "source_candidates": [
+            {
+              "date": "1997-12-11",
+              "speaker": "小沢一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X02019971211/6"
+            },
+            {
+              "date": "1997-01-23",
+              "speaker": "平井卓志",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X00219970123/8"
+            },
+            {
+              "date": "1997-01-23",
+              "speaker": "神崎武法",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00319970123/10"
+            }
+          ]
+        },
+        {
+          "word": "財政",
+          "rank": 32,
+          "count": 19551,
+          "lift": 1.614147,
+          "source_candidates": [
+            {
+              "date": "1997-10-29",
+              "speaker": "嶋津昭",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/114114324X00119971029/10"
+            },
+            {
+              "date": "1997-10-17",
+              "speaker": "横光克彦",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00519971017/30"
+            },
+            {
+              "date": "1997-10-30",
+              "speaker": "石弘光",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/114104375X01119971030/86"
+            }
+          ]
+        },
+        {
+          "word": "削減",
+          "rank": 55,
+          "count": 5000,
+          "lift": 2.278734,
+          "source_candidates": [
+            {
+              "date": "1997-11-14",
+              "speaker": "浅岡美恵",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114104006X00419971114/6"
+            },
+            {
+              "date": "1997-01-23",
+              "speaker": "平井卓志",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X00219970123/8"
+            },
+            {
+              "date": "1997-10-02",
+              "speaker": "坂口力",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00319971002/5"
+            }
+          ]
+        },
+        {
+          "word": "公共事業",
+          "rank": 58,
+          "count": 3647,
+          "lift": 2.626708,
+          "source_candidates": [
+            {
+              "date": "1997-03-19",
+              "speaker": "石弘光",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114014324X00419970319/2"
+            },
+            {
+              "date": "1997-06-12",
+              "speaker": "鳩山由紀夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X04519970612/3"
+            },
+            {
+              "date": "1997-02-20",
+              "speaker": "宮脇淳",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00119970220/6"
+            }
+          ]
+        },
+        {
+          "word": "歳出",
+          "rank": 59,
+          "count": 3974,
+          "lift": 2.475573,
+          "source_candidates": [
+            {
+              "date": "1997-05-26",
+              "speaker": "根本匠",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/114004121X00119970526/8"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "浜田靖一",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/114004119X00119970526/9"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "栗本慎一郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114004118X00119970526/10"
+            }
+          ]
+        },
+        {
+          "word": "債務",
+          "rank": 65,
+          "count": 3657,
+          "lift": 2.536692,
+          "source_candidates": [
+            {
+              "date": "1997-04-09",
+              "speaker": "桜井徹",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114003830X00819970409/6"
+            },
+            {
+              "date": "1997-05-09",
+              "speaker": "横尾和伸",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X02319970509/23"
+            },
+            {
+              "date": "1997-04-01",
+              "speaker": "中川正春",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02019970401/21"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・平成8年度から平成12年度の税制",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/h1-12/4_3_6.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "財政構造改革法の見直しに関する資料",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1999/dl/06.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（1997-01-22 山崎拓）",
+          "url": "https://kokkai.ndl.go.jp/txt/114005254X00219970122/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「構造改革」の代表発言候補（1997-01-20 麻生太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/114005254X00119970120/19",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "持ち株会社解禁、企業をどう組み替えるか",
+      "body": "戦後の独占禁止法は、財閥のような過度の経済力集中を防ぐため、純粋持ち株会社を禁止していた。しかし海外企業との競争や事業の再編が進むと、複数の事業を子会社に分けて経営する方式への要望が強まった。\n\n独占禁止法改正によって持株会社は原則解禁された。過度の事業支配力集中には規制を残しながら、組織の組み替えを柔軟に行えるようになった。金融ビッグバンに伴う規制緩和と並行して、総会屋への利益供与をめぐる野村証券などの不祥事も問題になった。市場を自由化するほど、公正な取引の監視が必要になるという関係が浮かび上がった。",
+      "ranked_words": [
+        {
+          "word": "持ち株会社",
+          "rank": 4,
+          "count": 4119,
+          "lift": 23.249393,
+          "source_candidates": [
+            {
+              "date": "1997-11-06",
+              "speaker": "佐々木陸海",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"
+            },
+            {
+              "date": "1997-05-09",
+              "speaker": "鈴木淑夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114004461X01319970509/4"
+            },
+            {
+              "date": "1997-05-30",
+              "speaker": "木庭健太郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03019970530/5"
+            }
+          ]
+        },
+        {
+          "word": "金融",
+          "rank": 6,
+          "count": 16857,
+          "lift": 2.707837,
+          "source_candidates": [
+            {
+              "date": "1997-06-02",
+              "speaker": "広中和歌子",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/9"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "柳沢伯夫",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00919970526/8"
+            },
+            {
+              "date": "1997-02-21",
+              "speaker": "蝋山昌一",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"
+            }
+          ]
+        },
+        {
+          "word": "総会屋",
+          "rank": 13,
+          "count": 2270,
+          "lift": 19.98648,
+          "source_candidates": [
+            {
+              "date": "1997-11-07",
+              "speaker": "久保利英明",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/114105206X00519971107/60"
+            },
+            {
+              "date": "1997-11-14",
+              "speaker": "大森礼子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00519971114/5"
+            },
+            {
+              "date": "1997-11-27",
+              "speaker": "宮脇磊介",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114115206X00619971127/5"
+            }
+          ]
+        },
+        {
+          "word": "証券",
+          "rank": 14,
+          "count": 4280,
+          "lift": 5.526269,
+          "source_candidates": [
+            {
+              "date": "1997-11-06",
+              "speaker": "佐々木陸海",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49"
+            },
+            {
+              "date": "1997-02-21",
+              "speaker": "蝋山昌一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"
+            },
+            {
+              "date": "1997-11-25",
+              "speaker": "佐々木陸海",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114104629X00519971125/217"
+            }
+          ]
+        },
+        {
+          "word": "ビッグバン",
+          "rank": 23,
+          "count": 2101,
+          "lift": 8.866057,
+          "source_candidates": [
+            {
+              "date": "1997-05-07",
+              "speaker": "海野義孝",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X02219970507/11"
+            },
+            {
+              "date": "1997-06-12",
+              "speaker": "植田和男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114004587X00619970612/4"
+            },
+            {
+              "date": "1997-02-21",
+              "speaker": "蝋山昌一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114005262X00219970221/90"
+            }
+          ]
+        },
+        {
+          "word": "野村",
+          "rank": 42,
+          "count": 1335,
+          "lift": 12.115499,
+          "source_candidates": [
+            {
+              "date": "1997-05-28",
+              "speaker": "寺前巖",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114003830X01719970528/91"
+            },
+            {
+              "date": "1997-05-16",
+              "speaker": "佐々木秀典",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114005206X00819970516/135"
+            },
+            {
+              "date": "1997-05-09",
+              "speaker": "木島日出夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114004278X00419970509/116"
+            }
+          ]
+        },
+        {
+          "word": "子会社",
+          "rank": 74,
+          "count": 1450,
+          "lift": 5.134398,
+          "source_candidates": [
+            {
+              "date": "1997-06-05",
+              "speaker": "舟田正之",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114014461X01619970605/3"
+            },
+            {
+              "date": "1997-06-10",
+              "speaker": "柳田幸三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114014461X01719970610/34"
+            },
+            {
+              "date": "1997-05-09",
+              "speaker": "鈴木淑夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114004461X01319970509/4"
+            }
+          ]
+        },
+        {
+          "word": "競争",
+          "rank": 75,
+          "count": 4825,
+          "lift": 2.111687,
+          "source_candidates": [
+            {
+              "date": "1997-06-11",
+              "speaker": "鈴村興太郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/114014816X01419970611/7"
+            },
+            {
+              "date": "1997-05-07",
+              "speaker": "実方謙二",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114004461X01219970507/2"
+            },
+            {
+              "date": "1997-06-05",
+              "speaker": "土井教之",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114014461X01619970605/5"
+            }
+          ]
+        },
+        {
+          "word": "野村証券",
+          "rank": 79,
+          "count": 915,
+          "lift": 9.748553,
+          "source_candidates": [
+            {
+              "date": "1997-05-16",
+              "speaker": "佐々木秀典",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114005206X00819970516/135"
+            },
+            {
+              "date": "1997-04-18",
+              "speaker": "岩國哲人",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/114004629X01519970418/159"
+            },
+            {
+              "date": "1997-05-28",
+              "speaker": "寺前巖",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/114003830X01719970528/91"
+            }
+          ]
+        },
+        {
+          "word": "組み替え",
+          "rank": 81,
+          "count": 1007,
+          "lift": 8.139009,
+          "source_candidates": [
+            {
+              "date": "1997-07-24",
+              "speaker": "石黒幸雄",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/114004539X00219970724/8"
+            },
+            {
+              "date": "1997-04-24",
+              "speaker": "寺尾允男",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114004538X00419970424/12"
+            },
+            {
+              "date": "1997-07-17",
+              "speaker": "岩田修二",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114004539X00119970717/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・持株会社解禁の経緯",
+          "url": "https://www.mlit.go.jp/policy/shingikai/content/002050177.pdf#page=40",
+          "kind": "background"
+        },
+        {
+          "label": "証券取引等監視委員会・活動状況",
+          "url": "https://www.fsa.go.jp/sesc/reports/n_09/01.pdf#page=5",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「持ち株会社」の代表発言候補（1997-11-06 佐々木陸海）",
+          "url": "https://kokkai.ndl.go.jp/txt/114105254X00919971106/49",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「金融」の代表発言候補（1997-06-02 広中和歌子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114015254X03119970602/9",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "脳死と臓器移植、本人の意思をどう守るか",
+      "body": "1989年に始まった臨時脳死及び臓器移植調査会設置への議論から約8年を経て、脳死が特徴語3位に現れた。移植を待つ患者の命を救うための制度と、本人の死の判断や意思を尊重するための制度を、同じ法律で定めなければならなかった。\n\n3月25日の衆議院厚生委員会では、本人の書面による意思表示を要件とした場合、提供者の確保が難しくなる可能性を指摘する質問も出た。6月に臓器移植法が成立し、本人が提供と脳死判定を承諾する意思を示し、家族が拒まない場合などの条件で脳死下の臓器摘出が可能となった。救命の可能性と本人・家族の意思の両方を尊重する枠組みだった。",
+      "ranked_words": [
+        {
+          "word": "脳死",
+          "rank": 3,
+          "count": 5387,
+          "lift": 14.592138,
+          "source_candidates": [
+            {
+              "date": "1997-06-16",
+              "speaker": "岩田研二郎",
+              "count": 79,
+              "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/353"
+            },
+            {
+              "date": "1997-04-08",
+              "speaker": "柳田邦男",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01319970408/85"
+            },
+            {
+              "date": "1997-04-22",
+              "speaker": "町村信孝",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"
+            }
+          ]
+        },
+        {
+          "word": "移植",
+          "rank": 5,
+          "count": 4473,
+          "lift": 16.177078,
+          "source_candidates": [
+            {
+              "date": "1997-06-16",
+              "speaker": "高橋公太",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/434"
+            },
+            {
+              "date": "1997-04-08",
+              "speaker": "山口洋",
+              "count": 67,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01319970408/10"
+            },
+            {
+              "date": "1997-04-22",
+              "speaker": "町村信孝",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"
+            }
+          ]
+        },
+        {
+          "word": "臓器",
+          "rank": 9,
+          "count": 3589,
+          "lift": 16.140078,
+          "source_candidates": [
+            {
+              "date": "1997-04-22",
+              "speaker": "町村信孝",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"
+            },
+            {
+              "date": "1997-06-16",
+              "speaker": "向井承子",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/440"
+            },
+            {
+              "date": "1997-06-13",
+              "speaker": "玉置勲",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114014605X00119970613/10"
+            }
+          ]
+        },
+        {
+          "word": "臓器移植",
+          "rank": 38,
+          "count": 1530,
+          "lift": 11.162691,
+          "source_candidates": [
+            {
+              "date": "1997-06-16",
+              "speaker": "岩田研二郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/353"
+            },
+            {
+              "date": "1997-04-22",
+              "speaker": "町村信孝",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"
+            },
+            {
+              "date": "1997-05-19",
+              "speaker": "関根則之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X02619970519/6"
+            }
+          ]
+        },
+        {
+          "word": "摘出",
+          "rank": 56,
+          "count": 849,
+          "lift": 16.537532,
+          "source_candidates": [
+            {
+              "date": "1997-04-22",
+              "speaker": "町村信孝",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02919970422/28"
+            },
+            {
+              "date": "1997-04-01",
+              "speaker": "山本孝史",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01019970401/66"
+            },
+            {
+              "date": "1997-05-19",
+              "speaker": "猪熊重二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X02619970519/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院厚生委員会（1997年3月25日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=114004237X00819970325&spkNum=0",
+          "kind": "related_record"
+        },
+        {
+          "label": "厚生労働省・臓器移植",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/zouki_ishoku/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「脳死」の代表発言候補（1997-06-16 岩田研二郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/353",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「移植」の代表発言候補（1997-06-16 高橋公太）",
+          "url": "https://kokkai.ndl.go.jp/txt/114014604X00719970616/434",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "介護を家族だけに任せない制度",
+      "body": "高齢化に伴い介護を必要とする人が増え、家族が仕事を辞めたり、自宅で長時間の介護を担ったりする負担が社会問題となっていた。従来の福祉措置や医療保険では、必要な介護を誰もが同じように利用できる仕組みが十分に整っていなかった。\n\n一年余りの国会審議を経て、12月に介護保険法が公布された。市町村を保険者とし、40歳以上の保険料などによって支える介護保険制度を整え、認定を受けた人が必要な介護サービスを利用できるようにした。施行は2000年4月である。本人の自立や在宅生活の支援を社会の仕組みとして位置づけた。",
+      "ranked_words": [
+        {
+          "word": "介護",
+          "rank": 10,
+          "count": 7777,
+          "lift": 3.821785,
+          "source_candidates": [
+            {
+              "date": "1997-11-25",
+              "speaker": "佐藤済江",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X00919971125/202"
+            },
+            {
+              "date": "1997-05-14",
+              "speaker": "北側一雄",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X02519970514/117"
+            },
+            {
+              "date": "1997-03-19",
+              "speaker": "津島雄二",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/2"
+            }
+          ]
+        },
+        {
+          "word": "サービス",
+          "rank": 16,
+          "count": 8192,
+          "lift": 2.701875,
+          "source_candidates": [
+            {
+              "date": "1997-06-03",
+              "speaker": "中西正司",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/114004914X00119970603/10"
+            },
+            {
+              "date": "1997-03-19",
+              "speaker": "対馬徳昭",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/452"
+            },
+            {
+              "date": "1997-04-04",
+              "speaker": "池田省三",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01219970404/12"
+            }
+          ]
+        },
+        {
+          "word": "保険制度",
+          "rank": 18,
+          "count": 3222,
+          "lift": 5.651346,
+          "source_candidates": [
+            {
+              "date": "1997-03-19",
+              "speaker": "小川竹二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/509"
+            },
+            {
+              "date": "1997-02-12",
+              "speaker": "中西明典",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114014324X00219970212/57"
+            },
+            {
+              "date": "1997-04-22",
+              "speaker": "中村仁",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01919970422/2"
+            }
+          ]
+        },
+        {
+          "word": "介護保険",
+          "rank": 25,
+          "count": 3278,
+          "lift": 4.699635,
+          "source_candidates": [
+            {
+              "date": "1997-04-04",
+              "speaker": "池田省三",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01219970404/12"
+            },
+            {
+              "date": "1997-03-19",
+              "speaker": "町村信孝",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/1"
+            },
+            {
+              "date": "1997-06-13",
+              "speaker": "小泉純一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114014237X01919970613/5"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 26,
+          "count": 10378,
+          "lift": 2.046756,
+          "source_candidates": [
+            {
+              "date": "1997-06-06",
+              "speaker": "糸氏英吉",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/114014244X00119970606/2"
+            },
+            {
+              "date": "1997-04-08",
+              "speaker": "山口洋",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01319970408/10"
+            },
+            {
+              "date": "1997-04-22",
+              "speaker": "広井良典",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X01919970422/16"
+            }
+          ]
+        },
+        {
+          "word": "医療保険",
+          "rank": 37,
+          "count": 1871,
+          "lift": 7.889539,
+          "source_candidates": [
+            {
+              "date": "1997-01-23",
+              "speaker": "不破哲三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X00319970123/13"
+            },
+            {
+              "date": "1997-02-19",
+              "speaker": "五島正規",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00219970219/152"
+            },
+            {
+              "date": "1997-04-08",
+              "speaker": "根本匠",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114005254X02319970408/5"
+            }
+          ]
+        },
+        {
+          "word": "介護保険法",
+          "rank": 64,
+          "count": 1017,
+          "lift": 9.802989,
+          "source_candidates": [
+            {
+              "date": "1997-12-03",
+              "speaker": "山本正和",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00819971203/49"
+            },
+            {
+              "date": "1997-06-13",
+              "speaker": "小泉純一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114014237X01919970613/5"
+            },
+            {
+              "date": "1997-03-19",
+              "speaker": "福島功",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/288"
+            }
+          ]
+        },
+        {
+          "word": "在宅",
+          "rank": 66,
+          "count": 1688,
+          "lift": 4.671074,
+          "source_candidates": [
+            {
+              "date": "1997-03-19",
+              "speaker": "黒岩卓夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/511"
+            },
+            {
+              "date": "1997-11-13",
+              "speaker": "溝部孝二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X00719971113/356"
+            },
+            {
+              "date": "1997-05-26",
+              "speaker": "根本匠",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114004121X00119970526/79"
+            }
+          ]
+        },
+        {
+          "word": "介護保険制度",
+          "rank": 78,
+          "count": 1272,
+          "lift": 5.886129,
+          "source_candidates": [
+            {
+              "date": "1997-10-30",
+              "speaker": "朝日俊弘",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X00519971030/128"
+            },
+            {
+              "date": "1997-09-18",
+              "speaker": "木暮山人",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114014237X00119970918/8"
+            },
+            {
+              "date": "1997-11-13",
+              "speaker": "酒井健吉",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X00719971113/354"
+            }
+          ]
+        },
+        {
+          "word": "福祉",
+          "rank": 84,
+          "count": 6516,
+          "lift": 1.834405,
+          "source_candidates": [
+            {
+              "date": "1997-05-26",
+              "speaker": "根本匠",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114004121X00119970526/79"
+            },
+            {
+              "date": "1997-04-08",
+              "speaker": "松尾武昌",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114014237X00819970408/3"
+            },
+            {
+              "date": "1997-10-21",
+              "speaker": "吉村靫生",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X00219971021/15"
+            }
+          ]
+        },
+        {
+          "word": "介護サービス",
+          "rank": 91,
+          "count": 1159,
+          "lift": 5.70242,
+          "source_candidates": [
+            {
+              "date": "1997-03-19",
+              "speaker": "和合正義",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114004237X00619970319/376"
+            },
+            {
+              "date": "1997-12-02",
+              "speaker": "浜四津敏子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114114237X01119971202/135"
+            },
+            {
+              "date": "1997-12-05",
+              "speaker": "江利川毅",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114104237X00719971205/79"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・介護保険法の施行について",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4351&dataType=1&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「介護」の代表発言候補（1997-11-25 佐藤済江）",
+          "url": "https://kokkai.ndl.go.jp/txt/114114237X00919971125/202",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「サービス」の代表発言候補（1997-06-03 中西正司）",
+          "url": "https://kokkai.ndl.go.jp/txt/114004914X00119970603/10",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "環境影響評価と日米の協力体制",
+      "body": "開発事業の決定後に環境への悪影響が分かっても、計画の変更が難しい。6月に環境影響評価法が成立し、大規模事業の前に環境への影響を調査し、住民などの意見を踏まえる制度が整えられた。経済開発と環境保全を計画段階で調整する考え方である。\n\nまた9月には日米防衛協力のための指針（ガイドライン）が見直された。前年の日米安保再確認を受け、日本周辺での危機に対して両国がどのように協力するかが論点となった。沖縄の基地負担をめぐる議論も続く中、新たな指針の実施に必要な国内法の整備は翌々年の国会へつながった。\n\n3月には動燃東海事業所の事故とその後の対応をめぐり、安全管理への信頼が揺らいだ。科学技術庁は組織の抜本的改革に着手し、安全性の確保と情報公開が課題となった。",
+      "ranked_words": [
+        {
+          "word": "沖縄",
+          "rank": 8,
+          "count": 8898,
+          "lift": 4.048321,
+          "source_candidates": [
+            {
+              "date": "1997-04-15",
+              "speaker": "清水澄子",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/114014960X00419970415/121"
+            },
+            {
+              "date": "1997-04-11",
+              "speaker": "永田良雄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/114015254X01819970411/17"
+            },
+            {
+              "date": "1997-04-09",
+              "speaker": "新崎盛暉",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114004960X00419970409/60"
+            }
+          ]
+        },
+        {
+          "word": "動燃",
+          "rank": 17,
+          "count": 2344,
+          "lift": 9.682755,
+          "source_candidates": [
+            {
+              "date": "1997-06-05",
+              "speaker": "海渡雄一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114003911X01019970605/61"
+            },
+            {
+              "date": "1997-06-17",
+              "speaker": "加藤康宏",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114003911X01119970617/2"
+            },
+            {
+              "date": "1997-12-02",
+              "speaker": "近藤昭一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114103911X00319971202/63"
+            }
+          ]
+        },
+        {
+          "word": "環境影響",
+          "rank": 45,
+          "count": 1712,
+          "lift": 7.100779,
+          "source_candidates": [
+            {
+              "date": "1997-05-30",
+              "speaker": "浅野直人",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/114014010X00119970530/2"
+            },
+            {
+              "date": "1997-04-11",
+              "speaker": "石井道子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114004006X00319970411/2"
+            },
+            {
+              "date": "1997-05-14",
+              "speaker": "石井道子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114014009X00719970514/3"
+            }
+          ]
+        },
+        {
+          "word": "環境影響評価",
+          "rank": 72,
+          "count": 1179,
+          "lift": 6.960805,
+          "source_candidates": [
+            {
+              "date": "1997-04-11",
+              "speaker": "石井道子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114004006X00319970411/2"
+            },
+            {
+              "date": "1997-05-14",
+              "speaker": "石井道子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114014009X00719970514/3"
+            },
+            {
+              "date": "1997-05-30",
+              "speaker": "浅野直人",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114014010X00119970530/2"
+            }
+          ]
+        },
+        {
+          "word": "ガイドライン",
+          "rank": 95,
+          "count": 3028,
+          "lift": 2.399966,
+          "source_candidates": [
+            {
+              "date": "1997-12-02",
+              "speaker": "平田米男",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114105254X01619971202/13"
+            },
+            {
+              "date": "1997-12-03",
+              "speaker": "一井淳治",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114115254X00819971203/12"
+            },
+            {
+              "date": "1997-05-13",
+              "speaker": "吉田治",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114004461X01419970513/43"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・環境影響評価法",
+          "url": "https://www.env.go.jp/press/434.html",
+          "kind": "background"
+        },
+        {
+          "label": "防衛省・日米防衛協力のための指針",
+          "url": "https://www.mod.go.jp/j/presiding/treaty/sisin/sisin.html",
+          "kind": "background"
+        },
+        {
+          "label": "原子力委員会・平成10年版原子力白書（動燃事故）",
+          "url": "https://www.aec.go.jp/kettei/hakusho/1998/siryo1021.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「沖縄」の代表発言候補（1997-04-15 清水澄子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114014960X00419970415/121",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「動燃」の代表発言候補（1997-06-05 海渡雄一）",
+          "url": "https://kokkai.ndl.go.jp/txt/114003911X01019970605/61",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "行政改革",
+      "rank": 21,
+      "count": 3551,
+      "lift": 4.615181,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ペルー",
+      "rank": 24,
+      "count": 1415,
+      "lift": 19.931051,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "任期制",
+      "rank": 27,
+      "count": 1222,
+      "lift": 23.193778,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日銀",
+      "rank": 28,
+      "count": 3562,
+      "lift": 3.932267,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経済構造",
+      "rank": 29,
+      "count": 1602,
+      "lift": 11.897451,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世紀",
+      "rank": 30,
+      "count": 3539,
+      "lift": 3.938184,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "規制緩和",
+      "rank": 33,
+      "count": 3690,
+      "lift": 3.645476,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アセス",
+      "rank": 34,
+      "count": 1731,
+      "lift": 9.318962,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "薬剤",
+      "rank": 35,
+      "count": 1689,
+      "lift": 9.594682,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "破綻",
+      "rank": 36,
+      "count": 2672,
+      "lift": 4.965822,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検査監督",
+      "rank": 39,
+      "count": 1086,
+      "lift": 23.817998,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "薬価",
+      "rank": 40,
+      "count": 1827,
+      "lift": 7.084795,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NTT",
+      "rank": 41,
+      "count": 2842,
+      "lift": 4.139161,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新進",
+      "rank": 43,
+      "count": 2415,
+      "lift": 4.824909,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 44,
+      "count": 5035,
+      "lift": 2.620955,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 46,
+      "count": 9208,
+      "lift": 1.909119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検査",
+      "rank": 47,
+      "count": 8792,
+      "lift": 1.932771,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "預金",
+      "rank": 48,
+      "count": 3947,
+      "lift": 2.92645,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生省",
+      "rank": 49,
+      "count": 6476,
+      "lift": 2.176931,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "判定",
+      "rank": 50,
+      "count": 2489,
+      "lift": 4.078149,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新進党",
+      "rank": 51,
+      "count": 2282,
+      "lift": 4.105911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "市場",
+      "rank": 52,
+      "count": 5998,
+      "lift": 2.134977,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アセスメント",
+      "rank": 53,
+      "count": 1642,
+      "lift": 5.752059,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地方分権",
+      "rank": 54,
+      "count": 2483,
+      "lift": 3.684783,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通信",
+      "rank": 62,
+      "count": 5324,
+      "lift": 2.125157,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医療保険制度",
+      "rank": 63,
+      "count": 1242,
+      "lift": 7.258524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中央銀行",
+      "rank": 68,
+      "count": 1113,
+      "lift": 7.681654,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融行政",
+      "rank": 70,
+      "count": 962,
+      "lift": 9.747217,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公開",
+      "rank": 73,
+      "count": 3804,
+      "lift": 2.396917,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アジア",
+      "rank": 76,
+      "count": 5040,
+      "lift": 2.071098,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スポーツ",
+      "rank": 77,
+      "count": 2140,
+      "lift": 3.436939,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収用委員会",
+      "rank": 80,
+      "count": 982,
+      "lift": 8.524661,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球",
+      "rank": 82,
+      "count": 2553,
+      "lift": 2.939419,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地雷",
+      "rank": 83,
+      "count": 1210,
+      "lift": 6.030558,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "省庁",
+      "rank": 85,
+      "count": 5863,
+      "lift": 1.905492,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行革",
+      "rank": 86,
+      "count": 2036,
+      "lift": 3.450431,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "香港",
+      "rank": 87,
+      "count": 1125,
+      "lift": 6.333936,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法人",
+      "rank": 88,
+      "count": 7086,
+      "lift": 1.760461,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ODA",
+      "rank": 89,
+      "count": 2492,
+      "lift": 2.837418,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "市民",
+      "rank": 90,
+      "count": 2699,
+      "lift": 2.68456,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "男女",
+      "rank": 92,
+      "count": 1923,
+      "lift": 3.331647,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境庁",
+      "rank": 93,
+      "count": 3926,
+      "lift": 2.141399,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合併",
+      "rank": 96,
+      "count": 3277,
+      "lift": 2.301658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解禁",
+      "rank": 97,
+      "count": 1094,
+      "lift": 5.534103,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融政策",
+      "rank": 98,
+      "count": 1509,
+      "lift": 3.911088,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "心臓",
+      "rank": 99,
+      "count": 840,
+      "lift": 8.000354,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 54,
+    "remaining": 46
+  }
+}

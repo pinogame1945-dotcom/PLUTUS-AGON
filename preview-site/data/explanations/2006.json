@@ -1,1 +1,1779 @@
-{"year":2006,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"教育基本法改正と建築・消費者保護","summary":"教育・教育基本法・信託・建築士が上位。教育政策と安全・市場の制度が見直された。","period":{"from":"2006-01-01","until":"2006-12-31"},"source_rank_count":100,"themes":[{"title":"教育基本法の改正","body":"教育基本法が全面改正された。教育の目的・家庭と学校・国の役割が議論され、認定こども園制度も創設された。いじめや未履修など教育現場の問題も注目された。","ranked_words":[{"word":"教育","rank":1,"count":24751,"lift":2.582551,"source_candidates":[{"date":"2006-12-01","speaker":"成嶋隆","count":61,"url":"https://kokkai.ndl.go.jp/txt/116514048X00720061201/9"},{"date":"2006-12-05","speaker":"土屋基規","count":59,"url":"https://kokkai.ndl.go.jp/txt/116514048X00820061205/422"},{"date":"2006-06-07","speaker":"堀尾輝久","count":56,"url":"https://kokkai.ndl.go.jp/txt/116404048X01120060607/8"}]},{"word":"教育基本法","rank":2,"count":4924,"lift":16.546494,"source_candidates":[{"date":"2006-12-12","speaker":"浅野大志","count":36,"url":"https://kokkai.ndl.go.jp/txt/116514049X00120061212/11"},{"date":"2006-05-30","speaker":"市川昭午","count":27,"url":"https://kokkai.ndl.go.jp/txt/116404048X00520060530/8"},{"date":"2006-11-09","speaker":"高橋哲哉","count":20,"url":"https://kokkai.ndl.go.jp/txt/116504048X00920061109/309"}]},{"word":"子ども","rank":8,"count":12491,"lift":2.59081,"source_candidates":[{"date":"2006-12-07","speaker":"喜多明人","count":51,"url":"https://kokkai.ndl.go.jp/txt/116514048X00920061207/412"},{"date":"2006-11-16","speaker":"森徹","count":37,"url":"https://kokkai.ndl.go.jp/txt/116504582X00320061116/6"},{"date":"2006-06-01","speaker":"吉田正幸","count":34,"url":"https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"}]},{"word":"苛め","rank":13,"count":2880,"lift":8.748136,"source_candidates":[{"date":"2006-11-16","speaker":"本田由紀","count":26,"url":"https://kokkai.ndl.go.jp/txt/116504582X00320061116/8"},{"date":"2006-11-09","speaker":"尾木直樹","count":24,"url":"https://kokkai.ndl.go.jp/txt/116504048X00920061109/6"},{"date":"2006-11-30","speaker":"福山哲郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/116514048X00620061130/57"}]},{"word":"学校","rank":28,"count":11427,"lift":1.858664,"source_candidates":[{"date":"2006-12-11","speaker":"濱野健","count":39,"url":"https://kokkai.ndl.go.jp/txt/116514048X01020061211/5"},{"date":"2006-11-16","speaker":"内田良子","count":29,"url":"https://kokkai.ndl.go.jp/txt/116504582X00320061116/12"},{"date":"2006-12-07","speaker":"粕谷たか子","count":29,"url":"https://kokkai.ndl.go.jp/txt/116514048X00920061207/490"}]},{"word":"幼稚園","rank":30,"count":2438,"lift":5.030425,"source_candidates":[{"date":"2006-04-18","speaker":"無藤隆","count":25,"url":"https://kokkai.ndl.go.jp/txt/116405124X01420060418/4"},{"date":"2006-05-19","speaker":"林久美子","count":24,"url":"https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"},{"date":"2006-06-01","speaker":"吉田正幸","count":24,"url":"https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"}]},{"word":"認定こども園","rank":37,"count":1520,"lift":7.865188,"source_candidates":[{"date":"2006-05-19","speaker":"林久美子","count":21,"url":"https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"},{"date":"2006-06-01","speaker":"吉田正幸","count":16,"url":"https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"},{"date":"2006-04-21","speaker":"山本ともひろ","count":14,"url":"https://kokkai.ndl.go.jp/txt/116405124X01520060421/25"}]},{"word":"履修","rank":43,"count":1031,"lift":14.123481,"source_candidates":[{"date":"2006-10-31","speaker":"銭谷眞美","count":15,"url":"https://kokkai.ndl.go.jp/txt/116504048X00420061031/194"},{"date":"2006-11-24","speaker":"山下栄一","count":12,"url":"https://kokkai.ndl.go.jp/txt/116514048X00220061124/197"},{"date":"2006-11-30","speaker":"銭谷眞美","count":10,"url":"https://kokkai.ndl.go.jp/txt/116514048X00620061130/370"}]},{"word":"保育所","rank":52,"count":2278,"lift":3.952318,"source_candidates":[{"date":"2006-03-14","speaker":"増田百代","count":43,"url":"https://kokkai.ndl.go.jp/txt/116404260X00820060314/8"},{"date":"2006-05-19","speaker":"林久美子","count":21,"url":"https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"},{"date":"2006-05-30","speaker":"小坂憲次","count":20,"url":"https://kokkai.ndl.go.jp/txt/116415104X01420060530/72"}]},{"word":"保護者","rank":63,"count":1892,"lift":4.133228,"source_candidates":[{"date":"2006-05-19","speaker":"林久美子","count":13,"url":"https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"},{"date":"2006-12-06","speaker":"池添素","count":13,"url":"https://kokkai.ndl.go.jp/txt/116504260X00820061206/12"},{"date":"2006-11-02","speaker":"笠井亮","count":10,"url":"https://kokkai.ndl.go.jp/txt/116504968X00420061102/72"}]},{"word":"教育委員会","rank":85,"count":3051,"lift":2.433258,"source_candidates":[{"date":"2006-12-07","speaker":"古山明男","count":24,"url":"https://kokkai.ndl.go.jp/txt/116514048X00920061207/9"},{"date":"2006-12-11","speaker":"加戸守行","count":22,"url":"https://kokkai.ndl.go.jp/txt/116514048X01020061211/3"},{"date":"2006-11-02","speaker":"伊吹文明","count":15,"url":"https://kokkai.ndl.go.jp/txt/116504048X00620061102/15"}]},{"word":"義務教育","rank":86,"count":1845,"lift":3.340976,"source_candidates":[{"date":"2006-03-14","speaker":"土居丈朗","count":16,"url":"https://kokkai.ndl.go.jp/txt/116405124X00620060314/6"},{"date":"2006-02-28","speaker":"奥村展三","count":11,"url":"https://kokkai.ndl.go.jp/txt/116405254X01020060228/8"},{"date":"2006-11-14","speaker":"井手口良一","count":10,"url":"https://kokkai.ndl.go.jp/txt/116504048X01120061114/342"}]},{"word":"理念","rank":91,"count":2322,"lift":2.721362,"source_candidates":[{"date":"2006-11-14","speaker":"岩本一郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/116504048X01120061114/410"},{"date":"2006-11-17","speaker":"山下栄一","count":9,"url":"https://kokkai.ndl.go.jp/txt/116515254X01220061117/14"},{"date":"2006-04-26","speaker":"山田省三","count":8,"url":"https://kokkai.ndl.go.jp/txt/116414260X01620060426/10"}]}],"sources":[{"label":"文部科学省・教育基本法について","url":"https://www.mext.go.jp/b_menu/kihon/houan.htm","kind":"background"},{"label":"国会会議録・「教育」の代表発言候補（2006-12-01 成嶋隆）","url":"https://kokkai.ndl.go.jp/txt/116514048X00720061201/9","kind":"related_record"},{"label":"国会会議録・「教育基本法」の代表発言候補（2006-12-12 浅野大志）","url":"https://kokkai.ndl.go.jp/txt/116514049X00120061212/11","kind":"related_record"}]},{"title":"耐震偽装と建築確認","body":"前年発覚した耐震強度偽装問題を背景に建築基準法などが改正された。設計・確認・検査の責任と住宅の安全を守る制度が問われた。","ranked_words":[{"word":"建築士","rank":5,"count":2898,"lift":27.986407,"source_candidates":[{"date":"2006-05-16","speaker":"宮本忠長","count":54,"url":"https://kokkai.ndl.go.jp/txt/116404319X02020060516/4"},{"date":"2006-11-29","speaker":"宮本忠長","count":41,"url":"https://kokkai.ndl.go.jp/txt/116504319X00620061129/2"},{"date":"2006-01-19","speaker":"宮本忠長","count":34,"url":"https://kokkai.ndl.go.jp/txt/116314319X00220060119/98"}]},{"word":"擬装","rank":12,"count":2095,"lift":17.204173,"source_candidates":[{"date":"2006-04-28","speaker":"馬淵澄夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/116405254X02720060428/23"},{"date":"2006-05-17","speaker":"山本繁太郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/116404319X02120060517/199"},{"date":"2006-06-08","speaker":"馬淵澄夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/116404127X00620060608/190"}]},{"word":"建築","rank":25,"count":3714,"lift":3.783574,"source_candidates":[{"date":"2006-06-08","speaker":"片方信也","count":50,"url":"https://kokkai.ndl.go.jp/txt/116414319X02320060608/10"},{"date":"2006-12-07","speaker":"牧村功","count":43,"url":"https://kokkai.ndl.go.jp/txt/116514319X00520061207/98"},{"date":"2006-01-19","speaker":"仙田満","count":22,"url":"https://kokkai.ndl.go.jp/txt/116314319X00220060119/11"}]},{"word":"設計","rank":29,"count":3692,"lift":3.400425,"source_candidates":[{"date":"2006-01-19","speaker":"榊原信一","count":39,"url":"https://kokkai.ndl.go.jp/txt/116314319X00220060119/100"},{"date":"2006-12-07","speaker":"牧村功","count":32,"url":"https://kokkai.ndl.go.jp/txt/116514319X00520061207/98"},{"date":"2006-05-16","speaker":"大越俊男","count":30,"url":"https://kokkai.ndl.go.jp/txt/116404319X02020060516/96"}]},{"word":"特定行政庁","rank":51,"count":1008,"lift":12.87492,"source_candidates":[{"date":"2006-04-28","speaker":"小宮山泰子","count":12,"url":"https://kokkai.ndl.go.jp/txt/116405254X02720060428/26"},{"date":"2006-05-24","speaker":"長妻昭","count":10,"url":"https://kokkai.ndl.go.jp/txt/116404319X02320060524/250"},{"date":"2006-06-08","speaker":"山本繁太郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/116414319X02320060608/91"}]},{"word":"建築確認","rank":54,"count":944,"lift":13.753987,"source_candidates":[{"date":"2006-06-08","speaker":"岡田恒男","count":14,"url":"https://kokkai.ndl.go.jp/txt/116414319X02320060608/8"},{"date":"2006-05-24","speaker":"山本繁太郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/116404319X02320060524/284"},{"date":"2006-06-06","speaker":"北側一雄","count":8,"url":"https://kokkai.ndl.go.jp/txt/116414319X02220060606/32"}]},{"word":"耐震","rank":58,"count":1389,"lift":6.70472,"source_candidates":[{"date":"2006-04-28","speaker":"馬淵澄夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/116405254X02720060428/23"},{"date":"2006-05-10","speaker":"広瀬研吉","count":9,"url":"https://kokkai.ndl.go.jp/txt/116404080X01520060510/98"},{"date":"2006-01-19","speaker":"和田章","count":8,"url":"https://kokkai.ndl.go.jp/txt/116314319X00220060119/102"}]},{"word":"住生活","rank":92,"count":646,"lift":11.962925,"source_candidates":[{"date":"2006-06-01","speaker":"松尾弘","count":11,"url":"https://kokkai.ndl.go.jp/txt/116414319X02120060601/8"},{"date":"2006-04-11","speaker":"北側一雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/116405254X02120060411/14"},{"date":"2006-04-14","speaker":"北側一雄","count":8,"url":"https://kokkai.ndl.go.jp/txt/116404319X01320060414/234"}]},{"word":"建築物","rank":96,"count":1442,"lift":3.865135,"source_candidates":[{"date":"2006-04-20","speaker":"野村歡","count":18,"url":"https://kokkai.ndl.go.jp/txt/116414319X01320060420/8"},{"date":"2006-05-16","speaker":"久保哲夫","count":14,"url":"https://kokkai.ndl.go.jp/txt/116404319X02020060516/2"},{"date":"2006-03-16","speaker":"山本繁太郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/116414319X00320060316/11"}]}],"sources":[{"label":"国会会議録・「建築士」の代表発言候補（2006-05-16 宮本忠長）","url":"https://kokkai.ndl.go.jp/txt/116404319X02020060516/4","kind":"related_record"},{"label":"国会会議録・「擬装」の代表発言候補（2006-04-28 馬淵澄夫）","url":"https://kokkai.ndl.go.jp/txt/116405254X02720060428/23","kind":"related_record"}]},{"title":"信託・貸金と消費者","body":"信託法が全面改正され、貸金業法改正による多重債務対策が進んだ。消費者団体訴訟制度にも関わる法整備が行われた。","ranked_words":[{"word":"信託","rank":3,"count":4858,"lift":14.922001,"source_candidates":[{"date":"2006-10-31","speaker":"新井誠","count":86,"url":"https://kokkai.ndl.go.jp/txt/116505206X00620061031/8"},{"date":"2006-12-05","speaker":"深山雅也","count":85,"url":"https://kokkai.ndl.go.jp/txt/116515206X00520061205/5"},{"date":"2006-11-10","speaker":"石関貴史","count":40,"url":"https://kokkai.ndl.go.jp/txt/116505206X00920061110/21"}]},{"word":"貸金業","rank":20,"count":1755,"lift":12.670522,"source_candidates":[{"date":"2006-12-12","speaker":"内田勇蔵","count":23,"url":"https://kokkai.ndl.go.jp/txt/116514370X00920061212/360"},{"date":"2006-11-07","speaker":"山本有二","count":14,"url":"https://kokkai.ndl.go.jp/txt/116505254X01420061107/19"},{"date":"2006-11-17","speaker":"畔柳信雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/116504376X00820061117/8"}]},{"word":"受託者","rank":39,"count":1019,"lift":15.967471,"source_candidates":[{"date":"2006-10-31","speaker":"能見善久","count":30,"url":"https://kokkai.ndl.go.jp/txt/116505206X00620061031/2"},{"date":"2006-12-05","speaker":"深山雅也","count":17,"url":"https://kokkai.ndl.go.jp/txt/116515206X00520061205/5"},{"date":"2006-11-22","speaker":"前川清成","count":16,"url":"https://kokkai.ndl.go.jp/txt/116515254X01320061122/4"}]},{"word":"信託法","rank":48,"count":921,"lift":17.919367,"source_candidates":[{"date":"2006-12-05","speaker":"中田裕康","count":32,"url":"https://kokkai.ndl.go.jp/txt/116515206X00520061205/3"},{"date":"2006-10-31","speaker":"小野傑","count":28,"url":"https://kokkai.ndl.go.jp/txt/116505206X00620061031/4"},{"date":"2006-11-01","speaker":"馬淵澄夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/116505226X00120061101/33"}]},{"word":"多重","rank":55,"count":1253,"lift":8.077808,"source_candidates":[{"date":"2006-12-12","speaker":"猪股正","count":27,"url":"https://kokkai.ndl.go.jp/txt/116514370X00920061212/350"},{"date":"2006-12-07","speaker":"津田武寛","count":15,"url":"https://kokkai.ndl.go.jp/txt/116514370X00820061207/107"},{"date":"2006-11-07","speaker":"山本有二","count":14,"url":"https://kokkai.ndl.go.jp/txt/116505254X01420061107/19"}]},{"word":"公益法人","rank":59,"count":1833,"lift":4.673627,"source_candidates":[{"date":"2006-04-17","speaker":"太田達男","count":23,"url":"https://kokkai.ndl.go.jp/txt/116404278X01120060417/96"},{"date":"2006-05-09","speaker":"田中弥生","count":18,"url":"https://kokkai.ndl.go.jp/txt/116414278X00520060509/7"},{"date":"2006-05-23","speaker":"藤本祐司","count":11,"url":"https://kokkai.ndl.go.jp/txt/116414278X01120060523/39"}]},{"word":"公益","rank":61,"count":3330,"lift":2.76543,"source_candidates":[{"date":"2006-04-17","speaker":"太田達男","count":44,"url":"https://kokkai.ndl.go.jp/txt/116404278X01120060417/96"},{"date":"2006-03-29","speaker":"中馬弘毅","count":41,"url":"https://kokkai.ndl.go.jp/txt/116404278X00220060329/2"},{"date":"2006-04-24","speaker":"中馬弘毅","count":41,"url":"https://kokkai.ndl.go.jp/txt/116414278X00220060424/3"}]},{"word":"勧誘","rank":62,"count":1416,"lift":5.862645,"source_candidates":[{"date":"2006-06-02","speaker":"山崎敏彦","count":30,"url":"https://kokkai.ndl.go.jp/txt/116414370X01920060602/50"},{"date":"2006-04-28","speaker":"大田清則","count":17,"url":"https://kokkai.ndl.go.jp/txt/116404376X01420060428/99"},{"date":"2006-05-10","speaker":"三谷光男","count":17,"url":"https://kokkai.ndl.go.jp/txt/116404376X01620060510/131"}]},{"word":"法人","rank":67,"count":7691,"lift":1.761138,"source_candidates":[{"date":"2006-02-22","speaker":"北沢栄","count":43,"url":"https://kokkai.ndl.go.jp/txt/116414103X00320060222/5"},{"date":"2006-04-17","speaker":"太田達男","count":34,"url":"https://kokkai.ndl.go.jp/txt/116404278X01120060417/96"},{"date":"2006-03-29","speaker":"中馬弘毅","count":26,"url":"https://kokkai.ndl.go.jp/txt/116404278X00220060329/2"}]},{"word":"消費者団体","rank":68,"count":1086,"lift":7.366751,"source_candidates":[{"date":"2006-04-26","speaker":"佐々木幸孝","count":50,"url":"https://kokkai.ndl.go.jp/txt/116404889X00520060426/4"},{"date":"2006-05-25","speaker":"神田敏子","count":44,"url":"https://kokkai.ndl.go.jp/txt/116414889X00920060525/7"},{"date":"2006-05-12","speaker":"芝博一","count":33,"url":"https://kokkai.ndl.go.jp/txt/116415254X02320060512/32"}]}],"sources":[{"label":"国会会議録・「信託」の代表発言候補（2006-10-31 新井誠）","url":"https://kokkai.ndl.go.jp/txt/116505206X00620061031/8","kind":"related_record"},{"label":"国会会議録・「貸金業」の代表発言候補（2006-12-12 内田勇蔵）","url":"https://kokkai.ndl.go.jp/txt/116514370X00920061212/360","kind":"related_record"}]},{"title":"地方分権・調達・医療","body":"都市政策と地方分権、公共調達の公正性や医療制度改革が議題に並ぶ。がん対策基本法も成立し、行政の責任と専門サービスの質が問われた。","ranked_words":[{"word":"道州制","rank":6,"count":3048,"lift":17.909679,"source_candidates":[{"date":"2006-12-07","speaker":"横山純一","count":32,"url":"https://kokkai.ndl.go.jp/txt/116514889X00720061207/10"},{"date":"2006-11-10","speaker":"石井正弘","count":22,"url":"https://kokkai.ndl.go.jp/txt/116504889X00620061110/2"},{"date":"2006-11-01","speaker":"石崎岳","count":21,"url":"https://kokkai.ndl.go.jp/txt/116504889X00420061101/6"}]},{"word":"談合","rank":9,"count":2887,"lift":11.198512,"source_candidates":[{"date":"2006-11-30","speaker":"斉藤鉄夫","count":31,"url":"https://kokkai.ndl.go.jp/txt/116505254X01920061130/7"},{"date":"2006-12-05","speaker":"佐藤剛男","count":25,"url":"https://kokkai.ndl.go.jp/txt/116514080X00620061205/5"},{"date":"2006-11-29","speaker":"佐藤剛男","count":24,"url":"https://kokkai.ndl.go.jp/txt/116504080X00520061129/2"}]},{"word":"中心市街地","rank":15,"count":2341,"lift":9.936741,"source_candidates":[{"date":"2006-03-16","speaker":"佐々木隆博","count":27,"url":"https://kokkai.ndl.go.jp/txt/116405254X01420060316/39"},{"date":"2006-05-10","speaker":"浜田昌良","count":18,"url":"https://kokkai.ndl.go.jp/txt/116415254X02220060510/14"},{"date":"2006-05-30","speaker":"浜田昌良","count":17,"url":"https://kokkai.ndl.go.jp/txt/116414080X01620060530/153"}]},{"word":"市街地","rank":23,"count":2882,"lift":5.257582,"source_candidates":[{"date":"2006-03-16","speaker":"佐々木隆博","count":32,"url":"https://kokkai.ndl.go.jp/txt/116405254X01420060316/39"},{"date":"2006-05-10","speaker":"小林正夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/116415254X02220060510/7"},{"date":"2006-04-07","speaker":"三谷光男","count":19,"url":"https://kokkai.ndl.go.jp/txt/116404087X00120060407/29"}]},{"word":"移譲","rank":24,"count":2482,"lift":5.88247,"source_candidates":[{"date":"2006-02-27","speaker":"片山善博","count":21,"url":"https://kokkai.ndl.go.jp/txt/116405262X00220060227/4"},{"date":"2006-03-10","speaker":"竹中平蔵","count":13,"url":"https://kokkai.ndl.go.jp/txt/116415254X00620060310/14"},{"date":"2006-03-30","speaker":"川崎二郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/116414260X00820060330/62"}]},{"word":"地方分権","rank":27,"count":3053,"lift":4.221627,"source_candidates":[{"date":"2006-11-02","speaker":"林幹雄","count":21,"url":"https://kokkai.ndl.go.jp/txt/116505254X01320061102/12"},{"date":"2006-12-06","speaker":"山出保","count":19,"url":"https://kokkai.ndl.go.jp/txt/116514601X00820061206/2"},{"date":"2006-05-17","speaker":"松下新平","count":15,"url":"https://kokkai.ndl.go.jp/txt/116415254X02420060517/22"}]},{"word":"随意契約","rank":31,"count":1688,"lift":8.344843,"source_candidates":[{"date":"2006-05-18","speaker":"谷垣禎一","count":14,"url":"https://kokkai.ndl.go.jp/txt/116414278X00920060518/109"},{"date":"2006-06-07","speaker":"谷垣禎一","count":13,"url":"https://kokkai.ndl.go.jp/txt/116414103X01220060607/3"},{"date":"2006-11-29","speaker":"近藤洋介","count":12,"url":"https://kokkai.ndl.go.jp/txt/116504080X00520061129/90"}]},{"word":"がん","rank":34,"count":2121,"lift":5.692261,"source_candidates":[{"date":"2006-03-16","speaker":"中川恵一","count":82,"url":"https://kokkai.ndl.go.jp/txt/116415262X00120060316/136"},{"date":"2006-06-02","speaker":"山井和則","count":70,"url":"https://kokkai.ndl.go.jp/txt/116404260X02720060602/102"},{"date":"2006-04-25","speaker":"山崎文昭","count":51,"url":"https://kokkai.ndl.go.jp/txt/116404260X01720060425/8"}]},{"word":"入札","rank":35,"count":3133,"lift":3.562198,"source_candidates":[{"date":"2006-04-07","speaker":"滝実","count":26,"url":"https://kokkai.ndl.go.jp/txt/116404278X00720060407/145"},{"date":"2006-04-17","speaker":"桑原耕司","count":25,"url":"https://kokkai.ndl.go.jp/txt/116404278X01120060417/8"},{"date":"2006-12-05","speaker":"佐藤剛男","count":24,"url":"https://kokkai.ndl.go.jp/txt/116514080X00620061205/5"}]},{"word":"競争入札","rank":77,"count":1167,"lift":5.76963,"source_candidates":[{"date":"2006-04-07","speaker":"滝実","count":24,"url":"https://kokkai.ndl.go.jp/txt/116404278X00720060407/145"},{"date":"2006-03-29","speaker":"中馬弘毅","count":12,"url":"https://kokkai.ndl.go.jp/txt/116404278X00220060329/2"},{"date":"2006-04-24","speaker":"中馬弘毅","count":12,"url":"https://kokkai.ndl.go.jp/txt/116414278X00220060424/3"}]},{"word":"医療制度","rank":93,"count":1036,"lift":5.590634,"source_candidates":[{"date":"2006-04-06","speaker":"上田勇","count":15,"url":"https://kokkai.ndl.go.jp/txt/116405254X02020060406/31"},{"date":"2006-06-13","speaker":"円より子","count":14,"url":"https://kokkai.ndl.go.jp/txt/116414260X02720060613/386"},{"date":"2006-06-02","speaker":"河内山哲朗","count":12,"url":"https://kokkai.ndl.go.jp/txt/116414260X02320060602/3"}]},{"word":"税源移譲","rank":98,"count":1152,"lift":4.771965,"source_candidates":[{"date":"2006-02-27","speaker":"片山善博","count":12,"url":"https://kokkai.ndl.go.jp/txt/116405262X00220060227/4"},{"date":"2006-03-10","speaker":"竹中平蔵","count":12,"url":"https://kokkai.ndl.go.jp/txt/116415254X00620060310/14"},{"date":"2006-03-22","speaker":"平野達男","count":9,"url":"https://kokkai.ndl.go.jp/txt/116414370X00820060322/226"}]}],"sources":[{"label":"国会会議録・「道州制」の代表発言候補（2006-12-07 横山純一）","url":"https://kokkai.ndl.go.jp/txt/116514889X00720061207/10","kind":"related_record"},{"label":"国会会議録・「談合」の代表発言候補（2006-11-30 斉藤鉄夫）","url":"https://kokkai.ndl.go.jp/txt/116505254X01920061130/7","kind":"related_record"}]}],"remaining_review_words":[{"word":"改革","rank":4,"count":18379,"lift":2.699577,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"民主党","rank":7,"count":8064,"lift":3.615743,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国民投票","rank":10,"count":3116,"lift":9.558642,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"小泉","rank":11,"count":4154,"lift":5.73784,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医療","rank":14,"count":12239,"lift":2.231486,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"北朝鮮","rank":16,"count":5467,"lift":3.37614,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ミーティング","rank":17,"count":1633,"lift":19.022468,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"留置","rank":18,"count":1524,"lift":19.428112,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"子供達","rank":19,"count":5109,"lift":3.273315,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"タウン","rank":21,"count":1844,"lift":11.172426,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"タウンミーティング","rank":22,"count":1541,"lift":15.282591,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"格差","rank":26,"count":5097,"lift":2.911734,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"削減","rank":32,"count":5845,"lift":2.463278,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"間接差別","rank":33,"count":1096,"lift":18.813616,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"町作り","rank":36,"count":2394,"lift":4.575538,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"プログラム","rank":38,"count":2494,"lift":4.199889,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"天下り","rank":40,"count":2197,"lift":4.504537,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"竹中","rank":41,"count":1653,"lift":6.316635,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再編","rank":42,"count":2335,"lift":4.19909,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中国","rank":44,"count":7501,"lift":1.979054,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"犯罪","rank":45,"count":5572,"lift":2.258335,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"意識","rank":46,"count":4957,"lift":2.39626,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"税源","rank":47,"count":1673,"lift":6.079121,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"集落","rank":49,"count":1856,"lift":5.19634,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"独立行政法人","rank":50,"count":4019,"lift":2.638194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"憲法改正","rank":53,"count":1823,"lift":4.920682,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自殺","rank":56,"count":1999,"lift":4.372743,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"認定","rank":57,"count":5800,"lift":2.102834,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医師","rank":60,"count":3876,"lift":2.544197,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保育","rank":64,"count":2354,"lift":3.355933,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"担い手","rank":65,"count":2190,"lift":3.558272,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"民主党案","rank":66,"count":1438,"lift":5.366273,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"グアム","rank":69,"count":1152,"lift":6.672466,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛施設","rank":70,"count":1506,"lift":4.689302,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中馬","rank":71,"count":688,"lift":16.066598,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"与党","rank":72,"count":4189,"lift":2.185961,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"広域","rank":73,"count":2584,"lift":2.841657,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公務員","rank":74,"count":5817,"lift":1.885478,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"家庭","rank":75,"count":4072,"lift":2.188314,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"施設庁","rank":76,"count":1804,"lift":3.697917,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"お金","rank":78,"count":4904,"lift":1.99539,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"就学","rank":79,"count":1340,"lift":4.856599,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"民間","rank":80,"count":11222,"lift":1.530609,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"集落営農","rank":81,"count":998,"lift":6.886915,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共サービス","rank":82,"count":830,"lift":9.217903,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"効率的","rank":83,"count":2689,"lift":2.651203,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"アスベスト","rank":84,"count":1296,"lift":4.860768,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"拉致","rank":87,"count":2585,"lift":2.627961,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共謀","rank":88,"count":741,"lift":9.973782,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"チェック","rank":89,"count":3564,"lift":2.188846,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"目標","rank":90,"count":7007,"lift":1.690998,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"分権","rank":94,"count":1242,"lift":4.512325,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"女性","rank":95,"count":4195,"lift":1.996383,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"閲覧","rank":97,"count":1094,"lift":5.113672,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"代用","rank":99,"count":714,"lift":9.239475,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"麻生","rank":100,"count":1660,"lift":3.356729,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":44,"remaining":56}}
+{
+  "year": 2006,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "教育基本法の改正、格差・耐震偽装と経済制度",
+  "summary": "教育・教育基本法・信託・改革・建築士が上位。教育の理念と学校、耐震偽装、多重債務、道州制・調達・医療の制度が議論された。",
+  "period": {
+    "from": "2006-01-01",
+    "until": "2006-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "教育基本法、戦後教育の理念を問い直す",
+      "body": "1947年に制定された教育基本法は、戦後の教育制度を支える基本理念を定めてきた。約60年の間に社会や家族、学校を取り巻く環境が変化し、教育目標や国・自治体の役割をどのように明文化するかが問われた。\n\n12月、安倍内閣の下で改正教育基本法が成立した。教育の目標として公共の精神や伝統・文化の尊重などを掲げ、家庭教育、幼児期の教育、学校・家庭・地域の連携なども規定された。一方、個人の尊厳や教育の政治的中立性との関係も論争となった。国の教育理念が、実際に学ぶ子どもと教職員にどのような影響を与えるかが問われた。",
+      "ranked_words": [
+        {
+          "word": "教育",
+          "rank": 1,
+          "count": 24751,
+          "lift": 2.582551,
+          "source_candidates": [
+            {
+              "date": "2006-12-01",
+              "speaker": "成嶋隆",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00720061201/9"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "土屋基規",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00820061205/422"
+            },
+            {
+              "date": "2006-06-07",
+              "speaker": "堀尾輝久",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/116404048X01120060607/8"
+            }
+          ]
+        },
+        {
+          "word": "教育基本法",
+          "rank": 2,
+          "count": 4924,
+          "lift": 16.546494,
+          "source_candidates": [
+            {
+              "date": "2006-12-12",
+              "speaker": "浅野大志",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/116514049X00120061212/11"
+            },
+            {
+              "date": "2006-05-30",
+              "speaker": "市川昭午",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116404048X00520060530/8"
+            },
+            {
+              "date": "2006-11-09",
+              "speaker": "高橋哲哉",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X00920061109/309"
+            }
+          ]
+        },
+        {
+          "word": "子ども",
+          "rank": 8,
+          "count": 12491,
+          "lift": 2.59081,
+          "source_candidates": [
+            {
+              "date": "2006-12-07",
+              "speaker": "喜多明人",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00920061207/412"
+            },
+            {
+              "date": "2006-11-16",
+              "speaker": "森徹",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/116504582X00320061116/6"
+            },
+            {
+              "date": "2006-06-01",
+              "speaker": "吉田正幸",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"
+            }
+          ]
+        },
+        {
+          "word": "学校",
+          "rank": 28,
+          "count": 11427,
+          "lift": 1.858664,
+          "source_candidates": [
+            {
+              "date": "2006-12-11",
+              "speaker": "濱野健",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X01020061211/5"
+            },
+            {
+              "date": "2006-11-16",
+              "speaker": "内田良子",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/116504582X00320061116/12"
+            },
+            {
+              "date": "2006-12-07",
+              "speaker": "粕谷たか子",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00920061207/490"
+            }
+          ]
+        },
+        {
+          "word": "家庭",
+          "rank": 75,
+          "count": 4072,
+          "lift": 2.188314,
+          "source_candidates": [
+            {
+              "date": "2006-12-05",
+              "speaker": "牛越充",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00820061205/354"
+            },
+            {
+              "date": "2006-11-01",
+              "speaker": "田島一成",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X00520061101/52"
+            },
+            {
+              "date": "2006-11-09",
+              "speaker": "杵渕広",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X00920061109/183"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "文部科学省・教育基本法改正の経緯",
+          "url": "https://www.mext.go.jp/b_menu/kihon/about/06121913/004.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院教育基本法特別委員会（2006年6月2日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116404048X00820060602",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「教育」の代表発言候補（2006-12-01 成嶋隆）",
+          "url": "https://kokkai.ndl.go.jp/txt/116514048X00720061201/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「教育基本法」の代表発言候補（2006-12-12 浅野大志）",
+          "url": "https://kokkai.ndl.go.jp/txt/116514049X00120061212/11",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "タウンミーティングと、学校現場の声",
+      "body": "小泉内閣期に国民の意見を聞く場として実施されたタウンミーティングの一部で、事前に質問を依頼したり参加者の動員を求めたりしていたことが問題になった。11月24日の参議院教育基本法特別委員会では、動員要請や調査の実態が取り上げられた。\n\n同じ時期、学校では苛めや高校での必修科目の履修不足なども問題となっていた。教育の大きな理念を定めることと、現場の子どもや教師が直面する問題を把握することの間には隔たりがある。教育政策を決める過程において、意見を聞く手続そのものへの信頼も問われた。",
+      "ranked_words": [
+        {
+          "word": "小泉",
+          "rank": 11,
+          "count": 4154,
+          "lift": 5.73784,
+          "source_candidates": [
+            {
+              "date": "2006-01-24",
+              "speaker": "江田五月",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X00220060124/2"
+            },
+            {
+              "date": "2006-01-23",
+              "speaker": "前原誠司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X00220060123/3"
+            },
+            {
+              "date": "2006-10-03",
+              "speaker": "伊藤基隆",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116515254X00420061003/2"
+            }
+          ]
+        },
+        {
+          "word": "苛め",
+          "rank": 13,
+          "count": 2880,
+          "lift": 8.748136,
+          "source_candidates": [
+            {
+              "date": "2006-11-16",
+              "speaker": "本田由紀",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116504582X00320061116/8"
+            },
+            {
+              "date": "2006-11-09",
+              "speaker": "尾木直樹",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X00920061109/6"
+            },
+            {
+              "date": "2006-11-30",
+              "speaker": "福山哲郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00620061130/57"
+            }
+          ]
+        },
+        {
+          "word": "ミーティング",
+          "rank": 17,
+          "count": 1633,
+          "lift": 19.022468,
+          "source_candidates": [
+            {
+              "date": "2006-11-24",
+              "speaker": "安倍晋三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116515254X01420061124/10"
+            },
+            {
+              "date": "2006-11-10",
+              "speaker": "松本大輔",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X01020061110/49"
+            },
+            {
+              "date": "2006-12-21",
+              "speaker": "吉井英勝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116504889X01020061221/84"
+            }
+          ]
+        },
+        {
+          "word": "タウン",
+          "rank": 21,
+          "count": 1844,
+          "lift": 11.172426,
+          "source_candidates": [
+            {
+              "date": "2006-04-21",
+              "speaker": "北側一雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X01520060421/154"
+            },
+            {
+              "date": "2006-06-14",
+              "speaker": "北側一雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X02820060614/23"
+            },
+            {
+              "date": "2006-04-20",
+              "speaker": "北側一雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116414319X01320060420/127"
+            }
+          ]
+        },
+        {
+          "word": "タウンミーティング",
+          "rank": 22,
+          "count": 1541,
+          "lift": 15.282591,
+          "source_candidates": [
+            {
+              "date": "2006-11-24",
+              "speaker": "安倍晋三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116515254X01420061124/10"
+            },
+            {
+              "date": "2006-11-10",
+              "speaker": "松本大輔",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X01020061110/49"
+            },
+            {
+              "date": "2006-12-21",
+              "speaker": "吉井英勝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116504889X01020061221/84"
+            }
+          ]
+        },
+        {
+          "word": "履修",
+          "rank": 43,
+          "count": 1031,
+          "lift": 14.123481,
+          "source_candidates": [
+            {
+              "date": "2006-10-31",
+              "speaker": "銭谷眞美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116504048X00420061031/194"
+            },
+            {
+              "date": "2006-11-24",
+              "speaker": "山下栄一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00220061124/197"
+            },
+            {
+              "date": "2006-11-30",
+              "speaker": "銭谷眞美",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116514048X00620061130/370"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院教育基本法特別委員会（2006年11月24日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116514048X00220061124&spkNum=33",
+          "kind": "related_record"
+        },
+        {
+          "label": "林芳正・タウンミーティング問題調査の経緯",
+          "url": "https://www.yoshimasa.com/achievements/achievements_7/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「小泉」の代表発言候補（2006-01-24 江田五月）",
+          "url": "https://kokkai.ndl.go.jp/txt/116415254X00220060124/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「苛め」の代表発言候補（2006-11-16 本田由紀）",
+          "url": "https://kokkai.ndl.go.jp/txt/116504582X00320061116/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "耐震偽装、建物の安全は誰が確認するのか",
+      "body": "前年に建築物の構造計算書の偽装問題が発覚し、マンションなどの耐震性能が法令の基準を下回っていると判明した。購入者や居住者は専門的な設計書を自分で検証することが困難であり、建築士や建築確認機関への信頼に依存している。\n\n6月に建築基準法などが改正され、一定の建物に第三者による構造計算適合性判定を導入し、建築確認の審査方法などが見直された。建築士法も改正され、資格者の専門性と責任を明確にする制度が整えられた。民間の審査機関を活用する場合も、生命・財産に関わる安全性をどのようにチェックするかが重要だった。",
+      "ranked_words": [
+        {
+          "word": "建築士",
+          "rank": 5,
+          "count": 2898,
+          "lift": 27.986407,
+          "source_candidates": [
+            {
+              "date": "2006-05-16",
+              "speaker": "宮本忠長",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X02020060516/4"
+            },
+            {
+              "date": "2006-11-29",
+              "speaker": "宮本忠長",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116504319X00620061129/2"
+            },
+            {
+              "date": "2006-01-19",
+              "speaker": "宮本忠長",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/116314319X00220060119/98"
+            }
+          ]
+        },
+        {
+          "word": "建築",
+          "rank": 25,
+          "count": 3714,
+          "lift": 3.783574,
+          "source_candidates": [
+            {
+              "date": "2006-06-08",
+              "speaker": "片方信也",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/116414319X02320060608/10"
+            },
+            {
+              "date": "2006-12-07",
+              "speaker": "牧村功",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/116514319X00520061207/98"
+            },
+            {
+              "date": "2006-01-19",
+              "speaker": "仙田満",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116314319X00220060119/11"
+            }
+          ]
+        },
+        {
+          "word": "設計",
+          "rank": 29,
+          "count": 3692,
+          "lift": 3.400425,
+          "source_candidates": [
+            {
+              "date": "2006-01-19",
+              "speaker": "榊原信一",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/116314319X00220060119/100"
+            },
+            {
+              "date": "2006-12-07",
+              "speaker": "牧村功",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116514319X00520061207/98"
+            },
+            {
+              "date": "2006-05-16",
+              "speaker": "大越俊男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X02020060516/96"
+            }
+          ]
+        },
+        {
+          "word": "建築確認",
+          "rank": 54,
+          "count": 944,
+          "lift": 13.753987,
+          "source_candidates": [
+            {
+              "date": "2006-06-08",
+              "speaker": "岡田恒男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116414319X02320060608/8"
+            },
+            {
+              "date": "2006-05-24",
+              "speaker": "山本繁太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X02320060524/284"
+            },
+            {
+              "date": "2006-06-06",
+              "speaker": "北側一雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116414319X02220060606/32"
+            }
+          ]
+        },
+        {
+          "word": "耐震",
+          "rank": 58,
+          "count": 1389,
+          "lift": 6.70472,
+          "source_candidates": [
+            {
+              "date": "2006-04-28",
+              "speaker": "馬淵澄夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X02720060428/23"
+            },
+            {
+              "date": "2006-05-10",
+              "speaker": "広瀬研吉",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116404080X01520060510/98"
+            },
+            {
+              "date": "2006-01-19",
+              "speaker": "和田章",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116314319X00220060119/102"
+            }
+          ]
+        },
+        {
+          "word": "チェック",
+          "rank": 89,
+          "count": 3564,
+          "lift": 2.188846,
+          "source_candidates": [
+            {
+              "date": "2006-11-28",
+              "speaker": "下条みつ",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116504319X00520061128/53"
+            },
+            {
+              "date": "2006-03-10",
+              "speaker": "下条みつ",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X00520060310/178"
+            },
+            {
+              "date": "2006-05-16",
+              "speaker": "小倉善明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116404319X02020060516/51"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府資料・耐震偽装と建築基準法改正",
+          "url": "https://www8.cao.go.jp/cstp/kokusaiteki/integrity/1kai/siryo1-3-1.pdf#page=14",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「建築士」の代表発言候補（2006-05-16 宮本忠長）",
+          "url": "https://kokkai.ndl.go.jp/txt/116404319X02020060516/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「建築」の代表発言候補（2006-06-08 片方信也）",
+          "url": "https://kokkai.ndl.go.jp/txt/116414319X02320060608/10",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "多重債務と信託、金融サービスの新しいルール",
+      "body": "複数の貸金業者から借金を重ね、返済のために再び借りる多重債務が社会問題となった。12月に貸金業関連法が改正され、上限金利の引下げ、返済能力の調査、総借入残高を原則として年収の3分の1までとする総量規制などが段階的に導入されることとなった。\n\n同月、大正時代に制定された信託法が全面改正された。財産を委ねられた受託者が管理・運用し、受益者に利益をもたらす信託について、新しい利用形態や義務の範囲が定められた。金融サービスの自由度を高める一方で、借り手や財産を委ねる人の保護が重要だった。",
+      "ranked_words": [
+        {
+          "word": "信託",
+          "rank": 3,
+          "count": 4858,
+          "lift": 14.922001,
+          "source_candidates": [
+            {
+              "date": "2006-10-31",
+              "speaker": "新井誠",
+              "count": 86,
+              "url": "https://kokkai.ndl.go.jp/txt/116505206X00620061031/8"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "深山雅也",
+              "count": 85,
+              "url": "https://kokkai.ndl.go.jp/txt/116515206X00520061205/5"
+            },
+            {
+              "date": "2006-11-10",
+              "speaker": "石関貴史",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/116505206X00920061110/21"
+            }
+          ]
+        },
+        {
+          "word": "貸金業",
+          "rank": 20,
+          "count": 1755,
+          "lift": 12.670522,
+          "source_candidates": [
+            {
+              "date": "2006-12-12",
+              "speaker": "内田勇蔵",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116514370X00920061212/360"
+            },
+            {
+              "date": "2006-11-07",
+              "speaker": "山本有二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116505254X01420061107/19"
+            },
+            {
+              "date": "2006-11-17",
+              "speaker": "畔柳信雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116504376X00820061117/8"
+            }
+          ]
+        },
+        {
+          "word": "受託者",
+          "rank": 39,
+          "count": 1019,
+          "lift": 15.967471,
+          "source_candidates": [
+            {
+              "date": "2006-10-31",
+              "speaker": "能見善久",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/116505206X00620061031/2"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "深山雅也",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116515206X00520061205/5"
+            },
+            {
+              "date": "2006-11-22",
+              "speaker": "前川清成",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116515254X01320061122/4"
+            }
+          ]
+        },
+        {
+          "word": "信託法",
+          "rank": 48,
+          "count": 921,
+          "lift": 17.919367,
+          "source_candidates": [
+            {
+              "date": "2006-12-05",
+              "speaker": "中田裕康",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116515206X00520061205/3"
+            },
+            {
+              "date": "2006-10-31",
+              "speaker": "小野傑",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116505206X00620061031/4"
+            },
+            {
+              "date": "2006-11-01",
+              "speaker": "馬淵澄夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116505226X00120061101/33"
+            }
+          ]
+        },
+        {
+          "word": "多重",
+          "rank": 55,
+          "count": 1253,
+          "lift": 8.077808,
+          "source_candidates": [
+            {
+              "date": "2006-12-12",
+              "speaker": "猪股正",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116514370X00920061212/350"
+            },
+            {
+              "date": "2006-12-07",
+              "speaker": "津田武寛",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116514370X00820061207/107"
+            },
+            {
+              "date": "2006-11-07",
+              "speaker": "山本有二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116505254X01420061107/19"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "金融庁・貸金業法等改正の概要",
+          "url": "https://www.fsa.go.jp/singi/seisaku/seisaku/siryou/20100122/2-2.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "金融庁・信託法案の概要",
+          "url": "https://www.fsa.go.jp/singi/singi_kinyu/soukai/siryou/20060906/02.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「信託」の代表発言候補（2006-10-31 新井誠）",
+          "url": "https://kokkai.ndl.go.jp/txt/116505206X00620061031/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「貸金業」の代表発言候補（2006-12-12 内田勇蔵）",
+          "url": "https://kokkai.ndl.go.jp/txt/116514370X00920061212/360",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "道州制と中心市街地、地方の行政単位を考える",
+      "body": "市町村合併が進み、地方自治体の規模や国との役割分担をさらに見直す議論が広がった。2月に第28次地方制度調査会が道州制のあり方に関する答申をまとめた。都道府県に代わる広域自治体を設ける構想であり、どの行政権限と税源を移すかが論点となった。\n\n郊外の大型店舗などによる街の空洞化が続く中、中心市街地活性化法なども改正された。都市機能を集約し、住民が移動しやすく生活できる町作りが重視された。官製談合を防ぐ法律も12月に改正された。行政の権限が地域に移るときにも、入札の公平性や説明責任が重要になる。",
+      "ranked_words": [
+        {
+          "word": "道州制",
+          "rank": 6,
+          "count": 3048,
+          "lift": 17.909679,
+          "source_candidates": [
+            {
+              "date": "2006-12-07",
+              "speaker": "横山純一",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116514889X00720061207/10"
+            },
+            {
+              "date": "2006-11-10",
+              "speaker": "石井正弘",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116504889X00620061110/2"
+            },
+            {
+              "date": "2006-11-01",
+              "speaker": "石崎岳",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116504889X00420061101/6"
+            }
+          ]
+        },
+        {
+          "word": "談合",
+          "rank": 9,
+          "count": 2887,
+          "lift": 11.198512,
+          "source_candidates": [
+            {
+              "date": "2006-11-30",
+              "speaker": "斉藤鉄夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/116505254X01920061130/7"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "佐藤剛男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116514080X00620061205/5"
+            },
+            {
+              "date": "2006-11-29",
+              "speaker": "佐藤剛男",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116504080X00520061129/2"
+            }
+          ]
+        },
+        {
+          "word": "中心市街地",
+          "rank": 15,
+          "count": 2341,
+          "lift": 9.936741,
+          "source_candidates": [
+            {
+              "date": "2006-03-16",
+              "speaker": "佐々木隆博",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X01420060316/39"
+            },
+            {
+              "date": "2006-05-10",
+              "speaker": "浜田昌良",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X02220060510/14"
+            },
+            {
+              "date": "2006-05-30",
+              "speaker": "浜田昌良",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116414080X01620060530/153"
+            }
+          ]
+        },
+        {
+          "word": "市街地",
+          "rank": 23,
+          "count": 2882,
+          "lift": 5.257582,
+          "source_candidates": [
+            {
+              "date": "2006-03-16",
+              "speaker": "佐々木隆博",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X01420060316/39"
+            },
+            {
+              "date": "2006-05-10",
+              "speaker": "小林正夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X02220060510/7"
+            },
+            {
+              "date": "2006-04-07",
+              "speaker": "三谷光男",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116404087X00120060407/29"
+            }
+          ]
+        },
+        {
+          "word": "入札",
+          "rank": 35,
+          "count": 3133,
+          "lift": 3.562198,
+          "source_candidates": [
+            {
+              "date": "2006-04-07",
+              "speaker": "滝実",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116404278X00720060407/145"
+            },
+            {
+              "date": "2006-04-17",
+              "speaker": "桑原耕司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116404278X01120060417/8"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "佐藤剛男",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116514080X00620061205/5"
+            }
+          ]
+        },
+        {
+          "word": "町作り",
+          "rank": 36,
+          "count": 2394,
+          "lift": 4.575538,
+          "source_candidates": [
+            {
+              "date": "2006-03-16",
+              "speaker": "高木陽介",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X01420060316/51"
+            },
+            {
+              "date": "2006-05-23",
+              "speaker": "渡辺達朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116414080X01520060523/11"
+            },
+            {
+              "date": "2006-04-18",
+              "speaker": "板橋敏雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116404080X01320060418/4"
+            }
+          ]
+        },
+        {
+          "word": "税源",
+          "rank": 47,
+          "count": 1673,
+          "lift": 6.079121,
+          "source_candidates": [
+            {
+              "date": "2006-02-27",
+              "speaker": "片山善博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116405262X00220060227/4"
+            },
+            {
+              "date": "2006-03-10",
+              "speaker": "竹中平蔵",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X00620060310/14"
+            },
+            {
+              "date": "2006-02-21",
+              "speaker": "竹中平蔵",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116404601X00520060221/77"
+            }
+          ]
+        },
+        {
+          "word": "広域",
+          "rank": 73,
+          "count": 2584,
+          "lift": 2.841657,
+          "source_candidates": [
+            {
+              "date": "2006-11-10",
+              "speaker": "井上義國",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116504889X00620061110/6"
+            },
+            {
+              "date": "2006-05-18",
+              "speaker": "浅見泰司",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116414319X01820060518/9"
+            },
+            {
+              "date": "2006-06-14",
+              "speaker": "与謝野馨",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116404889X01220060614/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・道州制に関する地方制度調査会答申",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_999807_po_066805.pdf?contentNo=1#page=6",
+          "kind": "background"
+        },
+        {
+          "label": "参議院・中心市街地活性化政策の経緯",
+          "url": "https://www.sangiin.go.jp/japanese/annai/chousa/rippou_chousa/backnumber/2014pdf/20140401097.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "公正取引委員会・入札談合等関与行為防止法",
+          "url": "https://www.jftc.go.jp/dk/kansei/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「道州制」の代表発言候補（2006-12-07 横山純一）",
+          "url": "https://kokkai.ndl.go.jp/txt/116514889X00720061207/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「談合」の代表発言候補（2006-11-30 斉藤鉄夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/116505254X01920061130/7",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "医療と子育て、格差への対応",
+      "body": "高齢化で医療費が増える中、医療の効率化と負担の公平性を目指す医療制度改革が進められた。6月にはがん対策基本法も成立した。がん患者が居住地によって治療の選択肢を狭められないよう、適切な医療を提供する体制や患者の意向を尊重する方針が定められた。\n\n同じ年に認定こども園の根拠法が成立し、幼稚園と保育所の機能を合わせ、子育て支援を行う施設の制度が整えられた。さらに男女雇用機会均等法の改正で一定の間接差別を禁止する仕組みが設けられた。社会保障や子育て、雇用において、地域や家庭の事情によって生じる機会の格差に対応することが課題となった。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 4,
+          "count": 18379,
+          "lift": 2.699577,
+          "source_candidates": [
+            {
+              "date": "2006-12-06",
+              "speaker": "金井利之",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/116514601X00820061206/6"
+            },
+            {
+              "date": "2006-02-17",
+              "speaker": "福田昭夫",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X00820060217/8"
+            },
+            {
+              "date": "2006-03-23",
+              "speaker": "小泉純一郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X01620060323/27"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 14,
+          "count": 12239,
+          "lift": 2.231486,
+          "source_candidates": [
+            {
+              "date": "2006-04-25",
+              "speaker": "鴨下重彦",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X01720060425/4"
+            },
+            {
+              "date": "2006-06-13",
+              "speaker": "円より子",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/116414260X02720060613/386"
+            },
+            {
+              "date": "2006-04-06",
+              "speaker": "岡本充功",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X02020060406/15"
+            }
+          ]
+        },
+        {
+          "word": "格差",
+          "rank": 26,
+          "count": 5097,
+          "lift": 2.911734,
+          "source_candidates": [
+            {
+              "date": "2006-02-24",
+              "speaker": "逢見直人",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/116405262X00120060224/4"
+            },
+            {
+              "date": "2006-02-15",
+              "speaker": "勇上和史",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/116414061X00220060215/6"
+            },
+            {
+              "date": "2006-06-13",
+              "speaker": "中野麻美",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X03020060613/6"
+            }
+          ]
+        },
+        {
+          "word": "幼稚園",
+          "rank": 30,
+          "count": 2438,
+          "lift": 5.030425,
+          "source_candidates": [
+            {
+              "date": "2006-04-18",
+              "speaker": "無藤隆",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116405124X01420060418/4"
+            },
+            {
+              "date": "2006-05-19",
+              "speaker": "林久美子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"
+            },
+            {
+              "date": "2006-06-01",
+              "speaker": "吉田正幸",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"
+            }
+          ]
+        },
+        {
+          "word": "間接差別",
+          "rank": 33,
+          "count": 1096,
+          "lift": 18.813616,
+          "source_candidates": [
+            {
+              "date": "2006-04-26",
+              "speaker": "山田省三",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116414260X01620060426/10"
+            },
+            {
+              "date": "2006-06-13",
+              "speaker": "田島優子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X03020060613/4"
+            },
+            {
+              "date": "2006-04-20",
+              "speaker": "坂本由紀子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116414260X01420060420/57"
+            }
+          ]
+        },
+        {
+          "word": "がん",
+          "rank": 34,
+          "count": 2121,
+          "lift": 5.692261,
+          "source_candidates": [
+            {
+              "date": "2006-03-16",
+              "speaker": "中川恵一",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/116415262X00120060316/136"
+            },
+            {
+              "date": "2006-06-02",
+              "speaker": "山井和則",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X02720060602/102"
+            },
+            {
+              "date": "2006-04-25",
+              "speaker": "山崎文昭",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X01720060425/8"
+            }
+          ]
+        },
+        {
+          "word": "認定こども園",
+          "rank": 37,
+          "count": 1520,
+          "lift": 7.865188,
+          "source_candidates": [
+            {
+              "date": "2006-05-19",
+              "speaker": "林久美子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"
+            },
+            {
+              "date": "2006-06-01",
+              "speaker": "吉田正幸",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116415104X01520060601/7"
+            },
+            {
+              "date": "2006-04-21",
+              "speaker": "山本ともひろ",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116405124X01520060421/25"
+            }
+          ]
+        },
+        {
+          "word": "保育所",
+          "rank": 52,
+          "count": 2278,
+          "lift": 3.952318,
+          "source_candidates": [
+            {
+              "date": "2006-03-14",
+              "speaker": "増田百代",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/116404260X00820060314/8"
+            },
+            {
+              "date": "2006-05-19",
+              "speaker": "林久美子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X02520060519/5"
+            },
+            {
+              "date": "2006-05-30",
+              "speaker": "小坂憲次",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116415104X01420060530/72"
+            }
+          ]
+        },
+        {
+          "word": "認定",
+          "rank": 57,
+          "count": 5800,
+          "lift": 2.102834,
+          "source_candidates": [
+            {
+              "date": "2006-03-29",
+              "speaker": "中馬弘毅",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116404278X00220060329/2"
+            },
+            {
+              "date": "2006-04-24",
+              "speaker": "中馬弘毅",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116414278X00220060424/3"
+            },
+            {
+              "date": "2006-04-17",
+              "speaker": "太田達男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116404278X01120060417/96"
+            }
+          ]
+        },
+        {
+          "word": "保育",
+          "rank": 64,
+          "count": 2354,
+          "lift": 3.355933,
+          "source_candidates": [
+            {
+              "date": "2006-06-01",
+              "speaker": "赤坂榮",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/116415104X01520060601/3"
+            },
+            {
+              "date": "2006-11-08",
+              "speaker": "池本美香",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116514534X00220061108/5"
+            },
+            {
+              "date": "2006-04-18",
+              "speaker": "大竹節子",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116405124X01420060418/2"
+            }
+          ]
+        },
+        {
+          "word": "医療制度",
+          "rank": 93,
+          "count": 1036,
+          "lift": 5.590634,
+          "source_candidates": [
+            {
+              "date": "2006-04-06",
+              "speaker": "上田勇",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X02020060406/31"
+            },
+            {
+              "date": "2006-06-13",
+              "speaker": "円より子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116414260X02720060613/386"
+            },
+            {
+              "date": "2006-06-02",
+              "speaker": "河内山哲朗",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116414260X02320060602/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・がん対策基本法の概要",
+          "url": "https://www.mhlw.go.jp/shingi/2006/07/dl/s0728-16i.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "こども家庭庁・認定こども園関連法令",
+          "url": "https://www.cfa.go.jp/policies/kokoseido/kodomoen/hourei/",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・男女雇用機会均等法",
+          "url": "https://jsite.mhlw.go.jp/shizuoka-roudoukyoku/hourei_seido_tetsuzuki/koyou_kintou/hourei_seido/kintou02.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（2006-12-06 金井利之）",
+          "url": "https://kokkai.ndl.go.jp/txt/116514601X00820061206/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「医療」の代表発言候補（2006-04-25 鴨下重彦）",
+          "url": "https://kokkai.ndl.go.jp/txt/116404260X01720060425/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "国民投票法案と北朝鮮の核実験",
+      "body": "5月、自民・公明両党と民主党がそれぞれ憲法改正のための国民投票法案を提出した。投票の対象や手続をどう定めるかについて審議が続き、翌年の法律成立へとつながった。\n\n10月に北朝鮮が核実験を実施したと発表すると、日本政府は独自の制裁措置を決定し、国連でも対応が進んだ。安倍内閣が発足して間もない時期であり、国内の憲法論議と国際的な安全保障の課題が重なった。",
+      "ranked_words": [
+        {
+          "word": "民主党",
+          "rank": 7,
+          "count": 8064,
+          "lift": 3.615743,
+          "source_candidates": [
+            {
+              "date": "2006-06-01",
+              "speaker": "古川元久",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X03320060601/39"
+            },
+            {
+              "date": "2006-12-05",
+              "speaker": "近藤基彦",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116504968X00720061205/2"
+            },
+            {
+              "date": "2006-04-24",
+              "speaker": "直嶋正行",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116415254X01920060424/11"
+            }
+          ]
+        },
+        {
+          "word": "国民投票",
+          "rank": 10,
+          "count": 3116,
+          "lift": 9.558642,
+          "source_candidates": [
+            {
+              "date": "2006-02-22",
+              "speaker": "関谷勝嗣",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/116414184X00120060222/3"
+            },
+            {
+              "date": "2006-03-09",
+              "speaker": "保岡興治",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/116404968X00320060309/2"
+            },
+            {
+              "date": "2006-10-19",
+              "speaker": "中山太郎",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/116504968X00220061019/1"
+            }
+          ]
+        },
+        {
+          "word": "北朝鮮",
+          "rank": 16,
+          "count": 5467,
+          "lift": 3.37614,
+          "source_candidates": [
+            {
+              "date": "2006-11-08",
+              "speaker": "武貞秀士",
+              "count": 81,
+              "url": "https://kokkai.ndl.go.jp/txt/116514308X00220061108/8"
+            },
+            {
+              "date": "2006-02-15",
+              "speaker": "藤原帰一",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116414308X00220060215/5"
+            },
+            {
+              "date": "2006-10-10",
+              "speaker": "逢沢一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116505254X00620061010/6"
+            }
+          ]
+        },
+        {
+          "word": "憲法改正",
+          "rank": 53,
+          "count": 1823,
+          "lift": 4.920682,
+          "source_candidates": [
+            {
+              "date": "2006-06-01",
+              "speaker": "保岡興治",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116405254X03320060601/26"
+            },
+            {
+              "date": "2006-11-16",
+              "speaker": "井口秀作",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116504970X00320061116/6"
+            },
+            {
+              "date": "2006-10-19",
+              "speaker": "中山太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116504968X00220061019/1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・憲法審査会の設置に至る経過",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_kenpou.nsf/html/kenpou/r7_shiryosyu.pdf/%24File/r7_shiryosyu.pdf#page=21",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・外交青書2007年版",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2007/pdf/pdfs/1.pdf#page=4",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「民主党」の代表発言候補（2006-06-01 古川元久）",
+          "url": "https://kokkai.ndl.go.jp/txt/116405254X03320060601/39",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国民投票」の代表発言候補（2006-02-22 関谷勝嗣）",
+          "url": "https://kokkai.ndl.go.jp/txt/116414184X00120060222/3",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "擬装",
+      "rank": 12,
+      "count": 2095,
+      "lift": 17.204173,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "留置",
+      "rank": 18,
+      "count": 1524,
+      "lift": 19.428112,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子供達",
+      "rank": 19,
+      "count": 5109,
+      "lift": 3.273315,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "移譲",
+      "rank": 24,
+      "count": 2482,
+      "lift": 5.88247,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地方分権",
+      "rank": 27,
+      "count": 3053,
+      "lift": 4.221627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "随意契約",
+      "rank": 31,
+      "count": 1688,
+      "lift": 8.344843,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "削減",
+      "rank": 32,
+      "count": 5845,
+      "lift": 2.463278,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "プログラム",
+      "rank": 38,
+      "count": 2494,
+      "lift": 4.199889,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "天下り",
+      "rank": 40,
+      "count": 2197,
+      "lift": 4.504537,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "竹中",
+      "rank": 41,
+      "count": 1653,
+      "lift": 6.316635,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再編",
+      "rank": 42,
+      "count": 2335,
+      "lift": 4.19909,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中国",
+      "rank": 44,
+      "count": 7501,
+      "lift": 1.979054,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "犯罪",
+      "rank": 45,
+      "count": 5572,
+      "lift": 2.258335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "意識",
+      "rank": 46,
+      "count": 4957,
+      "lift": 2.39626,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "集落",
+      "rank": 49,
+      "count": 1856,
+      "lift": 5.19634,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "独立行政法人",
+      "rank": 50,
+      "count": 4019,
+      "lift": 2.638194,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特定行政庁",
+      "rank": 51,
+      "count": 1008,
+      "lift": 12.87492,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自殺",
+      "rank": 56,
+      "count": 1999,
+      "lift": 4.372743,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公益法人",
+      "rank": 59,
+      "count": 1833,
+      "lift": 4.673627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医師",
+      "rank": 60,
+      "count": 3876,
+      "lift": 2.544197,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公益",
+      "rank": 61,
+      "count": 3330,
+      "lift": 2.76543,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勧誘",
+      "rank": 62,
+      "count": 1416,
+      "lift": 5.862645,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保護者",
+      "rank": 63,
+      "count": 1892,
+      "lift": 4.133228,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "担い手",
+      "rank": 65,
+      "count": 2190,
+      "lift": 3.558272,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民主党案",
+      "rank": 66,
+      "count": 1438,
+      "lift": 5.366273,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法人",
+      "rank": 67,
+      "count": 7691,
+      "lift": 1.761138,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費者団体",
+      "rank": 68,
+      "count": 1086,
+      "lift": 7.366751,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "グアム",
+      "rank": 69,
+      "count": 1152,
+      "lift": 6.672466,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛施設",
+      "rank": 70,
+      "count": 1506,
+      "lift": 4.689302,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中馬",
+      "rank": 71,
+      "count": 688,
+      "lift": 16.066598,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与党",
+      "rank": 72,
+      "count": 4189,
+      "lift": 2.185961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公務員",
+      "rank": 74,
+      "count": 5817,
+      "lift": 1.885478,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "施設庁",
+      "rank": 76,
+      "count": 1804,
+      "lift": 3.697917,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "競争入札",
+      "rank": 77,
+      "count": 1167,
+      "lift": 5.76963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 78,
+      "count": 4904,
+      "lift": 1.99539,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "就学",
+      "rank": 79,
+      "count": 1340,
+      "lift": 4.856599,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民間",
+      "rank": 80,
+      "count": 11222,
+      "lift": 1.530609,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "集落営農",
+      "rank": 81,
+      "count": 998,
+      "lift": 6.886915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共サービス",
+      "rank": 82,
+      "count": 830,
+      "lift": 9.217903,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "効率的",
+      "rank": 83,
+      "count": 2689,
+      "lift": 2.651203,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アスベスト",
+      "rank": 84,
+      "count": 1296,
+      "lift": 4.860768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育委員会",
+      "rank": 85,
+      "count": 3051,
+      "lift": 2.433258,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "義務教育",
+      "rank": 86,
+      "count": 1845,
+      "lift": 3.340976,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拉致",
+      "rank": 87,
+      "count": 2585,
+      "lift": 2.627961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共謀",
+      "rank": 88,
+      "count": 741,
+      "lift": 9.973782,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "目標",
+      "rank": 90,
+      "count": 7007,
+      "lift": 1.690998,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "理念",
+      "rank": 91,
+      "count": 2322,
+      "lift": 2.721362,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "住生活",
+      "rank": 92,
+      "count": 646,
+      "lift": 11.962925,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "分権",
+      "rank": 94,
+      "count": 1242,
+      "lift": 4.512325,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 95,
+      "count": 4195,
+      "lift": 1.996383,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建築物",
+      "rank": 96,
+      "count": 1442,
+      "lift": 3.865135,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "閲覧",
+      "rank": 97,
+      "count": 1094,
+      "lift": 5.113672,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税源移譲",
+      "rank": 98,
+      "count": 1152,
+      "lift": 4.771965,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "代用",
+      "rank": 99,
+      "count": 714,
+      "lift": 9.239475,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "麻生",
+      "rank": 100,
+      "count": 1660,
+      "lift": 3.356729,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 45,
+    "remaining": 55
+  }
+}
