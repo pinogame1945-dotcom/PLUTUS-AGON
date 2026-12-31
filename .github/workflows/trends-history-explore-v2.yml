@@ -1,0 +1,69 @@
+name: AGON history exploration content v2
+on:
+  push:
+    branches: [benchmark/diet-history-explore-v2]
+    paths:
+      - '.github/triggers/trends-history-explore-v2.txt'
+permissions:
+  contents: write
+concurrency:
+  group: agon-history-explore-v2
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/benchmark/diet-history-explore-v2'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        name: Checkout exact verified history snapshot
+        with:
+          ref: b4c0efdab8b7c0561487bacf0e76ca85e20a6b6c
+          path: base-history
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build derived content; retain all verified v1 data
+        run: |
+          cp -r base-history/preview-site preview-site
+          cp history-v2/* preview-site/
+          python scripts/history_explore.py --site preview-site
+          node --check preview-site/history.js
+          node --check preview-site/explorer.js
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/agon-ui" --no-save --no-package-lock playwright-core@1.54.2
+      - name: Test original UI and new exploration pages
+        env:
+          NODE_PATH: ${{ runner.temp }}/agon-ui/node_modules
+          UI_SCREENSHOT_DIR: ${{ runner.temp }}/agon-explore-screenshots
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node tests/test_history_preview_browser.js
+          node tests/test_history_explore_browser.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agon-history-explore-screenshots
+          path: ${{ runner.temp }}/agon-explore-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Store immutable v2 static snapshot on a new branch
+        run: |
+          set -euo pipefail
+          branch=history-preview-v2-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            echo "Refusing to replace existing preview branch" >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add -f preview-site/
+          git commit -m "data: verified history exploration v2"
+          git push origin "HEAD:refs/heads/$branch"
