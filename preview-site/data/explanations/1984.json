@@ -1,1 +1,1754 @@
-{"year":1984,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"電電公社改革、教育・国籍法の見直し","summary":"タバコ、教育、電電、湖沼が上位。公共事業体と社会制度の再設計が相次いだ。","period":{"from":"1984-01-01","until":"1984-12-31"},"source_rank_count":100,"themes":[{"title":"通信と専売の改革","body":"電電公社と専売公社の民営化へ向けた法律が成立した。翌年NTTと日本たばこ産業が発足する。独占的な公共サービスの市場化が大きな転機だった。","ranked_words":[{"word":"タバコ","rank":1,"count":5458,"lift":6.406221,"source_candidates":[{"date":"1984-07-24","speaker":"竹下登","count":51,"url":"https://kokkai.ndl.go.jp/txt/110114629X02419840724/6"},{"date":"1984-05-18","speaker":"竹下登","count":50,"url":"https://kokkai.ndl.go.jp/txt/110104629X02419840518/2"},{"date":"1984-07-30","speaker":"宮城音弥","count":44,"url":"https://kokkai.ndl.go.jp/txt/110114629X02619840730/4"}]},{"word":"電電","rank":3,"count":3114,"lift":10.75944,"source_candidates":[{"date":"1984-12-04","speaker":"片山甚市","count":49,"url":"https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"},{"date":"1984-07-06","speaker":"岩村精一洋","count":23,"url":"https://kokkai.ndl.go.jp/txt/110104821X00119840706/12"},{"date":"1984-08-06","speaker":"芦村庸介","count":15,"url":"https://kokkai.ndl.go.jp/txt/110114816X01419840806/7"}]},{"word":"電気通信","rank":8,"count":3615,"lift":5.715518,"source_candidates":[{"date":"1984-12-04","speaker":"片山甚市","count":56,"url":"https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"},{"date":"1984-05-17","speaker":"奥田敬和","count":55,"url":"https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"},{"date":"1984-07-26","speaker":"奥田敬和","count":49,"url":"https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"}]},{"word":"通信","rank":11,"count":7116,"lift":2.867785,"source_candidates":[{"date":"1984-12-04","speaker":"片山甚市","count":82,"url":"https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"},{"date":"1984-05-17","speaker":"奥田敬和","count":60,"url":"https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"},{"date":"1984-07-26","speaker":"奥田敬和","count":57,"url":"https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"}]},{"word":"葉煙草","rank":19,"count":1248,"lift":10.564387,"source_candidates":[{"date":"1984-07-26","speaker":"鈴木和美","count":15,"url":"https://kokkai.ndl.go.jp/txt/110114629X02519840726/2"},{"date":"1984-08-02","speaker":"鈴木和美","count":11,"url":"https://kokkai.ndl.go.jp/txt/110114629X02819840802/149"},{"date":"1984-07-30","speaker":"竹田四郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/110114629X02619840730/18"}]},{"word":"自由化","rank":27,"count":3671,"lift":2.687435,"source_candidates":[{"date":"1984-04-10","speaker":"瀬戸山孝一","count":38,"url":"https://kokkai.ndl.go.jp/txt/110104640X00119840410/8"},{"date":"1984-04-19","speaker":"澤田茂生","count":28,"url":"https://kokkai.ndl.go.jp/txt/110104816X00719840419/28"},{"date":"1984-04-19","speaker":"館龍一郎","count":25,"url":"https://kokkai.ndl.go.jp/txt/110114629X01519840419/5"}]},{"word":"電電公社","rank":33,"count":2270,"lift":3.459557,"source_candidates":[{"date":"1984-12-04","speaker":"片山甚市","count":29,"url":"https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"},{"date":"1984-05-10","speaker":"小谷輝二","count":10,"url":"https://kokkai.ndl.go.jp/txt/110105254X02419840510/39"},{"date":"1984-08-03","speaker":"三村俊隆","count":10,"url":"https://kokkai.ndl.go.jp/txt/110114821X00119840803/11"}]},{"word":"専売","rank":42,"count":1607,"lift":4.147298,"source_candidates":[{"date":"1984-05-18","speaker":"竹下登","count":24,"url":"https://kokkai.ndl.go.jp/txt/110104629X02419840518/2"},{"date":"1984-07-24","speaker":"竹下登","count":24,"url":"https://kokkai.ndl.go.jp/txt/110114629X02419840724/6"},{"date":"1984-04-27","speaker":"竹下登","count":18,"url":"https://kokkai.ndl.go.jp/txt/110105254X02219840427/21"}]},{"word":"電気通信事業","rank":56,"count":797,"lift":8.520927,"source_candidates":[{"date":"1984-05-17","speaker":"奥田敬和","count":16,"url":"https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"},{"date":"1984-07-25","speaker":"奥田敬和","count":15,"url":"https://kokkai.ndl.go.jp/txt/110115254X02519840725/2"},{"date":"1984-07-26","speaker":"奥田敬和","count":15,"url":"https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"}]},{"word":"タバコ産業","rank":57,"count":639,"lift":12.652032,"source_candidates":[{"date":"1984-07-10","speaker":"牧内研二","count":10,"url":"https://kokkai.ndl.go.jp/txt/110104629X03119840710/6"},{"date":"1984-07-13","speaker":"中川昭一","count":9,"url":"https://kokkai.ndl.go.jp/txt/110104629X03419840713/281"},{"date":"1984-07-30","speaker":"牧内研二","count":9,"url":"https://kokkai.ndl.go.jp/txt/110114629X02619840730/10"}]},{"word":"事業法","rank":59,"count":1291,"lift":4.395612,"source_candidates":[{"date":"1984-07-05","speaker":"小山森也","count":12,"url":"https://kokkai.ndl.go.jp/txt/110104816X01419840705/254"},{"date":"1984-04-27","speaker":"竹下登","count":10,"url":"https://kokkai.ndl.go.jp/txt/110105254X02219840427/21"},{"date":"1984-05-10","speaker":"奥田敬和","count":10,"url":"https://kokkai.ndl.go.jp/txt/110105254X02419840510/31"}]}],"sources":[{"label":"NTT・グループの歩み","url":"https://group.ntt/jp/group/history/","kind":"background"},{"label":"国会会議録・「タバコ」の代表発言候補（1984-07-24 竹下登）","url":"https://kokkai.ndl.go.jp/txt/110114629X02419840724/6","kind":"related_record"},{"label":"国会会議録・「電電」の代表発言候補（1984-12-04 片山甚市）","url":"https://kokkai.ndl.go.jp/txt/110214816X00219841204/2","kind":"related_record"}]},{"title":"臨時教育審議会","body":"臨時教育審議会が発足し、教育制度全体の見直しが議論された。奨学制度や教育機会、社会の変化に対応する教育のあり方も論点だった。","ranked_words":[{"word":"教育","rank":2,"count":19573,"lift":2.201584,"source_candidates":[{"date":"1984-04-25","speaker":"神崎武法","count":59,"url":"https://kokkai.ndl.go.jp/txt/110105254X02119840425/36"},{"date":"1984-05-11","speaker":"齊藤尚夫","count":58,"url":"https://kokkai.ndl.go.jp/txt/110114328X00319840511/10"},{"date":"1984-07-13","speaker":"田沢智治","count":57,"url":"https://kokkai.ndl.go.jp/txt/110115254X02219840713/7"}]},{"word":"教育改革","rank":10,"count":2377,"lift":9.988986,"source_candidates":[{"date":"1984-04-25","speaker":"神崎武法","count":17,"url":"https://kokkai.ndl.go.jp/txt/110105254X02119840425/36"},{"date":"1984-07-13","speaker":"太田淳夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/110115254X02219840713/17"},{"date":"1984-04-19","speaker":"久保亘","count":14,"url":"https://kokkai.ndl.go.jp/txt/110115077X00819840419/32"}]},{"word":"文部省","rank":14,"count":6340,"lift":2.353348,"source_candidates":[{"date":"1984-08-02","speaker":"久保亘","count":15,"url":"https://kokkai.ndl.go.jp/txt/110114889X02019840802/86"},{"date":"1984-04-06","speaker":"安永英雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/110115077X00519840406/257"},{"date":"1984-08-01","speaker":"安永英雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/110114903X00119840801/63"}]},{"word":"教育審議会","rank":18,"count":886,"lift":24.78512,"source_candidates":[{"date":"1984-07-13","speaker":"太田淳夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/110115254X02219840713/17"},{"date":"1984-07-17","speaker":"久保亘","count":7,"url":"https://kokkai.ndl.go.jp/txt/110114889X01519840717/9"},{"date":"1984-08-07","speaker":"伊藤郁男","count":7,"url":"https://kokkai.ndl.go.jp/txt/110115254X02919840807/10"}]},{"word":"奨学","rank":20,"count":1055,"lift":14.804986,"source_candidates":[{"date":"1984-06-27","speaker":"黒羽亮一","count":16,"url":"https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"},{"date":"1984-07-06","speaker":"森喜朗","count":16,"url":"https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"},{"date":"1984-07-26","speaker":"粕谷照美","count":13,"url":"https://kokkai.ndl.go.jp/txt/110115077X01719840726/34"}]},{"word":"教育基本法","rank":26,"count":1695,"lift":5.305108,"source_candidates":[{"date":"1984-08-03","speaker":"大槻健","count":14,"url":"https://kokkai.ndl.go.jp/txt/110114889X02119840803/7"},{"date":"1984-06-21","speaker":"三浦久","count":13,"url":"https://kokkai.ndl.go.jp/txt/110104889X01519840621/177"},{"date":"1984-07-13","speaker":"吉川春子","count":13,"url":"https://kokkai.ndl.go.jp/txt/110115254X02219840713/21"}]},{"word":"私学","rank":38,"count":1974,"lift":3.665817,"source_candidates":[{"date":"1984-04-18","speaker":"森喜朗","count":30,"url":"https://kokkai.ndl.go.jp/txt/110105077X00819840418/90"},{"date":"1984-02-25","speaker":"森喜朗","count":23,"url":"https://kokkai.ndl.go.jp/txt/110105261X01119840225/23"},{"date":"1984-06-21","speaker":"森喜朗","count":22,"url":"https://kokkai.ndl.go.jp/txt/110104889X01519840621/33"}]},{"word":"育英会","rank":43,"count":845,"lift":9.518924,"source_candidates":[{"date":"1984-04-13","speaker":"森喜朗","count":15,"url":"https://kokkai.ndl.go.jp/txt/110105254X01719840413/3"},{"date":"1984-05-11","speaker":"森喜朗","count":14,"url":"https://kokkai.ndl.go.jp/txt/110105077X01319840511/261"},{"date":"1984-07-06","speaker":"森喜朗","count":14,"url":"https://kokkai.ndl.go.jp/txt/110115254X02019840706/8"}]},{"word":"勉強","rank":54,"count":3136,"lift":2.3378,"source_candidates":[{"date":"1984-03-08","speaker":"川野重任","count":16,"url":"https://kokkai.ndl.go.jp/txt/110115077X00319840308/3"},{"date":"1984-05-08","speaker":"藤波孝生","count":11,"url":"https://kokkai.ndl.go.jp/txt/110114889X01019840508/133"},{"date":"1984-07-12","speaker":"高木健太郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/110115077X01319840712/94"}]},{"word":"育英奨学","rank":64,"count":540,"lift":16.110203,"source_candidates":[{"date":"1984-07-06","speaker":"森喜朗","count":14,"url":"https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"},{"date":"1984-07-19","speaker":"宮地貫一","count":12,"url":"https://kokkai.ndl.go.jp/txt/110115077X01519840719/14"},{"date":"1984-06-27","speaker":"黒羽亮一","count":10,"url":"https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"}]}],"sources":[{"label":"国会会議録・「教育」の代表発言候補（1984-04-25 神崎武法）","url":"https://kokkai.ndl.go.jp/txt/110105254X02119840425/36","kind":"related_record"}]},{"title":"国籍法と男女平等","body":"国籍法改正で父母両系血統主義が採用され、子が母からも日本国籍を取得できる制度に変わった。国籍取得と男女平等の関係が重要な論点だった。","ranked_words":[{"word":"国籍","rank":6,"count":2808,"lift":9.008108,"source_candidates":[{"date":"1984-04-06","speaker":"金城清子","count":61,"url":"https://kokkai.ndl.go.jp/txt/110105206X00719840406/4"},{"date":"1984-05-15","speaker":"池原季雄","count":53,"url":"https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"},{"date":"1984-04-03","speaker":"森清","count":22,"url":"https://kokkai.ndl.go.jp/txt/110105206X00519840403/12"}]},{"word":"重国籍","rank":22,"count":939,"lift":15.824598,"source_candidates":[{"date":"1984-04-06","speaker":"金城清子","count":27,"url":"https://kokkai.ndl.go.jp/txt/110105206X00719840406/4"},{"date":"1984-05-15","speaker":"池原季雄","count":26,"url":"https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"},{"date":"1984-05-10","speaker":"枇杷田泰助","count":13,"url":"https://kokkai.ndl.go.jp/txt/110115206X00619840510/54"}]},{"word":"女子","rank":23,"count":1937,"lift":4.729416,"source_candidates":[{"date":"1984-06-26","speaker":"坂本三十次","count":19,"url":"https://kokkai.ndl.go.jp/txt/110104410X01819840626/2"},{"date":"1984-06-26","speaker":"坂本三十次","count":19,"url":"https://kokkai.ndl.go.jp/txt/110105254X03219840626/14"},{"date":"1984-08-01","speaker":"坂本三十次","count":19,"url":"https://kokkai.ndl.go.jp/txt/110115254X02619840801/8"}]},{"word":"婦人","rank":28,"count":2592,"lift":3.44513,"source_candidates":[{"date":"1984-08-01","speaker":"中西珠子","count":21,"url":"https://kokkai.ndl.go.jp/txt/110115254X02619840801/15"},{"date":"1984-06-26","speaker":"中村巖","count":18,"url":"https://kokkai.ndl.go.jp/txt/110105254X03219840626/22"},{"date":"1984-07-27","speaker":"中林佳子","count":18,"url":"https://kokkai.ndl.go.jp/txt/110105254X03819840727/17"}]},{"word":"帰化","rank":60,"count":728,"lift":9.598324,"source_candidates":[{"date":"1984-04-13","speaker":"太田誠一","count":14,"url":"https://kokkai.ndl.go.jp/txt/110105206X00919840413/2"},{"date":"1984-05-15","speaker":"池原季雄","count":13,"url":"https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"},{"date":"1984-04-20","speaker":"枇杷田泰助","count":9,"url":"https://kokkai.ndl.go.jp/txt/110105206X01219840420/83"}]},{"word":"平等","rank":61,"count":1839,"lift":3.203007,"source_candidates":[{"date":"1984-07-10","speaker":"多賀谷真稔","count":24,"url":"https://kokkai.ndl.go.jp/txt/110104410X02319840710/2"},{"date":"1984-07-03","speaker":"赤松良子","count":19,"url":"https://kokkai.ndl.go.jp/txt/110104410X02019840703/91"},{"date":"1984-06-26","speaker":"中村巖","count":16,"url":"https://kokkai.ndl.go.jp/txt/110105254X03219840626/22"}]},{"word":"男女","rank":65,"count":1811,"lift":3.127923,"source_candidates":[{"date":"1984-06-26","speaker":"塚田延充","count":19,"url":"https://kokkai.ndl.go.jp/txt/110105254X03219840626/30"},{"date":"1984-07-17","speaker":"中島通子","count":14,"url":"https://kokkai.ndl.go.jp/txt/110104410X02519840717/12"},{"date":"1984-07-24","speaker":"江田五月","count":14,"url":"https://kokkai.ndl.go.jp/txt/110104410X02719840724/281"}]},{"word":"差別","rank":70,"count":2492,"lift":2.510413,"source_candidates":[{"date":"1984-07-17","speaker":"中島通子","count":57,"url":"https://kokkai.ndl.go.jp/txt/110104410X02519840717/12"},{"date":"1984-06-26","speaker":"中村巖","count":27,"url":"https://kokkai.ndl.go.jp/txt/110105254X03219840626/22"},{"date":"1984-08-01","speaker":"中西珠子","count":27,"url":"https://kokkai.ndl.go.jp/txt/110115254X02619840801/15"}]}],"sources":[{"label":"国会会議録・「国籍」の代表発言候補（1984-04-06 金城清子）","url":"https://kokkai.ndl.go.jp/txt/110105206X00719840406/4","kind":"related_record"}]},{"title":"水環境と生活","body":"湖沼水質保全特別措置法が制定された。風俗営業の規制や年金・医療など、生活に関わる制度の更新も並行した。","ranked_words":[{"word":"湖沼","rank":4,"count":2229,"lift":18.446067,"source_candidates":[{"date":"1984-06-18","speaker":"菅野久光","count":40,"url":"https://kokkai.ndl.go.jp/txt/110115254X01819840618/30"},{"date":"1984-06-27","speaker":"丸谷金保","count":34,"url":"https://kokkai.ndl.go.jp/txt/110114009X00819840627/2"},{"date":"1984-05-15","speaker":"岩垂寿喜男","count":30,"url":"https://kokkai.ndl.go.jp/txt/110104006X00919840515/2"}]},{"word":"風俗","rank":7,"count":2091,"lift":15.945853,"source_candidates":[{"date":"1984-10-23","speaker":"中山好雄","count":38,"url":"https://kokkai.ndl.go.jp/txt/110114760X00119841023/4"},{"date":"1984-05-10","speaker":"田川誠一","count":31,"url":"https://kokkai.ndl.go.jp/txt/110104720X01519840510/83"},{"date":"1984-07-12","speaker":"田川誠一","count":31,"url":"https://kokkai.ndl.go.jp/txt/110114720X01619840712/295"}]},{"word":"他用途","rank":16,"count":1240,"lift":11.548525,"source_candidates":[{"date":"1984-11-08","speaker":"下田京子","count":12,"url":"https://kokkai.ndl.go.jp/txt/110115007X00219841108/232"},{"date":"1984-10-03","speaker":"小川国彦","count":11,"url":"https://kokkai.ndl.go.jp/txt/110105007X02919841003/144"},{"date":"1984-03-01","speaker":"山田岸雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/110105007X00219840301/21"}]},{"word":"年金","rank":34,"count":6731,"lift":1.877662,"source_candidates":[{"date":"1984-08-02","speaker":"橋本司郎","count":35,"url":"https://kokkai.ndl.go.jp/txt/110104410X03119840802/68"},{"date":"1984-04-17","speaker":"森本晃司","count":31,"url":"https://kokkai.ndl.go.jp/txt/110105254X01819840417/24"},{"date":"1984-11-20","speaker":"石田重森","count":30,"url":"https://kokkai.ndl.go.jp/txt/110104410X03419841120/402"}]},{"word":"風俗営業","rank":39,"count":887,"lift":9.357607,"source_candidates":[{"date":"1984-10-23","speaker":"中山好雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/110114760X00119841023/4"},{"date":"1984-07-24","speaker":"三治重信","count":12,"url":"https://kokkai.ndl.go.jp/txt/110114720X01919840724/313"},{"date":"1984-12-13","speaker":"中山好雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/110214760X00119841213/2"}]},{"word":"医療費","rank":40,"count":2678,"lift":2.795392,"source_candidates":[{"date":"1984-07-05","speaker":"秋山良三","count":24,"url":"https://kokkai.ndl.go.jp/txt/110104410X02119840705/310"},{"date":"1984-07-30","speaker":"小西熱子","count":21,"url":"https://kokkai.ndl.go.jp/txt/110114423X00119840730/2"},{"date":"1984-04-25","speaker":"小林功典","count":20,"url":"https://kokkai.ndl.go.jp/txt/110114328X00219840425/10"}]},{"word":"水質","rank":50,"count":1823,"lift":3.381846,"source_candidates":[{"date":"1984-04-19","speaker":"上田稔","count":28,"url":"https://kokkai.ndl.go.jp/txt/110105254X01919840419/39"},{"date":"1984-06-18","speaker":"上田稔","count":27,"url":"https://kokkai.ndl.go.jp/txt/110115254X01819840618/28"},{"date":"1984-05-08","speaker":"上田稔","count":26,"url":"https://kokkai.ndl.go.jp/txt/110104006X00719840508/6"}]},{"word":"サラ金","rank":51,"count":990,"lift":6.438963,"source_candidates":[{"date":"1984-04-13","speaker":"坂口力","count":15,"url":"https://kokkai.ndl.go.jp/txt/110104629X01419840413/2"},{"date":"1984-07-20","speaker":"正森成二","count":13,"url":"https://kokkai.ndl.go.jp/txt/110104629X03519840720/177"},{"date":"1984-07-11","speaker":"上谷清","count":11,"url":"https://kokkai.ndl.go.jp/txt/110105206X01419840711/141"}]}],"sources":[{"label":"国会会議録・「湖沼」の代表発言候補（1984-06-18 菅野久光）","url":"https://kokkai.ndl.go.jp/txt/110115254X01819840618/30","kind":"related_record"},{"label":"国会会議録・「風俗」の代表発言候補（1984-10-23 中山好雄）","url":"https://kokkai.ndl.go.jp/txt/110114760X00119841023/4","kind":"related_record"}]}],"remaining_review_words":[{"word":"臨調","rank":5,"count":3954,"lift":5.731614,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中曽根","rank":9,"count":3027,"lift":7.127014,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"財政","rank":12,"count":20080,"lift":1.658161,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"空港","rank":13,"count":4079,"lift":3.137702,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"貸与","rank":15,"count":1744,"lift":7.427953,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"むつ","rank":17,"count":1975,"lift":5.455061,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"展望","rank":21,"count":2655,"lift":3.609054,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"営業","rank":24,"count":3546,"lift":2.76693,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"有利子","rank":25,"count":984,"lift":12.692754,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国債","rank":29,"count":4362,"lift":2.356343,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"レコード","rank":30,"count":1085,"lift":8.484559,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"退職者","rank":31,"count":1098,"lift":8.21077,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"財政事情","rank":32,"count":1571,"lift":4.983208,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地力","rank":35,"count":831,"lift":13.113205,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"シーリング","rank":36,"count":1072,"lift":7.545658,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"電気","rank":37,"count":4565,"lift":2.152286,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"用途","rank":41,"count":1724,"lift":3.944896,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国鉄","rank":44,"count":6821,"lift":1.758904,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"育英","rank":45,"count":854,"lift":8.73927,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"酒税","rank":46,"count":1120,"lift":5.828818,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"増税","rank":47,"count":2435,"lift":2.798935,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"財政再建","rank":48,"count":1960,"lift":3.253345,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ソ連","rank":49,"count":3742,"lift":2.19312,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"借り換え","rank":52,"count":798,"lift":8.80839,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"備蓄","rank":53,"count":1917,"lift":3.208181,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"トマホーク","rank":55,"count":878,"lift":7.357645,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"論議","rank":58,"count":4595,"lift":1.94493,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"借換債","rank":62,"count":717,"lift":9.776552,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"奨学事業","rank":63,"count":547,"lift":15.879781,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"非行","rank":66,"count":1113,"lift":4.879266,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"基礎年金","rank":67,"count":1418,"lift":3.790921,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人事院勧告","rank":68,"count":1315,"lift":4.064553,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"臨調答申","rank":69,"count":1086,"lift":4.947589,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"厚生省","rank":71,"count":5356,"lift":1.790363,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"少年","rank":72,"count":2258,"lift":2.652617,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"合理化","rank":73,"count":4179,"lift":1.94945,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国籍法","rank":74,"count":686,"lift":9.113335,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"技術","rank":75,"count":8544,"lift":1.553538,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土壌","rank":76,"count":1476,"lift":3.530534,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保安林","rank":77,"count":985,"lift":5.157441,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世紀","rank":78,"count":2317,"lift":2.529585,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"競争原理","rank":79,"count":732,"lift":7.193295,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"在庫","rank":80,"count":1392,"lift":3.436469,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"競争","rank":81,"count":4259,"lift":1.856844,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水準","rank":82,"count":4954,"lift":1.75059,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"臨時教育審議会","rank":83,"count":745,"lift":6.55565,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"株式会社","rank":84,"count":2584,"lift":2.266042,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"荷役","rank":85,"count":769,"lift":6.118886,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"給付率","rank":86,"count":582,"lift":9.082863,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国有林野","rank":87,"count":1015,"lift":4.237249,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"厚生","rank":88,"count":7443,"lift":1.534765,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"林野","rank":89,"count":1347,"lift":3.26367,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"特例措置","rank":90,"count":1194,"lift":3.581874,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"割給付","rank":91,"count":593,"lift":8.187488,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"港湾運送","rank":92,"count":713,"lift":6.146209,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公社","rank":93,"count":3411,"lift":1.912571,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"記帳","rank":94,"count":605,"lift":7.484198,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"均等","rank":95,"count":1008,"lift":3.954839,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"給付","rank":96,"count":3658,"lift":1.8509,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"文部","rank":97,"count":2906,"lift":2.020073,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"VAN","rank":98,"count":799,"lift":5.016463,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"運輸","rank":99,"count":5935,"lift":1.593081,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"関西国際空港","rank":100,"count":586,"lift":7.528512,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":37,"remaining":63}}
+{
+  "year": 1984,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "通信・たばこの民営化、教育と国籍の改革",
+  "summary": "タバコ・教育・電電・湖沼・国籍が上位。独占事業から競争へ、教育機会と国籍の平等、医療・環境制度の転換をたどる。",
+  "period": {
+    "from": "1984-01-01",
+    "until": "1984-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "専売公社から日本たばこ産業へ",
+      "body": "特徴語1位はタバコ。当時、たばこの製造・販売は日本専売公社を中心とする専売制度の下にあった。しかし行政改革に加え、外国企業との競争や外国たばこの輸入自由化に対応する必要が生じ、公社を株式会社に改める政策が具体化した。\n\n1984年5月18日の衆議院大蔵委員会では、専売制度を廃止し輸入たばこと競争する環境を整える法案が審議された。自由化されるのは商品の市場であり、国産の葉煙草を生産している農家の経営や、たばこに関わる税収をどう扱うかが問題になった。この年に関連法が成立し、翌1985年4月に日本たばこ産業（JT）が発足する。自由化の影響は消費者だけでなく、生産者にも及んだ。",
+      "ranked_words": [
+        {
+          "word": "タバコ",
+          "rank": 1,
+          "count": 5458,
+          "lift": 6.406221,
+          "source_candidates": [
+            {
+              "date": "1984-07-24",
+              "speaker": "竹下登",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02419840724/6"
+            },
+            {
+              "date": "1984-05-18",
+              "speaker": "竹下登",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/110104629X02419840518/2"
+            },
+            {
+              "date": "1984-07-30",
+              "speaker": "宮城音弥",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02619840730/4"
+            }
+          ]
+        },
+        {
+          "word": "葉煙草",
+          "rank": 19,
+          "count": 1248,
+          "lift": 10.564387,
+          "source_candidates": [
+            {
+              "date": "1984-07-26",
+              "speaker": "鈴木和美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02519840726/2"
+            },
+            {
+              "date": "1984-08-02",
+              "speaker": "鈴木和美",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02819840802/149"
+            },
+            {
+              "date": "1984-07-30",
+              "speaker": "竹田四郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02619840730/18"
+            }
+          ]
+        },
+        {
+          "word": "自由化",
+          "rank": 27,
+          "count": 3671,
+          "lift": 2.687435,
+          "source_candidates": [
+            {
+              "date": "1984-04-10",
+              "speaker": "瀬戸山孝一",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110104640X00119840410/8"
+            },
+            {
+              "date": "1984-04-19",
+              "speaker": "澤田茂生",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X00719840419/28"
+            },
+            {
+              "date": "1984-04-19",
+              "speaker": "館龍一郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X01519840419/5"
+            }
+          ]
+        },
+        {
+          "word": "専売",
+          "rank": 42,
+          "count": 1607,
+          "lift": 4.147298,
+          "source_candidates": [
+            {
+              "date": "1984-05-18",
+              "speaker": "竹下登",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110104629X02419840518/2"
+            },
+            {
+              "date": "1984-07-24",
+              "speaker": "竹下登",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02419840724/6"
+            },
+            {
+              "date": "1984-04-27",
+              "speaker": "竹下登",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02219840427/21"
+            }
+          ]
+        },
+        {
+          "word": "株式会社",
+          "rank": 84,
+          "count": 2584,
+          "lift": 2.266042,
+          "source_candidates": [
+            {
+              "date": "1984-05-18",
+              "speaker": "竹下登",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110104629X02419840518/2"
+            },
+            {
+              "date": "1984-07-24",
+              "speaker": "竹下登",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110114629X02419840724/6"
+            },
+            {
+              "date": "1984-04-27",
+              "speaker": "竹下登",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02219840427/21"
+            }
+          ]
+        },
+        {
+          "word": "公社",
+          "rank": 93,
+          "count": 3411,
+          "lift": 1.912571,
+          "source_candidates": [
+            {
+              "date": "1984-07-03",
+              "speaker": "友成豊",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110104629X02819840703/87"
+            },
+            {
+              "date": "1984-07-12",
+              "speaker": "小山森也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01619840712/7"
+            },
+            {
+              "date": "1984-08-02",
+              "speaker": "小山森也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01319840802/264"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・たばこ事業の制度改革（5月18日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110104629X02419840518",
+          "kind": "related_record"
+        },
+        {
+          "label": "JT・有価証券報告書（沿革、民営化の経緯）",
+          "url": "https://www.jti.co.jp/investors/library/securities_report/pdf/20260323_01.pdf#page=6",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「タバコ」の代表発言候補（1984-07-24 竹下登）",
+          "url": "https://kokkai.ndl.go.jp/txt/110114629X02419840724/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「葉煙草」の代表発言候補（1984-07-26 鈴木和美）",
+          "url": "https://kokkai.ndl.go.jp/txt/110114629X02519840726/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "電電公社と通信市場の開放",
+      "body": "電電が3位、電気通信が8位、通信が11位、電電公社が33位となった。電話や国内の通信網は日本電信電話公社によって整備されてきたが、情報処理技術の発展により通信サービスへの需要も多様化した。1984年12月に電気通信事業法と日本電信電話株式会社法が成立し、翌年から民間企業が通信事業へ参入できる制度が始まった。\n\nただし、競争によって便利なサービスが増えることと、全国の誰もが通信を利用できることを両立する必要がある。設備への投資、接続、料金のあり方が問題になる。電気通信事業に競争原理を導入する政策は、後に携帯電話や多様なデータ通信のサービスが発展するための制度的な転換点となった。",
+      "ranked_words": [
+        {
+          "word": "電電",
+          "rank": 3,
+          "count": 3114,
+          "lift": 10.75944,
+          "source_candidates": [
+            {
+              "date": "1984-12-04",
+              "speaker": "片山甚市",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "岩村精一洋",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110104821X00119840706/12"
+            },
+            {
+              "date": "1984-08-06",
+              "speaker": "芦村庸介",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01419840806/7"
+            }
+          ]
+        },
+        {
+          "word": "電気通信",
+          "rank": 8,
+          "count": 3615,
+          "lift": 5.715518,
+          "source_candidates": [
+            {
+              "date": "1984-12-04",
+              "speaker": "片山甚市",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"
+            },
+            {
+              "date": "1984-05-17",
+              "speaker": "奥田敬和",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "奥田敬和",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"
+            }
+          ]
+        },
+        {
+          "word": "通信",
+          "rank": 11,
+          "count": 7116,
+          "lift": 2.867785,
+          "source_candidates": [
+            {
+              "date": "1984-12-04",
+              "speaker": "片山甚市",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"
+            },
+            {
+              "date": "1984-05-17",
+              "speaker": "奥田敬和",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "奥田敬和",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"
+            }
+          ]
+        },
+        {
+          "word": "電電公社",
+          "rank": 33,
+          "count": 2270,
+          "lift": 3.459557,
+          "source_candidates": [
+            {
+              "date": "1984-12-04",
+              "speaker": "片山甚市",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"
+            },
+            {
+              "date": "1984-05-10",
+              "speaker": "小谷輝二",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02419840510/39"
+            },
+            {
+              "date": "1984-08-03",
+              "speaker": "三村俊隆",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110114821X00119840803/11"
+            }
+          ]
+        },
+        {
+          "word": "電気",
+          "rank": 37,
+          "count": 4565,
+          "lift": 2.152286,
+          "source_candidates": [
+            {
+              "date": "1984-05-17",
+              "speaker": "奥田敬和",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"
+            },
+            {
+              "date": "1984-12-04",
+              "speaker": "片山甚市",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "奥田敬和",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"
+            }
+          ]
+        },
+        {
+          "word": "電気通信事業",
+          "rank": 56,
+          "count": 797,
+          "lift": 8.520927,
+          "source_candidates": [
+            {
+              "date": "1984-05-17",
+              "speaker": "奥田敬和",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X00919840517/2"
+            },
+            {
+              "date": "1984-07-25",
+              "speaker": "奥田敬和",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02519840725/2"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "奥田敬和",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01119840726/3"
+            }
+          ]
+        },
+        {
+          "word": "事業法",
+          "rank": 59,
+          "count": 1291,
+          "lift": 4.395612,
+          "source_candidates": [
+            {
+              "date": "1984-07-05",
+              "speaker": "小山森也",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01419840705/254"
+            },
+            {
+              "date": "1984-04-27",
+              "speaker": "竹下登",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02219840427/21"
+            },
+            {
+              "date": "1984-05-10",
+              "speaker": "奥田敬和",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02419840510/31"
+            }
+          ]
+        },
+        {
+          "word": "競争原理",
+          "rank": 79,
+          "count": 732,
+          "lift": 7.193295,
+          "source_candidates": [
+            {
+              "date": "1984-06-27",
+              "speaker": "小山森也",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01119840627/264"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "山岸章",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110104821X00119840706/6"
+            },
+            {
+              "date": "1984-07-12",
+              "speaker": "小山森也",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01619840712/40"
+            }
+          ]
+        },
+        {
+          "word": "競争",
+          "rank": 81,
+          "count": 4259,
+          "lift": 1.856844,
+          "source_candidates": [
+            {
+              "date": "1984-07-25",
+              "speaker": "服部信吾",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02519840725/8"
+            },
+            {
+              "date": "1984-06-27",
+              "speaker": "小山森也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01119840627/107"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "山岸章",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110104821X00119840706/6"
+            }
+          ]
+        },
+        {
+          "word": "公社",
+          "rank": 93,
+          "count": 3411,
+          "lift": 1.912571,
+          "source_candidates": [
+            {
+              "date": "1984-07-03",
+              "speaker": "友成豊",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110104629X02819840703/87"
+            },
+            {
+              "date": "1984-07-12",
+              "speaker": "小山森也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110104816X01619840712/7"
+            },
+            {
+              "date": "1984-08-02",
+              "speaker": "小山森也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110114816X01319840802/264"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・日本電信電話株式会社法（12月25日）",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/10219841225085.htm",
+          "kind": "background"
+        },
+        {
+          "label": "NTT・グループの歩み",
+          "url": "https://group.ntt/jp/group/history/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「電電」の代表発言候補（1984-12-04 片山甚市）",
+          "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「電気通信」の代表発言候補（1984-05-17 奥田敬和）",
+          "url": "https://kokkai.ndl.go.jp/txt/110104816X00919840517/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "教育改革と有利子奨学金",
+      "body": "教育が2位、教育改革が10位。高等教育が普及し、学歴偏重や受験競争、学校での非行などが問題視される中、中曽根内閣は臨時教育審議会を発足させた。教育制度全体を見直す議論では、教育の機会の均等と個性の尊重、時代の変化への対応が重要なテーマだった。\n\n学費を支える育英会も制度を変更した。1984年に無利子の奨学金を維持しつつ、有利子の貸与制度を導入した。より多くの学生に貸与できる一方、卒業後の返済が必要になる。育英奨学事業を公費でどこまで支えるのか、学生が将来の所得からどれほど負担するのかという問題は、現在までつながる。",
+      "ranked_words": [
+        {
+          "word": "教育",
+          "rank": 2,
+          "count": 19573,
+          "lift": 2.201584,
+          "source_candidates": [
+            {
+              "date": "1984-04-25",
+              "speaker": "神崎武法",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02119840425/36"
+            },
+            {
+              "date": "1984-05-11",
+              "speaker": "齊藤尚夫",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/110114328X00319840511/10"
+            },
+            {
+              "date": "1984-07-13",
+              "speaker": "田沢智治",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02219840713/7"
+            }
+          ]
+        },
+        {
+          "word": "中曽根",
+          "rank": 9,
+          "count": 3027,
+          "lift": 7.127014,
+          "source_candidates": [
+            {
+              "date": "1984-03-13",
+              "speaker": "柴田睦夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X01019840313/22"
+            },
+            {
+              "date": "1984-02-08",
+              "speaker": "藤尾正行",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X00419840208/10"
+            },
+            {
+              "date": "1984-07-17",
+              "speaker": "西崎清久",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01419840717/8"
+            }
+          ]
+        },
+        {
+          "word": "教育改革",
+          "rank": 10,
+          "count": 2377,
+          "lift": 9.988986,
+          "source_candidates": [
+            {
+              "date": "1984-04-25",
+              "speaker": "神崎武法",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X02119840425/36"
+            },
+            {
+              "date": "1984-07-13",
+              "speaker": "太田淳夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02219840713/17"
+            },
+            {
+              "date": "1984-04-19",
+              "speaker": "久保亘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X00819840419/32"
+            }
+          ]
+        },
+        {
+          "word": "貸与",
+          "rank": 15,
+          "count": 1744,
+          "lift": 7.427953,
+          "source_candidates": [
+            {
+              "date": "1984-06-29",
+              "speaker": "宮地貫一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01819840629/172"
+            },
+            {
+              "date": "1984-07-12",
+              "speaker": "宮地貫一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01319840712/95"
+            },
+            {
+              "date": "1984-04-13",
+              "speaker": "森喜朗",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X01719840413/3"
+            }
+          ]
+        },
+        {
+          "word": "教育審議会",
+          "rank": 18,
+          "count": 886,
+          "lift": 24.78512,
+          "source_candidates": [
+            {
+              "date": "1984-07-13",
+              "speaker": "太田淳夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02219840713/17"
+            },
+            {
+              "date": "1984-07-17",
+              "speaker": "久保亘",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110114889X01519840717/9"
+            },
+            {
+              "date": "1984-08-07",
+              "speaker": "伊藤郁男",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02919840807/10"
+            }
+          ]
+        },
+        {
+          "word": "奨学",
+          "rank": 20,
+          "count": 1055,
+          "lift": 14.804986,
+          "source_candidates": [
+            {
+              "date": "1984-06-27",
+              "speaker": "黒羽亮一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "森喜朗",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "粕谷照美",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01719840726/34"
+            }
+          ]
+        },
+        {
+          "word": "有利子",
+          "rank": 25,
+          "count": 984,
+          "lift": 12.692754,
+          "source_candidates": [
+            {
+              "date": "1984-07-26",
+              "speaker": "吉川春子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01719840726/35"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "粕谷照美",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/10"
+            },
+            {
+              "date": "1984-07-19",
+              "speaker": "楠山三香男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01519840719/113"
+            }
+          ]
+        },
+        {
+          "word": "育英会",
+          "rank": 43,
+          "count": 845,
+          "lift": 9.518924,
+          "source_candidates": [
+            {
+              "date": "1984-04-13",
+              "speaker": "森喜朗",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X01719840413/3"
+            },
+            {
+              "date": "1984-05-11",
+              "speaker": "森喜朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01319840511/261"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "森喜朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/8"
+            }
+          ]
+        },
+        {
+          "word": "育英",
+          "rank": 45,
+          "count": 854,
+          "lift": 8.73927,
+          "source_candidates": [
+            {
+              "date": "1984-07-06",
+              "speaker": "森喜朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"
+            },
+            {
+              "date": "1984-06-27",
+              "speaker": "黒羽亮一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"
+            },
+            {
+              "date": "1984-07-26",
+              "speaker": "吉川春子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01719840726/35"
+            }
+          ]
+        },
+        {
+          "word": "奨学事業",
+          "rank": 63,
+          "count": 547,
+          "lift": 15.879781,
+          "source_candidates": [
+            {
+              "date": "1984-06-27",
+              "speaker": "黒羽亮一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"
+            },
+            {
+              "date": "1984-07-06",
+              "speaker": "森喜朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"
+            },
+            {
+              "date": "1984-07-19",
+              "speaker": "宮地貫一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01519840719/14"
+            }
+          ]
+        },
+        {
+          "word": "育英奨学",
+          "rank": 64,
+          "count": 540,
+          "lift": 16.110203,
+          "source_candidates": [
+            {
+              "date": "1984-07-06",
+              "speaker": "森喜朗",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02019840706/12"
+            },
+            {
+              "date": "1984-07-19",
+              "speaker": "宮地貫一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X01519840719/14"
+            },
+            {
+              "date": "1984-06-27",
+              "speaker": "黒羽亮一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110105077X01719840627/2"
+            }
+          ]
+        },
+        {
+          "word": "非行",
+          "rank": 66,
+          "count": 1113,
+          "lift": 4.879266,
+          "source_candidates": [
+            {
+              "date": "1984-08-02",
+              "speaker": "猪瀬愼一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110114720X02219840802/218"
+            },
+            {
+              "date": "1984-04-26",
+              "speaker": "山田晋作",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110115077X00919840426/26"
+            },
+            {
+              "date": "1984-07-17",
+              "speaker": "猪瀬愼一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110114720X01719840717/62"
+            }
+          ]
+        },
+        {
+          "word": "臨時教育審議会",
+          "rank": 83,
+          "count": 745,
+          "lift": 6.55565,
+          "source_candidates": [
+            {
+              "date": "1984-07-13",
+              "speaker": "太田淳夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02219840713/17"
+            },
+            {
+              "date": "1984-08-07",
+              "speaker": "伊藤郁男",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02919840807/10"
+            },
+            {
+              "date": "1984-07-03",
+              "speaker": "森喜朗",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110104889X01819840703/75"
+            }
+          ]
+        },
+        {
+          "word": "均等",
+          "rank": 95,
+          "count": 1008,
+          "lift": 3.954839,
+          "source_candidates": [
+            {
+              "date": "1984-07-03",
+              "speaker": "赤松良子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02019840703/91"
+            },
+            {
+              "date": "1984-06-26",
+              "speaker": "坂本三十次",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X03219840626/14"
+            },
+            {
+              "date": "1984-07-24",
+              "speaker": "浜田卓二郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02719840724/271"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "文部科学省・沿革",
+          "url": "https://www.mext.go.jp/b_menu/soshiki2/mext_02321.html",
+          "kind": "background"
+        },
+        {
+          "label": "文部科学省・学生支援の在り方（育英奨学事業の変遷）",
+          "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/029/siryo/__icsFiles/afieldfile/2010/02/15/1289251_005_1.pdf#page=20",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「教育」の代表発言候補（1984-04-25 神崎武法）",
+          "url": "https://kokkai.ndl.go.jp/txt/110105254X02119840425/36",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「中曽根」の代表発言候補（1984-03-13 柴田睦夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/110105254X01019840313/22",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "母が日本人なら子も日本国籍を取れる",
+      "body": "従来の国籍法では、出生した子の国籍取得は原則として父の国籍を基準にしていた。日本人の母と外国人の父を持つ子の扱いなど、父親と母親で異なる規定は、男女の平等の観点から問題になった。女子差別撤廃条約の批准に向けた国内法整備も改革を後押しした。\n\n1984年に国籍法と戸籍法が改正され、翌年から父母のいずれかが日本人なら出生によって日本国籍を取得できる父母両系血統主義へ移行した。外国人配偶者の帰化条件の男女差も見直され、同時に重国籍の人に国籍選択を求める制度が設けられた。婚姻や出生のあり方が国籍という法的な身分に及ぼす影響を、家族の実情に合わせて変えたのである。",
+      "ranked_words": [
+        {
+          "word": "国籍",
+          "rank": 6,
+          "count": 2808,
+          "lift": 9.008108,
+          "source_candidates": [
+            {
+              "date": "1984-04-06",
+              "speaker": "金城清子",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00719840406/4"
+            },
+            {
+              "date": "1984-05-15",
+              "speaker": "池原季雄",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"
+            },
+            {
+              "date": "1984-04-03",
+              "speaker": "森清",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00519840403/12"
+            }
+          ]
+        },
+        {
+          "word": "重国籍",
+          "rank": 22,
+          "count": 939,
+          "lift": 15.824598,
+          "source_candidates": [
+            {
+              "date": "1984-04-06",
+              "speaker": "金城清子",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00719840406/4"
+            },
+            {
+              "date": "1984-05-15",
+              "speaker": "池原季雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"
+            },
+            {
+              "date": "1984-05-10",
+              "speaker": "枇杷田泰助",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110115206X00619840510/54"
+            }
+          ]
+        },
+        {
+          "word": "女子",
+          "rank": 23,
+          "count": 1937,
+          "lift": 4.729416,
+          "source_candidates": [
+            {
+              "date": "1984-06-26",
+              "speaker": "坂本三十次",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X01819840626/2"
+            },
+            {
+              "date": "1984-06-26",
+              "speaker": "坂本三十次",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X03219840626/14"
+            },
+            {
+              "date": "1984-08-01",
+              "speaker": "坂本三十次",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02619840801/8"
+            }
+          ]
+        },
+        {
+          "word": "帰化",
+          "rank": 60,
+          "count": 728,
+          "lift": 9.598324,
+          "source_candidates": [
+            {
+              "date": "1984-04-13",
+              "speaker": "太田誠一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00919840413/2"
+            },
+            {
+              "date": "1984-05-15",
+              "speaker": "池原季雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"
+            },
+            {
+              "date": "1984-04-20",
+              "speaker": "枇杷田泰助",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X01219840420/83"
+            }
+          ]
+        },
+        {
+          "word": "平等",
+          "rank": 61,
+          "count": 1839,
+          "lift": 3.203007,
+          "source_candidates": [
+            {
+              "date": "1984-07-10",
+              "speaker": "多賀谷真稔",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02319840710/2"
+            },
+            {
+              "date": "1984-07-03",
+              "speaker": "赤松良子",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02019840703/91"
+            },
+            {
+              "date": "1984-06-26",
+              "speaker": "中村巖",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X03219840626/22"
+            }
+          ]
+        },
+        {
+          "word": "男女",
+          "rank": 65,
+          "count": 1811,
+          "lift": 3.127923,
+          "source_candidates": [
+            {
+              "date": "1984-06-26",
+              "speaker": "塚田延充",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X03219840626/30"
+            },
+            {
+              "date": "1984-07-17",
+              "speaker": "中島通子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02519840717/12"
+            },
+            {
+              "date": "1984-07-24",
+              "speaker": "江田五月",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02719840724/281"
+            }
+          ]
+        },
+        {
+          "word": "差別",
+          "rank": 70,
+          "count": 2492,
+          "lift": 2.510413,
+          "source_candidates": [
+            {
+              "date": "1984-07-17",
+              "speaker": "中島通子",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02519840717/12"
+            },
+            {
+              "date": "1984-06-26",
+              "speaker": "中村巖",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X03219840626/22"
+            },
+            {
+              "date": "1984-08-01",
+              "speaker": "中西珠子",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02619840801/15"
+            }
+          ]
+        },
+        {
+          "word": "国籍法",
+          "rank": 74,
+          "count": 686,
+          "lift": 9.113335,
+          "source_candidates": [
+            {
+              "date": "1984-05-15",
+              "speaker": "池原季雄",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110115206X00719840515/5"
+            },
+            {
+              "date": "1984-04-06",
+              "speaker": "星野英一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00719840406/2"
+            },
+            {
+              "date": "1984-04-13",
+              "speaker": "太田誠一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110105206X00919840413/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "名古屋大学・法令データベース（国籍法及び戸籍法改正）",
+          "url": "https://jahis.law.nagoya-u.ac.jp/lawdb/l/359a0045",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・父系血統主義と重国籍（5月17日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110115206X00819840517&spkNum=88",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国籍」の代表発言候補（1984-04-06 金城清子）",
+          "url": "https://kokkai.ndl.go.jp/txt/110105206X00719840406/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「重国籍」の代表発言候補（1984-05-15 池原季雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/110115206X00719840515/5",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "湖沼の汚れと夜の街のルール",
+      "body": "湖沼は特徴語4位。湖は水の入れ替わりが少なく、生活排水や工場排水などに含まれる栄養分が蓄積すれば、富栄養化や水質悪化が進む。4月19日の衆議院本会議で上田稔環境庁長官は、従来の排水規制だけでは水質改善に不十分だと説明した。7月に湖沼水質保全特別措置法が公布され、指定湖沼について計画的に水質を保全する制度が設けられた。\n\n風俗が7位、風俗営業が39位という順位には、夜間営業や新しい娯楽の形態に対する規制の見直しが反映されている。この年の法改正では、営業の形態に応じた規制や青少年の健全育成を図る仕組みが整備された。また健康保険法改正により、被用者本人の医療費の一部負担や退職者医療制度も導入された。生活環境や娯楽、医療費といった身近な制度が同時に変わっていった。",
+      "ranked_words": [
+        {
+          "word": "湖沼",
+          "rank": 4,
+          "count": 2229,
+          "lift": 18.446067,
+          "source_candidates": [
+            {
+              "date": "1984-06-18",
+              "speaker": "菅野久光",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X01819840618/30"
+            },
+            {
+              "date": "1984-06-27",
+              "speaker": "丸谷金保",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/110114009X00819840627/2"
+            },
+            {
+              "date": "1984-05-15",
+              "speaker": "岩垂寿喜男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/110104006X00919840515/2"
+            }
+          ]
+        },
+        {
+          "word": "風俗",
+          "rank": 7,
+          "count": 2091,
+          "lift": 15.945853,
+          "source_candidates": [
+            {
+              "date": "1984-10-23",
+              "speaker": "中山好雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110114760X00119841023/4"
+            },
+            {
+              "date": "1984-05-10",
+              "speaker": "田川誠一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110104720X01519840510/83"
+            },
+            {
+              "date": "1984-07-12",
+              "speaker": "田川誠一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110114720X01619840712/295"
+            }
+          ]
+        },
+        {
+          "word": "営業",
+          "rank": 24,
+          "count": 3546,
+          "lift": 2.76693,
+          "source_candidates": [
+            {
+              "date": "1984-12-13",
+              "speaker": "中山好雄",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/110214760X00119841213/2"
+            },
+            {
+              "date": "1984-10-23",
+              "speaker": "中山好雄",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/110114760X00119841023/4"
+            },
+            {
+              "date": "1984-05-10",
+              "speaker": "田川誠一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110104720X01519840510/83"
+            }
+          ]
+        },
+        {
+          "word": "退職者",
+          "rank": 31,
+          "count": 1098,
+          "lift": 8.21077,
+          "source_candidates": [
+            {
+              "date": "1984-05-10",
+              "speaker": "吉村仁",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X01319840510/74"
+            },
+            {
+              "date": "1984-07-25",
+              "speaker": "地主重美",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110114410X01619840725/6"
+            },
+            {
+              "date": "1984-07-16",
+              "speaker": "渡部恒三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02319840716/2"
+            }
+          ]
+        },
+        {
+          "word": "風俗営業",
+          "rank": 39,
+          "count": 887,
+          "lift": 9.357607,
+          "source_candidates": [
+            {
+              "date": "1984-10-23",
+              "speaker": "中山好雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110114760X00119841023/4"
+            },
+            {
+              "date": "1984-07-24",
+              "speaker": "三治重信",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110114720X01919840724/313"
+            },
+            {
+              "date": "1984-12-13",
+              "speaker": "中山好雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110214760X00119841213/2"
+            }
+          ]
+        },
+        {
+          "word": "医療費",
+          "rank": 40,
+          "count": 2678,
+          "lift": 2.795392,
+          "source_candidates": [
+            {
+              "date": "1984-07-05",
+              "speaker": "秋山良三",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110104410X02119840705/310"
+            },
+            {
+              "date": "1984-07-30",
+              "speaker": "小西熱子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110114423X00119840730/2"
+            },
+            {
+              "date": "1984-04-25",
+              "speaker": "小林功典",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110114328X00219840425/10"
+            }
+          ]
+        },
+        {
+          "word": "水質",
+          "rank": 50,
+          "count": 1823,
+          "lift": 3.381846,
+          "source_candidates": [
+            {
+              "date": "1984-04-19",
+              "speaker": "上田稔",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110105254X01919840419/39"
+            },
+            {
+              "date": "1984-06-18",
+              "speaker": "上田稔",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X01819840618/28"
+            },
+            {
+              "date": "1984-05-08",
+              "speaker": "上田稔",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/110104006X00719840508/6"
+            }
+          ]
+        },
+        {
+          "word": "少年",
+          "rank": 72,
+          "count": 2258,
+          "lift": 2.652617,
+          "source_candidates": [
+            {
+              "date": "1984-07-31",
+              "speaker": "津田玄児",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110114720X02119840731/144"
+            },
+            {
+              "date": "1984-07-11",
+              "speaker": "志苫裕",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110115254X02119840711/5"
+            },
+            {
+              "date": "1984-07-03",
+              "speaker": "山田晋作",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110104720X02119840703/25"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・湖沼水質保全特別措置法の施行について",
+          "url": "https://www.env.go.jp/hourei/05/000081.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・風俗営業等取締法改正案（8月8日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110115254X03019840808",
+          "kind": "related_record"
+        },
+        {
+          "label": "厚生労働省・健康保険法等改正の施行通知",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta2426&dataType=1&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・上田稔環境庁長官（4月19日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/110105254X01919840419/39",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「湖沼」の代表発言候補（1984-06-18 菅野久光）",
+          "url": "https://kokkai.ndl.go.jp/txt/110115254X01819840618/30",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「風俗」の代表発言候補（1984-10-23 中山好雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/110114760X00119841023/4",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "臨調",
+      "rank": 5,
+      "count": 3954,
+      "lift": 5.731614,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政",
+      "rank": 12,
+      "count": 20080,
+      "lift": 1.658161,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "空港",
+      "rank": 13,
+      "count": 4079,
+      "lift": 3.137702,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "文部省",
+      "rank": 14,
+      "count": 6340,
+      "lift": 2.353348,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "他用途",
+      "rank": 16,
+      "count": 1240,
+      "lift": 11.548525,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "むつ",
+      "rank": 17,
+      "count": 1975,
+      "lift": 5.455061,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "展望",
+      "rank": 21,
+      "count": 2655,
+      "lift": 3.609054,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育基本法",
+      "rank": 26,
+      "count": 1695,
+      "lift": 5.305108,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "婦人",
+      "rank": 28,
+      "count": 2592,
+      "lift": 3.44513,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国債",
+      "rank": 29,
+      "count": 4362,
+      "lift": 2.356343,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "レコード",
+      "rank": 30,
+      "count": 1085,
+      "lift": 8.484559,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政事情",
+      "rank": 32,
+      "count": 1571,
+      "lift": 4.983208,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 34,
+      "count": 6731,
+      "lift": 1.877662,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地力",
+      "rank": 35,
+      "count": 831,
+      "lift": 13.113205,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "シーリング",
+      "rank": 36,
+      "count": 1072,
+      "lift": 7.545658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "私学",
+      "rank": 38,
+      "count": 1974,
+      "lift": 3.665817,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "用途",
+      "rank": 41,
+      "count": 1724,
+      "lift": 3.944896,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国鉄",
+      "rank": 44,
+      "count": 6821,
+      "lift": 1.758904,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "酒税",
+      "rank": 46,
+      "count": 1120,
+      "lift": 5.828818,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増税",
+      "rank": 47,
+      "count": 2435,
+      "lift": 2.798935,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政再建",
+      "rank": 48,
+      "count": 1960,
+      "lift": 3.253345,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 49,
+      "count": 3742,
+      "lift": 2.19312,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サラ金",
+      "rank": 51,
+      "count": 990,
+      "lift": 6.438963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "借り換え",
+      "rank": 52,
+      "count": 798,
+      "lift": 8.80839,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "備蓄",
+      "rank": 53,
+      "count": 1917,
+      "lift": 3.208181,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勉強",
+      "rank": 54,
+      "count": 3136,
+      "lift": 2.3378,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トマホーク",
+      "rank": 55,
+      "count": 878,
+      "lift": 7.357645,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タバコ産業",
+      "rank": 57,
+      "count": 639,
+      "lift": 12.652032,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "論議",
+      "rank": 58,
+      "count": 4595,
+      "lift": 1.94493,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "借換債",
+      "rank": 62,
+      "count": 717,
+      "lift": 9.776552,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "基礎年金",
+      "rank": 67,
+      "count": 1418,
+      "lift": 3.790921,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事院勧告",
+      "rank": 68,
+      "count": 1315,
+      "lift": 4.064553,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "臨調答申",
+      "rank": 69,
+      "count": 1086,
+      "lift": 4.947589,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生省",
+      "rank": 71,
+      "count": 5356,
+      "lift": 1.790363,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合理化",
+      "rank": 73,
+      "count": 4179,
+      "lift": 1.94945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "技術",
+      "rank": 75,
+      "count": 8544,
+      "lift": 1.553538,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土壌",
+      "rank": 76,
+      "count": 1476,
+      "lift": 3.530534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保安林",
+      "rank": 77,
+      "count": 985,
+      "lift": 5.157441,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世紀",
+      "rank": 78,
+      "count": 2317,
+      "lift": 2.529585,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "在庫",
+      "rank": 80,
+      "count": 1392,
+      "lift": 3.436469,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水準",
+      "rank": 82,
+      "count": 4954,
+      "lift": 1.75059,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "荷役",
+      "rank": 85,
+      "count": 769,
+      "lift": 6.118886,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "給付率",
+      "rank": 86,
+      "count": 582,
+      "lift": 9.082863,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国有林野",
+      "rank": 87,
+      "count": 1015,
+      "lift": 4.237249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 88,
+      "count": 7443,
+      "lift": 1.534765,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "林野",
+      "rank": 89,
+      "count": 1347,
+      "lift": 3.26367,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特例措置",
+      "rank": 90,
+      "count": 1194,
+      "lift": 3.581874,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "割給付",
+      "rank": 91,
+      "count": 593,
+      "lift": 8.187488,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "港湾運送",
+      "rank": 92,
+      "count": 713,
+      "lift": 6.146209,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "記帳",
+      "rank": 94,
+      "count": 605,
+      "lift": 7.484198,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "給付",
+      "rank": 96,
+      "count": 3658,
+      "lift": 1.8509,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "文部",
+      "rank": 97,
+      "count": 2906,
+      "lift": 2.020073,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "VAN",
+      "rank": 98,
+      "count": 799,
+      "lift": 5.016463,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 99,
+      "count": 5935,
+      "lift": 1.593081,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "関西国際空港",
+      "rank": 100,
+      "count": 586,
+      "lift": 7.528512,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 45,
+    "remaining": 55
+  }
+}

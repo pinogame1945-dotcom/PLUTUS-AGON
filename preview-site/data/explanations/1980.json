@@ -1,1 +1,1869 @@
-{"year":1980,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"エネルギー転換、財政再建と国鉄","summary":"イラン・エネルギー・石油・KDDが上位。第二次石油危機の影響と公共事業体の見直しが続いた。","period":{"from":"1980-01-01","until":"1980-12-31"},"source_rank_count":100,"themes":[{"title":"石油依存からの転換","body":"石油代替エネルギーの開発・導入を進める法律が制定された。危機を機に電力・燃料の供給源の多様化が進められた。","ranked_words":[{"word":"イラン","rank":1,"count":4395,"lift":13.603071,"source_candidates":[{"date":"1980-05-13","speaker":"榊利夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/109105254X02419800513/18"},{"date":"1980-11-26","speaker":"生田豊朗","count":20,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"},{"date":"1980-04-24","speaker":"千葉一夫","count":19,"url":"https://kokkai.ndl.go.jp/txt/109113968X00719800424/137"}]},{"word":"エネルギー","rank":2,"count":10373,"lift":3.596591,"source_candidates":[{"date":"1980-02-22","speaker":"古田徳昌","count":55,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"},{"date":"1980-03-26","speaker":"槌屋治紀","count":55,"url":"https://kokkai.ndl.go.jp/txt/109103913X00519800326/4"},{"date":"1980-11-26","speaker":"鎌田勲","count":52,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"}]},{"word":"石油","rank":3,"count":9567,"lift":3.862535,"source_candidates":[{"date":"1980-11-26","speaker":"生田豊朗","count":86,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"},{"date":"1980-11-27","speaker":"永山時雄","count":74,"url":"https://kokkai.ndl.go.jp/txt/109305063X00719801127/2"},{"date":"1980-02-29","speaker":"笠井章弘","count":64,"url":"https://kokkai.ndl.go.jp/txt/109113809X00319800229/7"}]},{"word":"代替エネルギー","rank":7,"count":2225,"lift":13.584134,"source_candidates":[{"date":"1980-02-22","speaker":"古田徳昌","count":26,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"},{"date":"1980-11-26","speaker":"鎌田勲","count":22,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"},{"date":"1980-04-02","speaker":"佐々木義武","count":21,"url":"https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"}]},{"word":"代替","rank":17,"count":3010,"lift":4.20785,"source_candidates":[{"date":"1980-02-22","speaker":"古田徳昌","count":26,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"},{"date":"1980-11-26","speaker":"鎌田勲","count":23,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"},{"date":"1980-04-02","speaker":"佐々木義武","count":21,"url":"https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"}]},{"word":"原油","rank":25,"count":2183,"lift":4.162279,"source_candidates":[{"date":"1980-03-19","speaker":"高垣節夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/109113809X00419800319/5"},{"date":"1980-02-29","speaker":"村田富二郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/109113809X00319800229/9"},{"date":"1980-02-06","speaker":"平岩外四","count":14,"url":"https://kokkai.ndl.go.jp/txt/109115061X00219800206/4"}]},{"word":"石炭","rank":53,"count":4678,"lift":1.905647,"source_candidates":[{"date":"1980-03-19","speaker":"木村友三","count":51,"url":"https://kokkai.ndl.go.jp/txt/109113809X00419800319/7"},{"date":"1980-02-29","speaker":"村田富二郎","count":50,"url":"https://kokkai.ndl.go.jp/txt/109113809X00319800229/9"},{"date":"1980-03-26","speaker":"山村禮次郎","count":44,"url":"https://kokkai.ndl.go.jp/txt/109103913X00519800326/98"}]},{"word":"地熱","rank":54,"count":899,"lift":6.560495,"source_candidates":[{"date":"1980-03-19","speaker":"森芳太郎","count":47,"url":"https://kokkai.ndl.go.jp/txt/109113809X00419800319/9"},{"date":"1980-04-22","speaker":"森芳太郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/109104509X00319800422/4"},{"date":"1980-02-22","speaker":"岩動道行","count":11,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/64"}]},{"word":"省エネルギー","rank":58,"count":1108,"lift":4.866343,"source_candidates":[{"date":"1980-11-26","speaker":"鎌田勲","count":21,"url":"https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"},{"date":"1980-10-31","speaker":"児玉清隆","count":19,"url":"https://kokkai.ndl.go.jp/txt/109304461X00419801031/9"},{"date":"1980-02-22","speaker":"森隆禧","count":14,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/12"}]},{"word":"石油代替エネルギー","rank":59,"count":816,"lift":7.180545,"source_candidates":[{"date":"1980-04-02","speaker":"佐々木義武","count":21,"url":"https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"},{"date":"1980-05-07","speaker":"佐々木義武","count":21,"url":"https://kokkai.ndl.go.jp/txt/109113809X00519800507/6"},{"date":"1980-03-28","speaker":"佐々木義武","count":20,"url":"https://kokkai.ndl.go.jp/txt/109105254X01419800328/7"}]},{"word":"備蓄","rank":63,"count":1871,"lift":2.951878,"source_candidates":[{"date":"1980-04-09","speaker":"森山信吾","count":24,"url":"https://kokkai.ndl.go.jp/txt/109104461X01519800409/183"},{"date":"1980-11-12","speaker":"川原新次郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/109313809X00419801112/42"},{"date":"1980-04-16","speaker":"志賀学","count":17,"url":"https://kokkai.ndl.go.jp/txt/109104509X00119800416/234"}]},{"word":"エネルギー対策","rank":85,"count":612,"lift":7.026103,"source_candidates":[{"date":"1980-02-22","speaker":"古田徳昌","count":22,"url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"},{"date":"1980-04-23","speaker":"木下和夫","count":10,"url":"https://kokkai.ndl.go.jp/txt/109104629X02519800423/108"},{"date":"1980-10-15","speaker":"小渕正義","count":6,"url":"https://kokkai.ndl.go.jp/txt/109303830X00219801015/10"}]}],"sources":[{"label":"日本原子力研究開発機構 ATOMICA・石油代替エネルギー","url":"https://atomica.jaea.go.jp/data/detail/dat_detail_01-04-02-03.html","kind":"background"},{"label":"国会会議録・「イラン」の代表発言候補（1980-05-13 榊利夫）","url":"https://kokkai.ndl.go.jp/txt/109105254X02419800513/18","kind":"related_record"},{"label":"国会会議録・「エネルギー」の代表発言候補（1980-02-22 古田徳昌）","url":"https://kokkai.ndl.go.jp/txt/109113809X00219800222/6","kind":"related_record"}]},{"title":"国鉄再建と地方交通","body":"国鉄再建法が成立し、経営改善と地方交通の扱いが議論された。採算と地域に必要な公共サービスの両立は難しい課題であった。","ranked_words":[{"word":"国鉄","rank":5,"count":10964,"lift":2.708867,"source_candidates":[{"date":"1980-10-31","speaker":"永縄悦司","count":55,"url":"https://kokkai.ndl.go.jp/txt/109303830X00819801031/102"},{"date":"1980-04-18","speaker":"四ツ谷光子","count":43,"url":"https://kokkai.ndl.go.jp/txt/109105254X01919800418/32"},{"date":"1980-11-04","speaker":"三浦久","count":40,"url":"https://kokkai.ndl.go.jp/txt/109305254X01119801104/11"}]},{"word":"料金","rank":6,"count":8358,"lift":2.908205,"source_candidates":[{"date":"1980-02-06","speaker":"安西浩","count":27,"url":"https://kokkai.ndl.go.jp/txt/109115061X00219800206/6"},{"date":"1980-11-12","speaker":"佐藤昌一郎","count":27,"url":"https://kokkai.ndl.go.jp/txt/109314821X00119801112/11"},{"date":"1980-10-30","speaker":"近藤豊","count":25,"url":"https://kokkai.ndl.go.jp/txt/109305254X01019801030/24"}]},{"word":"再建","rank":10,"count":6573,"lift":3.083741,"source_candidates":[{"date":"1980-02-14","speaker":"水野正一","count":40,"url":"https://kokkai.ndl.go.jp/txt/109105262X00219800214/35"},{"date":"1980-10-23","speaker":"土井厚","count":24,"url":"https://kokkai.ndl.go.jp/txt/109303856X00119801023/6"},{"date":"1980-04-25","speaker":"久保三郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/109103830X01419800425/2"}]},{"word":"地方交通","rank":15,"count":1669,"lift":9.606827,"source_candidates":[{"date":"1980-10-31","speaker":"早川泰正","count":35,"url":"https://kokkai.ndl.go.jp/txt/109303830X00819801031/36"},{"date":"1980-11-27","speaker":"目黒今朝次郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/109313830X01019801127/124"},{"date":"1980-10-24","speaker":"雨宮義直","count":20,"url":"https://kokkai.ndl.go.jp/txt/109303830X00619801024/7"}]},{"word":"交通","rank":28,"count":6658,"lift":1.943418,"source_candidates":[{"date":"1980-10-31","speaker":"早川泰正","count":47,"url":"https://kokkai.ndl.go.jp/txt/109303830X00819801031/36"},{"date":"1980-11-27","speaker":"目黒今朝次郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/109313830X01019801127/124"},{"date":"1980-10-24","speaker":"久保三郎","count":28,"url":"https://kokkai.ndl.go.jp/txt/109303830X00619801024/2"}]},{"word":"赤字","rank":69,"count":5523,"lift":1.71754,"source_candidates":[{"date":"1980-10-22","speaker":"三浦久","count":17,"url":"https://kokkai.ndl.go.jp/txt/109303830X00519801022/93"},{"date":"1980-10-24","speaker":"三浦久","count":17,"url":"https://kokkai.ndl.go.jp/txt/109303830X00619801024/62"},{"date":"1980-11-04","speaker":"三浦久","count":16,"url":"https://kokkai.ndl.go.jp/txt/109305254X01119801104/11"}]},{"word":"公共料金","rank":80,"count":1388,"lift":3.119284,"source_candidates":[{"date":"1980-05-14","speaker":"道正友","count":16,"url":"https://kokkai.ndl.go.jp/txt/109115061X00619800514/3"},{"date":"1980-01-30","speaker":"鈴木一弘","count":12,"url":"https://kokkai.ndl.go.jp/txt/109115254X00419800130/2"},{"date":"1980-03-03","speaker":"武部文","count":10,"url":"https://kokkai.ndl.go.jp/txt/109105261X01819800303/12"}]},{"word":"バス","rank":89,"count":2001,"lift":2.366952,"source_candidates":[{"date":"1980-11-27","speaker":"目黒今朝次郎","count":18,"url":"https://kokkai.ndl.go.jp/txt/109313830X01019801127/13"},{"date":"1980-10-29","speaker":"高木文雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/109304199X00319801029/156"},{"date":"1980-11-18","speaker":"塩川正十郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/109313830X00719801118/82"}]}],"sources":[{"label":"国会会議録・「国鉄」の代表発言候補（1980-10-31 永縄悦司）","url":"https://kokkai.ndl.go.jp/txt/109303830X00819801031/102","kind":"related_record"},{"label":"国会会議録・「料金」の代表発言候補（1980-02-06 安西浩）","url":"https://kokkai.ndl.go.jp/txt/109115061X00219800206/6","kind":"related_record"}]},{"title":"財政と通信","body":"行政改革と公共料金、通信・郵便の監督が議題に現れた。KDDをめぐる問題もあり、公共性のある事業の透明性や経営が問われた。","ranked_words":[{"word":"KDD","rank":4,"count":2692,"lift":15.452562,"source_candidates":[{"date":"1980-04-17","speaker":"伊賀定盛","count":15,"url":"https://kokkai.ndl.go.jp/txt/109104889X01119800417/59"},{"date":"1980-05-14","speaker":"中平和水","count":11,"url":"https://kokkai.ndl.go.jp/txt/109104816X01119800514/7"},{"date":"1980-02-20","speaker":"田中美智子","count":10,"url":"https://kokkai.ndl.go.jp/txt/109105261X01519800220/4"}]},{"word":"財政再建","rank":16,"count":2846,"lift":4.560047,"source_candidates":[{"date":"1980-02-14","speaker":"水野正一","count":40,"url":"https://kokkai.ndl.go.jp/txt/109105262X00219800214/35"},{"date":"1980-02-13","speaker":"佐藤進","count":20,"url":"https://kokkai.ndl.go.jp/txt/109105262X00119800213/4"},{"date":"1980-02-19","speaker":"古川雅司","count":15,"url":"https://kokkai.ndl.go.jp/txt/109105254X00719800219/14"}]},{"word":"郵政","rank":18,"count":6553,"lift":2.343337,"source_candidates":[{"date":"1980-11-05","speaker":"大森昭","count":19,"url":"https://kokkai.ndl.go.jp/txt/109315254X00619801105/6"},{"date":"1980-11-12","speaker":"蛯名保彦","count":19,"url":"https://kokkai.ndl.go.jp/txt/109314821X00119801112/3"},{"date":"1980-04-22","speaker":"山田英介","count":16,"url":"https://kokkai.ndl.go.jp/txt/109105254X02019800422/25"}]},{"word":"行政改革","rank":19,"count":3039,"lift":3.688258,"source_candidates":[{"date":"1980-11-04","speaker":"片岡寛光","count":26,"url":"https://kokkai.ndl.go.jp/txt/109314889X00419801104/2"},{"date":"1980-11-06","speaker":"岩垂寿喜男","count":19,"url":"https://kokkai.ndl.go.jp/txt/109305254X01219801106/16"},{"date":"1980-11-14","speaker":"野田哲","count":18,"url":"https://kokkai.ndl.go.jp/txt/109315254X00919801114/5"}]},{"word":"郵便","rank":22,"count":4082,"lift":2.749031,"source_candidates":[{"date":"1980-11-12","speaker":"伊奈幸子","count":28,"url":"https://kokkai.ndl.go.jp/txt/109314821X00119801112/9"},{"date":"1980-04-22","speaker":"武部文","count":27,"url":"https://kokkai.ndl.go.jp/txt/109105254X02019800422/19"},{"date":"1980-10-30","speaker":"竹内勝彦","count":23,"url":"https://kokkai.ndl.go.jp/txt/109305254X01019801030/22"}]},{"word":"郵政省","rank":31,"count":3512,"lift":2.615503,"source_candidates":[{"date":"1980-10-16","speaker":"米田東吾","count":10,"url":"https://kokkai.ndl.go.jp/txt/109304816X00219801016/88"},{"date":"1980-11-20","speaker":"赤桐操","count":9,"url":"https://kokkai.ndl.go.jp/txt/109314816X00719801120/284"},{"date":"1980-03-05","speaker":"森中守義","count":8,"url":"https://kokkai.ndl.go.jp/txt/109104816X00119800305/58"}]},{"word":"国債","rank":33,"count":4370,"lift":2.228044,"source_candidates":[{"date":"1980-04-09","speaker":"柴田弘","count":34,"url":"https://kokkai.ndl.go.jp/txt/109104629X02219800409/156"},{"date":"1980-04-17","speaker":"島田琢郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/109105254X01819800417/17"},{"date":"1980-04-18","speaker":"関正彦","count":33,"url":"https://kokkai.ndl.go.jp/txt/109114629X01219800418/2"}]},{"word":"原価","rank":72,"count":1858,"lift":2.783399,"source_candidates":[{"date":"1980-02-28","speaker":"向坂正男","count":28,"url":"https://kokkai.ndl.go.jp/txt/109105063X00619800228/12"},{"date":"1980-03-28","speaker":"堀昌雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/109104629X01719800328/9"},{"date":"1980-10-22","speaker":"澤田茂生","count":10,"url":"https://kokkai.ndl.go.jp/txt/109304816X00319801022/208"}]},{"word":"郵便事業","rank":83,"count":873,"lift":4.691911,"source_candidates":[{"date":"1980-11-05","speaker":"大森昭","count":17,"url":"https://kokkai.ndl.go.jp/txt/109315254X00619801105/6"},{"date":"1980-04-22","speaker":"山田英介","count":14,"url":"https://kokkai.ndl.go.jp/txt/109105254X02019800422/25"},{"date":"1980-10-29","speaker":"堀之内久男","count":13,"url":"https://kokkai.ndl.go.jp/txt/109304816X00519801029/393"}]},{"word":"郵便料金","rank":93,"count":760,"lift":4.873887,"source_candidates":[{"date":"1980-10-24","speaker":"大儀見薫","count":12,"url":"https://kokkai.ndl.go.jp/txt/109304821X00119801024/8"},{"date":"1980-10-30","speaker":"近藤豊","count":11,"url":"https://kokkai.ndl.go.jp/txt/109305254X01019801030/24"},{"date":"1980-04-22","speaker":"塩田晋","count":10,"url":"https://kokkai.ndl.go.jp/txt/109105254X02019800422/30"}]}],"sources":[{"label":"国会会議録・「KDD」の代表発言候補（1980-04-17 伊賀定盛）","url":"https://kokkai.ndl.go.jp/txt/109104889X01119800417/59","kind":"related_record"},{"label":"国会会議録・「財政再建」の代表発言候補（1980-02-14 水野正一）","url":"https://kokkai.ndl.go.jp/txt/109105262X00219800214/35","kind":"related_record"}]},{"title":"農地と都市の暮らし","body":"農住組合法の制定など、都市周辺での農地・住宅の利用を調整する制度が議論された。冷害や転作、農家の経営と並び、都市化に伴う土地問題が続いた。","ranked_words":[{"word":"宅地","rank":14,"count":3428,"lift":3.891234,"source_candidates":[{"date":"1980-10-17","speaker":"鳥居一雄","count":23,"url":"https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"},{"date":"1980-10-29","speaker":"原田立","count":22,"url":"https://kokkai.ndl.go.jp/txt/109315254X00519801029/19"},{"date":"1980-03-24","speaker":"渡辺栄一","count":18,"url":"https://kokkai.ndl.go.jp/txt/109115261X01419800324/450"}]},{"word":"再開発","rank":24,"count":1804,"lift":5.130511,"source_candidates":[{"date":"1980-05-13","speaker":"升本達夫","count":28,"url":"https://kokkai.ndl.go.jp/txt/109114149X01319800513/109"},{"date":"1980-04-25","speaker":"瀬崎博義","count":25,"url":"https://kokkai.ndl.go.jp/txt/109104149X01419800425/49"},{"date":"1980-04-18","speaker":"升本達夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/109104149X01219800418/137"}]},{"word":"農住","rank":32,"count":982,"lift":9.641755,"source_candidates":[{"date":"1980-10-17","speaker":"鳥居一雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"},{"date":"1980-10-29","speaker":"木間章","count":9,"url":"https://kokkai.ndl.go.jp/txt/109304149X00519801029/4"},{"date":"1980-11-06","speaker":"山岡一男","count":9,"url":"https://kokkai.ndl.go.jp/txt/109314149X00319801106/118"}]},{"word":"農業委員会","rank":35,"count":1337,"lift":5.324892,"source_candidates":[{"date":"1980-04-16","speaker":"松浦昭","count":13,"url":"https://kokkai.ndl.go.jp/txt/109105007X01919800416/181"},{"date":"1980-04-23","speaker":"芳賀貢","count":13,"url":"https://kokkai.ndl.go.jp/txt/109105007X02319800423/90"},{"date":"1980-05-13","speaker":"原田立","count":12,"url":"https://kokkai.ndl.go.jp/txt/109115007X01119800513/299"}]},{"word":"農地","rank":46,"count":4852,"lift":1.960681,"source_candidates":[{"date":"1980-03-12","speaker":"岩田規久男","count":25,"url":"https://kokkai.ndl.go.jp/txt/109104629X01219800312/18"},{"date":"1980-04-18","speaker":"山口巖","count":22,"url":"https://kokkai.ndl.go.jp/txt/109105007X02119800418/10"},{"date":"1980-11-06","speaker":"谷本たかし","count":22,"url":"https://kokkai.ndl.go.jp/txt/109305007X00519801106/13"}]},{"word":"農用地","rank":47,"count":1104,"lift":5.543524,"source_candidates":[{"date":"1980-04-09","speaker":"杉山克己","count":41,"url":"https://kokkai.ndl.go.jp/txt/109105007X01719800409/4"},{"date":"1980-05-06","speaker":"武藤嘉文","count":18,"url":"https://kokkai.ndl.go.jp/txt/109115007X00919800506/5"},{"date":"1980-04-24","speaker":"稲富稜人","count":12,"url":"https://kokkai.ndl.go.jp/txt/109105007X02419800424/31"}]},{"word":"転作","rank":62,"count":1213,"lift":4.269976,"source_candidates":[{"date":"1980-11-26","speaker":"二瓶博","count":15,"url":"https://kokkai.ndl.go.jp/txt/109305007X00819801126/4"},{"date":"1980-11-27","speaker":"二瓶博","count":15,"url":"https://kokkai.ndl.go.jp/txt/109315007X00719801127/4"},{"date":"1980-04-16","speaker":"二瓶博","count":12,"url":"https://kokkai.ndl.go.jp/txt/109105007X01919800416/13"}]},{"word":"農住組合","rank":78,"count":615,"lift":7.591664,"source_candidates":[{"date":"1980-10-17","speaker":"原健三郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/109305254X00619801017/10"},{"date":"1980-10-29","speaker":"村岡兼造","count":8,"url":"https://kokkai.ndl.go.jp/txt/109304149X00519801029/11"},{"date":"1980-10-29","speaker":"原健三郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/109315254X00519801029/12"}]},{"word":"冷害","rank":87,"count":1181,"lift":3.39377,"source_candidates":[{"date":"1980-10-22","speaker":"小川国彦","count":19,"url":"https://kokkai.ndl.go.jp/txt/109305007X00219801022/2"},{"date":"1980-10-23","speaker":"小川国彦","count":19,"url":"https://kokkai.ndl.go.jp/txt/109315007X00319801023/197"},{"date":"1980-10-16","speaker":"下田京子","count":12,"url":"https://kokkai.ndl.go.jp/txt/109315007X00219801016/184"}]},{"word":"市街化区域","rank":95,"count":1171,"lift":3.214403,"source_candidates":[{"date":"1980-10-17","speaker":"鳥居一雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"},{"date":"1980-10-22","speaker":"山岡一男","count":11,"url":"https://kokkai.ndl.go.jp/txt/109304149X00319801022/326"},{"date":"1980-10-24","speaker":"瀬崎博義","count":9,"url":"https://kokkai.ndl.go.jp/txt/109304149X00419801024/188"}]}],"sources":[{"label":"国会会議録・「宅地」の代表発言候補（1980-10-17 鳥居一雄）","url":"https://kokkai.ndl.go.jp/txt/109305254X00619801017/17","kind":"related_record"},{"label":"国会会議録・「再開発」の代表発言候補（1980-05-13 升本達夫）","url":"https://kokkai.ndl.go.jp/txt/109114149X01319800513/109","kind":"related_record"}]}],"remaining_review_words":[{"word":"物価","rank":8,"count":9506,"lift":2.538262,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"値上げ","rank":9,"count":6479,"lift":3.223665,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ソ連","rank":11,"count":5394,"lift":3.024191,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大平","rank":12,"count":1982,"lift":8.113652,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"投棄","rank":13,"count":2041,"lift":7.349134,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"むつ","rank":20,"count":2024,"lift":5.289726,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"放送大学","rank":21,"count":1952,"lift":5.511368,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共済","rank":23,"count":3171,"lift":3.175579,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"原子力","rank":26,"count":6103,"lift":2.087731,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"開発","rank":27,"count":13134,"lift":1.595114,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛","rank":29,"count":9983,"lift":1.69114,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"見通し","rank":30,"count":6911,"lift":1.903899,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"消費者物価","rank":34,"count":1611,"lift":4.592951,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"指導","rank":36,"count":12818,"lift":1.513591,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"利用増進","rank":37,"count":829,"lift":10.773021,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"供給","rank":38,"count":5865,"lift":1.899887,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"海洋","rank":39,"count":2691,"lift":2.722433,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"税理士","rank":40,"count":1203,"lift":5.60124,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ヘクタール","rank":41,"count":2902,"lift":2.596597,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ガス","rank":42,"count":3579,"lift":2.288492,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人質","rank":43,"count":1002,"lift":6.646349,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"法人","rank":44,"count":7278,"lift":1.706923,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"沿道","rank":45,"count":726,"lift":11.29988,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"事業団","rank":48,"count":3798,"lift":2.143355,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"需給","rank":49,"count":3673,"lift":2.171461,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改定","rank":50,"count":4090,"lift":2.057529,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"姿勢","rank":51,"count":5260,"lift":1.848323,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大来","rank":52,"count":697,"lift":9.889132,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中期業務見積もり","rank":55,"count":741,"lift":8.790419,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"情勢","rank":56,"count":6723,"lift":1.683685,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"海洋投棄","rank":57,"count":813,"lift":7.382212,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"穀物","rank":60,"count":960,"lift":5.719416,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"収支","rank":61,"count":3557,"lift":2.080522,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"浜田","rank":64,"count":784,"lift":7.109722,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農家","rank":65,"count":5407,"lift":1.755212,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"脅威","rank":66,"count":1679,"lift":3.12913,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"見積もり","rank":67,"count":1495,"lift":3.38822,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通産","rank":68,"count":6549,"lift":1.634768,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地区","rank":70,"count":4484,"lift":1.8296,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"対処","rank":71,"count":5347,"lift":1.725135,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"電力","rank":73,"count":4080,"lift":1.879478,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"キロワット","rank":74,"count":1160,"lift":3.794544,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"学級","rank":75,"count":1732,"lift":2.765304,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"寡婦","rank":76,"count":660,"lift":7.222712,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"バーレル","rank":77,"count":723,"lift":6.300893,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"卸売り物価","rank":79,"count":976,"lift":4.247811,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地価","rank":81,"count":1958,"lift":2.492867,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"定年","rank":82,"count":1339,"lift":3.180895,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"身体障害者","rank":84,"count":1158,"lift":3.545983,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"トン数","rank":86,"count":778,"lift":5.109669,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"遺族年金","rank":88,"count":792,"lift":4.975695,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"引き上げ","rank":90,"count":3990,"lift":1.758822,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛計画","rank":91,"count":950,"lift":3.895116,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"卸売り","rank":92,"count":1173,"lift":3.255675,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再開発事業","rank":94,"count":614,"lift":6.239764,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"明日香村","rank":96,"count":781,"lift":4.609163,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"上昇","rank":97,"count":2785,"lift":1.973003,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"労災","rank":98,"count":983,"lift":3.667579,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"物価対策","rank":99,"count":1015,"lift":3.552753,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"電源開発促進","rank":100,"count":493,"lift":8.322227,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":40,"remaining":60}}
+{
+  "year": 1980,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "石油依存からの脱却、国鉄再建と地方の暮らし",
+  "summary": "イラン・エネルギー・石油が上位3語。石油代替技術、国鉄の赤字、KDD疑惑、都市農地と住宅の問題から社会の転換をたどる。",
+  "period": {
+    "from": "1980-01-01",
+    "until": "1980-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "石油を買うだけの国から技術を育てる国へ",
+      "body": "1979年のイラン革命に続き、1980年にはイラン・イラク戦争が始まった。中東情勢によって国内の燃料費や電力の供給が左右される状況が続き、イランが1位、エネルギーが2位、石油が3位を占めた。石油危機を二度経験した日本は、消費を抑える省エネルギーと、石油以外の選択肢を増やす政策を本格的に組み合わせた。\n\n5月、石油代替エネルギーの開発及び導入の促進に関する法律が制定された。石炭や地熱などを利用する技術への投資を進めるため、石炭鉱業合理化事業団を改組して新エネルギー総合開発機構（NEDO）が設立された。原油を調達し備蓄するだけでなく、長期的には日本が自前で技術を開発するという方向が明確になった。",
+      "ranked_words": [
+        {
+          "word": "イラン",
+          "rank": 1,
+          "count": 4395,
+          "lift": 13.603071,
+          "source_candidates": [
+            {
+              "date": "1980-05-13",
+              "speaker": "榊利夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/18"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "生田豊朗",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"
+            },
+            {
+              "date": "1980-04-24",
+              "speaker": "千葉一夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109113968X00719800424/137"
+            }
+          ]
+        },
+        {
+          "word": "エネルギー",
+          "rank": 2,
+          "count": 10373,
+          "lift": 3.596591,
+          "source_candidates": [
+            {
+              "date": "1980-02-22",
+              "speaker": "古田徳昌",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"
+            },
+            {
+              "date": "1980-03-26",
+              "speaker": "槌屋治紀",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/109103913X00519800326/4"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "鎌田勲",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 3,
+          "count": 9567,
+          "lift": 3.862535,
+          "source_candidates": [
+            {
+              "date": "1980-11-26",
+              "speaker": "生田豊朗",
+              "count": 86,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"
+            },
+            {
+              "date": "1980-11-27",
+              "speaker": "永山時雄",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/109305063X00719801127/2"
+            },
+            {
+              "date": "1980-02-29",
+              "speaker": "笠井章弘",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00319800229/7"
+            }
+          ]
+        },
+        {
+          "word": "代替エネルギー",
+          "rank": 7,
+          "count": 2225,
+          "lift": 13.584134,
+          "source_candidates": [
+            {
+              "date": "1980-02-22",
+              "speaker": "古田徳昌",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "鎌田勲",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"
+            },
+            {
+              "date": "1980-04-02",
+              "speaker": "佐々木義武",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"
+            }
+          ]
+        },
+        {
+          "word": "代替",
+          "rank": 17,
+          "count": 3010,
+          "lift": 4.20785,
+          "source_candidates": [
+            {
+              "date": "1980-02-22",
+              "speaker": "古田徳昌",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "鎌田勲",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"
+            },
+            {
+              "date": "1980-04-02",
+              "speaker": "佐々木義武",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"
+            }
+          ]
+        },
+        {
+          "word": "原油",
+          "rank": 25,
+          "count": 2183,
+          "lift": 4.162279,
+          "source_candidates": [
+            {
+              "date": "1980-03-19",
+              "speaker": "高垣節夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00419800319/5"
+            },
+            {
+              "date": "1980-02-29",
+              "speaker": "村田富二郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00319800229/9"
+            },
+            {
+              "date": "1980-02-06",
+              "speaker": "平岩外四",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/4"
+            }
+          ]
+        },
+        {
+          "word": "開発",
+          "rank": 27,
+          "count": 13134,
+          "lift": 1.595114,
+          "source_candidates": [
+            {
+              "date": "1980-04-22",
+              "speaker": "森芳太郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00319800422/4"
+            },
+            {
+              "date": "1980-02-22",
+              "speaker": "古田徳昌",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"
+            },
+            {
+              "date": "1980-03-19",
+              "speaker": "森芳太郎",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00419800319/9"
+            }
+          ]
+        },
+        {
+          "word": "供給",
+          "rank": 38,
+          "count": 5865,
+          "lift": 1.899887,
+          "source_candidates": [
+            {
+              "date": "1980-02-06",
+              "speaker": "平岩外四",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/4"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "生田豊朗",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00319800422/6"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "生田豊朗",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"
+            }
+          ]
+        },
+        {
+          "word": "事業団",
+          "rank": 48,
+          "count": 3798,
+          "lift": 2.143355,
+          "source_candidates": [
+            {
+              "date": "1980-04-10",
+              "speaker": "左近友三郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109114461X00519800410/111"
+            },
+            {
+              "date": "1980-03-19",
+              "speaker": "佐々木義武",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X00819800319/198"
+            },
+            {
+              "date": "1980-04-17",
+              "speaker": "吉田正雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109114461X00619800417/23"
+            }
+          ]
+        },
+        {
+          "word": "石炭",
+          "rank": 53,
+          "count": 4678,
+          "lift": 1.905647,
+          "source_candidates": [
+            {
+              "date": "1980-03-19",
+              "speaker": "木村友三",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00419800319/7"
+            },
+            {
+              "date": "1980-02-29",
+              "speaker": "村田富二郎",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00319800229/9"
+            },
+            {
+              "date": "1980-03-26",
+              "speaker": "山村禮次郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/109103913X00519800326/98"
+            }
+          ]
+        },
+        {
+          "word": "地熱",
+          "rank": 54,
+          "count": 899,
+          "lift": 6.560495,
+          "source_candidates": [
+            {
+              "date": "1980-03-19",
+              "speaker": "森芳太郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00419800319/9"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "森芳太郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00319800422/4"
+            },
+            {
+              "date": "1980-02-22",
+              "speaker": "岩動道行",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/64"
+            }
+          ]
+        },
+        {
+          "word": "省エネルギー",
+          "rank": 58,
+          "count": 1108,
+          "lift": 4.866343,
+          "source_candidates": [
+            {
+              "date": "1980-11-26",
+              "speaker": "鎌田勲",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/4"
+            },
+            {
+              "date": "1980-10-31",
+              "speaker": "児玉清隆",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109304461X00419801031/9"
+            },
+            {
+              "date": "1980-02-22",
+              "speaker": "森隆禧",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/12"
+            }
+          ]
+        },
+        {
+          "word": "石油代替エネルギー",
+          "rank": 59,
+          "count": 816,
+          "lift": 7.180545,
+          "source_candidates": [
+            {
+              "date": "1980-04-02",
+              "speaker": "佐々木義武",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X01319800402/174"
+            },
+            {
+              "date": "1980-05-07",
+              "speaker": "佐々木義武",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00519800507/6"
+            },
+            {
+              "date": "1980-03-28",
+              "speaker": "佐々木義武",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X01419800328/7"
+            }
+          ]
+        },
+        {
+          "word": "備蓄",
+          "rank": 63,
+          "count": 1871,
+          "lift": 2.951878,
+          "source_candidates": [
+            {
+              "date": "1980-04-09",
+              "speaker": "森山信吾",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X01519800409/183"
+            },
+            {
+              "date": "1980-11-12",
+              "speaker": "川原新次郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109313809X00419801112/42"
+            },
+            {
+              "date": "1980-04-16",
+              "speaker": "志賀学",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00119800416/234"
+            }
+          ]
+        },
+        {
+          "word": "電力",
+          "rank": 73,
+          "count": 4080,
+          "lift": 1.879478,
+          "source_candidates": [
+            {
+              "date": "1980-01-31",
+              "speaker": "古波津清昇",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109105063X00319800131/6"
+            },
+            {
+              "date": "1980-02-06",
+              "speaker": "平岩外四",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/4"
+            },
+            {
+              "date": "1980-02-28",
+              "speaker": "福田勝",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109105063X00619800228/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "NEDO・40年史（設立の経緯）",
+          "url": "https://www.nedo.go.jp/library/NEDO40th_ebook/pageindices/index55.html",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・外交青書1981年版（1980年年表）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1981/s56-nenpyou-3.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「イラン」の代表発言候補（1980-05-13 榊利夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/18",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「エネルギー」の代表発言候補（1980-02-22 古田徳昌）",
+          "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "赤字の鉄道と地方交通線",
+      "body": "国鉄が5位、料金が6位、再建が10位。自動車や航空機の普及で旅客も貨物も他の輸送手段へ移り、国鉄の経営は悪化していた。その一方、地方では鉄道路線が通学や通院、買い物を支えていた。赤字路線を廃止しても、そこに住む人の移動の必要はなくならない。\n\nこの年に国鉄再建法が成立した。輸送密度などに基づき地方交通線を選び、その中で特に輸送量が少ない路線についてバスなどへの転換を進める枠組みが作られた。赤字を減らし経営の改善を図る側と、地方交通を維持したい自治体や住民との調整が不可欠だった。国鉄を経営としてどう立て直すかという問題が、地方の生活をどこまで公共サービスで支えるかという問いに広がっていた。",
+      "ranked_words": [
+        {
+          "word": "国鉄",
+          "rank": 5,
+          "count": 10964,
+          "lift": 2.708867,
+          "source_candidates": [
+            {
+              "date": "1980-10-31",
+              "speaker": "永縄悦司",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00819801031/102"
+            },
+            {
+              "date": "1980-04-18",
+              "speaker": "四ツ谷光子",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X01919800418/32"
+            },
+            {
+              "date": "1980-11-04",
+              "speaker": "三浦久",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01119801104/11"
+            }
+          ]
+        },
+        {
+          "word": "料金",
+          "rank": 6,
+          "count": 8358,
+          "lift": 2.908205,
+          "source_candidates": [
+            {
+              "date": "1980-02-06",
+              "speaker": "安西浩",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/6"
+            },
+            {
+              "date": "1980-11-12",
+              "speaker": "佐藤昌一郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109314821X00119801112/11"
+            },
+            {
+              "date": "1980-10-30",
+              "speaker": "近藤豊",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01019801030/24"
+            }
+          ]
+        },
+        {
+          "word": "再建",
+          "rank": 10,
+          "count": 6573,
+          "lift": 3.083741,
+          "source_candidates": [
+            {
+              "date": "1980-02-14",
+              "speaker": "水野正一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109105262X00219800214/35"
+            },
+            {
+              "date": "1980-10-23",
+              "speaker": "土井厚",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109303856X00119801023/6"
+            },
+            {
+              "date": "1980-04-25",
+              "speaker": "久保三郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109103830X01419800425/2"
+            }
+          ]
+        },
+        {
+          "word": "地方交通",
+          "rank": 15,
+          "count": 1669,
+          "lift": 9.606827,
+          "source_candidates": [
+            {
+              "date": "1980-10-31",
+              "speaker": "早川泰正",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00819801031/36"
+            },
+            {
+              "date": "1980-11-27",
+              "speaker": "目黒今朝次郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109313830X01019801127/124"
+            },
+            {
+              "date": "1980-10-24",
+              "speaker": "雨宮義直",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00619801024/7"
+            }
+          ]
+        },
+        {
+          "word": "交通",
+          "rank": 28,
+          "count": 6658,
+          "lift": 1.943418,
+          "source_candidates": [
+            {
+              "date": "1980-10-31",
+              "speaker": "早川泰正",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00819801031/36"
+            },
+            {
+              "date": "1980-11-27",
+              "speaker": "目黒今朝次郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109313830X01019801127/124"
+            },
+            {
+              "date": "1980-10-24",
+              "speaker": "久保三郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00619801024/2"
+            }
+          ]
+        },
+        {
+          "word": "赤字",
+          "rank": 69,
+          "count": 5523,
+          "lift": 1.71754,
+          "source_candidates": [
+            {
+              "date": "1980-10-22",
+              "speaker": "三浦久",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00519801022/93"
+            },
+            {
+              "date": "1980-10-24",
+              "speaker": "三浦久",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109303830X00619801024/62"
+            },
+            {
+              "date": "1980-11-04",
+              "speaker": "三浦久",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01119801104/11"
+            }
+          ]
+        },
+        {
+          "word": "バス",
+          "rank": 89,
+          "count": 2001,
+          "lift": 2.366952,
+          "source_candidates": [
+            {
+              "date": "1980-11-27",
+              "speaker": "目黒今朝次郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109313830X01019801127/13"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "高木文雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109304199X00319801029/156"
+            },
+            {
+              "date": "1980-11-18",
+              "speaker": "塩川正十郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109313830X00719801118/82"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・国鉄地方交通線の路線見直しの経緯",
+          "url": "https://www.mlit.go.jp/policy/shingikai/content/001517301.pdf#page=13",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「国鉄」の代表発言候補（1980-10-31 永縄悦司）",
+          "url": "https://kokkai.ndl.go.jp/txt/109303830X00819801031/102",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「料金」の代表発言候補（1980-02-06 安西浩）",
+          "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "国際通信を担ったKDDと監督官庁",
+      "body": "4位のKDDは国際電信電話株式会社の略称である。当時、日本と海外を結ぶ通信事業を担う特別な会社だった。前年から経営陣による会社資金の使途や接待、監督官庁との関係をめぐる問題が表面化し、この年は刑事事件へと発展した。\n\n4月15日の衆議院内閣委員会では、商品券や海外での接待に関する報道を受け、中路雅弘議員が警察側に捜査の状況を質問した。警察側は疑惑全体の解明を進めていると答弁した。郵政省と事業会社の関係が問題になる一方、郵便事業の経営や郵便料金も議題に上がった。公共料金を取り扱う事業には、費用の妥当性と監督の公正さの両方が求められていた。",
+      "ranked_words": [
+        {
+          "word": "KDD",
+          "rank": 4,
+          "count": 2692,
+          "lift": 15.452562,
+          "source_candidates": [
+            {
+              "date": "1980-04-17",
+              "speaker": "伊賀定盛",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109104889X01119800417/59"
+            },
+            {
+              "date": "1980-05-14",
+              "speaker": "中平和水",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109104816X01119800514/7"
+            },
+            {
+              "date": "1980-02-20",
+              "speaker": "田中美智子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109105261X01519800220/4"
+            }
+          ]
+        },
+        {
+          "word": "料金",
+          "rank": 6,
+          "count": 8358,
+          "lift": 2.908205,
+          "source_candidates": [
+            {
+              "date": "1980-02-06",
+              "speaker": "安西浩",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/6"
+            },
+            {
+              "date": "1980-11-12",
+              "speaker": "佐藤昌一郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109314821X00119801112/11"
+            },
+            {
+              "date": "1980-10-30",
+              "speaker": "近藤豊",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01019801030/24"
+            }
+          ]
+        },
+        {
+          "word": "郵政",
+          "rank": 18,
+          "count": 6553,
+          "lift": 2.343337,
+          "source_candidates": [
+            {
+              "date": "1980-11-05",
+              "speaker": "大森昭",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00619801105/6"
+            },
+            {
+              "date": "1980-11-12",
+              "speaker": "蛯名保彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109314821X00119801112/3"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "山田英介",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02019800422/25"
+            }
+          ]
+        },
+        {
+          "word": "郵便",
+          "rank": 22,
+          "count": 4082,
+          "lift": 2.749031,
+          "source_candidates": [
+            {
+              "date": "1980-11-12",
+              "speaker": "伊奈幸子",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/109314821X00119801112/9"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "武部文",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02019800422/19"
+            },
+            {
+              "date": "1980-10-30",
+              "speaker": "竹内勝彦",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01019801030/22"
+            }
+          ]
+        },
+        {
+          "word": "郵政省",
+          "rank": 31,
+          "count": 3512,
+          "lift": 2.615503,
+          "source_candidates": [
+            {
+              "date": "1980-10-16",
+              "speaker": "米田東吾",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109304816X00219801016/88"
+            },
+            {
+              "date": "1980-11-20",
+              "speaker": "赤桐操",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109314816X00719801120/284"
+            },
+            {
+              "date": "1980-03-05",
+              "speaker": "森中守義",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109104816X00119800305/58"
+            }
+          ]
+        },
+        {
+          "word": "公共料金",
+          "rank": 80,
+          "count": 1388,
+          "lift": 3.119284,
+          "source_candidates": [
+            {
+              "date": "1980-05-14",
+              "speaker": "道正友",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109115061X00619800514/3"
+            },
+            {
+              "date": "1980-01-30",
+              "speaker": "鈴木一弘",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109115254X00419800130/2"
+            },
+            {
+              "date": "1980-03-03",
+              "speaker": "武部文",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109105261X01819800303/12"
+            }
+          ]
+        },
+        {
+          "word": "郵便事業",
+          "rank": 83,
+          "count": 873,
+          "lift": 4.691911,
+          "source_candidates": [
+            {
+              "date": "1980-11-05",
+              "speaker": "大森昭",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00619801105/6"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "山田英介",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02019800422/25"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "堀之内久男",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109304816X00519801029/393"
+            }
+          ]
+        },
+        {
+          "word": "郵便料金",
+          "rank": 93,
+          "count": 760,
+          "lift": 4.873887,
+          "source_candidates": [
+            {
+              "date": "1980-10-24",
+              "speaker": "大儀見薫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109304821X00119801024/8"
+            },
+            {
+              "date": "1980-10-30",
+              "speaker": "近藤豊",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01019801030/24"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "塩田晋",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02019800422/30"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・KDD疑惑と郵政関係職員（4月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=109104889X01019800415&spkNum=95",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・KDD事件の捜査（4月24日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=109115206X00719800424&spkNum=3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「KDD」の代表発言候補（1980-04-17 伊賀定盛）",
+          "url": "https://kokkai.ndl.go.jp/txt/109104889X01119800417/59",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「料金」の代表発言候補（1980-02-06 安西浩）",
+          "url": "https://kokkai.ndl.go.jp/txt/109115061X00219800206/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "農地を宅地に変えるという選択",
+      "body": "大都市周辺では住宅需要が増える一方、市街化区域の中にも農家が耕作を続ける農地が多く存在した。無計画に住宅を建てると道路や上下水道などの整備が追いつかず、農業を続けたい農家にも影響した。宅地が14位、再開発が24位、農住が32位、農地が46位となった。\n\n1980年に農住組合法が成立し、土地所有者が農住組合をつくり、計画的に宅地を整備する仕組みが設けられた。農家が土地をどう活用し、都市の住宅需要にどう応えるのかが課題だった。同じ年には冷害や米の生産調整に伴う転作も議題となり、都市と農村の双方で農業経営のあり方が問われた。",
+      "ranked_words": [
+        {
+          "word": "宅地",
+          "rank": 14,
+          "count": 3428,
+          "lift": 3.891234,
+          "source_candidates": [
+            {
+              "date": "1980-10-17",
+              "speaker": "鳥居一雄",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "原田立",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00519801029/19"
+            },
+            {
+              "date": "1980-03-24",
+              "speaker": "渡辺栄一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109115261X01419800324/450"
+            }
+          ]
+        },
+        {
+          "word": "再開発",
+          "rank": 24,
+          "count": 1804,
+          "lift": 5.130511,
+          "source_candidates": [
+            {
+              "date": "1980-05-13",
+              "speaker": "升本達夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/109114149X01319800513/109"
+            },
+            {
+              "date": "1980-04-25",
+              "speaker": "瀬崎博義",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109104149X01419800425/49"
+            },
+            {
+              "date": "1980-04-18",
+              "speaker": "升本達夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109104149X01219800418/137"
+            }
+          ]
+        },
+        {
+          "word": "開発",
+          "rank": 27,
+          "count": 13134,
+          "lift": 1.595114,
+          "source_candidates": [
+            {
+              "date": "1980-04-22",
+              "speaker": "森芳太郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00319800422/4"
+            },
+            {
+              "date": "1980-02-22",
+              "speaker": "古田徳昌",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00219800222/6"
+            },
+            {
+              "date": "1980-03-19",
+              "speaker": "森芳太郎",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/109113809X00419800319/9"
+            }
+          ]
+        },
+        {
+          "word": "農住",
+          "rank": 32,
+          "count": 982,
+          "lift": 9.641755,
+          "source_candidates": [
+            {
+              "date": "1980-10-17",
+              "speaker": "鳥居一雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "木間章",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109304149X00519801029/4"
+            },
+            {
+              "date": "1980-11-06",
+              "speaker": "山岡一男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109314149X00319801106/118"
+            }
+          ]
+        },
+        {
+          "word": "農地",
+          "rank": 46,
+          "count": 4852,
+          "lift": 1.960681,
+          "source_candidates": [
+            {
+              "date": "1980-03-12",
+              "speaker": "岩田規久男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109104629X01219800312/18"
+            },
+            {
+              "date": "1980-04-18",
+              "speaker": "山口巖",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109105007X02119800418/10"
+            },
+            {
+              "date": "1980-11-06",
+              "speaker": "谷本たかし",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109305007X00519801106/13"
+            }
+          ]
+        },
+        {
+          "word": "転作",
+          "rank": 62,
+          "count": 1213,
+          "lift": 4.269976,
+          "source_candidates": [
+            {
+              "date": "1980-11-26",
+              "speaker": "二瓶博",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109305007X00819801126/4"
+            },
+            {
+              "date": "1980-11-27",
+              "speaker": "二瓶博",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109315007X00719801127/4"
+            },
+            {
+              "date": "1980-04-16",
+              "speaker": "二瓶博",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109105007X01919800416/13"
+            }
+          ]
+        },
+        {
+          "word": "農家",
+          "rank": 65,
+          "count": 5407,
+          "lift": 1.755212,
+          "source_candidates": [
+            {
+              "date": "1980-05-06",
+              "speaker": "梶井功",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109115007X00919800506/32"
+            },
+            {
+              "date": "1980-04-17",
+              "speaker": "阿部昭吾",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109105007X02019800417/12"
+            },
+            {
+              "date": "1980-03-18",
+              "speaker": "松浦昭",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109105007X00919800318/2"
+            }
+          ]
+        },
+        {
+          "word": "農住組合",
+          "rank": 78,
+          "count": 615,
+          "lift": 7.591664,
+          "source_candidates": [
+            {
+              "date": "1980-10-17",
+              "speaker": "原健三郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X00619801017/10"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "村岡兼造",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109304149X00519801029/11"
+            },
+            {
+              "date": "1980-10-29",
+              "speaker": "原健三郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00519801029/12"
+            }
+          ]
+        },
+        {
+          "word": "冷害",
+          "rank": 87,
+          "count": 1181,
+          "lift": 3.39377,
+          "source_candidates": [
+            {
+              "date": "1980-10-22",
+              "speaker": "小川国彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109305007X00219801022/2"
+            },
+            {
+              "date": "1980-10-23",
+              "speaker": "小川国彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109315007X00319801023/197"
+            },
+            {
+              "date": "1980-10-16",
+              "speaker": "下田京子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109315007X00219801016/184"
+            }
+          ]
+        },
+        {
+          "word": "市街化区域",
+          "rank": 95,
+          "count": 1171,
+          "lift": 3.214403,
+          "source_candidates": [
+            {
+              "date": "1980-10-17",
+              "speaker": "鳥居一雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X00619801017/17"
+            },
+            {
+              "date": "1980-10-22",
+              "speaker": "山岡一男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109304149X00319801022/326"
+            },
+            {
+              "date": "1980-10-24",
+              "speaker": "瀬崎博義",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109304149X00419801024/188"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・農住組合法案（10月30日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=109305254X01019801030",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「宅地」の代表発言候補（1980-10-17 鳥居一雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/109305254X00619801017/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「再開発」の代表発言候補（1980-05-13 升本達夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/109114149X01319800513/109",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "経済危機と冷戦下の財政",
+      "body": "財政再建が16位、行政改革が19位、国債が33位。石油危機後の経済低迷を受け、物価対策や公共サービスを維持しながら歳出を抑えることが困難になっていた。大平首相の死去後、鈴木善幸内閣が発足し、行政改革を大きな政策課題として引き継いだ。\n\n外交では前年末のソ連によるアフガニスタンへの軍事介入や、イランでの米国大使館人質問題が続いた。エネルギー問題が中東の情勢と結びつき、防衛を含めた日本の国際的な立場も問われた。翌年の第二次臨時行政調査会発足へ、財政と行政の見直しがつながっていく。",
+      "ranked_words": [
+        {
+          "word": "イラン",
+          "rank": 1,
+          "count": 4395,
+          "lift": 13.603071,
+          "source_candidates": [
+            {
+              "date": "1980-05-13",
+              "speaker": "榊利夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/18"
+            },
+            {
+              "date": "1980-11-26",
+              "speaker": "生田豊朗",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109304476X00219801126/2"
+            },
+            {
+              "date": "1980-04-24",
+              "speaker": "千葉一夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109113968X00719800424/137"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 8,
+          "count": 9506,
+          "lift": 2.538262,
+          "source_candidates": [
+            {
+              "date": "1980-02-14",
+              "speaker": "松永嘉夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/109105262X00219800214/6"
+            },
+            {
+              "date": "1980-02-12",
+              "speaker": "正示啓次郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X00119800212/10"
+            },
+            {
+              "date": "1980-02-14",
+              "speaker": "正示啓次郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109114461X00219800214/4"
+            }
+          ]
+        },
+        {
+          "word": "再建",
+          "rank": 10,
+          "count": 6573,
+          "lift": 3.083741,
+          "source_candidates": [
+            {
+              "date": "1980-02-14",
+              "speaker": "水野正一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109105262X00219800214/35"
+            },
+            {
+              "date": "1980-10-23",
+              "speaker": "土井厚",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109303856X00119801023/6"
+            },
+            {
+              "date": "1980-04-25",
+              "speaker": "久保三郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109103830X01419800425/2"
+            }
+          ]
+        },
+        {
+          "word": "ソ連",
+          "rank": 11,
+          "count": 5394,
+          "lift": 3.024191,
+          "source_candidates": [
+            {
+              "date": "1980-11-05",
+              "speaker": "猪木正道",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/109303818X00419801105/4"
+            },
+            {
+              "date": "1980-10-31",
+              "speaker": "漆山成美",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109313817X00319801031/76"
+            },
+            {
+              "date": "1980-10-30",
+              "speaker": "武藤利昭",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109304889X00619801030/233"
+            }
+          ]
+        },
+        {
+          "word": "大平",
+          "rank": 12,
+          "count": 1982,
+          "lift": 8.113652,
+          "source_candidates": [
+            {
+              "date": "1980-07-25",
+              "speaker": "飛鳥田一雄",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/109205254X00419800725/5"
+            },
+            {
+              "date": "1980-05-16",
+              "speaker": "飛鳥田一雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02519800516/6"
+            },
+            {
+              "date": "1980-05-13",
+              "speaker": "浅井美幸",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/13"
+            }
+          ]
+        },
+        {
+          "word": "財政再建",
+          "rank": 16,
+          "count": 2846,
+          "lift": 4.560047,
+          "source_candidates": [
+            {
+              "date": "1980-02-14",
+              "speaker": "水野正一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/109105262X00219800214/35"
+            },
+            {
+              "date": "1980-02-13",
+              "speaker": "佐藤進",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109105262X00119800213/4"
+            },
+            {
+              "date": "1980-02-19",
+              "speaker": "古川雅司",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X00719800219/14"
+            }
+          ]
+        },
+        {
+          "word": "行政改革",
+          "rank": 19,
+          "count": 3039,
+          "lift": 3.688258,
+          "source_candidates": [
+            {
+              "date": "1980-11-04",
+              "speaker": "片岡寛光",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/109314889X00419801104/2"
+            },
+            {
+              "date": "1980-11-06",
+              "speaker": "岩垂寿喜男",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109305254X01219801106/16"
+            },
+            {
+              "date": "1980-11-14",
+              "speaker": "野田哲",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00919801114/5"
+            }
+          ]
+        },
+        {
+          "word": "防衛",
+          "rank": 29,
+          "count": 9983,
+          "lift": 1.69114,
+          "source_candidates": [
+            {
+              "date": "1980-04-26",
+              "speaker": "細田吉藏",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109103818X00219800426/4"
+            },
+            {
+              "date": "1980-11-07",
+              "speaker": "矢田部理",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109315254X00719801107/5"
+            },
+            {
+              "date": "1980-10-31",
+              "speaker": "白川元春",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109313817X00319801031/72"
+            }
+          ]
+        },
+        {
+          "word": "国債",
+          "rank": 33,
+          "count": 4370,
+          "lift": 2.228044,
+          "source_candidates": [
+            {
+              "date": "1980-04-09",
+              "speaker": "柴田弘",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/109104629X02219800409/156"
+            },
+            {
+              "date": "1980-04-17",
+              "speaker": "島田琢郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X01819800417/17"
+            },
+            {
+              "date": "1980-04-18",
+              "speaker": "関正彦",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109114629X01219800418/2"
+            }
+          ]
+        },
+        {
+          "word": "人質",
+          "rank": 43,
+          "count": 1002,
+          "lift": 6.646349,
+          "source_candidates": [
+            {
+              "date": "1980-05-13",
+              "speaker": "大平正芳",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/14"
+            },
+            {
+              "date": "1980-02-02",
+              "speaker": "川崎寛治",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109105261X00419800202/331"
+            },
+            {
+              "date": "1980-02-21",
+              "speaker": "高沢寅男",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109103968X00319800221/6"
+            }
+          ]
+        },
+        {
+          "word": "情勢",
+          "rank": 56,
+          "count": 6723,
+          "lift": 1.683685,
+          "source_candidates": [
+            {
+              "date": "1980-10-31",
+              "speaker": "白川元春",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109313817X00319801031/72"
+            },
+            {
+              "date": "1980-04-22",
+              "speaker": "生田豊朗",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109104509X00319800422/6"
+            },
+            {
+              "date": "1980-04-18",
+              "speaker": "澄田智",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109114629X01219800418/55"
+            }
+          ]
+        },
+        {
+          "word": "物価対策",
+          "rank": 99,
+          "count": 1015,
+          "lift": 3.552753,
+          "source_candidates": [
+            {
+              "date": "1980-10-23",
+              "speaker": "金子みつ",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109305063X00319801023/61"
+            },
+            {
+              "date": "1980-10-16",
+              "speaker": "塩田晋",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/109305063X00219801016/164"
+            },
+            {
+              "date": "1980-02-12",
+              "speaker": "正示啓次郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/109104461X00119800212/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1981年版（1980年年表）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1981/s56-nenpyou-3.htm",
+          "kind": "background"
+        },
+        {
+          "label": "経済企画庁・昭和57年年次経済報告（財政）",
+          "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je82/wp-je82-01303.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「イラン」の代表発言候補（1980-05-13 榊利夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/109105254X02419800513/18",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「物価」の代表発言候補（1980-02-14 松永嘉夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/109105262X00219800214/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "値上げ",
+      "rank": 9,
+      "count": 6479,
+      "lift": 3.223665,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "投棄",
+      "rank": 13,
+      "count": 2041,
+      "lift": 7.349134,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "むつ",
+      "rank": 20,
+      "count": 2024,
+      "lift": 5.289726,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放送大学",
+      "rank": 21,
+      "count": 1952,
+      "lift": 5.511368,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共済",
+      "rank": 23,
+      "count": 3171,
+      "lift": 3.175579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原子力",
+      "rank": 26,
+      "count": 6103,
+      "lift": 2.087731,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見通し",
+      "rank": 30,
+      "count": 6911,
+      "lift": 1.903899,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費者物価",
+      "rank": 34,
+      "count": 1611,
+      "lift": 4.592951,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農業委員会",
+      "rank": 35,
+      "count": 1337,
+      "lift": 5.324892,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指導",
+      "rank": 36,
+      "count": 12818,
+      "lift": 1.513591,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "利用増進",
+      "rank": 37,
+      "count": 829,
+      "lift": 10.773021,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海洋",
+      "rank": 39,
+      "count": 2691,
+      "lift": 2.722433,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税理士",
+      "rank": 40,
+      "count": 1203,
+      "lift": 5.60124,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ヘクタール",
+      "rank": 41,
+      "count": 2902,
+      "lift": 2.596597,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ガス",
+      "rank": 42,
+      "count": 3579,
+      "lift": 2.288492,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法人",
+      "rank": 44,
+      "count": 7278,
+      "lift": 1.706923,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "沿道",
+      "rank": 45,
+      "count": 726,
+      "lift": 11.29988,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農用地",
+      "rank": 47,
+      "count": 1104,
+      "lift": 5.543524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "需給",
+      "rank": 49,
+      "count": 3673,
+      "lift": 2.171461,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改定",
+      "rank": 50,
+      "count": 4090,
+      "lift": 2.057529,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 51,
+      "count": 5260,
+      "lift": 1.848323,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大来",
+      "rank": 52,
+      "count": 697,
+      "lift": 9.889132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中期業務見積もり",
+      "rank": 55,
+      "count": 741,
+      "lift": 8.790419,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海洋投棄",
+      "rank": 57,
+      "count": 813,
+      "lift": 7.382212,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "穀物",
+      "rank": 60,
+      "count": 960,
+      "lift": 5.719416,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収支",
+      "rank": 61,
+      "count": 3557,
+      "lift": 2.080522,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "浜田",
+      "rank": 64,
+      "count": 784,
+      "lift": 7.109722,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "脅威",
+      "rank": 66,
+      "count": 1679,
+      "lift": 3.12913,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見積もり",
+      "rank": 67,
+      "count": 1495,
+      "lift": 3.38822,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 68,
+      "count": 6549,
+      "lift": 1.634768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地区",
+      "rank": 70,
+      "count": 4484,
+      "lift": 1.8296,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "対処",
+      "rank": 71,
+      "count": 5347,
+      "lift": 1.725135,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原価",
+      "rank": 72,
+      "count": 1858,
+      "lift": 2.783399,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "キロワット",
+      "rank": 74,
+      "count": 1160,
+      "lift": 3.794544,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学級",
+      "rank": 75,
+      "count": 1732,
+      "lift": 2.765304,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "寡婦",
+      "rank": 76,
+      "count": 660,
+      "lift": 7.222712,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "バーレル",
+      "rank": 77,
+      "count": 723,
+      "lift": 6.300893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "卸売り物価",
+      "rank": 79,
+      "count": 976,
+      "lift": 4.247811,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地価",
+      "rank": 81,
+      "count": 1958,
+      "lift": 2.492867,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定年",
+      "rank": 82,
+      "count": 1339,
+      "lift": 3.180895,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "身体障害者",
+      "rank": 84,
+      "count": 1158,
+      "lift": 3.545983,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "エネルギー対策",
+      "rank": 85,
+      "count": 612,
+      "lift": 7.026103,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トン数",
+      "rank": 86,
+      "count": 778,
+      "lift": 5.109669,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "遺族年金",
+      "rank": 88,
+      "count": 792,
+      "lift": 4.975695,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "引き上げ",
+      "rank": 90,
+      "count": 3990,
+      "lift": 1.758822,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛計画",
+      "rank": 91,
+      "count": 950,
+      "lift": 3.895116,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "卸売り",
+      "rank": 92,
+      "count": 1173,
+      "lift": 3.255675,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再開発事業",
+      "rank": 94,
+      "count": 614,
+      "lift": 6.239764,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "明日香村",
+      "rank": 96,
+      "count": 781,
+      "lift": 4.609163,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "上昇",
+      "rank": 97,
+      "count": 2785,
+      "lift": 1.973003,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労災",
+      "rank": 98,
+      "count": 983,
+      "lift": 3.667579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "電源開発促進",
+      "rank": 100,
+      "count": 493,
+      "lift": 8.322227,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 48,
+    "remaining": 52
+  }
+}
