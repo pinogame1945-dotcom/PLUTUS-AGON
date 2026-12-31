@@ -1,1 +1,1841 @@
-{"year":2008,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"道路特定財源、金融危機と後期高齢者医療","summary":"道路・特定財源・財源・暫定税率が上位。財源配分と世界金融危機への対応が重なった。","period":{"from":"2008-01-01","until":"2008-12-31"},"source_rank_count":100,"themes":[{"title":"道路財源と暫定税率","body":"道路整備のため特定されていた税財源や暫定税率をめぐって与野党が対立した。道路特定財源を翌年度から一般財源化する方針が示された。","ranked_words":[{"word":"道路","rank":1,"count":16799,"lift":4.963612,"source_candidates":[{"date":"2008-02-26","speaker":"五十嵐敬喜","count":67,"url":"https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"},{"date":"2008-05-13","speaker":"川内博史","count":67,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-02-27","speaker":"広瀬勝貞","count":46,"url":"https://kokkai.ndl.go.jp/txt/116904319X00520080227/2"}]},{"word":"特定財源","rank":2,"count":3739,"lift":32.401312,"source_candidates":[{"date":"2008-02-22","speaker":"加藤秀樹","count":22,"url":"https://kokkai.ndl.go.jp/txt/116905262X00120080222/4"},{"date":"2008-04-08","speaker":"直嶋正行","count":17,"url":"https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"},{"date":"2008-02-26","speaker":"五十嵐敬喜","count":15,"url":"https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"}]},{"word":"財源","rank":3,"count":12513,"lift":3.805905,"source_candidates":[{"date":"2008-05-13","speaker":"川内博史","count":46,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-04-08","speaker":"直嶋正行","count":33,"url":"https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"},{"date":"2008-02-22","speaker":"加藤秀樹","count":32,"url":"https://kokkai.ndl.go.jp/txt/116905262X00120080222/4"}]},{"word":"暫定税率","rank":4,"count":2869,"lift":31.23641,"source_candidates":[{"date":"2008-05-13","speaker":"川内博史","count":19,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-02-19","speaker":"古本伸一郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/116905254X00620080219/5"},{"date":"2008-04-16","speaker":"谷合正明","count":15,"url":"https://kokkai.ndl.go.jp/txt/116915254X01220080416/18"}]},{"word":"一般財源","rank":5,"count":3581,"lift":14.024227,"source_candidates":[{"date":"2008-05-13","speaker":"川内博史","count":22,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-02-27","speaker":"太田和博","count":15,"url":"https://kokkai.ndl.go.jp/txt/116904319X00520080227/6"},{"date":"2008-04-16","speaker":"辻泰弘","count":15,"url":"https://kokkai.ndl.go.jp/txt/116915254X01220080416/9"}]},{"word":"道路特定財源","rank":6,"count":2749,"lift":25.320225,"source_candidates":[{"date":"2008-04-08","speaker":"直嶋正行","count":17,"url":"https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"},{"date":"2008-02-26","speaker":"五十嵐敬喜","count":14,"url":"https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"},{"date":"2008-05-13","speaker":"川内博史","count":14,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"}]},{"word":"道路整備","rank":9,"count":2382,"lift":9.584659,"source_candidates":[{"date":"2008-01-21","speaker":"古川元久","count":23,"url":"https://kokkai.ndl.go.jp/txt/116905254X00220080121/17"},{"date":"2008-05-13","speaker":"川内博史","count":18,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-02-19","speaker":"福田康夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/116905254X00620080219/6"}]},{"word":"ガソリン","rank":28,"count":1681,"lift":5.563369,"source_candidates":[{"date":"2008-05-13","speaker":"川内博史","count":19,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"},{"date":"2008-04-23","speaker":"下条みつ","count":13,"url":"https://kokkai.ndl.go.jp/txt/116904080X00920080423/161"},{"date":"2008-04-22","speaker":"遠藤乙彦","count":10,"url":"https://kokkai.ndl.go.jp/txt/116914370X00820080422/33"}]},{"word":"道路財源","rank":43,"count":633,"lift":12.999455,"source_candidates":[{"date":"2008-03-12","speaker":"穀田恵二","count":7,"url":"https://kokkai.ndl.go.jp/txt/116904319X00720080312/131"},{"date":"2008-05-13","speaker":"川内博史","count":7,"url":"https://kokkai.ndl.go.jp/txt/116905254X02820080513/14"},{"date":"2008-02-27","speaker":"太田和博","count":6,"url":"https://kokkai.ndl.go.jp/txt/116904319X00520080227/6"}]},{"word":"無駄遣い","rank":69,"count":653,"lift":6.899184,"source_candidates":[{"date":"2008-11-26","speaker":"藤末健三","count":13,"url":"https://kokkai.ndl.go.jp/txt/117015254X01020081126/4"},{"date":"2008-04-22","speaker":"横峯良郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/116914370X00820080422/61"},{"date":"2008-10-01","speaker":"小沢一郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/117005254X00320081001/9"}]},{"word":"高速道路","rank":77,"count":1339,"lift":3.144437,"source_candidates":[{"date":"2008-03-25","speaker":"山崎養世","count":23,"url":"https://kokkai.ndl.go.jp/txt/116915262X00120080325/4"},{"date":"2008-04-22","speaker":"大塚耕平","count":12,"url":"https://kokkai.ndl.go.jp/txt/116914370X00820080422/232"},{"date":"2008-01-23","speaker":"冬柴鐵三","count":10,"url":"https://kokkai.ndl.go.jp/txt/116915254X00320080123/7"}]},{"word":"便益","rank":88,"count":561,"lift":7.113744,"source_candidates":[{"date":"2008-02-12","speaker":"馬淵澄夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/116905261X00620080212/64"},{"date":"2008-03-18","speaker":"平野達男","count":16,"url":"https://kokkai.ndl.go.jp/txt/116915261X01020080318/231"},{"date":"2008-04-04","speaker":"大塚耕平","count":13,"url":"https://kokkai.ndl.go.jp/txt/116915254X00920080404/4"}]}],"sources":[{"label":"国会会議録・「道路」の代表発言候補（2008-02-26 五十嵐敬喜）","url":"https://kokkai.ndl.go.jp/txt/116904601X00720080226/102","kind":"related_record"},{"label":"国会会議録・「特定財源」の代表発言候補（2008-02-22 加藤秀樹）","url":"https://kokkai.ndl.go.jp/txt/116905262X00120080222/4","kind":"related_record"}]},{"title":"世界金融危機","body":"米国発の金融危機が世界へ波及し、日本でも中小企業の資金繰りや雇用、金融機関の安定が政策課題となった。","ranked_words":[{"word":"再生","rank":25,"count":3601,"lift":2.850055,"source_candidates":[{"date":"2008-05-22","speaker":"入谷貴夫","count":37,"url":"https://kokkai.ndl.go.jp/txt/116904889X01820080522/75"},{"date":"2008-05-14","speaker":"大田弘子","count":25,"url":"https://kokkai.ndl.go.jp/txt/116904889X01520080514/2"},{"date":"2008-03-28","speaker":"増田寛也","count":22,"url":"https://kokkai.ndl.go.jp/txt/116904889X00520080328/138"}]},{"word":"金融","rank":35,"count":8040,"lift":1.791741,"source_candidates":[{"date":"2008-10-28","speaker":"石井啓一","count":28,"url":"https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"},{"date":"2008-11-07","speaker":"富岡由紀夫","count":26,"url":"https://kokkai.ndl.go.jp/txt/117015254X00820081107/8"},{"date":"2008-11-18","speaker":"上田勇","count":23,"url":"https://kokkai.ndl.go.jp/txt/117005254X01120081118/28"}]},{"word":"サブプライム","rank":47,"count":790,"lift":8.20147,"source_candidates":[{"date":"2008-10-31","speaker":"広津素子","count":10,"url":"https://kokkai.ndl.go.jp/txt/117004376X00320081031/87"},{"date":"2008-05-13","speaker":"自見庄三郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/116914889X01220080513/9"},{"date":"2008-11-13","speaker":"森まさこ","count":8,"url":"https://kokkai.ndl.go.jp/txt/117014370X00320081113/202"}]},{"word":"金融機関","rank":52,"count":3806,"lift":2.03406,"source_candidates":[{"date":"2008-10-28","speaker":"石井啓一","count":19,"url":"https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"},{"date":"2008-11-07","speaker":"中川昭一","count":15,"url":"https://kokkai.ndl.go.jp/txt/117015254X00820081107/10"},{"date":"2008-10-31","speaker":"関芳弘","count":12,"url":"https://kokkai.ndl.go.jp/txt/117004376X00320081031/13"}]},{"word":"金融市場","rank":70,"count":653,"lift":6.83002,"source_candidates":[{"date":"2008-09-19","speaker":"白川方明","count":8,"url":"https://kokkai.ndl.go.jp/txt/116914370X00120080919/134"},{"date":"2008-10-15","speaker":"白川方明","count":8,"url":"https://kokkai.ndl.go.jp/txt/117015261X00420081015/141"},{"date":"2008-04-08","speaker":"渡辺博史","count":7,"url":"https://kokkai.ndl.go.jp/txt/116904024X02120080408/6"}]},{"word":"中小企業","rank":82,"count":6459,"lift":1.545223,"source_candidates":[{"date":"2008-12-17","speaker":"三井逸友","count":43,"url":"https://kokkai.ndl.go.jp/txt/117004080X00520081217/10"},{"date":"2008-11-19","speaker":"井上裕之","count":38,"url":"https://kokkai.ndl.go.jp/txt/117014370X00420081119/6"},{"date":"2008-10-31","speaker":"佐伯昭雄","count":25,"url":"https://kokkai.ndl.go.jp/txt/117004376X00320081031/4"}]},{"word":"金融危機","rank":89,"count":682,"lift":5.455109,"source_candidates":[{"date":"2008-10-28","speaker":"石井啓一","count":8,"url":"https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"},{"date":"2008-11-13","speaker":"加藤修一","count":6,"url":"https://kokkai.ndl.go.jp/txt/117014006X00220081113/101"},{"date":"2008-11-18","speaker":"麻生太郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/117005254X01120081118/33"}]},{"word":"金融機能","rank":92,"count":598,"lift":6.290445,"source_candidates":[{"date":"2008-11-06","speaker":"田中和徳","count":9,"url":"https://kokkai.ndl.go.jp/txt/117005254X00920081106/3"},{"date":"2008-10-28","speaker":"中川昭一","count":8,"url":"https://kokkai.ndl.go.jp/txt/117005254X00820081028/17"},{"date":"2008-11-07","speaker":"富岡由紀夫","count":6,"url":"https://kokkai.ndl.go.jp/txt/117015254X00820081107/8"}]}],"sources":[{"label":"国会会議録・「再生」の代表発言候補（2008-05-22 入谷貴夫）","url":"https://kokkai.ndl.go.jp/txt/116904889X01820080522/75","kind":"related_record"},{"label":"国会会議録・「金融」の代表発言候補（2008-10-28 石井啓一）","url":"https://kokkai.ndl.go.jp/txt/117005254X00820081028/15","kind":"related_record"}]},{"title":"後期高齢者医療","body":"4月に後期高齢者医療制度が開始された。保険料の徴収や負担、医療機関へのアクセスをめぐる議論が国会で続いた。","ranked_words":[{"word":"介護","rank":22,"count":4081,"lift":2.751509,"source_candidates":[{"date":"2008-04-16","speaker":"村川浩一","count":61,"url":"https://kokkai.ndl.go.jp/txt/116904260X00720080416/6"},{"date":"2008-04-08","speaker":"菊田真紀子","count":44,"url":"https://kokkai.ndl.go.jp/txt/116905254X01820080408/16"},{"date":"2008-05-13","speaker":"清沢聖子","count":31,"url":"https://kokkai.ndl.go.jp/txt/116914260X01020080513/11"}]},{"word":"医療","rank":30,"count":7009,"lift":1.937545,"source_candidates":[{"date":"2008-04-16","speaker":"小林米幸","count":34,"url":"https://kokkai.ndl.go.jp/txt/116914533X00520080416/12"},{"date":"2008-02-21","speaker":"松本文六","count":32,"url":"https://kokkai.ndl.go.jp/txt/116905261X01220080221/284"},{"date":"2008-05-16","speaker":"岸田光子","count":25,"url":"https://kokkai.ndl.go.jp/txt/116904260X01420080516/8"}]},{"word":"舛添","rank":31,"count":1168,"lift":8.360274,"source_candidates":[{"date":"2008-01-23","speaker":"工藤堅太郎","count":5,"url":"https://kokkai.ndl.go.jp/txt/116915254X00320080123/5"},{"date":"2008-04-08","speaker":"菊田真紀子","count":5,"url":"https://kokkai.ndl.go.jp/txt/116905254X01820080408/16"},{"date":"2008-04-11","speaker":"山井和則","count":5,"url":"https://kokkai.ndl.go.jp/txt/116904260X00620080411/188"}]},{"word":"肝炎","rank":58,"count":805,"lift":6.594161,"source_candidates":[{"date":"2008-01-10","speaker":"木村伸一","count":22,"url":"https://kokkai.ndl.go.jp/txt/116814260X01320080110/13"},{"date":"2008-01-08","speaker":"高畠譲二","count":16,"url":"https://kokkai.ndl.go.jp/txt/116804260X01320080108/9"},{"date":"2008-12-09","speaker":"家西悟","count":12,"url":"https://kokkai.ndl.go.jp/txt/117014260X00820081209/5"}]},{"word":"医師","rank":61,"count":2398,"lift":2.385924,"source_candidates":[{"date":"2008-02-26","speaker":"阿部知子","count":15,"url":"https://kokkai.ndl.go.jp/txt/116905261X01420080226/285"},{"date":"2008-11-19","speaker":"中尾昭弘","count":15,"url":"https://kokkai.ndl.go.jp/txt/117005124X00220081119/50"},{"date":"2008-01-22","speaker":"舛添要一","count":13,"url":"https://kokkai.ndl.go.jp/txt/116905254X00320080122/12"}]},{"word":"後期","rank":63,"count":722,"lift":6.80382,"source_candidates":[{"date":"2008-04-28","speaker":"石井みどり","count":8,"url":"https://kokkai.ndl.go.jp/txt/116914103X00520080428/163"},{"date":"2008-06-06","speaker":"長妻昭","count":7,"url":"https://kokkai.ndl.go.jp/txt/116904127X00620080606/49"},{"date":"2008-03-14","speaker":"小池晃","count":6,"url":"https://kokkai.ndl.go.jp/txt/116915261X00820080314/462"}]},{"word":"後期高齢者医療制度","rank":72,"count":728,"lift":5.832026,"source_candidates":[{"date":"2008-06-06","speaker":"家西悟","count":9,"url":"https://kokkai.ndl.go.jp/txt/116915254X02520080606/51"},{"date":"2008-06-05","speaker":"笹森清","count":7,"url":"https://kokkai.ndl.go.jp/txt/116914260X01520080605/35"},{"date":"2008-05-29","speaker":"直嶋正行","count":6,"url":"https://kokkai.ndl.go.jp/txt/116914260X01320080529/3"}]},{"word":"天引き","rank":74,"count":471,"lift":11.454911,"source_candidates":[{"date":"2008-05-13","speaker":"自見庄三郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/116914889X01220080513/11"},{"date":"2008-11-19","speaker":"長妻昭","count":9,"url":"https://kokkai.ndl.go.jp/txt/117004260X00520081119/183"},{"date":"2008-02-08","speaker":"阿部知子","count":8,"url":"https://kokkai.ndl.go.jp/txt/116905261X00520080208/243"}]},{"word":"高齢者","rank":79,"count":2706,"lift":2.077222,"source_candidates":[{"date":"2008-04-16","speaker":"京極高宣","count":14,"url":"https://kokkai.ndl.go.jp/txt/116914324X00520080416/5"},{"date":"2008-05-15","speaker":"石井準一","count":13,"url":"https://kokkai.ndl.go.jp/txt/116914260X01120080515/116"},{"date":"2008-02-26","speaker":"福島豊","count":11,"url":"https://kokkai.ndl.go.jp/txt/116905261X01420080226/52"}]},{"word":"医療センター","rank":87,"count":451,"lift":10.270931,"source_candidates":[{"date":"2008-05-16","speaker":"岸田光子","count":12,"url":"https://kokkai.ndl.go.jp/txt/116904260X01420080516/8"},{"date":"2008-11-21","speaker":"岡本充功","count":9,"url":"https://kokkai.ndl.go.jp/txt/117004260X00620081121/88"},{"date":"2008-12-09","speaker":"足立信也","count":7,"url":"https://kokkai.ndl.go.jp/txt/117014260X00820081209/59"}]},{"word":"病院","rank":99,"count":3835,"lift":1.732516,"source_candidates":[{"date":"2008-03-26","speaker":"阿部知子","count":30,"url":"https://kokkai.ndl.go.jp/txt/116904260X00220080326/329"},{"date":"2008-04-22","speaker":"岡本充功","count":27,"url":"https://kokkai.ndl.go.jp/txt/116904132X00220080422/266"},{"date":"2008-02-21","speaker":"松本文六","count":26,"url":"https://kokkai.ndl.go.jp/txt/116905261X01220080221/284"}]}],"sources":[{"label":"国会会議録・「介護」の代表発言候補（2008-04-16 村川浩一）","url":"https://kokkai.ndl.go.jp/txt/116904260X00720080416/6","kind":"related_record"},{"label":"国会会議録・「医療」の代表発言候補（2008-04-16 小林米幸）","url":"https://kokkai.ndl.go.jp/txt/116914533X00520080416/12","kind":"related_record"}]},{"title":"環境・食料と消費者","body":"北海道洞爺湖サミットが開催され、気候変動や食料問題が主要議題になった。消費者行政の強化や食品表示の問題も国内で議論された。","ranked_words":[{"word":"食料","rank":13,"count":2722,"lift":4.986534,"source_candidates":[{"date":"2008-06-10","speaker":"主濱了","count":20,"url":"https://kokkai.ndl.go.jp/txt/116915007X01420080610/139"},{"date":"2008-06-09","speaker":"野村哲郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/116914103X01120080609/95"},{"date":"2008-04-16","speaker":"ロバート・Ｆ・セキュータ","count":13,"url":"https://kokkai.ndl.go.jp/txt/116914301X00720080416/27"}]},{"word":"アフリカ","rank":15,"count":1777,"lift":7.534664,"source_candidates":[{"date":"2008-04-23","speaker":"大林稔","count":85,"url":"https://kokkai.ndl.go.jp/txt/116914580X00620080423/3"},{"date":"2008-05-14","speaker":"ジャン・クリスチャン・オバム","count":39,"url":"https://kokkai.ndl.go.jp/txt/116914580X00720080514/5"},{"date":"2008-04-02","speaker":"大塚耕平","count":32,"url":"https://kokkai.ndl.go.jp/txt/116914580X00320080402/8"}]},{"word":"排出量","rank":16,"count":1682,"lift":7.989227,"source_candidates":[{"date":"2008-02-25","speaker":"諸富徹","count":24,"url":"https://kokkai.ndl.go.jp/txt/116914281X00220080225/5"},{"date":"2008-06-03","speaker":"大塚直","count":15,"url":"https://kokkai.ndl.go.jp/txt/116914006X00920080603/7"},{"date":"2008-04-02","speaker":"大野輝之","count":14,"url":"https://kokkai.ndl.go.jp/txt/116914301X00520080402/7"}]},{"word":"バイオ","rank":19,"count":1254,"lift":11.3022,"source_candidates":[{"date":"2008-05-20","speaker":"主濱了","count":15,"url":"https://kokkai.ndl.go.jp/txt/116915007X01120080520/170"},{"date":"2008-05-22","speaker":"岩永浩美","count":15,"url":"https://kokkai.ndl.go.jp/txt/116915007X01220080522/52"},{"date":"2008-03-25","speaker":"若林正俊","count":10,"url":"https://kokkai.ndl.go.jp/txt/116915007X00320080325/165"}]},{"word":"温暖化","rank":29,"count":2508,"lift":3.528486,"source_candidates":[{"date":"2008-05-21","speaker":"藤崎昇","count":30,"url":"https://kokkai.ndl.go.jp/txt/116914301X01020080521/3"},{"date":"2008-06-03","speaker":"江守正多","count":18,"url":"https://kokkai.ndl.go.jp/txt/116914006X00920080603/3"},{"date":"2008-02-25","speaker":"山根一眞","count":16,"url":"https://kokkai.ndl.go.jp/txt/116914281X00220080225/9"}]},{"word":"バイオ燃料","rank":33,"count":803,"lift":16.670876,"source_candidates":[{"date":"2008-05-20","speaker":"主濱了","count":14,"url":"https://kokkai.ndl.go.jp/txt/116915007X01120080520/170"},{"date":"2008-05-22","speaker":"岩永浩美","count":13,"url":"https://kokkai.ndl.go.jp/txt/116915007X01220080522/52"},{"date":"2008-04-15","speaker":"若林正俊","count":10,"url":"https://kokkai.ndl.go.jp/txt/116905007X00920080415/221"}]},{"word":"CO2","rank":42,"count":1556,"lift":3.760797,"source_candidates":[{"date":"2008-02-20","speaker":"関田貴司","count":25,"url":"https://kokkai.ndl.go.jp/txt/116914301X00320080220/7"},{"date":"2008-06-03","speaker":"加藤正嗣","count":12,"url":"https://kokkai.ndl.go.jp/txt/116914006X00920080603/5"},{"date":"2008-04-02","speaker":"猿渡知之","count":11,"url":"https://kokkai.ndl.go.jp/txt/116914301X00520080402/5"}]},{"word":"地球温暖化","rank":44,"count":1607,"lift":3.612411,"source_candidates":[{"date":"2008-05-21","speaker":"藤崎昇","count":15,"url":"https://kokkai.ndl.go.jp/txt/116914301X01020080521/3"},{"date":"2008-04-16","speaker":"葛広彪","count":14,"url":"https://kokkai.ndl.go.jp/txt/116914301X00720080416/7"},{"date":"2008-04-22","speaker":"大島仁","count":11,"url":"https://kokkai.ndl.go.jp/txt/116904006X00720080422/4"}]},{"word":"洞爺","rank":55,"count":674,"lift":9.123749,"source_candidates":[{"date":"2008-05-16","speaker":"大塚耕平","count":7,"url":"https://kokkai.ndl.go.jp/txt/116914580X00820080516/3"},{"date":"2008-01-10","speaker":"松村龍二","count":4,"url":"https://kokkai.ndl.go.jp/txt/116814889X00720080110/85"},{"date":"2008-01-23","speaker":"福田康夫","count":4,"url":"https://kokkai.ndl.go.jp/txt/116915254X00320080123/14"}]},{"word":"サミット","rank":68,"count":1548,"lift":2.899957,"source_candidates":[{"date":"2008-01-10","speaker":"松村龍二","count":11,"url":"https://kokkai.ndl.go.jp/txt/116814889X00720080110/85"},{"date":"2008-02-27","speaker":"池田克彦","count":10,"url":"https://kokkai.ndl.go.jp/txt/116905266X00120080227/76"},{"date":"2008-11-18","speaker":"下条みつ","count":9,"url":"https://kokkai.ndl.go.jp/txt/117005254X01120081118/23"}]},{"word":"食品","rank":71,"count":2280,"lift":2.29481,"source_candidates":[{"date":"2008-05-15","speaker":"岡本充功","count":34,"url":"https://kokkai.ndl.go.jp/txt/116905007X01220080515/216"},{"date":"2008-03-27","speaker":"由田秀人","count":14,"url":"https://kokkai.ndl.go.jp/txt/116915007X00420080327/167"},{"date":"2008-05-27","speaker":"若林正俊","count":14,"url":"https://kokkai.ndl.go.jp/txt/116915007X01320080527/69"}]},{"word":"消費者行政","rank":80,"count":690,"lift":5.955664,"source_candidates":[{"date":"2008-04-24","speaker":"岸田文雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/116914889X01020080424/84"},{"date":"2008-05-21","speaker":"園田康博","count":9,"url":"https://kokkai.ndl.go.jp/txt/116904080X01520080521/116"},{"date":"2008-04-11","speaker":"岸田文雄","count":8,"url":"https://kokkai.ndl.go.jp/txt/116904889X00920080411/195"}]}],"sources":[{"label":"国会会議録・「食料」の代表発言候補（2008-06-10 主濱了）","url":"https://kokkai.ndl.go.jp/txt/116915007X01420080610/139","kind":"related_record"},{"label":"国会会議録・「アフリカ」の代表発言候補（2008-04-23 大林稔）","url":"https://kokkai.ndl.go.jp/txt/116914580X00620080423/3","kind":"related_record"}]}],"remaining_review_words":[{"word":"民主党","rank":7,"count":5398,"lift":3.641377,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"被害者","rank":8,"count":4709,"lift":4.071848,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中期計画","rank":10,"count":1521,"lift":20.113603,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"福田","rank":11,"count":2413,"lift":7.263936,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"削減","rank":12,"count":4962,"lift":3.198194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"傍聴","rank":14,"count":1236,"lift":16.346626,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地球","rank":17,"count":2669,"lift":4.355477,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"特定","rank":18,"count":6183,"lift":2.31937,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中期","rank":20,"count":2004,"lift":5.393734,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"記録","rank":21,"count":2971,"lift":3.48413,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"センター","rank":23,"count":4093,"lift":2.725034,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"お金","rank":24,"count":4226,"lift":2.633622,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"冬柴","rank":26,"count":944,"lift":15.263119,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"与党","rank":27,"count":3543,"lift":2.829121,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"アフガニスタン","rank":32,"count":1355,"lift":6.64283,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"審判","rank":34,"count":1515,"lift":5.447982,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"少年","rank":36,"count":2184,"lift":3.626459,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公益法人","rank":37,"count":1312,"lift":5.04157,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"拉致","rank":38,"count":2027,"lift":3.137813,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"麻生","rank":39,"count":1399,"lift":4.310583,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"北朝鮮","rank":40,"count":2757,"lift":2.547641,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"京都","rank":41,"count":1607,"lift":3.670308,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"天下り","rank":45,"count":1355,"lift":4.160144,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中国","rank":46,"count":4756,"lift":1.909024,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"テロ","rank":48,"count":2143,"lift":2.823331,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改革","rank":49,"count":7418,"lift":1.636022,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"随意契約","rank":50,"count":890,"lift":6.372651,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"排出","rank":51,"count":1559,"lift":3.4754,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"安心","rank":53,"count":2754,"lift":2.366237,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"フィルタリング","rank":54,"count":634,"lift":10.253954,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人材","rank":56,"count":2607,"lift":2.389669,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人事","rank":57,"count":2139,"lift":2.676401,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世界","rank":59,"count":6510,"lift":1.626973,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"目標","rank":60,"count":4826,"lift":1.777108,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"社会保険庁","rank":62,"count":914,"lift":5.043678,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"省エネ","rank":64,"count":1112,"lift":4.046905,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"消費者","rank":65,"count":4644,"lift":1.754948,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"認知","rank":66,"count":888,"lift":4.900372,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"リスク","rank":67,"count":2233,"lift":2.335052,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"クレジット","rank":73,"count":651,"lift":6.707249,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"承継","rank":75,"count":884,"lift":4.557505,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"セクター","rank":76,"count":557,"lift":8.430022,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"意識","rank":78,"count":2807,"lift":2.054714,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"犯罪被害者","rank":81,"count":812,"lift":4.724351,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"与野党","rank":83,"count":1250,"lift":3.179849,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"生活センター","rank":84,"count":741,"lift":5.093133,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"無駄","rank":85,"count":1326,"lift":2.965277,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保険法","rank":86,"count":741,"lift":4.98252,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"会合","rank":90,"count":1590,"lift":2.609709,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高村","rank":91,"count":498,"lift":8.322547,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"燃料","rank":93,"count":1718,"lift":2.46526,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地域力","rank":94,"count":416,"lift":11.19884,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"財務省","rank":95,"count":1985,"lift":2.269532,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"救急","rank":96,"count":1098,"lift":3.26368,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"議定書","rank":97,"count":1043,"lift":3.392149,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"擬装","rank":98,"count":588,"lift":6.154249,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"サイト","rank":100,"count":714,"lift":4.825364,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":43,"remaining":57}}
+{
+  "year": 2008,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "道路財源をめぐる対立、金融危機と高齢者医療",
+  "summary": "道路・特定財源・暫定税率が上位を占めた。秋には金融危機が世界に波及し、医療制度と暮らしの負担も国会の争点となった。",
+  "period": {
+    "from": "2008-01-01",
+    "until": "2008-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "ガソリン税が1か月下がった春",
+      "body": "長く道路整備のために使われてきた道路特定財源をめぐり、道路需要が変化する中でも税収の使途を固定する必要があるかが争われた。参議院で民主党を中心とする野党が多数を占める中、暫定税率の延長法案が年度末までに成立せず、4月には一時的に上乗せ分の税率が失効した。\n\n4月8日の参議院財政金融委員会で、尾立源幸議員はガソリン1リットル当たりの課税額が約25円下がったことを説明した。4月末の衆議院での再可決で税率は復活したが、給油する人や地方自治体の財政は国会の判断に左右された。5月、福田内閣は翌年度からの一般財源化と5年間の中期計画策定を決めた。",
+      "ranked_words": [
+        {
+          "word": "道路",
+          "rank": 1,
+          "count": 16799,
+          "lift": 4.963612,
+          "source_candidates": [
+            {
+              "date": "2008-02-26",
+              "speaker": "五十嵐敬喜",
+              "count": 67,
+              "url": "https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"
+            },
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 67,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-02-27",
+              "speaker": "広瀬勝貞",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/116904319X00520080227/2"
+            }
+          ]
+        },
+        {
+          "word": "特定財源",
+          "rank": 2,
+          "count": 3739,
+          "lift": 32.401312,
+          "source_candidates": [
+            {
+              "date": "2008-02-22",
+              "speaker": "加藤秀樹",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116905262X00120080222/4"
+            },
+            {
+              "date": "2008-04-08",
+              "speaker": "直嶋正行",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"
+            },
+            {
+              "date": "2008-02-26",
+              "speaker": "五十嵐敬喜",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"
+            }
+          ]
+        },
+        {
+          "word": "財源",
+          "rank": 3,
+          "count": 12513,
+          "lift": 3.805905,
+          "source_candidates": [
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-04-08",
+              "speaker": "直嶋正行",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"
+            },
+            {
+              "date": "2008-02-22",
+              "speaker": "加藤秀樹",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116905262X00120080222/4"
+            }
+          ]
+        },
+        {
+          "word": "暫定税率",
+          "rank": 4,
+          "count": 2869,
+          "lift": 31.23641,
+          "source_candidates": [
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-02-19",
+              "speaker": "古本伸一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00620080219/5"
+            },
+            {
+              "date": "2008-04-16",
+              "speaker": "谷合正明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X01220080416/18"
+            }
+          ]
+        },
+        {
+          "word": "一般財源",
+          "rank": 5,
+          "count": 3581,
+          "lift": 14.024227,
+          "source_candidates": [
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-02-27",
+              "speaker": "太田和博",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116904319X00520080227/6"
+            },
+            {
+              "date": "2008-04-16",
+              "speaker": "辻泰弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X01220080416/9"
+            }
+          ]
+        },
+        {
+          "word": "道路特定財源",
+          "rank": 6,
+          "count": 2749,
+          "lift": 25.320225,
+          "source_candidates": [
+            {
+              "date": "2008-04-08",
+              "speaker": "直嶋正行",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"
+            },
+            {
+              "date": "2008-02-26",
+              "speaker": "五十嵐敬喜",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"
+            },
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            }
+          ]
+        },
+        {
+          "word": "民主党",
+          "rank": 7,
+          "count": 5398,
+          "lift": 3.641377,
+          "source_candidates": [
+            {
+              "date": "2008-10-01",
+              "speaker": "鳩山由紀夫",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X00320081001/19"
+            },
+            {
+              "date": "2008-01-21",
+              "speaker": "鳩山由紀夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00220080121/7"
+            },
+            {
+              "date": "2008-01-23",
+              "speaker": "工藤堅太郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00320080123/5"
+            }
+          ]
+        },
+        {
+          "word": "道路整備",
+          "rank": 9,
+          "count": 2382,
+          "lift": 9.584659,
+          "source_candidates": [
+            {
+              "date": "2008-01-21",
+              "speaker": "古川元久",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00220080121/17"
+            },
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-02-19",
+              "speaker": "福田康夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00620080219/6"
+            }
+          ]
+        },
+        {
+          "word": "中期計画",
+          "rank": 10,
+          "count": 1521,
+          "lift": 20.113603,
+          "source_candidates": [
+            {
+              "date": "2008-02-19",
+              "speaker": "福田康夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00620080219/6"
+            },
+            {
+              "date": "2008-02-28",
+              "speaker": "馬淵澄夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905261X01520080228/144"
+            },
+            {
+              "date": "2008-04-04",
+              "speaker": "福田康夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00920080404/5"
+            }
+          ]
+        },
+        {
+          "word": "福田",
+          "rank": 11,
+          "count": 2413,
+          "lift": 7.263936,
+          "source_candidates": [
+            {
+              "date": "2008-01-22",
+              "speaker": "輿石東",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00220080122/6"
+            },
+            {
+              "date": "2008-01-23",
+              "speaker": "工藤堅太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00320080123/5"
+            },
+            {
+              "date": "2008-04-04",
+              "speaker": "那谷屋正義",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00920080404/19"
+            }
+          ]
+        },
+        {
+          "word": "特定",
+          "rank": 18,
+          "count": 6183,
+          "lift": 2.31937,
+          "source_candidates": [
+            {
+              "date": "2008-02-22",
+              "speaker": "片山善博",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116905262X00120080222/67"
+            },
+            {
+              "date": "2008-04-08",
+              "speaker": "直嶋正行",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00420080408/92"
+            },
+            {
+              "date": "2008-02-26",
+              "speaker": "五十嵐敬喜",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116904601X00720080226/102"
+            }
+          ]
+        },
+        {
+          "word": "中期",
+          "rank": 20,
+          "count": 2004,
+          "lift": 5.393734,
+          "source_candidates": [
+            {
+              "date": "2008-02-19",
+              "speaker": "福田康夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00620080219/6"
+            },
+            {
+              "date": "2008-02-28",
+              "speaker": "馬淵澄夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905261X01520080228/144"
+            },
+            {
+              "date": "2008-04-04",
+              "speaker": "福田康夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00920080404/5"
+            }
+          ]
+        },
+        {
+          "word": "ガソリン",
+          "rank": 28,
+          "count": 1681,
+          "lift": 5.563369,
+          "source_candidates": [
+            {
+              "date": "2008-05-13",
+              "speaker": "川内博史",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02820080513/16"
+            },
+            {
+              "date": "2008-04-23",
+              "speaker": "下条みつ",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116904080X00920080423/161"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "遠藤乙彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00820080422/33"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "政府・道路特定財源等に関する基本方針",
+          "url": "https://www.kantei.go.jp/jp/kakugikettei/2008/080513housin.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "参議院財政金融委員会（2008年4月8日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116914370X00420080408",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「道路」の代表発言候補（2008-02-26 五十嵐敬喜）",
+          "url": "https://kokkai.ndl.go.jp/txt/116904601X00720080226/102",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「特定財源」の代表発言候補（2008-02-22 加藤秀樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/116905262X00120080222/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "金融危機、世界の不安が国内の雇用へ",
+      "body": "米国の住宅ローン市場で生じたサブプライム問題に続き、9月にリーマン・ブラザーズが経営破綻した。世界の金融市場が混乱し、資金調達や海外への輸出が難しくなった。製造業などで生産調整が進み、企業の業績悪化は働く人の暮らしにも波及した。\n\n福田内閣に代わった麻生内閣は、景気対策と中小企業への支援を急いだ。信用保証を拡充し、売上が落ちて従来の条件では融資を受けにくくなった企業の資金繰りを支えた。10年前の国内銀行危機と異なり、世界的な金融危機の中で国内の金融機関と雇用をどう守るかという問題だった。",
+      "ranked_words": [
+        {
+          "word": "金融",
+          "rank": 35,
+          "count": 8040,
+          "lift": 1.791741,
+          "source_candidates": [
+            {
+              "date": "2008-10-28",
+              "speaker": "石井啓一",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"
+            },
+            {
+              "date": "2008-11-07",
+              "speaker": "富岡由紀夫",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/117015254X00820081107/8"
+            },
+            {
+              "date": "2008-11-18",
+              "speaker": "上田勇",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X01120081118/28"
+            }
+          ]
+        },
+        {
+          "word": "麻生",
+          "rank": 39,
+          "count": 1399,
+          "lift": 4.310583,
+          "source_candidates": [
+            {
+              "date": "2008-10-02",
+              "speaker": "輿石東",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/117015254X00320081002/2"
+            },
+            {
+              "date": "2008-10-03",
+              "speaker": "田中康夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117015254X00420081003/26"
+            },
+            {
+              "date": "2008-11-28",
+              "speaker": "加藤公一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X01320081128/3"
+            }
+          ]
+        },
+        {
+          "word": "サブプライム",
+          "rank": 47,
+          "count": 790,
+          "lift": 8.20147,
+          "source_candidates": [
+            {
+              "date": "2008-10-31",
+              "speaker": "広津素子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117004376X00320081031/87"
+            },
+            {
+              "date": "2008-05-13",
+              "speaker": "自見庄三郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X01220080513/9"
+            },
+            {
+              "date": "2008-11-13",
+              "speaker": "森まさこ",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117014370X00320081113/202"
+            }
+          ]
+        },
+        {
+          "word": "金融機関",
+          "rank": 52,
+          "count": 3806,
+          "lift": 2.03406,
+          "source_candidates": [
+            {
+              "date": "2008-10-28",
+              "speaker": "石井啓一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"
+            },
+            {
+              "date": "2008-11-07",
+              "speaker": "中川昭一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/117015254X00820081107/10"
+            },
+            {
+              "date": "2008-10-31",
+              "speaker": "関芳弘",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117004376X00320081031/13"
+            }
+          ]
+        },
+        {
+          "word": "金融市場",
+          "rank": 70,
+          "count": 653,
+          "lift": 6.83002,
+          "source_candidates": [
+            {
+              "date": "2008-09-19",
+              "speaker": "白川方明",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116914370X00120080919/134"
+            },
+            {
+              "date": "2008-10-15",
+              "speaker": "白川方明",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117015261X00420081015/141"
+            },
+            {
+              "date": "2008-04-08",
+              "speaker": "渡辺博史",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116904024X02120080408/6"
+            }
+          ]
+        },
+        {
+          "word": "中小企業",
+          "rank": 82,
+          "count": 6459,
+          "lift": 1.545223,
+          "source_candidates": [
+            {
+              "date": "2008-12-17",
+              "speaker": "三井逸友",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/117004080X00520081217/10"
+            },
+            {
+              "date": "2008-11-19",
+              "speaker": "井上裕之",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/117014370X00420081119/6"
+            },
+            {
+              "date": "2008-10-31",
+              "speaker": "佐伯昭雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/117004376X00320081031/4"
+            }
+          ]
+        },
+        {
+          "word": "金融危機",
+          "rank": 89,
+          "count": 682,
+          "lift": 5.455109,
+          "source_candidates": [
+            {
+              "date": "2008-10-28",
+              "speaker": "石井啓一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X00820081028/15"
+            },
+            {
+              "date": "2008-11-13",
+              "speaker": "加藤修一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117014006X00220081113/101"
+            },
+            {
+              "date": "2008-11-18",
+              "speaker": "麻生太郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X01120081118/33"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・金融危機時の緊急保証制度",
+          "url": "https://www5.cao.go.jp/keizai3/2015/1228nk/footnote/n15_fn2_1_12.html",
+          "kind": "background"
+        },
+        {
+          "label": "内閣府・世界的な金融危機と国内金融",
+          "url": "https://www5.cao.go.jp/j-j/wp/wp-je09/09n02120.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「金融」の代表発言候補（2008-10-28 石井啓一）",
+          "url": "https://kokkai.ndl.go.jp/txt/117005254X00820081028/15",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「麻生」の代表発言候補（2008-10-02 輿石東）",
+          "url": "https://kokkai.ndl.go.jp/txt/117015254X00320081002/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "後期高齢者医療制度、年金から引かれる保険料",
+      "body": "4月に75歳以上などを独立した医療保険の対象とする後期高齢者医療制度が始まった。高齢化が進む中、現役世代と高齢者の費用負担を明確にし、医療を持続できる仕組みとすることが目標だった。\n\nところが、それまで家族の被扶養者として加入していた人にも新たな保険料負担が生じ、一定の条件では年金からの天引きが行われることになった。負担額や徴収方法への反発が広がり、制度の見直しが国会で議論された。医療と介護を必要とする人にとって、毎月の限られた収入から何が支払われるのかという具体的な生活の問題だった。",
+      "ranked_words": [
+        {
+          "word": "介護",
+          "rank": 22,
+          "count": 4081,
+          "lift": 2.751509,
+          "source_candidates": [
+            {
+              "date": "2008-04-16",
+              "speaker": "村川浩一",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/116904260X00720080416/6"
+            },
+            {
+              "date": "2008-04-08",
+              "speaker": "菊田真紀子",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X01820080408/16"
+            },
+            {
+              "date": "2008-05-13",
+              "speaker": "清沢聖子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/116914260X01020080513/11"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 30,
+          "count": 7009,
+          "lift": 1.937545,
+          "source_candidates": [
+            {
+              "date": "2008-04-16",
+              "speaker": "小林米幸",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/116914533X00520080416/12"
+            },
+            {
+              "date": "2008-02-21",
+              "speaker": "松本文六",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116905261X01220080221/284"
+            },
+            {
+              "date": "2008-05-16",
+              "speaker": "岸田光子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116904260X01420080516/8"
+            }
+          ]
+        },
+        {
+          "word": "後期",
+          "rank": 63,
+          "count": 722,
+          "lift": 6.80382,
+          "source_candidates": [
+            {
+              "date": "2008-04-28",
+              "speaker": "石井みどり",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116914103X00520080428/163"
+            },
+            {
+              "date": "2008-06-06",
+              "speaker": "長妻昭",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116904127X00620080606/49"
+            },
+            {
+              "date": "2008-03-14",
+              "speaker": "小池晃",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/116915261X00820080314/462"
+            }
+          ]
+        },
+        {
+          "word": "後期高齢者医療制度",
+          "rank": 72,
+          "count": 728,
+          "lift": 5.832026,
+          "source_candidates": [
+            {
+              "date": "2008-06-06",
+              "speaker": "家西悟",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X02520080606/51"
+            },
+            {
+              "date": "2008-06-05",
+              "speaker": "笹森清",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116914260X01520080605/35"
+            },
+            {
+              "date": "2008-05-29",
+              "speaker": "直嶋正行",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/116914260X01320080529/3"
+            }
+          ]
+        },
+        {
+          "word": "天引き",
+          "rank": 74,
+          "count": 471,
+          "lift": 11.454911,
+          "source_candidates": [
+            {
+              "date": "2008-05-13",
+              "speaker": "自見庄三郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X01220080513/11"
+            },
+            {
+              "date": "2008-11-19",
+              "speaker": "長妻昭",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117004260X00520081119/183"
+            },
+            {
+              "date": "2008-02-08",
+              "speaker": "阿部知子",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116905261X00520080208/243"
+            }
+          ]
+        },
+        {
+          "word": "高齢者",
+          "rank": 79,
+          "count": 2706,
+          "lift": 2.077222,
+          "source_candidates": [
+            {
+              "date": "2008-04-16",
+              "speaker": "京極高宣",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116914324X00520080416/5"
+            },
+            {
+              "date": "2008-05-15",
+              "speaker": "石井準一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116914260X01120080515/116"
+            },
+            {
+              "date": "2008-02-26",
+              "speaker": "福島豊",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116905261X01420080226/52"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・後期高齢者医療保険料の徴収方法",
+          "url": "https://www.mhlw.go.jp/shingi/2010/04/dl/s0414-4d.pdf#page=18",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「介護」の代表発言候補（2008-04-16 村川浩一）",
+          "url": "https://kokkai.ndl.go.jp/txt/116904260X00720080416/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「医療」の代表発言候補（2008-04-16 小林米幸）",
+          "url": "https://kokkai.ndl.go.jp/txt/116914533X00520080416/12",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "食料価格と地球温暖化、洞爺湖サミット",
+      "body": "穀物や原油価格の上昇は、輸入に頼る国の家計や企業を圧迫し、途上国では食料確保を難しくした。穀物をバイオ燃料に利用する動きも注目され、食料とエネルギーの需給が国際的な問題となった。\n\n7月の北海道洞爺湖サミットでは、地球温暖化対策、温室効果ガスの長期的な排出量削減、世界経済や食料の安定供給などが議題となった。5月には横浜でアフリカ開発会議も開かれた。京都議定書を踏まえた国際社会の対策に加え、生活や産業の負担との調整が必要だった。",
+      "ranked_words": [
+        {
+          "word": "削減",
+          "rank": 12,
+          "count": 4962,
+          "lift": 3.198194,
+          "source_candidates": [
+            {
+              "date": "2008-04-02",
+              "speaker": "大野輝之",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X00520080402/7"
+            },
+            {
+              "date": "2008-02-20",
+              "speaker": "酒井清",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X00320080220/5"
+            },
+            {
+              "date": "2008-04-10",
+              "speaker": "末松義規",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02020080410/16"
+            }
+          ]
+        },
+        {
+          "word": "食料",
+          "rank": 13,
+          "count": 2722,
+          "lift": 4.986534,
+          "source_candidates": [
+            {
+              "date": "2008-06-10",
+              "speaker": "主濱了",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01420080610/139"
+            },
+            {
+              "date": "2008-06-09",
+              "speaker": "野村哲郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116914103X01120080609/95"
+            },
+            {
+              "date": "2008-04-16",
+              "speaker": "ロバート・Ｆ・セキュータ",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X00720080416/27"
+            }
+          ]
+        },
+        {
+          "word": "アフリカ",
+          "rank": 15,
+          "count": 1777,
+          "lift": 7.534664,
+          "source_candidates": [
+            {
+              "date": "2008-04-23",
+              "speaker": "大林稔",
+              "count": 85,
+              "url": "https://kokkai.ndl.go.jp/txt/116914580X00620080423/3"
+            },
+            {
+              "date": "2008-05-14",
+              "speaker": "ジャン・クリスチャン・オバム",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/116914580X00720080514/5"
+            },
+            {
+              "date": "2008-04-02",
+              "speaker": "大塚耕平",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116914580X00320080402/8"
+            }
+          ]
+        },
+        {
+          "word": "排出量",
+          "rank": 16,
+          "count": 1682,
+          "lift": 7.989227,
+          "source_candidates": [
+            {
+              "date": "2008-02-25",
+              "speaker": "諸富徹",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116914281X00220080225/5"
+            },
+            {
+              "date": "2008-06-03",
+              "speaker": "大塚直",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116914006X00920080603/7"
+            },
+            {
+              "date": "2008-04-02",
+              "speaker": "大野輝之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X00520080402/7"
+            }
+          ]
+        },
+        {
+          "word": "地球",
+          "rank": 17,
+          "count": 2669,
+          "lift": 4.355477,
+          "source_candidates": [
+            {
+              "date": "2008-05-21",
+              "speaker": "山内徳信",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X01020080521/10"
+            },
+            {
+              "date": "2008-02-27",
+              "speaker": "近藤三津枝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116905273X00120080227/191"
+            },
+            {
+              "date": "2008-01-18",
+              "speaker": "福田康夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X00120080118/9"
+            }
+          ]
+        },
+        {
+          "word": "バイオ",
+          "rank": 19,
+          "count": 1254,
+          "lift": 11.3022,
+          "source_candidates": [
+            {
+              "date": "2008-05-20",
+              "speaker": "主濱了",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01120080520/170"
+            },
+            {
+              "date": "2008-05-22",
+              "speaker": "岩永浩美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01220080522/52"
+            },
+            {
+              "date": "2008-03-25",
+              "speaker": "若林正俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X00320080325/165"
+            }
+          ]
+        },
+        {
+          "word": "温暖化",
+          "rank": 29,
+          "count": 2508,
+          "lift": 3.528486,
+          "source_candidates": [
+            {
+              "date": "2008-05-21",
+              "speaker": "藤崎昇",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X01020080521/3"
+            },
+            {
+              "date": "2008-06-03",
+              "speaker": "江守正多",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116914006X00920080603/3"
+            },
+            {
+              "date": "2008-02-25",
+              "speaker": "山根一眞",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116914281X00220080225/9"
+            }
+          ]
+        },
+        {
+          "word": "バイオ燃料",
+          "rank": 33,
+          "count": 803,
+          "lift": 16.670876,
+          "source_candidates": [
+            {
+              "date": "2008-05-20",
+              "speaker": "主濱了",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01120080520/170"
+            },
+            {
+              "date": "2008-05-22",
+              "speaker": "岩永浩美",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01220080522/52"
+            },
+            {
+              "date": "2008-04-15",
+              "speaker": "若林正俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905007X00920080415/221"
+            }
+          ]
+        },
+        {
+          "word": "京都",
+          "rank": 41,
+          "count": 1607,
+          "lift": 3.670308,
+          "source_candidates": [
+            {
+              "date": "2008-02-25",
+              "speaker": "浅岡美恵",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116914281X00220080225/7"
+            },
+            {
+              "date": "2008-04-10",
+              "speaker": "末松義規",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02020080410/16"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "大島仁",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116904006X00720080422/4"
+            }
+          ]
+        },
+        {
+          "word": "地球温暖化",
+          "rank": 44,
+          "count": 1607,
+          "lift": 3.612411,
+          "source_candidates": [
+            {
+              "date": "2008-05-21",
+              "speaker": "藤崎昇",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X01020080521/3"
+            },
+            {
+              "date": "2008-04-16",
+              "speaker": "葛広彪",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116914301X00720080416/7"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "大島仁",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116904006X00720080422/4"
+            }
+          ]
+        },
+        {
+          "word": "排出",
+          "rank": 51,
+          "count": 1559,
+          "lift": 3.4754,
+          "source_candidates": [
+            {
+              "date": "2008-06-03",
+              "speaker": "大塚直",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116914006X00920080603/7"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "浅野直人",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116904006X00720080422/2"
+            },
+            {
+              "date": "2008-02-25",
+              "speaker": "諸富徹",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116914281X00220080225/5"
+            }
+          ]
+        },
+        {
+          "word": "洞爺",
+          "rank": 55,
+          "count": 674,
+          "lift": 9.123749,
+          "source_candidates": [
+            {
+              "date": "2008-05-16",
+              "speaker": "大塚耕平",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116914580X00820080516/3"
+            },
+            {
+              "date": "2008-01-10",
+              "speaker": "松村龍二",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/116814889X00720080110/85"
+            },
+            {
+              "date": "2008-01-23",
+              "speaker": "福田康夫",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X00320080123/14"
+            }
+          ]
+        },
+        {
+          "word": "サミット",
+          "rank": 68,
+          "count": 1548,
+          "lift": 2.899957,
+          "source_candidates": [
+            {
+              "date": "2008-01-10",
+              "speaker": "松村龍二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116814889X00720080110/85"
+            },
+            {
+              "date": "2008-02-27",
+              "speaker": "池田克彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905266X00120080227/76"
+            },
+            {
+              "date": "2008-11-18",
+              "speaker": "下条みつ",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X01120081118/23"
+            }
+          ]
+        },
+        {
+          "word": "燃料",
+          "rank": 93,
+          "count": 1718,
+          "lift": 2.46526,
+          "source_candidates": [
+            {
+              "date": "2008-05-22",
+              "speaker": "岩永浩美",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01220080522/52"
+            },
+            {
+              "date": "2008-05-20",
+              "speaker": "主濱了",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01120080520/170"
+            },
+            {
+              "date": "2008-04-15",
+              "speaker": "若林正俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116905007X00920080415/221"
+            }
+          ]
+        },
+        {
+          "word": "議定書",
+          "rank": 97,
+          "count": 1043,
+          "lift": 3.392149,
+          "source_candidates": [
+            {
+              "date": "2008-02-25",
+              "speaker": "浅岡美恵",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116914281X00220080225/7"
+            },
+            {
+              "date": "2008-04-10",
+              "speaker": "末松義規",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X02020080410/16"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "飯田哲也",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116904006X00720080422/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・食料安全保障",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/summit/italy09/pdfs/shokuryou.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・北海道洞爺湖サミット首脳宣言",
+          "url": "https://www.mofa.go.jp/mofaj/press/pr/pub/pamph/pdfs/summit_08_08.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・第4回アフリカ開発会議",
+          "url": "https://www.mofa.go.jp/mofaj/comment/faq/area/africa.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「削減」の代表発言候補（2008-04-02 大野輝之）",
+          "url": "https://kokkai.ndl.go.jp/txt/116914301X00520080402/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「食料」の代表発言候補（2008-06-10 主濱了）",
+          "url": "https://kokkai.ndl.go.jp/txt/116915007X01420080610/139",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "食品表示と消費者を守る行政",
+      "body": "中国産冷凍餃子による健康被害や事故米の不正流通などが相次いだ。購入者は食材の流通経路や安全性を店頭で確認しきれず、食品や製品の問題をどの役所に申し出るべきか分かりにくい場合もあった。\n\n福田内閣は省庁別に分かれていた消費者行政を改めるため、消費者庁の創設を打ち出した。消費者の相談を行政に結び付け、個別の所管を超えて問題を把握する仕組みの検討が進んだ。同年には特定商取引法や割賦販売法も改正され、訪問販売やクレジット取引などによる被害への対応が強化された。",
+      "ranked_words": [
+        {
+          "word": "消費者",
+          "rank": 65,
+          "count": 4644,
+          "lift": 1.754948,
+          "source_candidates": [
+            {
+              "date": "2008-04-24",
+              "speaker": "野々山宏",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X01020080424/4"
+            },
+            {
+              "date": "2008-04-11",
+              "speaker": "神田敏子",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116904889X00920080411/4"
+            },
+            {
+              "date": "2008-04-22",
+              "speaker": "岸田文雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X00920080422/3"
+            }
+          ]
+        },
+        {
+          "word": "食品",
+          "rank": 71,
+          "count": 2280,
+          "lift": 2.29481,
+          "source_candidates": [
+            {
+              "date": "2008-05-15",
+              "speaker": "岡本充功",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/116905007X01220080515/216"
+            },
+            {
+              "date": "2008-03-27",
+              "speaker": "由田秀人",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X00420080327/167"
+            },
+            {
+              "date": "2008-05-27",
+              "speaker": "若林正俊",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116915007X01320080527/69"
+            }
+          ]
+        },
+        {
+          "word": "クレジット",
+          "rank": 73,
+          "count": 651,
+          "lift": 6.707249,
+          "source_candidates": [
+            {
+              "date": "2008-06-05",
+              "speaker": "木島光彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116914080X01420080605/2"
+            },
+            {
+              "date": "2008-05-21",
+              "speaker": "松本恒雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116904080X01520080521/50"
+            },
+            {
+              "date": "2008-06-10",
+              "speaker": "橘高公久",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116914080X01520080610/88"
+            }
+          ]
+        },
+        {
+          "word": "消費者行政",
+          "rank": 80,
+          "count": 690,
+          "lift": 5.955664,
+          "source_candidates": [
+            {
+              "date": "2008-04-24",
+              "speaker": "岸田文雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X01020080424/84"
+            },
+            {
+              "date": "2008-05-21",
+              "speaker": "園田康博",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116904080X01520080521/116"
+            },
+            {
+              "date": "2008-04-11",
+              "speaker": "岸田文雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116904889X00920080411/195"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "消費者庁・消費者行政の経緯",
+          "url": "https://www.caa.go.jp/policies/council/csic/meeting_materials_001/assets/csic_cms101_221130_05.pdf#page=77",
+          "kind": "background"
+        },
+        {
+          "label": "消費者白書・消費者庁設置の背景",
+          "url": "https://www.pf.caa.go.jp/policies/policy/consumer_research/white_paper/2019/white_paper_109.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「消費者」の代表発言候補（2008-04-24 野々山宏）",
+          "url": "https://kokkai.ndl.go.jp/txt/116914889X01020080424/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「食品」の代表発言候補（2008-05-15 岡本充功）",
+          "url": "https://kokkai.ndl.go.jp/txt/116905007X01220080515/216",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "少年審判、犯罪被害者が事件の経過を知る権利",
+      "body": "重大な少年事件の被害者や遺族にとって、非公開の少年審判でどのような事実が認定され、どのような処遇が選ばれたのか知ることは難しかった。少年の更生を重視する従来の制度と、被害を受けた人への配慮の両立が求められた。\n\n少年法改正により一定の重大事件で、家庭裁判所が相当と認める場合に犯罪被害者らが審判を傍聴できる制度が設けられ、12月に施行された。記録閲覧の範囲も広がった。少年の健全な育成を損なわない条件をどう設けるかが重要だった。",
+      "ranked_words": [
+        {
+          "word": "被害者",
+          "rank": 8,
+          "count": 4709,
+          "lift": 4.071848,
+          "source_candidates": [
+            {
+              "date": "2008-06-10",
+              "speaker": "望月廣子",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/9"
+            },
+            {
+              "date": "2008-06-04",
+              "speaker": "松浦大悟",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116915254X02420080604/5"
+            },
+            {
+              "date": "2008-05-30",
+              "speaker": "酒巻匡",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/116905206X01420080530/2"
+            }
+          ]
+        },
+        {
+          "word": "傍聴",
+          "rank": 14,
+          "count": 1236,
+          "lift": 16.346626,
+          "source_candidates": [
+            {
+              "date": "2008-05-30",
+              "speaker": "酒巻匡",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116905206X01420080530/2"
+            },
+            {
+              "date": "2008-06-10",
+              "speaker": "川出敏裕",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/5"
+            },
+            {
+              "date": "2008-05-22",
+              "speaker": "鳩山邦夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X03120080522/28"
+            }
+          ]
+        },
+        {
+          "word": "審判",
+          "rank": 34,
+          "count": 1515,
+          "lift": 5.447982,
+          "source_candidates": [
+            {
+              "date": "2008-05-30",
+              "speaker": "酒巻匡",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/116905206X01420080530/2"
+            },
+            {
+              "date": "2008-06-10",
+              "speaker": "川出敏裕",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/5"
+            },
+            {
+              "date": "2008-05-22",
+              "speaker": "鳩山邦夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X03120080522/28"
+            }
+          ]
+        },
+        {
+          "word": "少年",
+          "rank": 36,
+          "count": 2184,
+          "lift": 3.626459,
+          "source_candidates": [
+            {
+              "date": "2008-05-30",
+              "speaker": "土師守",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/116905206X01420080530/6"
+            },
+            {
+              "date": "2008-06-10",
+              "speaker": "川出敏裕",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/5"
+            },
+            {
+              "date": "2008-05-22",
+              "speaker": "鳩山邦夫",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/116905254X03120080522/28"
+            }
+          ]
+        },
+        {
+          "word": "犯罪被害者",
+          "rank": 81,
+          "count": 812,
+          "lift": 4.724351,
+          "source_candidates": [
+            {
+              "date": "2008-04-08",
+              "speaker": "泉信也",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116914889X00520080408/2"
+            },
+            {
+              "date": "2008-03-26",
+              "speaker": "泉信也",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116904889X00420080326/81"
+            },
+            {
+              "date": "2008-06-10",
+              "speaker": "千葉景子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/207"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・犯罪被害者白書",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/w-2008/html/zenbun/part2/s2_3_1_22.html",
+          "kind": "background"
+        },
+        {
+          "label": "最高裁判所・改正少年法の運用概況",
+          "url": "https://www.courts.go.jp/vc-files/courts/file2/240326gaikyou.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「被害者」の代表発言候補（2008-06-10 望月廣子）",
+          "url": "https://kokkai.ndl.go.jp/txt/116915206X01620080610/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「傍聴」の代表発言候補（2008-05-30 酒巻匡）",
+          "url": "https://kokkai.ndl.go.jp/txt/116905206X01420080530/2",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "記録",
+      "rank": 21,
+      "count": 2971,
+      "lift": 3.48413,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "センター",
+      "rank": 23,
+      "count": 4093,
+      "lift": 2.725034,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 24,
+      "count": 4226,
+      "lift": 2.633622,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再生",
+      "rank": 25,
+      "count": 3601,
+      "lift": 2.850055,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "冬柴",
+      "rank": 26,
+      "count": 944,
+      "lift": 15.263119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与党",
+      "rank": 27,
+      "count": 3543,
+      "lift": 2.829121,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "舛添",
+      "rank": 31,
+      "count": 1168,
+      "lift": 8.360274,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アフガニスタン",
+      "rank": 32,
+      "count": 1355,
+      "lift": 6.64283,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公益法人",
+      "rank": 37,
+      "count": 1312,
+      "lift": 5.04157,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拉致",
+      "rank": 38,
+      "count": 2027,
+      "lift": 3.137813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 40,
+      "count": 2757,
+      "lift": 2.547641,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "CO2",
+      "rank": 42,
+      "count": 1556,
+      "lift": 3.760797,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "道路財源",
+      "rank": 43,
+      "count": 633,
+      "lift": 12.999455,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "天下り",
+      "rank": 45,
+      "count": 1355,
+      "lift": 4.160144,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中国",
+      "rank": 46,
+      "count": 4756,
+      "lift": 1.909024,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "テロ",
+      "rank": 48,
+      "count": 2143,
+      "lift": 2.823331,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改革",
+      "rank": 49,
+      "count": 7418,
+      "lift": 1.636022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "随意契約",
+      "rank": 50,
+      "count": 890,
+      "lift": 6.372651,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "安心",
+      "rank": 53,
+      "count": 2754,
+      "lift": 2.366237,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "フィルタリング",
+      "rank": 54,
+      "count": 634,
+      "lift": 10.253954,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人材",
+      "rank": 56,
+      "count": 2607,
+      "lift": 2.389669,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事",
+      "rank": 57,
+      "count": 2139,
+      "lift": 2.676401,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "肝炎",
+      "rank": 58,
+      "count": 805,
+      "lift": 6.594161,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界",
+      "rank": 59,
+      "count": 6510,
+      "lift": 1.626973,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "目標",
+      "rank": 60,
+      "count": 4826,
+      "lift": 1.777108,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医師",
+      "rank": 61,
+      "count": 2398,
+      "lift": 2.385924,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会保険庁",
+      "rank": 62,
+      "count": 914,
+      "lift": 5.043678,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "省エネ",
+      "rank": 64,
+      "count": 1112,
+      "lift": 4.046905,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "認知",
+      "rank": 66,
+      "count": 888,
+      "lift": 4.900372,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リスク",
+      "rank": 67,
+      "count": 2233,
+      "lift": 2.335052,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "無駄遣い",
+      "rank": 69,
+      "count": 653,
+      "lift": 6.899184,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "承継",
+      "rank": 75,
+      "count": 884,
+      "lift": 4.557505,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "セクター",
+      "rank": 76,
+      "count": 557,
+      "lift": 8.430022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高速道路",
+      "rank": 77,
+      "count": 1339,
+      "lift": 3.144437,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "意識",
+      "rank": 78,
+      "count": 2807,
+      "lift": 2.054714,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与野党",
+      "rank": 83,
+      "count": 1250,
+      "lift": 3.179849,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生活センター",
+      "rank": 84,
+      "count": 741,
+      "lift": 5.093133,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "無駄",
+      "rank": 85,
+      "count": 1326,
+      "lift": 2.965277,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険法",
+      "rank": 86,
+      "count": 741,
+      "lift": 4.98252,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医療センター",
+      "rank": 87,
+      "count": 451,
+      "lift": 10.270931,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "便益",
+      "rank": 88,
+      "count": 561,
+      "lift": 7.113744,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会合",
+      "rank": 90,
+      "count": 1590,
+      "lift": 2.609709,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高村",
+      "rank": 91,
+      "count": 498,
+      "lift": 8.322547,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融機能",
+      "rank": 92,
+      "count": 598,
+      "lift": 6.290445,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地域力",
+      "rank": 94,
+      "count": 416,
+      "lift": 11.19884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財務省",
+      "rank": 95,
+      "count": 1985,
+      "lift": 2.269532,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "救急",
+      "rank": 96,
+      "count": 1098,
+      "lift": 3.26368,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "擬装",
+      "rank": 98,
+      "count": 588,
+      "lift": 6.154249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "病院",
+      "rank": 99,
+      "count": 3835,
+      "lift": 1.732516,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サイト",
+      "rank": 100,
+      "count": 714,
+      "lift": 4.825364,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 50,
+    "remaining": 50
+  }
+}
