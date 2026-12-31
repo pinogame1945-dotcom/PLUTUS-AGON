@@ -130,6 +130,7 @@ def export_public(result, report, root):
         "monthly_trends":monthly,
         "entity_count":{kind:len(rows) for kind,rows in profiles.items()},
     }
+    if "source_snapshot" in report:index["source_snapshot"]=report["source_snapshot"]
     emit("index.json",index)
     biggest=max(sizes,key=lambda k:sizes[k][0])
     detail_sizes=[v for k,v in sizes.items() if k not in {"index.json","entities.json","words/index.json"}]
