@@ -18,8 +18,8 @@ from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORE
 from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
-def run(start,end,work,output,raw_archive=None):
-    begun=time.monotonic();client=NDLClient();tokenizer=MetricsTerms()
+def run(start,end,work,output,raw_archive=None,source_snapshot=None):
+    begun=time.monotonic();client=NDLClient() if raw_archive is None else None;tokenizer=MetricsTerms()
     counts=Counter();readings=defaultdict(set);paths=[];seen=set();speeches=0
     analyzed=0;tokens=0;analyze_seconds=0;cache_bytes=0
     for first,last in month_ranges(start,end):
@@ -49,8 +49,9 @@ def run(start,end,work,output,raw_archive=None):
     report=summary(result,chosen,p,counts,phrase_words=phrase_words)
     report.update({"period":{"from":start.isoformat(),"until":end.isoformat()},"meetings":len(seen),
                    "speech_records":speeches,"analyzed_speeches":analyzed,"internal_cache_gzip_bytes":cache_bytes,
-                   "api_requests":client.requests,"source_mode":"archive" if raw_archive is not None else "live_api","tokenize_seconds":round(analyze_seconds,3),
+                   "api_requests":client.requests if client is not None else 0,"source_mode":"archive" if raw_archive is not None else "live_api","tokenize_seconds":round(analyze_seconds,3),
                    "aggregate_seconds":round(aggregate_seconds,3),"elapsed_seconds":round(time.monotonic()-begun,3)})
+    if source_snapshot is not None:report["source_snapshot"]=source_snapshot
     output.mkdir(parents=True,exist_ok=True)
     report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
     report["method"]+=" 全80年の実データで確認した口癖・時点表現・議事進行語等を追加除外。特定の名称を壊さず、一般的な制度・手続き語は検索に残して注目・急上昇・議員等のランキングからのみ除外。従来除外されていた環境・情報を復帰。名詞分母は維持。"
