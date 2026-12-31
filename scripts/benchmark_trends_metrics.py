@@ -14,6 +14,7 @@ from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meet
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
 from trends_archive import load_month
+from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORED_TOPICS, content_term
 from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
@@ -37,8 +38,10 @@ def run(start,end,work,output,raw_archive=None):
         print("MONTH_METRICS "+json.dumps({"month":first.strftime("%Y-%m"),"meetings":month_count,"tokens":month_tokens},ensure_ascii=False),flush=True)
     if not seen or not tokens:raise ValueError("No analyzable records in selected period")
     if tokens!=sum(tokenizer.base.values()):raise ValueError("Baseline total divergence")
-    p=prune_nested(counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested)
-    chosen={w for w,n in counts.items() if n>=MIN_TERM_COUNT and w not in p}
+    # Exact hard stops cannot be a retained term or a suppressing parent.
+    content_counts=Counter({w:n for w,n in counts.items() if content_term(w)})
+    p=prune_nested(content_counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested)
+    chosen={w for w,n in content_counts.items() if n>=MIN_TERM_COUNT and w not in p}
     t=time.monotonic();result=collect_metrics(paths,chosen,readings,[first.strftime("%Y-%m") for first,_ in month_ranges(start,end)]);aggregate_seconds=time.monotonic()-t
     if result["tokens"]!=tokens or any(result["words"][w]["count"]!=counts[w] for w in chosen):
         raise ValueError("Aggregate total divergence")
@@ -50,6 +53,7 @@ def run(start,end,work,output,raw_archive=None):
                    "aggregate_seconds":round(aggregate_seconds,3),"elapsed_seconds":round(time.monotonic()-begun,3)})
     output.mkdir(parents=True,exist_ok=True)
     report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
+    report["method"]+=" 全80年の実データで確認した口癖・時点表現・議事進行語等を追加除外。特定の名称を壊さず、一般的な制度・手続き語は検索に残して注目・急上昇・議員等のランキングからのみ除外。従来除外されていた環境・情報を復帰。名詞分母は維持。"
     detail={"version":1,"period":report["period"],"method":report["method"],**result}
     # Measure the verbose research representation without publishing or storing
     # it. The deliverable consists exclusively of compact, bounded JSON files.
@@ -67,9 +71,11 @@ def run(start,end,work,output,raw_archive=None):
     report["normalization_focus"]=[{"word":w,"candidates":counts[w],"retained":w in chosen,
         "suppression":p.get(w),"member_count":result["words"][w]["member_count"] if w in chosen else None}
         for w in sorted(focus)]
-    report["debate_stopwords"]=len(DEBATE_STOP)
+    report["debate_stopwords"]=len(DEBATE_STOP|HARD_NOISE)
+    report["stopword_policy"]={"hard_noise":sorted(HARD_NOISE),"boundary_fillers":sorted(BOUNDARY_FILLERS),
+                               "ranking_only":sorted(RANKING_STOP),"restored_topics":sorted(RESTORED_TOPICS)}
     report["removed_baseline_words"]=[{"word":w,"count":tokenizer.base[w]} for w in
-        sorted(DEBATE_STOP,key=lambda w:(-tokenizer.base[w],w)) if tokenizer.base[w]][:50]
+        sorted(DEBATE_STOP|HARD_NOISE,key=lambda w:(-tokenizer.base[w],w)) if tokenizer.base[w]][:50]
     t=time.monotonic()
     report["public"]=export_public(result,report,output/"public")
     report["export_seconds"]=round(time.monotonic()-t,3)
@@ -84,4 +90,5 @@ def main():
     with tempfile.TemporaryDirectory(prefix="agon-metrics-") as d:
         run(dt.date.fromisoformat(args.from_date),dt.date.fromisoformat(args.until_date),Path(d),args.output,raw_archive=args.raw_archive)
 if __name__=="__main__":main()
+
 
