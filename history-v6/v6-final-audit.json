@@ -1,0 +1,7058 @@
+{
+  "years": 80,
+  "totals": {
+    "meetings": 109340,
+    "speech_records": 11275047,
+    "v5_retained": 1538908,
+    "v6_retained": 1639668,
+    "person_baseline_tokens": 7883065,
+    "person_only_speeches": 129211,
+    "person_candidate_labels": 108731,
+    "reviewed_retained": 16354,
+    "api_requests": 0
+  },
+  "focus": {
+    "森友学園": {
+      "v5_observed": 0,
+      "v6_observed": 4929,
+      "v6_years": 7
+    },
+    "加計学園": {
+      "v5_observed": 0,
+      "v6_observed": 4362,
+      "v6_years": 5
+    },
+    "袴田": {
+      "v5_observed": 0,
+      "v6_observed": 1257,
+      "v6_years": 9
+    },
+    "袴田事件": {
+      "v5_observed": 0,
+      "v6_observed": 544,
+      "v6_years": 6
+    },
+    "安倍": {
+      "v5_observed": 53,
+      "v6_observed": 68962,
+      "v6_years": 63
+    },
+    "安倍晋三": {
+      "v5_observed": 0,
+      "v6_observed": 1011,
+      "v6_years": 15
+    },
+    "高市": {
+      "v5_observed": 6502,
+      "v6_observed": 10828,
+      "v6_years": 28
+    },
+    "高市早苗": {
+      "v5_observed": 0,
+      "v6_observed": 230,
+      "v6_years": 6
+    },
+    "林": {
+      "v5_observed": 0,
+      "v6_observed": 23600,
+      "v6_years": 80
+    },
+    "菅": {
+      "v5_observed": 0,
+      "v6_observed": 24986,
+      "v6_years": 57
+    },
+    "むつ": {
+      "v5_observed": 17602,
+      "v6_observed": 17602,
+      "v6_years": 47
+    },
+    "母体行": {
+      "v5_observed": 5418,
+      "v6_observed": 5418,
+      "v6_years": 5
+    },
+    "人勧": {
+      "v5_observed": 3962,
+      "v6_observed": 3962,
+      "v6_years": 39
+    },
+    "伺い": {
+      "v5_observed": 169387,
+      "v6_observed": 169387,
+      "v6_years": 80
+    },
+    "始め": {
+      "v5_observed": 40203,
+      "v6_observed": 40203,
+      "v6_years": 72
+    },
+    "取り": {
+      "v5_observed": 23989,
+      "v6_observed": 23989,
+      "v6_years": 79
+    }
+  },
+  "annual": [
+    {
+      "year": 1947,
+      "v5_baseline_tokens": 2916848,
+      "v6_baseline_tokens": 3041432,
+      "person_baseline_tokens": 124584,
+      "person_only_speeches": 876,
+      "speech_records": 71863,
+      "meetings": 1633,
+      "v5_retained": 11748,
+      "v6_retained": 12943,
+      "reviewed_retained": 185,
+      "person_candidate_labels": 1272,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 102829,
+        "caucus_tokens": 102829
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 282
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 178,
+          "v6": 178
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 141,
+          "v6": 141
+        },
+        "始め": {
+          "v5": 60,
+          "v6": 60
+        },
+        "取り": {
+          "v5": 1758,
+          "v6": 1758
+        }
+      }
+    },
+    {
+      "year": 1948,
+      "v5_baseline_tokens": 3686389,
+      "v6_baseline_tokens": 3861636,
+      "person_baseline_tokens": 175247,
+      "person_only_speeches": 2405,
+      "speech_records": 147573,
+      "meetings": 2173,
+      "v5_retained": 13617,
+      "v6_retained": 15225,
+      "reviewed_retained": 190,
+      "person_candidate_labels": 1697,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 140167,
+        "caucus_tokens": 140167
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 413
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 155,
+          "v6": 155
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 199,
+          "v6": 199
+        },
+        "始め": {
+          "v5": 101,
+          "v6": 101
+        },
+        "取り": {
+          "v5": 1918,
+          "v6": 1918
+        }
+      }
+    },
+    {
+      "year": 1949,
+      "v5_baseline_tokens": 5010782,
+      "v6_baseline_tokens": 5225693,
+      "person_baseline_tokens": 214911,
+      "person_only_speeches": 2854,
+      "speech_records": 204498,
+      "meetings": 2068,
+      "v5_retained": 16659,
+      "v6_retained": 18436,
+      "reviewed_retained": 208,
+      "person_candidate_labels": 1884,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 168882,
+        "caucus_tokens": 168882
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 609
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 319,
+          "v6": 319
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 222,
+          "v6": 222
+        },
+        "始め": {
+          "v5": 137,
+          "v6": 137
+        },
+        "取り": {
+          "v5": 2836,
+          "v6": 2836
+        }
+      }
+    },
+    {
+      "year": 1950,
+      "v5_baseline_tokens": 5971905,
+      "v6_baseline_tokens": 6177648,
+      "person_baseline_tokens": 205743,
+      "person_only_speeches": 2389,
+      "speech_records": 206501,
+      "meetings": 2334,
+      "v5_retained": 18664,
+      "v6_retained": 20388,
+      "reviewed_retained": 209,
+      "person_candidate_labels": 1841,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 163562,
+        "caucus_tokens": 163562
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 618
+        },
+        "菅": {
+          "v5": null,
+          "v6": 423
+        },
+        "むつ": {
+          "v5": 335,
+          "v6": 335
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 398,
+          "v6": 398
+        },
+        "始め": {
+          "v5": 101,
+          "v6": 101
+        },
+        "取り": {
+          "v5": 2829,
+          "v6": 2829
+        }
+      }
+    },
+    {
+      "year": 1951,
+      "v5_baseline_tokens": 6206921,
+      "v6_baseline_tokens": 6383598,
+      "person_baseline_tokens": 176677,
+      "person_only_speeches": 1569,
+      "speech_records": 189391,
+      "meetings": 2479,
+      "v5_retained": 19373,
+      "v6_retained": 20894,
+      "reviewed_retained": 210,
+      "person_candidate_labels": 1651,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 141736,
+        "caucus_tokens": 141736
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 460
+        },
+        "菅": {
+          "v5": null,
+          "v6": 20
+        },
+        "むつ": {
+          "v5": 348,
+          "v6": 348
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 502,
+          "v6": 502
+        },
+        "始め": {
+          "v5": 77,
+          "v6": 77
+        },
+        "取り": {
+          "v5": 1685,
+          "v6": 1685
+        }
+      }
+    },
+    {
+      "year": 1952,
+      "v5_baseline_tokens": 7503386,
+      "v6_baseline_tokens": 7694515,
+      "person_baseline_tokens": 191129,
+      "person_only_speeches": 2437,
+      "speech_records": 231447,
+      "meetings": 2953,
+      "v5_retained": 21656,
+      "v6_retained": 23433,
+      "reviewed_retained": 213,
+      "person_candidate_labels": 1919,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 148271,
+        "caucus_tokens": 148271
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 501
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 428,
+          "v6": 428
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 612,
+          "v6": 612
+        },
+        "始め": {
+          "v5": 94,
+          "v6": 94
+        },
+        "取り": {
+          "v5": 1785,
+          "v6": 1785
+        }
+      }
+    },
+    {
+      "year": 1953,
+      "v5_baseline_tokens": 7265491,
+      "v6_baseline_tokens": 7433857,
+      "person_baseline_tokens": 168366,
+      "person_only_speeches": 2202,
+      "speech_records": 214027,
+      "meetings": 2642,
+      "v5_retained": 21482,
+      "v6_retained": 23121,
+      "reviewed_retained": 216,
+      "person_candidate_labels": 1803,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 131304,
+        "caucus_tokens": 131304
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 203
+        },
+        "菅": {
+          "v5": null,
+          "v6": 30
+        },
+        "むつ": {
+          "v5": 692,
+          "v6": 692
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 996,
+          "v6": 996
+        },
+        "始め": {
+          "v5": 101,
+          "v6": 101
+        },
+        "取り": {
+          "v5": 1634,
+          "v6": 1634
+        }
+      }
+    },
+    {
+      "year": 1954,
+      "v5_baseline_tokens": 8121823,
+      "v6_baseline_tokens": 8311842,
+      "person_baseline_tokens": 190019,
+      "person_only_speeches": 2178,
+      "speech_records": 221562,
+      "meetings": 2763,
+      "v5_retained": 23333,
+      "v6_retained": 25143,
+      "reviewed_retained": 215,
+      "person_candidate_labels": 1972,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 150455,
+        "caucus_tokens": 150455
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 324
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 573,
+          "v6": 573
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1007,
+          "v6": 1007
+        },
+        "始め": {
+          "v5": 125,
+          "v6": 125
+        },
+        "取り": {
+          "v5": 1977,
+          "v6": 1977
+        }
+      }
+    },
+    {
+      "year": 1955,
+      "v5_baseline_tokens": 5608707,
+      "v6_baseline_tokens": 5714342,
+      "person_baseline_tokens": 105635,
+      "person_only_speeches": 1663,
+      "speech_records": 172565,
+      "meetings": 1854,
+      "v5_retained": 18309,
+      "v6_retained": 19621,
+      "reviewed_retained": 212,
+      "person_candidate_labels": 1493,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 84796,
+        "caucus_tokens": 84796
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 174
+        },
+        "菅": {
+          "v5": null,
+          "v6": 27
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 967,
+          "v6": 967
+        },
+        "始め": {
+          "v5": 46,
+          "v6": 46
+        },
+        "取り": {
+          "v5": 198,
+          "v6": 198
+        }
+      }
+    },
+    {
+      "year": 1956,
+      "v5_baseline_tokens": 5767675,
+      "v6_baseline_tokens": 5924651,
+      "person_baseline_tokens": 156976,
+      "person_only_speeches": 1565,
+      "speech_records": 174074,
+      "meetings": 2012,
+      "v5_retained": 18966,
+      "v6_retained": 20741,
+      "reviewed_retained": 207,
+      "person_candidate_labels": 1939,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 136251,
+        "caucus_tokens": 136251
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 53
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 620
+        },
+        "菅": {
+          "v5": null,
+          "v6": 51
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1055,
+          "v6": 1055
+        },
+        "始め": {
+          "v5": 37,
+          "v6": 37
+        },
+        "取り": {
+          "v5": 117,
+          "v6": 117
+        }
+      }
+    },
+    {
+      "year": 1957,
+      "v5_baseline_tokens": 5726724,
+      "v6_baseline_tokens": 5826388,
+      "person_baseline_tokens": 99664,
+      "person_only_speeches": 1130,
+      "speech_records": 155572,
+      "meetings": 1760,
+      "v5_retained": 19066,
+      "v6_retained": 20343,
+      "reviewed_retained": 212,
+      "person_candidate_labels": 1408,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 83458,
+        "caucus_tokens": 83458
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 222
+        },
+        "菅": {
+          "v5": null,
+          "v6": 45
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1002,
+          "v6": 1002
+        },
+        "始め": {
+          "v5": 45,
+          "v6": 45
+        },
+        "取り": {
+          "v5": 117,
+          "v6": 117
+        }
+      }
+    },
+    {
+      "year": 1958,
+      "v5_baseline_tokens": 5915219,
+      "v6_baseline_tokens": 6040395,
+      "person_baseline_tokens": 125176,
+      "person_only_speeches": 1283,
+      "speech_records": 163456,
+      "meetings": 1843,
+      "v5_retained": 19726,
+      "v6_retained": 21329,
+      "reviewed_retained": 215,
+      "person_candidate_labels": 1759,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 106347,
+        "caucus_tokens": 106347
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 48
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 249
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1103,
+          "v6": 1103
+        },
+        "始め": {
+          "v5": 77,
+          "v6": 77
+        },
+        "取り": {
+          "v5": 141,
+          "v6": 141
+        }
+      }
+    },
+    {
+      "year": 1959,
+      "v5_baseline_tokens": 5245310,
+      "v6_baseline_tokens": 5351899,
+      "person_baseline_tokens": 106589,
+      "person_only_speeches": 1111,
+      "speech_records": 141755,
+      "meetings": 1591,
+      "v5_retained": 18346,
+      "v6_retained": 19644,
+      "reviewed_retained": 212,
+      "person_candidate_labels": 1424,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 91071,
+        "caucus_tokens": 91071
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 20
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 175
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1031,
+          "v6": 1031
+        },
+        "始め": {
+          "v5": 45,
+          "v6": 45
+        },
+        "取り": {
+          "v5": 142,
+          "v6": 142
+        }
+      }
+    },
+    {
+      "year": 1960,
+      "v5_baseline_tokens": 4296223,
+      "v6_baseline_tokens": 4370017,
+      "person_baseline_tokens": 73794,
+      "person_only_speeches": 789,
+      "speech_records": 120179,
+      "meetings": 1438,
+      "v5_retained": 15923,
+      "v6_retained": 16757,
+      "reviewed_retained": 202,
+      "person_candidate_labels": 949,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 59819,
+        "caucus_tokens": 59819
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 212
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 929,
+          "v6": 929
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 86,
+          "v6": 86
+        }
+      }
+    },
+    {
+      "year": 1961,
+      "v5_baseline_tokens": 6297754,
+      "v6_baseline_tokens": 6396249,
+      "person_baseline_tokens": 98495,
+      "person_only_speeches": 1229,
+      "speech_records": 173093,
+      "meetings": 1864,
+      "v5_retained": 20880,
+      "v6_retained": 22174,
+      "reviewed_retained": 214,
+      "person_candidate_labels": 1461,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 83335,
+        "caucus_tokens": 83335
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 268
+        },
+        "菅": {
+          "v5": null,
+          "v6": 50
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1320,
+          "v6": 1320
+        },
+        "始め": {
+          "v5": 30,
+          "v6": 30
+        },
+        "取り": {
+          "v5": 106,
+          "v6": 106
+        }
+      }
+    },
+    {
+      "year": 1962,
+      "v5_baseline_tokens": 5696926,
+      "v6_baseline_tokens": 5789490,
+      "person_baseline_tokens": 92564,
+      "person_only_speeches": 1330,
+      "speech_records": 162065,
+      "meetings": 1700,
+      "v5_retained": 19859,
+      "v6_retained": 21058,
+      "reviewed_retained": 207,
+      "person_candidate_labels": 1357,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 78664,
+        "caucus_tokens": 78664
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 31
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 310
+        },
+        "菅": {
+          "v5": null,
+          "v6": 48
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1365,
+          "v6": 1365
+        },
+        "始め": {
+          "v5": 29,
+          "v6": 29
+        },
+        "取り": {
+          "v5": 67,
+          "v6": 67
+        }
+      }
+    },
+    {
+      "year": 1963,
+      "v5_baseline_tokens": 4713878,
+      "v6_baseline_tokens": 4817233,
+      "person_baseline_tokens": 103355,
+      "person_only_speeches": 884,
+      "speech_records": 134943,
+      "meetings": 1514,
+      "v5_retained": 17661,
+      "v6_retained": 18936,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 1420,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 93621,
+        "caucus_tokens": 93621
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 213
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 263
+        },
+        "菅": {
+          "v5": null,
+          "v6": 54
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1403,
+          "v6": 1403
+        },
+        "始め": {
+          "v5": 24,
+          "v6": 24
+        },
+        "取り": {
+          "v5": 233,
+          "v6": 233
+        }
+      }
+    },
+    {
+      "year": 1964,
+      "v5_baseline_tokens": 6625854,
+      "v6_baseline_tokens": 6712995,
+      "person_baseline_tokens": 87141,
+      "person_only_speeches": 1463,
+      "speech_records": 184192,
+      "meetings": 1918,
+      "v5_retained": 21876,
+      "v6_retained": 22934,
+      "reviewed_retained": 214,
+      "person_candidate_labels": 1241,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 73395,
+        "caucus_tokens": 73395
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 22
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 231
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 53,
+          "v6": 53
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2071,
+          "v6": 2071
+        },
+        "始め": {
+          "v5": 37,
+          "v6": 37
+        },
+        "取り": {
+          "v5": 99,
+          "v6": 99
+        }
+      }
+    },
+    {
+      "year": 1965,
+      "v5_baseline_tokens": 5012318,
+      "v6_baseline_tokens": 5112480,
+      "person_baseline_tokens": 100162,
+      "person_only_speeches": 1019,
+      "speech_records": 140878,
+      "meetings": 1654,
+      "v5_retained": 18521,
+      "v6_retained": 19866,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 1499,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 87962,
+        "caucus_tokens": 87962
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 200
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 273,
+          "v6": 273
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1196,
+          "v6": 1196
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 81,
+          "v6": 81
+        }
+      }
+    },
+    {
+      "year": 1966,
+      "v5_baseline_tokens": 5819472,
+      "v6_baseline_tokens": 5899565,
+      "person_baseline_tokens": 80093,
+      "person_only_speeches": 1202,
+      "speech_records": 160860,
+      "meetings": 1651,
+      "v5_retained": 20167,
+      "v6_retained": 21115,
+      "reviewed_retained": 207,
+      "person_candidate_labels": 1125,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 66789,
+        "caucus_tokens": 66789
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 157
+        },
+        "菅": {
+          "v5": null,
+          "v6": 163
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1371,
+          "v6": 1371
+        },
+        "始め": {
+          "v5": 33,
+          "v6": 33
+        },
+        "取り": {
+          "v5": 114,
+          "v6": 114
+        }
+      }
+    },
+    {
+      "year": 1967,
+      "v5_baseline_tokens": 5596811,
+      "v6_baseline_tokens": 5681701,
+      "person_baseline_tokens": 84890,
+      "person_only_speeches": 1341,
+      "speech_records": 160567,
+      "meetings": 1596,
+      "v5_retained": 19782,
+      "v6_retained": 21067,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 1467,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 73979,
+        "caucus_tokens": 73979
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 35
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 232
+        },
+        "菅": {
+          "v5": null,
+          "v6": 59
+        },
+        "むつ": {
+          "v5": 31,
+          "v6": 31
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1298,
+          "v6": 1298
+        },
+        "始め": {
+          "v5": 26,
+          "v6": 26
+        },
+        "取り": {
+          "v5": 108,
+          "v6": 108
+        }
+      }
+    },
+    {
+      "year": 1968,
+      "v5_baseline_tokens": 5470338,
+      "v6_baseline_tokens": 5543936,
+      "person_baseline_tokens": 73598,
+      "person_only_speeches": 1564,
+      "speech_records": 160848,
+      "meetings": 1395,
+      "v5_retained": 19488,
+      "v6_retained": 20375,
+      "reviewed_retained": 211,
+      "person_candidate_labels": 1081,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 3,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 62996,
+        "caucus_tokens": 62996
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 50
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 217
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 26,
+          "v6": 26
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1288,
+          "v6": 1288
+        },
+        "始め": {
+          "v5": 45,
+          "v6": 45
+        },
+        "取り": {
+          "v5": 86,
+          "v6": 86
+        }
+      }
+    },
+    {
+      "year": 1969,
+      "v5_baseline_tokens": 6194190,
+      "v6_baseline_tokens": 6320699,
+      "person_baseline_tokens": 126509,
+      "person_only_speeches": 1478,
+      "speech_records": 173218,
+      "meetings": 1467,
+      "v5_retained": 21100,
+      "v6_retained": 22531,
+      "reviewed_retained": 216,
+      "person_candidate_labels": 1632,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 115235,
+        "caucus_tokens": 115235
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 87
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 302
+        },
+        "菅": {
+          "v5": null,
+          "v6": 58
+        },
+        "むつ": {
+          "v5": 21,
+          "v6": 21
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 21,
+          "v6": 21
+        },
+        "伺い": {
+          "v5": 1482,
+          "v6": 1482
+        },
+        "始め": {
+          "v5": 35,
+          "v6": 35
+        },
+        "取り": {
+          "v5": 87,
+          "v6": 87
+        }
+      }
+    },
+    {
+      "year": 1970,
+      "v5_baseline_tokens": 6446200,
+      "v6_baseline_tokens": 6518036,
+      "person_baseline_tokens": 71836,
+      "person_only_speeches": 1806,
+      "speech_records": 177080,
+      "meetings": 1369,
+      "v5_retained": 21849,
+      "v6_retained": 22772,
+      "reviewed_retained": 213,
+      "person_candidate_labels": 1093,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 60470,
+        "caucus_tokens": 60470
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 182
+        },
+        "菅": {
+          "v5": null,
+          "v6": 31
+        },
+        "むつ": {
+          "v5": 36,
+          "v6": 36
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1939,
+          "v6": 1939
+        },
+        "始め": {
+          "v5": 41,
+          "v6": 41
+        },
+        "取り": {
+          "v5": 119,
+          "v6": 119
+        }
+      }
+    },
+    {
+      "year": 1971,
+      "v5_baseline_tokens": 6475617,
+      "v6_baseline_tokens": 6565812,
+      "person_baseline_tokens": 90195,
+      "person_only_speeches": 1935,
+      "speech_records": 179803,
+      "meetings": 1482,
+      "v5_retained": 22132,
+      "v6_retained": 23265,
+      "reviewed_retained": 211,
+      "person_candidate_labels": 1327,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 77395,
+        "caucus_tokens": 77395
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 24
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 266
+        },
+        "菅": {
+          "v5": null,
+          "v6": 30
+        },
+        "むつ": {
+          "v5": 166,
+          "v6": 166
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2224,
+          "v6": 2224
+        },
+        "始め": {
+          "v5": 34,
+          "v6": 34
+        },
+        "取り": {
+          "v5": 93,
+          "v6": 93
+        }
+      }
+    },
+    {
+      "year": 1972,
+      "v5_baseline_tokens": 6229956,
+      "v6_baseline_tokens": 6307450,
+      "person_baseline_tokens": 77494,
+      "person_only_speeches": 1523,
+      "speech_records": 166799,
+      "meetings": 1358,
+      "v5_retained": 21415,
+      "v6_retained": 22372,
+      "reviewed_retained": 214,
+      "person_candidate_labels": 1127,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 66790,
+        "caucus_tokens": 66790
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 284
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 344,
+          "v6": 344
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1770,
+          "v6": 1770
+        },
+        "始め": {
+          "v5": 42,
+          "v6": 42
+        },
+        "取り": {
+          "v5": 54,
+          "v6": 54
+        }
+      }
+    },
+    {
+      "year": 1973,
+      "v5_baseline_tokens": 8547505,
+      "v6_baseline_tokens": 8662558,
+      "person_baseline_tokens": 115053,
+      "person_only_speeches": 2525,
+      "speech_records": 231871,
+      "meetings": 1673,
+      "v5_retained": 26452,
+      "v6_retained": 27852,
+      "reviewed_retained": 218,
+      "person_candidate_labels": 1602,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 96278,
+        "caucus_tokens": 96278
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 511
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 427,
+          "v6": 427
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2556,
+          "v6": 2556
+        },
+        "始め": {
+          "v5": 39,
+          "v6": 39
+        },
+        "取り": {
+          "v5": 116,
+          "v6": 116
+        }
+      }
+    },
+    {
+      "year": 1974,
+      "v5_baseline_tokens": 6389591,
+      "v6_baseline_tokens": 6478996,
+      "person_baseline_tokens": 89405,
+      "person_only_speeches": 1761,
+      "speech_records": 174701,
+      "meetings": 1262,
+      "v5_retained": 22388,
+      "v6_retained": 23546,
+      "reviewed_retained": 212,
+      "person_candidate_labels": 1315,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 75255,
+        "caucus_tokens": 75255
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 51
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 332
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 1080,
+          "v6": 1080
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 38,
+          "v6": 38
+        },
+        "伺い": {
+          "v5": 2414,
+          "v6": 2414
+        },
+        "始め": {
+          "v5": 31,
+          "v6": 31
+        },
+        "取り": {
+          "v5": 78,
+          "v6": 78
+        }
+      }
+    },
+    {
+      "year": 1975,
+      "v5_baseline_tokens": 7023779,
+      "v6_baseline_tokens": 7145912,
+      "person_baseline_tokens": 122133,
+      "person_only_speeches": 1907,
+      "speech_records": 192788,
+      "meetings": 1341,
+      "v5_retained": 23687,
+      "v6_retained": 25234,
+      "reviewed_retained": 212,
+      "person_candidate_labels": 1732,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 107280,
+        "caucus_tokens": 107280
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 405
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 412
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 1609,
+          "v6": 1609
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 81,
+          "v6": 81
+        },
+        "伺い": {
+          "v5": 2667,
+          "v6": 2667
+        },
+        "始め": {
+          "v5": 34,
+          "v6": 34
+        },
+        "取り": {
+          "v5": 95,
+          "v6": 95
+        }
+      }
+    },
+    {
+      "year": 1976,
+      "v5_baseline_tokens": 4594118,
+      "v6_baseline_tokens": 4682494,
+      "person_baseline_tokens": 88376,
+      "person_only_speeches": 1327,
+      "speech_records": 140760,
+      "meetings": 980,
+      "v5_retained": 17657,
+      "v6_retained": 18655,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 1071,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 74532,
+        "caucus_tokens": 74532
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 53
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 206
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 158
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 931,
+          "v6": 931
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1770,
+          "v6": 1770
+        },
+        "始め": {
+          "v5": 27,
+          "v6": 27
+        },
+        "取り": {
+          "v5": 39,
+          "v6": 39
+        }
+      }
+    },
+    {
+      "year": 1977,
+      "v5_baseline_tokens": 6648134,
+      "v6_baseline_tokens": 6752657,
+      "person_baseline_tokens": 104523,
+      "person_only_speeches": 1844,
+      "speech_records": 187827,
+      "meetings": 1417,
+      "v5_retained": 22983,
+      "v6_retained": 24487,
+      "reviewed_retained": 214,
+      "person_candidate_labels": 1602,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 90193,
+        "caucus_tokens": 90193
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 91
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 330
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 1761,
+          "v6": 1761
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 3050,
+          "v6": 3050
+        },
+        "始め": {
+          "v5": 32,
+          "v6": 32
+        },
+        "取り": {
+          "v5": 68,
+          "v6": 68
+        }
+      }
+    },
+    {
+      "year": 1978,
+      "v5_baseline_tokens": 7094558,
+      "v6_baseline_tokens": 7181117,
+      "person_baseline_tokens": 86559,
+      "person_only_speeches": 1866,
+      "speech_records": 196226,
+      "meetings": 1325,
+      "v5_retained": 24276,
+      "v6_retained": 25450,
+      "reviewed_retained": 209,
+      "person_candidate_labels": 1318,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 73513,
+        "caucus_tokens": 73513
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 177
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 372
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 1214,
+          "v6": 1214
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 3399,
+          "v6": 3399
+        },
+        "始め": {
+          "v5": 44,
+          "v6": 44
+        },
+        "取り": {
+          "v5": 227,
+          "v6": 227
+        }
+      }
+    },
+    {
+      "year": 1979,
+      "v5_baseline_tokens": 4547227,
+      "v6_baseline_tokens": 4618666,
+      "person_baseline_tokens": 71439,
+      "person_only_speeches": 1203,
+      "speech_records": 128715,
+      "meetings": 1001,
+      "v5_retained": 18139,
+      "v6_retained": 18997,
+      "reviewed_retained": 207,
+      "person_candidate_labels": 953,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 59687,
+        "caucus_tokens": 59687
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 30
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 215
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 189,
+          "v6": 189
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2058,
+          "v6": 2058
+        },
+        "始め": {
+          "v5": 64,
+          "v6": 64
+        },
+        "取り": {
+          "v5": 136,
+          "v6": 136
+        }
+      }
+    },
+    {
+      "year": 1980,
+      "v5_baseline_tokens": 6167114,
+      "v6_baseline_tokens": 6245508,
+      "person_baseline_tokens": 78394,
+      "person_only_speeches": 1664,
+      "speech_records": 174454,
+      "meetings": 1130,
+      "v5_retained": 22018,
+      "v6_retained": 23109,
+      "reviewed_retained": 213,
+      "person_candidate_labels": 1210,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 67208,
+        "caucus_tokens": 67208
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 87
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 200
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 2024,
+          "v6": 2024
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2687,
+          "v6": 2687
+        },
+        "始め": {
+          "v5": 32,
+          "v6": 32
+        },
+        "取り": {
+          "v5": 75,
+          "v6": 75
+        }
+      }
+    },
+    {
+      "year": 1981,
+      "v5_baseline_tokens": 5711492,
+      "v6_baseline_tokens": 5782191,
+      "person_baseline_tokens": 70699,
+      "person_only_speeches": 1383,
+      "speech_records": 159836,
+      "meetings": 1081,
+      "v5_retained": 20773,
+      "v6_retained": 21697,
+      "reviewed_retained": 211,
+      "person_candidate_labels": 1035,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 61450,
+        "caucus_tokens": 61450
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 101
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 300
+        },
+        "菅": {
+          "v5": null,
+          "v6": 31
+        },
+        "むつ": {
+          "v5": 304,
+          "v6": 304
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 139,
+          "v6": 139
+        },
+        "伺い": {
+          "v5": 2868,
+          "v6": 2868
+        },
+        "始め": {
+          "v5": 33,
+          "v6": 33
+        },
+        "取り": {
+          "v5": 90,
+          "v6": 90
+        }
+      }
+    },
+    {
+      "year": 1982,
+      "v5_baseline_tokens": 4656865,
+      "v6_baseline_tokens": 4717211,
+      "person_baseline_tokens": 60346,
+      "person_only_speeches": 1035,
+      "speech_records": 128752,
+      "meetings": 941,
+      "v5_retained": 18142,
+      "v6_retained": 18926,
+      "reviewed_retained": 203,
+      "person_candidate_labels": 896,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 52089,
+        "caucus_tokens": 52089
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 334
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 238
+        },
+        "菅": {
+          "v5": null,
+          "v6": 33
+        },
+        "むつ": {
+          "v5": 252,
+          "v6": 252
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 244,
+          "v6": 244
+        },
+        "伺い": {
+          "v5": 2152,
+          "v6": 2152
+        },
+        "始め": {
+          "v5": 20,
+          "v6": 20
+        },
+        "取り": {
+          "v5": 55,
+          "v6": 55
+        }
+      }
+    },
+    {
+      "year": 1983,
+      "v5_baseline_tokens": 3542416,
+      "v6_baseline_tokens": 3597016,
+      "person_baseline_tokens": 54600,
+      "person_only_speeches": 810,
+      "speech_records": 93636,
+      "meetings": 806,
+      "v5_retained": 15158,
+      "v6_retained": 15850,
+      "reviewed_retained": 198,
+      "person_candidate_labels": 752,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 46301,
+        "caucus_tokens": 46301
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 361
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 281
+        },
+        "菅": {
+          "v5": null,
+          "v6": 21
+        },
+        "むつ": {
+          "v5": 240,
+          "v6": 240
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 621,
+          "v6": 621
+        },
+        "伺い": {
+          "v5": 1531,
+          "v6": 1531
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 39,
+          "v6": 39
+        }
+      }
+    },
+    {
+      "year": 1984,
+      "v5_baseline_tokens": 5830803,
+      "v6_baseline_tokens": 5899094,
+      "person_baseline_tokens": 68291,
+      "person_only_speeches": 1440,
+      "speech_records": 156238,
+      "meetings": 1016,
+      "v5_retained": 21639,
+      "v6_retained": 22526,
+      "reviewed_retained": 210,
+      "person_candidate_labels": 1026,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 57665,
+        "caucus_tokens": 57665
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 786
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 339
+        },
+        "菅": {
+          "v5": null,
+          "v6": 38
+        },
+        "むつ": {
+          "v5": 1975,
+          "v6": 1975
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 597,
+          "v6": 597
+        },
+        "伺い": {
+          "v5": 2632,
+          "v6": 2632
+        },
+        "始め": {
+          "v5": 39,
+          "v6": 39
+        },
+        "取り": {
+          "v5": 105,
+          "v6": 105
+        }
+      }
+    },
+    {
+      "year": 1985,
+      "v5_baseline_tokens": 6134008,
+      "v6_baseline_tokens": 6207229,
+      "person_baseline_tokens": 73221,
+      "person_only_speeches": 1418,
+      "speech_records": 163498,
+      "meetings": 1100,
+      "v5_retained": 22357,
+      "v6_retained": 23318,
+      "reviewed_retained": 213,
+      "person_candidate_labels": 1072,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 63033,
+        "caucus_tokens": 63033
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 924
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 240
+        },
+        "菅": {
+          "v5": null,
+          "v6": 34
+        },
+        "むつ": {
+          "v5": 224,
+          "v6": 224
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 420,
+          "v6": 420
+        },
+        "伺い": {
+          "v5": 2794,
+          "v6": 2794
+        },
+        "始め": {
+          "v5": 35,
+          "v6": 35
+        },
+        "取り": {
+          "v5": 76,
+          "v6": 76
+        }
+      }
+    },
+    {
+      "year": 1986,
+      "v5_baseline_tokens": 5079773,
+      "v6_baseline_tokens": 5146740,
+      "person_baseline_tokens": 66967,
+      "person_only_speeches": 1239,
+      "speech_records": 135040,
+      "meetings": 1044,
+      "v5_retained": 19401,
+      "v6_retained": 20292,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 988,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 57176,
+        "caucus_tokens": 57176
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 691
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 206
+        },
+        "菅": {
+          "v5": null,
+          "v6": 25
+        },
+        "むつ": {
+          "v5": 169,
+          "v6": 169
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 166,
+          "v6": 166
+        },
+        "伺い": {
+          "v5": 2122,
+          "v6": 2122
+        },
+        "始め": {
+          "v5": 29,
+          "v6": 29
+        },
+        "取り": {
+          "v5": 50,
+          "v6": 50
+        }
+      }
+    },
+    {
+      "year": 1987,
+      "v5_baseline_tokens": 3466365,
+      "v6_baseline_tokens": 3512766,
+      "person_baseline_tokens": 46401,
+      "person_only_speeches": 808,
+      "speech_records": 87994,
+      "meetings": 821,
+      "v5_retained": 15002,
+      "v6_retained": 15588,
+      "reviewed_retained": 198,
+      "person_candidate_labels": 661,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 3,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 41256,
+        "caucus_tokens": 41256
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 181
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 123
+        },
+        "菅": {
+          "v5": null,
+          "v6": 53
+        },
+        "むつ": {
+          "v5": 50,
+          "v6": 50
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 27,
+          "v6": 27
+        },
+        "伺い": {
+          "v5": 1405,
+          "v6": 1405
+        },
+        "始め": {
+          "v5": 26,
+          "v6": 26
+        },
+        "取り": {
+          "v5": 39,
+          "v6": 39
+        }
+      }
+    },
+    {
+      "year": 1988,
+      "v5_baseline_tokens": 4572277,
+      "v6_baseline_tokens": 4636866,
+      "person_baseline_tokens": 64589,
+      "person_only_speeches": 1094,
+      "speech_records": 120607,
+      "meetings": 951,
+      "v5_retained": 18632,
+      "v6_retained": 19464,
+      "reviewed_retained": 208,
+      "person_candidate_labels": 911,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 56631,
+        "caucus_tokens": 56631
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 279
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 197
+        },
+        "菅": {
+          "v5": null,
+          "v6": 46
+        },
+        "むつ": {
+          "v5": 56,
+          "v6": 56
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 35,
+          "v6": 35
+        },
+        "伺い": {
+          "v5": 2076,
+          "v6": 2076
+        },
+        "始め": {
+          "v5": 31,
+          "v6": 31
+        },
+        "取り": {
+          "v5": 87,
+          "v6": 87
+        }
+      }
+    },
+    {
+      "year": 1989,
+      "v5_baseline_tokens": 2979630,
+      "v6_baseline_tokens": 3028604,
+      "person_baseline_tokens": 48974,
+      "person_only_speeches": 716,
+      "speech_records": 75671,
+      "meetings": 739,
+      "v5_retained": 13185,
+      "v6_retained": 13773,
+      "reviewed_retained": 190,
+      "person_candidate_labels": 625,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 42301,
+        "caucus_tokens": 42301
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 194
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 114
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 30,
+          "v6": 30
+        },
+        "伺い": {
+          "v5": 1354,
+          "v6": 1354
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 34,
+          "v6": 34
+        }
+      }
+    },
+    {
+      "year": 1990,
+      "v5_baseline_tokens": 3667913,
+      "v6_baseline_tokens": 3720079,
+      "person_baseline_tokens": 52166,
+      "person_only_speeches": 882,
+      "speech_records": 93803,
+      "meetings": 806,
+      "v5_retained": 15438,
+      "v6_retained": 16171,
+      "reviewed_retained": 188,
+      "person_candidate_labels": 784,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 3,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 42855,
+        "caucus_tokens": 42855
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 111
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 101
+        },
+        "菅": {
+          "v5": null,
+          "v6": 38
+        },
+        "むつ": {
+          "v5": 186,
+          "v6": 186
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 40,
+          "v6": 40
+        },
+        "伺い": {
+          "v5": 1702,
+          "v6": 1702
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 51,
+          "v6": 51
+        }
+      }
+    },
+    {
+      "year": 1991,
+      "v5_baseline_tokens": 4658782,
+      "v6_baseline_tokens": 4718545,
+      "person_baseline_tokens": 59763,
+      "person_only_speeches": 1099,
+      "speech_records": 114934,
+      "meetings": 1034,
+      "v5_retained": 18177,
+      "v6_retained": 18963,
+      "reviewed_retained": 204,
+      "person_candidate_labels": 869,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 50087,
+        "caucus_tokens": 50087
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 55
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 114
+        },
+        "菅": {
+          "v5": null,
+          "v6": 53
+        },
+        "むつ": {
+          "v5": 79,
+          "v6": 79
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 75,
+          "v6": 75
+        },
+        "伺い": {
+          "v5": 2386,
+          "v6": 2386
+        },
+        "始め": {
+          "v5": 27,
+          "v6": 27
+        },
+        "取り": {
+          "v5": 60,
+          "v6": 60
+        }
+      }
+    },
+    {
+      "year": 1992,
+      "v5_baseline_tokens": 4071125,
+      "v6_baseline_tokens": 4134980,
+      "person_baseline_tokens": 63855,
+      "person_only_speeches": 953,
+      "speech_records": 100223,
+      "meetings": 867,
+      "v5_retained": 16914,
+      "v6_retained": 17776,
+      "reviewed_retained": 203,
+      "person_candidate_labels": 929,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 55866,
+        "caucus_tokens": 55866
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 25
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 94
+        },
+        "菅": {
+          "v5": null,
+          "v6": 57
+        },
+        "むつ": {
+          "v5": 68,
+          "v6": 68
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 57,
+          "v6": 57
+        },
+        "伺い": {
+          "v5": 2247,
+          "v6": 2247
+        },
+        "始め": {
+          "v5": 44,
+          "v6": 44
+        },
+        "取り": {
+          "v5": 93,
+          "v6": 93
+        }
+      }
+    },
+    {
+      "year": 1993,
+      "v5_baseline_tokens": 4704743,
+      "v6_baseline_tokens": 4783261,
+      "person_baseline_tokens": 78518,
+      "person_only_speeches": 1439,
+      "speech_records": 107556,
+      "meetings": 974,
+      "v5_retained": 18067,
+      "v6_retained": 19007,
+      "reviewed_retained": 209,
+      "person_candidate_labels": 1018,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 68864,
+        "caucus_tokens": 68864
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 54
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 321
+        },
+        "菅": {
+          "v5": null,
+          "v6": 66
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": 24,
+          "v6": 24
+        },
+        "人勧": {
+          "v5": 27,
+          "v6": 27
+        },
+        "伺い": {
+          "v5": 2606,
+          "v6": 2606
+        },
+        "始め": {
+          "v5": 27,
+          "v6": 27
+        },
+        "取り": {
+          "v5": 41,
+          "v6": 41
+        }
+      }
+    },
+    {
+      "year": 1994,
+      "v5_baseline_tokens": 3195360,
+      "v6_baseline_tokens": 3252444,
+      "person_baseline_tokens": 57084,
+      "person_only_speeches": 738,
+      "speech_records": 73983,
+      "meetings": 993,
+      "v5_retained": 13897,
+      "v6_retained": 14678,
+      "reviewed_retained": 191,
+      "person_candidate_labels": 845,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 1,
+        "meeting_types": 0,
+        "member_tokens": 52344,
+        "caucus_tokens": 52344
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 48
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 137
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 64,
+          "v6": 64
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 24,
+          "v6": 24
+        },
+        "伺い": {
+          "v5": 1538,
+          "v6": 1538
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 46,
+          "v6": 46
+        }
+      }
+    },
+    {
+      "year": 1995,
+      "v5_baseline_tokens": 3731962,
+      "v6_baseline_tokens": 3787735,
+      "person_baseline_tokens": 55773,
+      "person_only_speeches": 978,
+      "speech_records": 84545,
+      "meetings": 1121,
+      "v5_retained": 15392,
+      "v6_retained": 16251,
+      "reviewed_retained": 196,
+      "person_candidate_labels": 924,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 50170,
+        "caucus_tokens": 50170
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 56
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 109
+        },
+        "菅": {
+          "v5": null,
+          "v6": null
+        },
+        "むつ": {
+          "v5": 25,
+          "v6": 25
+        },
+        "母体行": {
+          "v5": 400,
+          "v6": 400
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 1931,
+          "v6": 1931
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": null,
+          "v6": null
+        }
+      }
+    },
+    {
+      "year": 1996,
+      "v5_baseline_tokens": 3407943,
+      "v6_baseline_tokens": 3466344,
+      "person_baseline_tokens": 58401,
+      "person_only_speeches": 818,
+      "speech_records": 78504,
+      "meetings": 1111,
+      "v5_retained": 14466,
+      "v6_retained": 15386,
+      "reviewed_retained": 189,
+      "person_candidate_labels": 943,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 51670,
+        "caucus_tokens": 51670
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 60
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 26
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 99
+        },
+        "菅": {
+          "v5": null,
+          "v6": 335
+        },
+        "むつ": {
+          "v5": 54,
+          "v6": 54
+        },
+        "母体行": {
+          "v5": 4843,
+          "v6": 4843
+        },
+        "人勧": {
+          "v5": 26,
+          "v6": 26
+        },
+        "伺い": {
+          "v5": 1709,
+          "v6": 1709
+        },
+        "始め": {
+          "v5": null,
+          "v6": null
+        },
+        "取り": {
+          "v5": 38,
+          "v6": 38
+        }
+      }
+    },
+    {
+      "year": 1997,
+      "v5_baseline_tokens": 5807180,
+      "v6_baseline_tokens": 5896759,
+      "person_baseline_tokens": 89579,
+      "person_only_speeches": 1690,
+      "speech_records": 130158,
+      "meetings": 1315,
+      "v5_retained": 20598,
+      "v6_retained": 22023,
+      "reviewed_retained": 215,
+      "person_candidate_labels": 1500,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 79101,
+        "caucus_tokens": 79101
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 67
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 38
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 248
+        },
+        "菅": {
+          "v5": null,
+          "v6": 140
+        },
+        "むつ": {
+          "v5": 25,
+          "v6": 25
+        },
+        "母体行": {
+          "v5": 61,
+          "v6": 61
+        },
+        "人勧": {
+          "v5": 134,
+          "v6": 134
+        },
+        "伺い": {
+          "v5": 2556,
+          "v6": 2556
+        },
+        "始め": {
+          "v5": 36,
+          "v6": 36
+        },
+        "取り": {
+          "v5": 110,
+          "v6": 110
+        }
+      }
+    },
+    {
+      "year": 1998,
+      "v5_baseline_tokens": 5322248,
+      "v6_baseline_tokens": 5407595,
+      "person_baseline_tokens": 85347,
+      "person_only_speeches": 1478,
+      "speech_records": 123322,
+      "meetings": 1362,
+      "v5_retained": 19122,
+      "v6_retained": 20464,
+      "reviewed_retained": 207,
+      "person_candidate_labels": 1389,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 77496,
+        "caucus_tokens": 77496
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 82
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 34
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 117
+        },
+        "菅": {
+          "v5": null,
+          "v6": 242
+        },
+        "むつ": {
+          "v5": 51,
+          "v6": 51
+        },
+        "母体行": {
+          "v5": 90,
+          "v6": 90
+        },
+        "人勧": {
+          "v5": 26,
+          "v6": 26
+        },
+        "伺い": {
+          "v5": 1969,
+          "v6": 1969
+        },
+        "始め": {
+          "v5": 24,
+          "v6": 24
+        },
+        "取り": {
+          "v5": 51,
+          "v6": 51
+        }
+      }
+    },
+    {
+      "year": 1999,
+      "v5_baseline_tokens": 6029905,
+      "v6_baseline_tokens": 6120125,
+      "person_baseline_tokens": 90220,
+      "person_only_speeches": 1799,
+      "speech_records": 140183,
+      "meetings": 1323,
+      "v5_retained": 21390,
+      "v6_retained": 22853,
+      "reviewed_retained": 209,
+      "person_candidate_labels": 1523,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 80946,
+        "caucus_tokens": 80946
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 95
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 201
+        },
+        "菅": {
+          "v5": null,
+          "v6": 170
+        },
+        "むつ": {
+          "v5": 411,
+          "v6": 411
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 41,
+          "v6": 41
+        },
+        "伺い": {
+          "v5": 2337,
+          "v6": 2337
+        },
+        "始め": {
+          "v5": 43,
+          "v6": 43
+        },
+        "取り": {
+          "v5": 79,
+          "v6": 79
+        }
+      }
+    },
+    {
+      "year": 2000,
+      "v5_baseline_tokens": 5173972,
+      "v6_baseline_tokens": 5274726,
+      "person_baseline_tokens": 100754,
+      "person_only_speeches": 1921,
+      "speech_records": 122267,
+      "meetings": 1307,
+      "v5_retained": 20001,
+      "v6_retained": 21644,
+      "reviewed_retained": 204,
+      "person_candidate_labels": 1696,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 89332,
+        "caucus_tokens": 89332
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 129
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 49
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 248
+        },
+        "菅": {
+          "v5": null,
+          "v6": 232
+        },
+        "むつ": {
+          "v5": 41,
+          "v6": 41
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 50,
+          "v6": 50
+        },
+        "伺い": {
+          "v5": 2027,
+          "v6": 2027
+        },
+        "始め": {
+          "v5": 29,
+          "v6": 29
+        },
+        "取り": {
+          "v5": 75,
+          "v6": 75
+        }
+      }
+    },
+    {
+      "year": 2001,
+      "v5_baseline_tokens": 5242418,
+      "v6_baseline_tokens": 5352067,
+      "person_baseline_tokens": 109649,
+      "person_only_speeches": 1904,
+      "speech_records": 130001,
+      "meetings": 1267,
+      "v5_retained": 19898,
+      "v6_retained": 21495,
+      "reviewed_retained": 211,
+      "person_candidate_labels": 1648,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 101947,
+        "caucus_tokens": 101947
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 147
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 30
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 187
+        },
+        "菅": {
+          "v5": null,
+          "v6": 178
+        },
+        "むつ": {
+          "v5": 20,
+          "v6": 20
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 28,
+          "v6": 28
+        },
+        "伺い": {
+          "v5": 1841,
+          "v6": 1841
+        },
+        "始め": {
+          "v5": 32,
+          "v6": 32
+        },
+        "取り": {
+          "v5": 46,
+          "v6": 46
+        }
+      }
+    },
+    {
+      "year": 2002,
+      "v5_baseline_tokens": 6482989,
+      "v6_baseline_tokens": 6613882,
+      "person_baseline_tokens": 130893,
+      "person_only_speeches": 2563,
+      "speech_records": 160928,
+      "meetings": 1448,
+      "v5_retained": 23307,
+      "v6_retained": 25068,
+      "reviewed_retained": 216,
+      "person_candidate_labels": 1767,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 116148,
+        "caucus_tokens": 116148
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 395
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 29,
+          "v6": 49
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 297
+        },
+        "菅": {
+          "v5": null,
+          "v6": 123
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 65,
+          "v6": 65
+        },
+        "伺い": {
+          "v5": 2950,
+          "v6": 2950
+        },
+        "始め": {
+          "v5": 1009,
+          "v6": 1009
+        },
+        "取り": {
+          "v5": 171,
+          "v6": 171
+        }
+      }
+    },
+    {
+      "year": 2003,
+      "v5_baseline_tokens": 5057637,
+      "v6_baseline_tokens": 5155307,
+      "person_baseline_tokens": 97670,
+      "person_only_speeches": 1876,
+      "speech_records": 125307,
+      "meetings": 1154,
+      "v5_retained": 19032,
+      "v6_retained": 20435,
+      "reviewed_retained": 205,
+      "person_candidate_labels": 1430,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 85783,
+        "caucus_tokens": 85783
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 111
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 33,
+          "v6": 39
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 235
+        },
+        "菅": {
+          "v5": null,
+          "v6": 295
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 28,
+          "v6": 28
+        },
+        "伺い": {
+          "v5": 1655,
+          "v6": 1655
+        },
+        "始め": {
+          "v5": 777,
+          "v6": 777
+        },
+        "取り": {
+          "v5": 102,
+          "v6": 102
+        }
+      }
+    },
+    {
+      "year": 2004,
+      "v5_baseline_tokens": 5732882,
+      "v6_baseline_tokens": 5843142,
+      "person_baseline_tokens": 110260,
+      "person_only_speeches": 2163,
+      "speech_records": 141876,
+      "meetings": 1357,
+      "v5_retained": 21058,
+      "v6_retained": 22733,
+      "reviewed_retained": 208,
+      "person_candidate_labels": 1734,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 99684,
+        "caucus_tokens": 99684
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 188
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 31
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 229
+        },
+        "菅": {
+          "v5": null,
+          "v6": 214
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 24,
+          "v6": 24
+        },
+        "伺い": {
+          "v5": 3116,
+          "v6": 3116
+        },
+        "始め": {
+          "v5": 899,
+          "v6": 899
+        },
+        "取り": {
+          "v5": 157,
+          "v6": 157
+        }
+      }
+    },
+    {
+      "year": 2005,
+      "v5_baseline_tokens": 5257039,
+      "v6_baseline_tokens": 5357039,
+      "person_baseline_tokens": 100000,
+      "person_only_speeches": 2152,
+      "speech_records": 123940,
+      "meetings": 1153,
+      "v5_retained": 19897,
+      "v6_retained": 21397,
+      "reviewed_retained": 210,
+      "person_candidate_labels": 1546,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 90150,
+        "caucus_tokens": 90150
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 145
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": null
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 188
+        },
+        "菅": {
+          "v5": null,
+          "v6": 119
+        },
+        "むつ": {
+          "v5": 21,
+          "v6": 21
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 41,
+          "v6": 41
+        },
+        "伺い": {
+          "v5": 2696,
+          "v6": 2696
+        },
+        "始め": {
+          "v5": 858,
+          "v6": 858
+        },
+        "取り": {
+          "v5": 148,
+          "v6": 148
+        }
+      }
+    },
+    {
+      "year": 2006,
+      "v5_baseline_tokens": 6285224,
+      "v6_baseline_tokens": 6403489,
+      "person_baseline_tokens": 118265,
+      "person_only_speeches": 2467,
+      "speech_records": 152189,
+      "meetings": 1378,
+      "v5_retained": 22323,
+      "v6_retained": 23968,
+      "reviewed_retained": 210,
+      "person_candidate_labels": 1716,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 108911,
+        "caucus_tokens": 108911
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 2351
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 57
+        },
+        "高市": {
+          "v5": 192,
+          "v6": 235
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 20
+        },
+        "林": {
+          "v5": null,
+          "v6": 325
+        },
+        "菅": {
+          "v5": null,
+          "v6": 330
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 23,
+          "v6": 23
+        },
+        "伺い": {
+          "v5": 4024,
+          "v6": 4024
+        },
+        "始め": {
+          "v5": 983,
+          "v6": 983
+        },
+        "取り": {
+          "v5": 144,
+          "v6": 144
+        }
+      }
+    },
+    {
+      "year": 2007,
+      "v5_baseline_tokens": 5303615,
+      "v6_baseline_tokens": 5419467,
+      "person_baseline_tokens": 115852,
+      "person_only_speeches": 1856,
+      "speech_records": 138794,
+      "meetings": 1274,
+      "v5_retained": 20153,
+      "v6_retained": 21744,
+      "reviewed_retained": 209,
+      "person_candidate_labels": 1664,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 108805,
+        "caucus_tokens": 108805
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 4265
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 43
+        },
+        "高市": {
+          "v5": 388,
+          "v6": 440
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 393
+        },
+        "菅": {
+          "v5": null,
+          "v6": 756
+        },
+        "むつ": {
+          "v5": 25,
+          "v6": 25
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 44,
+          "v6": 44
+        },
+        "伺い": {
+          "v5": 3562,
+          "v6": 3562
+        },
+        "始め": {
+          "v5": 916,
+          "v6": 916
+        },
+        "取り": {
+          "v5": 110,
+          "v6": 110
+        }
+      }
+    },
+    {
+      "year": 2008,
+      "v5_baseline_tokens": 4101511,
+      "v6_baseline_tokens": 4185332,
+      "person_baseline_tokens": 83821,
+      "person_only_speeches": 1343,
+      "speech_records": 100937,
+      "meetings": 1075,
+      "v5_retained": 17089,
+      "v6_retained": 18348,
+      "reviewed_retained": 200,
+      "person_candidate_labels": 1330,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 78336,
+        "caucus_tokens": 78336
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 21
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 384
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 29,
+          "v6": 51
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 167
+        },
+        "菅": {
+          "v5": null,
+          "v6": 188
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2802,
+          "v6": 2802
+        },
+        "始め": {
+          "v5": 812,
+          "v6": 812
+        },
+        "取り": {
+          "v5": 93,
+          "v6": 93
+        }
+      }
+    },
+    {
+      "year": 2009,
+      "v5_baseline_tokens": 4072652,
+      "v6_baseline_tokens": 4167459,
+      "person_baseline_tokens": 94807,
+      "person_only_speeches": 1370,
+      "speech_records": 103127,
+      "meetings": 1078,
+      "v5_retained": 16649,
+      "v6_retained": 17986,
+      "reviewed_retained": 204,
+      "person_candidate_labels": 1404,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 87446,
+        "caucus_tokens": 87446
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 235
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 34,
+          "v6": 54
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 173
+        },
+        "菅": {
+          "v5": null,
+          "v6": 499
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 76,
+          "v6": 76
+        },
+        "伺い": {
+          "v5": 2269,
+          "v6": 2269
+        },
+        "始め": {
+          "v5": 786,
+          "v6": 786
+        },
+        "取り": {
+          "v5": 67,
+          "v6": 67
+        }
+      }
+    },
+    {
+      "year": 2010,
+      "v5_baseline_tokens": 3748827,
+      "v6_baseline_tokens": 3853347,
+      "person_baseline_tokens": 104520,
+      "person_only_speeches": 1364,
+      "speech_records": 97314,
+      "meetings": 1031,
+      "v5_retained": 15147,
+      "v6_retained": 16404,
+      "reviewed_retained": 198,
+      "person_candidate_labels": 1313,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 100533,
+        "caucus_tokens": 100533
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 141
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 33,
+          "v6": 76
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 30
+        },
+        "林": {
+          "v5": null,
+          "v6": 222
+        },
+        "菅": {
+          "v5": null,
+          "v6": 4477
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 119,
+          "v6": 119
+        },
+        "伺い": {
+          "v5": 2393,
+          "v6": 2393
+        },
+        "始め": {
+          "v5": 595,
+          "v6": 595
+        },
+        "取り": {
+          "v5": 77,
+          "v6": 77
+        }
+      }
+    },
+    {
+      "year": 2011,
+      "v5_baseline_tokens": 4436386,
+      "v6_baseline_tokens": 4531622,
+      "person_baseline_tokens": 95236,
+      "person_only_speeches": 1746,
+      "speech_records": 119193,
+      "meetings": 1292,
+      "v5_retained": 16679,
+      "v6_retained": 17933,
+      "reviewed_retained": 198,
+      "person_candidate_labels": 1348,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 3,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 90928,
+        "caucus_tokens": 90928
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 81
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 23,
+          "v6": 69
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 38
+        },
+        "林": {
+          "v5": null,
+          "v6": 121
+        },
+        "菅": {
+          "v5": null,
+          "v6": 5036
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 254,
+          "v6": 254
+        },
+        "伺い": {
+          "v5": 2877,
+          "v6": 2877
+        },
+        "始め": {
+          "v5": 901,
+          "v6": 901
+        },
+        "取り": {
+          "v5": 68,
+          "v6": 68
+        }
+      }
+    },
+    {
+      "year": 2012,
+      "v5_baseline_tokens": 3588605,
+      "v6_baseline_tokens": 3671896,
+      "person_baseline_tokens": 83291,
+      "person_only_speeches": 1314,
+      "speech_records": 97223,
+      "meetings": 900,
+      "v5_retained": 14818,
+      "v6_retained": 16000,
+      "reviewed_retained": 197,
+      "person_candidate_labels": 1260,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 77677,
+        "caucus_tokens": 77677
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 147
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": null,
+          "v6": 30
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 129
+        },
+        "菅": {
+          "v5": null,
+          "v6": 648
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 81,
+          "v6": 81
+        },
+        "伺い": {
+          "v5": 2346,
+          "v6": 2346
+        },
+        "始め": {
+          "v5": 648,
+          "v6": 648
+        },
+        "取り": {
+          "v5": 54,
+          "v6": 54
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "v5_baseline_tokens": 4892532,
+      "v6_baseline_tokens": 4991349,
+      "person_baseline_tokens": 98817,
+      "person_only_speeches": 2267,
+      "speech_records": 118210,
+      "meetings": 1171,
+      "v5_retained": 18848,
+      "v6_retained": 20251,
+      "reviewed_retained": 199,
+      "person_candidate_labels": 1483,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 93269,
+        "caucus_tokens": 93269
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 6805
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 51
+        },
+        "高市": {
+          "v5": 35,
+          "v6": 76
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 21
+        },
+        "林": {
+          "v5": null,
+          "v6": 608
+        },
+        "菅": {
+          "v5": null,
+          "v6": 416
+        },
+        "むつ": {
+          "v5": 28,
+          "v6": 28
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2768,
+          "v6": 2768
+        },
+        "始め": {
+          "v5": 913,
+          "v6": 913
+        },
+        "取り": {
+          "v5": 49,
+          "v6": 49
+        }
+      }
+    },
+    {
+      "year": 2014,
+      "v5_baseline_tokens": 5826648,
+      "v6_baseline_tokens": 5936285,
+      "person_baseline_tokens": 109637,
+      "person_only_speeches": 2568,
+      "speech_records": 134955,
+      "meetings": 1223,
+      "v5_retained": 21459,
+      "v6_retained": 23023,
+      "reviewed_retained": 203,
+      "person_candidate_labels": 1597,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 101808,
+        "caucus_tokens": 101808
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 111
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 48
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 6830
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 51
+        },
+        "高市": {
+          "v5": 107,
+          "v6": 141
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 763
+        },
+        "菅": {
+          "v5": null,
+          "v6": 502
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 20,
+          "v6": 20
+        },
+        "伺い": {
+          "v5": 3571,
+          "v6": 3571
+        },
+        "始め": {
+          "v5": 1215,
+          "v6": 1215
+        },
+        "取り": {
+          "v5": 81,
+          "v6": 81
+        }
+      }
+    },
+    {
+      "year": 2015,
+      "v5_baseline_tokens": 5156004,
+      "v6_baseline_tokens": 5250869,
+      "person_baseline_tokens": 94865,
+      "person_only_speeches": 1825,
+      "speech_records": 127249,
+      "meetings": 1012,
+      "v5_retained": 19637,
+      "v6_retained": 20950,
+      "reviewed_retained": 196,
+      "person_candidate_labels": 1350,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 89156,
+        "caucus_tokens": 89156
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 62
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 34
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 6295
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 40
+        },
+        "高市": {
+          "v5": 324,
+          "v6": 365
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 727
+        },
+        "菅": {
+          "v5": null,
+          "v6": 396
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2950,
+          "v6": 2950
+        },
+        "始め": {
+          "v5": 1158,
+          "v6": 1158
+        },
+        "取り": {
+          "v5": 79,
+          "v6": 79
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "v5_baseline_tokens": 5042350,
+      "v6_baseline_tokens": 5142903,
+      "person_baseline_tokens": 100553,
+      "person_only_speeches": 1687,
+      "speech_records": 118620,
+      "meetings": 1203,
+      "v5_retained": 19959,
+      "v6_retained": 21353,
+      "reviewed_retained": 198,
+      "person_candidate_labels": 1507,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 95672,
+        "caucus_tokens": 95672
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 6559
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 36
+        },
+        "高市": {
+          "v5": 661,
+          "v6": 732
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 512
+        },
+        "菅": {
+          "v5": null,
+          "v6": 354
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 88,
+          "v6": 88
+        },
+        "伺い": {
+          "v5": 3039,
+          "v6": 3039
+        },
+        "始め": {
+          "v5": 1033,
+          "v6": 1033
+        },
+        "取り": {
+          "v5": 53,
+          "v6": 53
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "v5_baseline_tokens": 4829615,
+      "v6_baseline_tokens": 4931854,
+      "person_baseline_tokens": 102239,
+      "person_only_speeches": 1773,
+      "speech_records": 120590,
+      "meetings": 1038,
+      "v5_retained": 19526,
+      "v6_retained": 20943,
+      "reviewed_retained": 199,
+      "person_candidate_labels": 1442,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 92838,
+        "caucus_tokens": 92838
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 2495
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": 2078
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 22
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 5918
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 208
+        },
+        "高市": {
+          "v5": 410,
+          "v6": 446
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 256
+        },
+        "菅": {
+          "v5": null,
+          "v6": 393
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 21,
+          "v6": 21
+        },
+        "伺い": {
+          "v5": 2839,
+          "v6": 2839
+        },
+        "始め": {
+          "v5": 988,
+          "v6": 988
+        },
+        "取り": {
+          "v5": 107,
+          "v6": 107
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "v5_baseline_tokens": 5492427,
+      "v6_baseline_tokens": 5610319,
+      "person_baseline_tokens": 117892,
+      "person_only_speeches": 2085,
+      "speech_records": 139127,
+      "meetings": 1160,
+      "v5_retained": 20882,
+      "v6_retained": 22458,
+      "reviewed_retained": 193,
+      "person_candidate_labels": 1614,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 110507,
+        "caucus_tokens": 110507
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 1856
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": 2055
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 6941
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 122
+        },
+        "高市": {
+          "v5": 23,
+          "v6": 42
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 481
+        },
+        "菅": {
+          "v5": null,
+          "v6": 493
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 3586,
+          "v6": 3586
+        },
+        "始め": {
+          "v5": 2352,
+          "v6": 2352
+        },
+        "取り": {
+          "v5": 121,
+          "v6": 121
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "v5_baseline_tokens": 4838876,
+      "v6_baseline_tokens": 4927405,
+      "person_baseline_tokens": 88529,
+      "person_only_speeches": 1792,
+      "speech_records": 121746,
+      "meetings": 1097,
+      "v5_retained": 19606,
+      "v6_retained": 20959,
+      "reviewed_retained": 187,
+      "person_candidate_labels": 1413,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 83441,
+        "caucus_tokens": 83441
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 186
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": 113
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 4805
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 116
+        },
+        "高市": {
+          "v5": 105,
+          "v6": 127
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 106
+        },
+        "菅": {
+          "v5": null,
+          "v6": 479
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 3179,
+          "v6": 3179
+        },
+        "始め": {
+          "v5": 2107,
+          "v6": 2107
+        },
+        "取り": {
+          "v5": 313,
+          "v6": 313
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "v5_baseline_tokens": 4236723,
+      "v6_baseline_tokens": 4318058,
+      "person_baseline_tokens": 81335,
+      "person_only_speeches": 1547,
+      "speech_records": 105909,
+      "meetings": 1040,
+      "v5_retained": 17029,
+      "v6_retained": 18259,
+      "reviewed_retained": 187,
+      "person_candidate_labels": 1265,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 77871,
+        "caucus_tokens": 77871
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 187
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": 94
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 4055
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 125
+        },
+        "高市": {
+          "v5": 460,
+          "v6": 509
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 116
+        },
+        "菅": {
+          "v5": null,
+          "v6": 1462
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2635,
+          "v6": 2635
+        },
+        "始め": {
+          "v5": 2160,
+          "v6": 2160
+        },
+        "取り": {
+          "v5": 274,
+          "v6": 274
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "v5_baseline_tokens": 4524067,
+      "v6_baseline_tokens": 4616772,
+      "person_baseline_tokens": 92705,
+      "person_only_speeches": 1859,
+      "speech_records": 109328,
+      "meetings": 1085,
+      "v5_retained": 18008,
+      "v6_retained": 19396,
+      "reviewed_retained": 191,
+      "person_candidate_labels": 1397,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 2,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 86072,
+        "caucus_tokens": 86072
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 68
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": 22
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 1029
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 40,
+          "v6": 72
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 108
+        },
+        "菅": {
+          "v5": null,
+          "v6": 3888
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 2717,
+          "v6": 2717
+        },
+        "始め": {
+          "v5": 2052,
+          "v6": 2052
+        },
+        "取り": {
+          "v5": 185,
+          "v6": 185
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "v5_baseline_tokens": 5426525,
+      "v6_baseline_tokens": 5521956,
+      "person_baseline_tokens": 95431,
+      "person_only_speeches": 2338,
+      "speech_records": 123370,
+      "meetings": 1182,
+      "v5_retained": 20673,
+      "v6_retained": 22127,
+      "reviewed_retained": 195,
+      "person_candidate_labels": 1523,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 90358,
+        "caucus_tokens": 90358
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 42
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": null
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 1522
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 45
+        },
+        "高市": {
+          "v5": 107,
+          "v6": 135
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 932
+        },
+        "菅": {
+          "v5": null,
+          "v6": 470
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 78,
+          "v6": 78
+        },
+        "伺い": {
+          "v5": 3523,
+          "v6": 3523
+        },
+        "始め": {
+          "v5": 3341,
+          "v6": 3341
+        },
+        "取り": {
+          "v5": 93,
+          "v6": 93
+        }
+      }
+    },
+    {
+      "year": 2023,
+      "v5_baseline_tokens": 5367015,
+      "v6_baseline_tokens": 5460015,
+      "person_baseline_tokens": 93000,
+      "person_only_speeches": 2129,
+      "speech_records": 120061,
+      "meetings": 1083,
+      "v5_retained": 20515,
+      "v6_retained": 21928,
+      "reviewed_retained": 189,
+      "person_candidate_labels": 1475,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 87864,
+        "caucus_tokens": 87864
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 123
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 39
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 1062
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 33
+        },
+        "高市": {
+          "v5": 830,
+          "v6": 905
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 719
+        },
+        "菅": {
+          "v5": null,
+          "v6": 228
+        },
+        "むつ": {
+          "v5": 21,
+          "v6": 21
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 3173,
+          "v6": 3173
+        },
+        "始め": {
+          "v5": 3067,
+          "v6": 3067
+        },
+        "取り": {
+          "v5": 172,
+          "v6": 172
+        }
+      }
+    },
+    {
+      "year": 2024,
+      "v5_baseline_tokens": 5299129,
+      "v6_baseline_tokens": 5397964,
+      "person_baseline_tokens": 98835,
+      "person_only_speeches": 1901,
+      "speech_records": 120448,
+      "meetings": 1160,
+      "v5_retained": 20215,
+      "v6_retained": 21815,
+      "reviewed_retained": 194,
+      "person_candidate_labels": 1648,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 1,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 92183,
+        "caucus_tokens": 92183
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 139
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 38
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 1152
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": null
+        },
+        "高市": {
+          "v5": 283,
+          "v6": 314
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": null
+        },
+        "林": {
+          "v5": null,
+          "v6": 484
+        },
+        "菅": {
+          "v5": null,
+          "v6": 148
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 26,
+          "v6": 26
+        },
+        "伺い": {
+          "v5": 3314,
+          "v6": 3314
+        },
+        "始め": {
+          "v5": 2684,
+          "v6": 2684
+        },
+        "取り": {
+          "v5": 128,
+          "v6": 128
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "v5_baseline_tokens": 5246003,
+      "v6_baseline_tokens": 5337792,
+      "person_baseline_tokens": 91789,
+      "person_only_speeches": 2340,
+      "speech_records": 118566,
+      "meetings": 1126,
+      "v5_retained": 20393,
+      "v6_retained": 21868,
+      "reviewed_retained": 200,
+      "person_candidate_labels": 1555,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 86545,
+        "caucus_tokens": 86545
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": 95
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 185
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 61
+        },
+        "安倍": {
+          "v5": 53,
+          "v6": 782
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 29
+        },
+        "高市": {
+          "v5": 728,
+          "v6": 1950
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 53
+        },
+        "林": {
+          "v5": null,
+          "v6": 412
+        },
+        "菅": {
+          "v5": null,
+          "v6": 128
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": 27,
+          "v6": 27
+        },
+        "伺い": {
+          "v5": 3649,
+          "v6": 3649
+        },
+        "始め": {
+          "v5": 2746,
+          "v6": 2746
+        },
+        "取り": {
+          "v5": 236,
+          "v6": 236
+        }
+      }
+    },
+    {
+      "year": 2026,
+      "v5_baseline_tokens": 4933755,
+      "v6_baseline_tokens": 5004657,
+      "person_baseline_tokens": 70902,
+      "person_only_speeches": 1922,
+      "speech_records": 99138,
+      "meetings": 1001,
+      "v5_retained": 19159,
+      "v6_retained": 20364,
+      "reviewed_retained": 188,
+      "person_candidate_labels": 1272,
+      "api_requests": 0,
+      "entity_deltas": {
+        "members": 0,
+        "caucuses": 0,
+        "meeting_types": 0,
+        "member_tokens": 64695,
+        "caucus_tokens": 64695
+      },
+      "focus": {
+        "森友学園": {
+          "v5": null,
+          "v6": null
+        },
+        "加計学園": {
+          "v5": null,
+          "v6": null
+        },
+        "袴田": {
+          "v5": null,
+          "v6": 541
+        },
+        "袴田事件": {
+          "v5": null,
+          "v6": 324
+        },
+        "安倍": {
+          "v5": null,
+          "v6": 354
+        },
+        "安倍晋三": {
+          "v5": null,
+          "v6": 24
+        },
+        "高市": {
+          "v5": 1628,
+          "v6": 3794
+        },
+        "高市早苗": {
+          "v5": null,
+          "v6": 68
+        },
+        "林": {
+          "v5": null,
+          "v6": 379
+        },
+        "菅": {
+          "v5": null,
+          "v6": 63
+        },
+        "むつ": {
+          "v5": null,
+          "v6": null
+        },
+        "母体行": {
+          "v5": null,
+          "v6": null
+        },
+        "人勧": {
+          "v5": null,
+          "v6": null
+        },
+        "伺い": {
+          "v5": 4479,
+          "v6": 4479
+        },
+        "始め": {
+          "v5": 3003,
+          "v6": 3003
+        },
+        "取り": {
+          "v5": 338,
+          "v6": 338
+        }
+      }
+    }
+  ]
+}
