@@ -1,0 +1,85 @@
+name: AGON history preview audit and build
+on:
+  push:
+    branches: [benchmark/diet-history-preview]
+    paths:
+      - '.github/triggers/trends-history-preview.txt'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: agon-history-preview
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/benchmark/diet-history-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download history v1 preview
+        uses: actions/download-artifact@v4
+        with:
+          name: agon-history-v1-preview
+          path: history-input
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52935005368'
+      - name: Download verified v5 annual aggregates
+        uses: actions/download-artifact@v4
+        with:
+          pattern: diet-trends-normalized-v5-*
+          path: v5
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52924030646'
+          merge-multiple: false
+      - name: Audit every retained observation, ranking and source link
+        run: |
+          mkdir preview-site
+          cp history-preview/* preview-site/
+          python scripts/history_preview.py --history history-input/history --v5 v5 --output preview-site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/agon-ui" --no-save --no-package-lock playwright-core@1.54.2
+      - name: Verify actual preview data and responsive UI
+        env:
+          NODE_PATH: ${{ runner.temp }}/agon-ui/node_modules
+          UI_SCREENSHOT_DIR: ${{ runner.temp }}/agon-history-screenshots
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -n "$CHROME_PATH"
+          node tests/test_history_preview_browser.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agon-history-browser-screenshots
+          path: ${{ runner.temp }}/agon-history-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agon-history-viewable-preview
+          path: preview-site/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Store verified static preview as an immutable data-only branch
+        run: |
+          set -euo pipefail
+          branch=history-preview-v1-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            echo "Refusing to replace existing preview branch" >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add -f preview-site/
+          git commit -m "data: verified 80-year history preview v1"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "Verified preview data SHA: $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
