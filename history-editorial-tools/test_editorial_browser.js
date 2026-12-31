@@ -10,10 +10,10 @@ const server=spawn("python",["-m","http.server",String(port),"--bind","127.0.0.1
    const page=await browser.newPage({viewport:{width,height:900}}),errors=[];
    page.on("pageerror",e=>errors.push(e.message));
    const fit=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"Page overflow "+width);
-   await page.goto(base+"/stories/");assert.equal(await page.locator(".story-list a").count(),10);await fit();
+   await page.goto(base+"/stories/");assert.equal(await page.locator(".story-list a").count(),80);await fit();assert.equal(await page.locator(".decade-jumps a").count(),9);
    const hrefs=await page.locator(".story-list a").evaluateAll(a=>a.map(x=>x.href));
    if(ss)await page.screenshot({path:path.join(ss,"stories-"+width+".png")});
-   for(const url of hrefs){
+   for(const url of (width===320?hrefs:hrefs.filter((_,i)=>i%10===0||i===79))){
      const response=await page.goto(url);assert(response.ok());
      assert.match(await page.locator('meta[name=robots]').getAttribute("content"),/noindex/);
      assert((await page.locator(".story-topic").count())>=4);
@@ -28,7 +28,7 @@ const server=spawn("python",["-m","http.server",String(port),"--bind","127.0.0.1
    assert.equal(await page.locator("#year").inputValue(),"2019");assert.match(page.url(),/word=/);
    await page.locator(".evidence a").first().waitFor();
    await page.locator("#year-story").waitFor();await page.locator("#year-story").click();assert.match(page.url(),/stories\/2019.html/);
-   await page.goto(base+"/?year=1948");await page.locator(".rank-row").first().waitFor();assert(await page.locator("#year-story").isHidden());
+   await page.goto(base+"/?year=1948");await page.locator(".rank-row").first().waitFor();assert(await page.locator("#year-story").isVisible());await page.locator("#year-story").click();assert.match(page.url(),/stories\/1948.html/);
    await page.goto(base+"/timeline.html?year=1970");await page.locator(".timeline-story").first().waitFor();
    await page.locator(".timeline-story").first().click();assert.match(page.url(),/stories\/1970.html/);
    assert.deepEqual(errors,[]);await page.close();console.log("EDITORIAL_BROWSER_OK",width);
