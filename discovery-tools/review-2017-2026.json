@@ -1,7 +1,7 @@
 {
   "period": "2017-2026",
   "base_sha": "7a755f0690821cfa1eba8978861a471cb4d9701f",
-  "state": "pending_editor_review",
+  "state": "accepted_and_applied",
   "counts": {
     "total": 136,
     "keep": 118,
@@ -55,7 +55,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-shingodzilla",
@@ -104,7 +105,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-your-name",
@@ -158,7 +160,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-premium-friday",
@@ -210,7 +213,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-netflix",
@@ -264,7 +268,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-ai-jobs",
@@ -311,7 +316,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-snow-autonomous",
@@ -358,7 +364,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-olympic-vr",
@@ -412,7 +419,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-anime-tourism",
@@ -461,7 +469,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2017-golgo",
@@ -515,7 +524,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-sumo",
@@ -562,7 +572,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-game",
@@ -611,7 +622,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-split-bill",
@@ -665,7 +677,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-hanyu",
@@ -712,7 +725,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2018-osaka",
@@ -761,7 +775,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-esports",
@@ -815,7 +830,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-mangamura",
@@ -869,7 +885,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-youtuber",
@@ -918,7 +935,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-ohtani",
@@ -965,7 +983,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2018-zaku-tofu",
@@ -1021,7 +1040,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-kart",
@@ -1075,7 +1095,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-famicom",
@@ -1124,7 +1145,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2018-pokemon-flash",
@@ -1173,7 +1195,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-football",
@@ -1220,7 +1243,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2018-cashless",
@@ -1274,7 +1298,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-mining",
@@ -1328,7 +1353,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2018-drone-construction",
@@ -1380,7 +1406,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-saitama",
@@ -1429,7 +1456,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-shogi",
@@ -1483,7 +1511,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-nhk-osaka",
@@ -1532,7 +1561,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-pikachu-coal",
@@ -1581,7 +1611,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-tapioca",
@@ -1628,7 +1659,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-ohagi",
@@ -1677,7 +1709,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-ehomaki",
@@ -1729,7 +1762,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-pokemon-location",
@@ -1778,7 +1812,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-animator",
@@ -1832,7 +1867,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-elon-anime",
@@ -1881,7 +1917,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-flying-car",
@@ -1930,7 +1967,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-central-bank-digital",
@@ -1982,7 +2020,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2019-delivery-plastic",
@@ -2031,7 +2070,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-demon-slayer-space",
@@ -2080,7 +2120,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-esports-ordinance",
@@ -2129,7 +2170,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-zoom",
@@ -2178,7 +2220,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-zoom-committee",
@@ -2227,7 +2270,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-youtube-teaching",
@@ -2276,7 +2320,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-kaiyodo",
@@ -2325,7 +2370,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-tapioca-masks",
@@ -2374,7 +2420,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-dora-minister",
@@ -2423,7 +2470,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2020-robot-supply",
@@ -2472,7 +2520,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-giga",
@@ -2524,7 +2573,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-hayabusa2",
@@ -2576,7 +2626,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2020-spacex",
@@ -2628,7 +2679,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-ohtani-analects",
@@ -2677,7 +2729,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-fujii-toy",
@@ -2726,7 +2779,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-demon-film",
@@ -2784,7 +2838,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-osaka-ad",
@@ -2833,7 +2888,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-zoom-japan",
@@ -2880,7 +2936,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2021-metaverse",
@@ -2932,7 +2989,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-nft",
@@ -2979,7 +3037,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-miku-covid",
@@ -3028,7 +3087,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-dora2040",
@@ -3082,7 +3142,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-delivery",
@@ -3140,7 +3201,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-transit",
@@ -3189,7 +3251,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2021-kitaro",
@@ -3238,7 +3301,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-demon-business",
@@ -3287,7 +3351,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2022-spy-invoice",
@@ -3341,7 +3406,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-suzume",
@@ -3390,7 +3456,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-zaku-hens",
@@ -3439,7 +3506,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-abema",
@@ -3493,7 +3561,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-eva-nft",
@@ -3542,7 +3611,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-games-metaverse",
@@ -3591,7 +3661,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-firefighter-game",
@@ -3640,7 +3711,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-twitter-acquisition",
@@ -3687,7 +3759,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-metaverse-consumer",
@@ -3734,7 +3807,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-web3",
@@ -3786,7 +3860,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-starlink",
@@ -3838,7 +3913,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-farmer-hero",
@@ -3887,7 +3963,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2022-ufo",
@@ -3941,7 +4018,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-fish-ohtani",
@@ -3990,7 +4068,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-wbc-turf",
@@ -4039,7 +4118,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-fujii-ai",
@@ -4093,7 +4173,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-chatgpt-disinfo",
@@ -4140,7 +4221,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-ai-music",
@@ -4198,7 +4280,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-pokemon-card",
@@ -4247,7 +4330,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-maff-youtube",
@@ -4296,7 +4380,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-ultraman-tax",
@@ -4345,7 +4430,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2023-dora-highway",
@@ -4399,7 +4485,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-sushi",
@@ -4453,7 +4540,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-kimi-craft",
@@ -4502,7 +4590,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-sauna-beach",
@@ -4549,7 +4638,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2023-holiday",
@@ -4596,7 +4686,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2024-ohtani-ipo",
@@ -4645,7 +4736,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2024-godzilla-film",
@@ -4697,7 +4789,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-ghibli",
@@ -4746,7 +4839,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2024-oshi",
@@ -4800,7 +4894,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-ai-electricity",
@@ -4852,7 +4947,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-deepfake-disaster",
@@ -4904,7 +5000,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-ai-learning",
@@ -4953,7 +5050,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2024-political-oshi",
@@ -5002,7 +5100,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-conan",
@@ -5051,7 +5150,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-tiktok",
@@ -5105,7 +5205,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-skatepark",
@@ -5154,7 +5255,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2024-myaku",
@@ -5203,7 +5305,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2024-cushara",
@@ -5250,7 +5353,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2025-fujii-choice",
@@ -5299,7 +5403,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2025-chiikawa",
@@ -5348,7 +5453,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-anime-soft-power",
@@ -5397,7 +5503,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-ghibli-ai",
@@ -5451,7 +5558,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-eva-hamamatsu",
@@ -5505,7 +5613,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-family-change",
@@ -5554,7 +5663,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-dora-box",
@@ -5603,7 +5713,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-game-to-map",
@@ -5657,7 +5768,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-agent",
@@ -5704,7 +5816,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-deepseek",
@@ -5756,7 +5869,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-gpt-five",
@@ -5808,7 +5922,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-myaku-before",
@@ -5866,7 +5981,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-ring",
@@ -5920,7 +6036,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-onsen-sauna",
@@ -5974,7 +6091,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2025-sports-esports",
@@ -6023,7 +6141,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "id": "2026-horse-ohtani",
@@ -6072,7 +6191,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-wbc-org",
@@ -6121,7 +6241,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "id": "2026-bangladesh",
@@ -6170,7 +6291,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-physical-ai",
@@ -6219,7 +6341,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-pokemon-industry",
@@ -6268,7 +6391,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-grok",
@@ -6322,7 +6446,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-vertical-ai",
@@ -6369,7 +6494,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-model-leak",
@@ -6416,7 +6542,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-myaku-tunk",
@@ -6470,7 +6597,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-eva-voice",
@@ -6524,7 +6652,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-gundam-fusion",
@@ -6578,7 +6707,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-gamewatch",
@@ -6632,7 +6762,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-comiket",
@@ -6681,7 +6812,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-oshi-ai",
@@ -6730,7 +6862,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-escon-sauna",
@@ -6784,7 +6917,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2026-esports-asian",
@@ -6842,7 +6976,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "id": "2017-instagram-saudi",
@@ -6891,7 +7026,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     }
   ]
 }
