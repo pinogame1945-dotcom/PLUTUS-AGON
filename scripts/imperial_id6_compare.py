@@ -23,15 +23,17 @@ def flagged(word):
 def metrics(a):
     return {k:a[k] for k in ("meetings","speech_records","analyzed_speeches","baseline_tokens","retained_words","blocked_morphemes")}|{
         "review_flags_top50":sum(flagged(r["word"]) for r in a["top_frequent"])}
-def lookup(a,group):
-    # Read actual retained search index counts (not top-N truncation).
-    counts=a["search_watch"]
+def lookup(counts,group):
+    # Read full retained search index, not the version-specific watch list.
     return {w:counts[w] for w in group if w in counts}
 def analyze():
     years=[];review=defaultdict(dict);old_review=defaultdict(dict)
     for year in range(FIRST,LAST+1):
-        old=read(Path("baseline")/("first" if year<1900 else "second")/f"imperial-diet-id-0.5.0-year-{year}"/"year-audit.json")
-        new=read(Path("batch")/f"imperial-diet-id-0.6.0-year-{year}"/"year-audit.json")
+        before_dir=Path("baseline")/("first" if year<1900 else "second")/f"imperial-diet-id-0.5.0-year-{year}"
+        after_dir=Path("batch")/f"imperial-diet-id-0.6.0-year-{year}"
+        old=read(before_dir/"year-audit.json");new=read(after_dir/"year-audit.json")
+        before_words={r[0]:r[1] for r in read(before_dir/"public/words/index.json")}
+        after_words={r[0]:r[1] for r in read(after_dir/"public/words/index.json")}
         assert old["version"]==OLD and new["version"]==NEW and old["year"]==new["year"]==year
         assert old["provenance"]["rules_blob"]=="7a1a906df447fed1f54fd2b2fe73586a650cffe9"
         # Exactly the same immutable input manifest, not just the same year.
@@ -45,7 +47,7 @@ def analyze():
         bm,am=metrics(old),metrics(new)
         controls={}
         for label,variants in CONTROL_GROUPS.items():
-            before=lookup(old,variants);after=lookup(new,variants)
+            before=lookup(before_words,variants);after=lookup(after_words,variants)
             if before or after:controls[label]={"before_search_counts":before,"after_search_counts":after}
         old_top=old["top_frequent"][:20];new_top=new["top_frequent"][:20]
         years.append({"year":year,"before":bm,"after":am,"delta":{k:am[k]-bm[k] for k in bm},
