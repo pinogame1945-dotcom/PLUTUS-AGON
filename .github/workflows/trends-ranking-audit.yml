@@ -1,0 +1,33 @@
+name: AGON v6 review - 80 calendar years top 500
+on:
+  push:
+    branches: [benchmark/diet-ranking-audit-v6]
+    paths: ['.github/workflows/trends-ranking-audit.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/benchmark/diet-ranking-audit-v6'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: diet-trends-normalized-v5-*
+          path: v5
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52924030646'
+          merge-multiple: false
+      - run: python scripts/exact_rank_audit.py --source v5 --output audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agon-v6-ranking-audit
+          path: audit/
+          retention-days: 30
+          if-no-files-found: error
