@@ -1,7 +1,7 @@
 {
   "period": "1957-1966",
   "base_sha": "265bb9cf0306e31fcbda3e64837da9c0e7dee19a",
-  "state": "pending_editor_review",
+  "state": "accepted_and_applied",
   "counts": {
     "total": 46,
     "keep": 37,
@@ -47,7 +47,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "i": 34,
@@ -93,7 +94,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 35,
@@ -143,7 +145,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 36,
@@ -189,7 +192,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "i": 37,
@@ -235,7 +239,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 38,
@@ -281,7 +286,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 39,
@@ -325,7 +331,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 40,
@@ -377,7 +384,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 41,
@@ -418,7 +426,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "i": 42,
@@ -457,7 +466,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "i": 43,
@@ -503,7 +513,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 44,
@@ -549,7 +560,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 45,
@@ -599,7 +611,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 46,
@@ -643,7 +656,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 47,
@@ -684,7 +698,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 48,
@@ -730,7 +745,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 49,
@@ -774,7 +790,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 50,
@@ -813,7 +830,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "i": 51,
@@ -857,7 +875,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 52,
@@ -903,7 +922,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 53,
@@ -949,7 +969,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "i": 54,
@@ -990,7 +1011,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 55,
@@ -1042,7 +1064,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 56,
@@ -1102,7 +1125,8 @@
             "url": "https://kokkai.ndl.go.jp/txt/104613811X00119640831/5"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 57,
@@ -1143,7 +1167,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "merged"
     },
     {
       "i": 58,
@@ -1184,7 +1209,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 59,
@@ -1225,7 +1251,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 60,
@@ -1269,7 +1296,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 61,
@@ -1310,7 +1338,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "i": 62,
@@ -1360,7 +1389,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 63,
@@ -1406,7 +1436,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 64,
@@ -1456,7 +1487,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 65,
@@ -1502,7 +1534,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 66,
@@ -1545,7 +1578,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 67,
@@ -1591,7 +1625,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 68,
@@ -1635,7 +1670,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 69,
@@ -1683,7 +1719,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 70,
@@ -1724,7 +1761,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 71,
@@ -1765,7 +1803,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 72,
@@ -1813,7 +1852,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 73,
@@ -1852,7 +1892,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "excluded"
     },
     {
       "i": 74,
@@ -1900,7 +1941,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 75,
@@ -1941,7 +1983,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 76,
@@ -1987,7 +2030,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 77,
@@ -2033,7 +2077,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     },
     {
       "i": 78,
@@ -2079,7 +2124,8 @@
             "kind": "archive_original"
           }
         ]
-      }
+      },
+      "decision": "published"
     }
   ]
 }
