@@ -1,0 +1,103 @@
+name: Imperial Diet 1890 context audit
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-context-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-diet-context-audit
+  cancel-in-progress: false
+jobs:
+  context:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-raw-1890-pilot
+          run-id: '52999174077'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Inspect source contexts and Sudachi POS before adding rules
+        run: |
+          PYTHONPATH=scripts:research/imperial-diet python - <<'PY'
+          import datetime as dt
+          from collections import Counter, defaultdict
+          from pathlib import Path
+          import json
+          from trends_core import clean_speech, chunks, month_ranges, SudachiTerms
+          from trends_archive import load_month
+          from trends_normalize import modern_spelling
+          from imperial_runner import check_raw
+          raw=Path("raw")
+          check_raw(raw)
+          targets=set("致 置き 辯 本員 御座 甚 至り 護 說明 賛成 規則 動議 予算 議会 議院 修正 投票 反対 議場 本員ハ 就イテハ 是レハ 併シナガラ 直チニ ニナツテ居 存ジマス ハ如何 於テモ 如キハ 不都合 就イテ".split())
+          literals=set("本員ハ 就イテハ 是レハ 併シナガラ 直チニ ニナツテ居 存ジマス ハ如何 於テモ 如キハ".split())
+          forms=defaultdict(Counter)
+          contexts=defaultdict(Counter)
+          samples=defaultdict(list)
+          meetings=defaultdict(set)
+          literal_counts=Counter()
+          literal_samples=defaultdict(list)
+          literal_seen=defaultdict(set)
+          tok=SudachiTerms()
+          def snippet(body,a,b):
+              return body[max(0,a-15):a]+"【"+body[a:b]+"】"+body[b:b+15]
+          for first,last in month_ranges(dt.date(1890,11,1),dt.date(1890,12,31)):
+              for m in load_month(raw,first,last):
+                  if m.get("imageKind")!="会議録":continue
+                  for speech in m.get("speechRecord") or []:
+                      body,reason=clean_speech(speech)
+                      if reason:continue
+                      for original in chunks(body):
+                          part=modern_spelling(original)
+                          assert len(part)==len(original)
+                          for item in tok.engine.tokenize(part,tok.mode):
+                              label=item.normalized_form()
+                              if label not in targets:continue
+                              pos="/".join(item.part_of_speech())
+                              if not pos.startswith("名詞/"):continue
+                              a,b=item.begin(),item.end()
+                              surface=item.surface()
+                              forms[label][(surface,original[a:b],pos)]+=1
+                              contexts[label][(surface,part[b:b+3])]+=1
+                              if m["issueID"] not in meetings[label] and len(samples[label])<4:
+                                  meetings[label].add(m["issueID"])
+                                  samples[label].append({"source":speech["speechID"],"url":speech.get("speechURL"),"context":snippet(original,a,b),"surface":surface,"pos":pos})
+                          for label in literals:
+                              start=0
+                              while True:
+                                  a=part.find(label,start)
+                                  if a<0:break
+                                  b=a+len(label);start=b
+                                  literal_counts[label]+=1
+                                  if m["issueID"] not in literal_seen[label] and len(literal_samples[label])<3:
+                                      literal_seen[label].add(m["issueID"])
+                                      literal_samples[label].append({"source":speech["speechID"],"url":speech.get("speechURL"),"context":snippet(original,a,b)})
+          audit={}
+          for label in sorted(targets):
+              audit[label]={"noun_occurrences":sum(forms[label].values()),
+                            "forms":[{"surface":a,"original":b,"pos":p,"count":n} for (a,b,p),n in forms[label].most_common(12)],
+                            "following":[{"surface":s,"next":t,"count":n} for (s,t),n in contexts[label].most_common(12)],
+                            "examples":samples[label],"literal_occurrences":literal_counts[label],"literal_examples":literal_samples[label]}
+          Path("context-results").mkdir()
+          Path("context-results/audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          for label,data in audit.items():
+              print("ID_CONTEXT "+json.dumps({"label":label,**data},ensure_ascii=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-1890-context-audit
+          path: context-results/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
