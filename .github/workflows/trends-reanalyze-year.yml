@@ -1,0 +1,69 @@
+name: AGON archive-only v4 one year
+on:
+  workflow_call:
+    inputs:
+      year:
+        type: number
+        required: true
+      raw_name:
+        type: string
+        required: true
+      raw_id:
+        type: number
+        required: true
+      baseline_name:
+        type: string
+        required: true
+      baseline_id:
+        type: number
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reanalyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    continue-on-error: true
+    env:
+      YEAR: ${{ inputs.year }}
+      RAW_ID: ${{ inputs.raw_id }}
+      BASELINE_ID: ${{ inputs.baseline_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        name: Download saved raw source from run 52753397773
+        with:
+          name: ${{ inputs.raw_name }}
+          path: raw
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 52753397773
+      - uses: actions/download-artifact@v4
+        name: Download existing v3 coverage baseline
+        with:
+          name: ${{ inputs.baseline_name }}
+          path: prior
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: 52753397773
+      - name: Install pinned morphology dependencies
+        run: python -m pip install -r requirements-trends.txt
+      - name: Reanalyze archived records and verify v3 coverage
+        id: reanalysis
+        run: |
+          python scripts/trends_reanalysis.py year --year "$YEAR" --raw raw --baseline prior/summary.json --output benchmark --raw-id "$RAW_ID" --baseline-id "$BASELINE_ID"
+      - name: Save verified v4 aggregate separately
+        if: steps.reanalysis.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: diet-trends-normalized-v4-${{ env.YEAR }}
+          path: |
+            benchmark/summary.json
+            benchmark/public/
+          if-no-files-found: error
+          retention-days: 30
+          overwrite: true
