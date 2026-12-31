@@ -1,0 +1,53 @@
+{
+  "unique_ranked_words": 13967,
+  "unique_by_rank": {
+    "frequency": 2475,
+    "distinctive": 13848,
+    "frequency_unfiltered": 2416,
+    "distinctive_unfiltered": 13786
+  },
+  "decisions": {
+    "keep_default": 13668,
+    "existing_excluded_review": 13,
+    "keep_review": 183,
+    "existing_excluded": 33,
+    "exclude_rank_exact": 68,
+    "restore": 2
+  },
+  "rank_slot_impact": {
+    "frequency": {
+      "keep_default": 36313,
+      "keep_review": 2167,
+      "exclude_rank_exact": 1520
+    },
+    "distinctive": {
+      "keep_default": 38702,
+      "keep_review": 819,
+      "exclude_rank_exact": 479
+    },
+    "frequency_unfiltered": {
+      "keep_default": 34733,
+      "existing_excluded_review": 377,
+      "keep_review": 2011,
+      "existing_excluded": 1300,
+      "exclude_rank_exact": 1449,
+      "restore": 130
+    },
+    "distinctive_unfiltered": {
+      "keep_default": 38290,
+      "existing_excluded_review": 102,
+      "keep_review": 808,
+      "existing_excluded": 274,
+      "exclude_rank_exact": 474,
+      "restore": 52
+    }
+  },
+  "proposed_new_exclusions": 68,
+  "restore": [
+    "情報",
+    "環境"
+  ],
+  "source_review": 183,
+  "top30_simulation_validated": 160,
+  "top30_changed": 104
+}
