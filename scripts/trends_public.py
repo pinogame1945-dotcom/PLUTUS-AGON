@@ -9,6 +9,7 @@ import gzip
 
 from trends_core import compact, write_atomic
 from trends_experiment import monthly_rising
+from trends_stopwords import rankable, RANKING_STOP
 from collections import Counter
 
 WORD_SHARD = 128
@@ -65,7 +66,7 @@ def export_public(result, report, root):
                 raise ValueError("Word monthly total mismatch: "+w)
             series=[monthly[m] for m in months]
             for m,n in zip(months,series):
-                if n:month_counts[m][w]=n
+                if n and rankable(w):month_counts[m][w]=n
             refs=[]
             for source in row["sources"]:
                 sid=source["speechID"]
@@ -116,6 +117,7 @@ def export_public(result, report, root):
         "member_identities":result["member_identities"],"caucus_labels":result["caucus_labels"],
         "meeting_types":result["meeting_types"],"word_count":len(words),
         "word_shard":WORD_SHARD,"profile_shard":PROFILE_SHARD,
+        "ranking_excluded_labels":sorted(RANKING_STOP),
         "months":months,"month_tokens":[month_tokens[m] for m in months],
         "word_index_fields":INDEX_FIELDS,"entity_fields":ENTITY_FIELDS,"word_detail_fields":DETAIL_FIELDS,
         "source_fields":["speechID","date","speaker","url_override"],
@@ -139,3 +141,4 @@ def export_public(result, report, root):
             "max_file":biggest,"max_file_bytes":sizes[biggest][0],
             "max_detail_bytes":max((v[0] for v in detail_sizes),default=0),
             "max_detail_gzip_bytes":max((v[1] for v in detail_sizes),default=0)}
+
