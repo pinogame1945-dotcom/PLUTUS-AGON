@@ -75,9 +75,9 @@ def search(year, root, expected):
     for f in files:
         d=json.loads(gzip.open(f,"rt",encoding="utf-8").read())
         month=int(f.name[5:7])
-        assert d["format"]==1 and d["from"]==f"{year}-{month:02}-01" and d["until"]==f"{year}-{month:02}-{calendar.monthrange(year,month)[1]:02}" and d["count"]==len(d["meetings"])
+        assert d["format"]==1 and d["from"]==f"{year}-{month:02}-01" and d["until"]==min(f"{year}-{month:02}-{calendar.monthrange(year,month)[1]:02}",expected["period"]["until"]) and d["count"]==len(d["meetings"])
         for m in d["meetings"]:
-            mid=m["issueID"];assert mid not in seen and m["date"].startswith(f"{year}-{month:02}-")
+            mid=m["issueID"];assert mid not in seen and m["date"].startswith(f"{year}-{month:02}-") and d["from"]<=m["date"]<=d["until"]
             seen.add(mid);meetings+=1
             for s in m.get("speechRecord") or []:
                 all_records+=1
