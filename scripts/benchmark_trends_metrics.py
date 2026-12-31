@@ -14,7 +14,7 @@ from trends_metrics import (MetricsTerms,MIN_TERM_COUNT,DEBATE_STOP,prepare_meet
                             prune_nested,collect_metrics,summary)
 from trends_public import export_public
 from trends_archive import load_month
-from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORED_TOPICS, BROAD_TOPICS, COMPOUND_RANK_STOP, content_term
+from trends_stopwords import HARD_NOISE, RANKING_STOP, BOUNDARY_FILLERS, RESTORED_TOPICS, BROAD_TOPICS, COMPOUND_RANK_STOP, content_term, AUDIT_PROTECTED
 from trends_normalize import ALIASES,MAX_WIDTH,PROTECTED,ANALYSIS_REVISION,ORTHOGRAPHY,SURFACE_VARIANTS
 
 
@@ -39,12 +39,16 @@ def run(start,end,work,output,raw_archive=None,source_snapshot=None):
     if not seen or not tokens:raise ValueError("No analyzable records in selected period")
     if tokens!=sum(tokenizer.base.values()):raise ValueError("Baseline total divergence")
     # Exact hard stops cannot be a retained term or a suppressing parent.
-    content_counts=Counter({w:n for w,n in counts.items() if content_term(w)})
-    p=prune_nested(content_counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested)
+    content_counts=Counter({w:n for w,n in counts.items() if content_term(w) or w in tokenizer.person_terms})
+    p=prune_nested(content_counts,tokenizer.nested,tokenizer.lexical,lexical_nested=tokenizer.lexical_nested,protected=PROTECTED | AUDIT_PROTECTED | tokenizer.name_protected)
     chosen={w for w,n in content_counts.items() if n>=MIN_TERM_COUNT and w not in p}
     t=time.monotonic();result=collect_metrics(paths,chosen,readings,[first.strftime("%Y-%m") for first,_ in month_ranges(start,end)]);aggregate_seconds=time.monotonic()-t
     if result["tokens"]!=tokens or any(result["words"][w]["count"]!=counts[w] for w in chosen):
         raise ValueError("Aggregate total divergence")
+    # Name evidence is token POS, not a disambiguated real-world identity.
+    result["person_name_candidates"]={w:n for w,n in tokenizer.person_terms.items() if w in chosen}
+    if any(n>result["words"][w]["count"] for w,n in result["person_name_candidates"].items()):
+        raise ValueError("Person POS count exceeds retained term occurrences")
     phrase_words=tokenizer.topic_phrases(chosen)
     report=summary(result,chosen,p,counts,phrase_words=phrase_words)
     report.update({"period":{"from":start.isoformat(),"until":end.isoformat()},"meetings":len(seen),
@@ -54,8 +58,9 @@ def run(start,end,work,output,raw_archive=None,source_snapshot=None):
     if source_snapshot is not None:report["source_snapshot"]=source_snapshot
     output.mkdir(parents=True,exist_ok=True)
     report["method"]+=" 議事進行・一般語・元号単独を完全一致で除外。分析テキストの限定的な旧字体と確認済みの記号表記を統一してから形態素解析（分母も変換後の名詞）。複合語ランキングには、連続名詞由来だけでなく辞書内の複合名詞も細粒度形態素解析で判定して含める。出現数の追加加算はしない。"
-    report["method"]+=" 全80年の実データで確認した口癖・時点表現・議事進行語等を追加除外。特定の名称を壊さず、一般的な制度・手続き語は検索に残して注目・急上昇・議員等のランキングからのみ除外。従来除外されていた環境・情報を復帰。名詞分母は維持。"
+    report["method"]+=" 全80年の実データで確認した口癖・時点表現・議事進行語等を追加除外。特定の名称を壊さず、一般的な制度・手続き語は検索に残して注目・急上昇・議員等のランキングからのみ除外。従来除外されていた環境・情報を復帰。従来の非人名名詞の分母は維持。"
     report["method"]+=" 単独語の除外と複合語の構成判定を分離。監査で確認した一般的な複合語および情報・環境の単独ラベルは検索に残し、標準ランキングから除外。収録上の発言者・会派・会議種別はランキング対象語がなくても空プロフィールとして保持。"
+    report["method"]+=" v6では人名判定形態素を複合語構成と検索に含め（一文字姓も保持）、名詞分母にも人名を加算。人名候補は形態素の判定であり人物同定ではない。監査済み259語の完全一致ランキング除外を適用。検索からは削除しない。"
     detail={"version":1,"period":report["period"],"method":report["method"],**result}
     # Measure the verbose research representation without publishing or storing
     # it. The deliverable consists exclusively of compact, bounded JSON files.
@@ -68,8 +73,10 @@ def run(start,end,work,output,raw_archive=None,source_snapshot=None):
         "phrase_count":len(phrase_words),
         "protected_terms":sorted(PROTECTED),"alias_matches":[{"raw":raw,"canonical":word,"matches":n}
             for (raw,word),n in sorted(tokenizer.alias_hits.items())],
-        "diagnostics":dict(tokenizer.diagnostics)}
-    focus=set(ALIASES)|set(ALIASES.values())|{"政治資金規正","政治資金","安全保障","子ども家庭","子ども家庭庁","男女共同","男女共同参画","生成AI","東日本大震災","消費税","原子力発電所","リーマンショック","経済","日本国憲法"}
+        "diagnostics":dict(tokenizer.diagnostics),
+        "person_pos_retained_labels":len(result["person_name_candidates"]),
+        "name_protected_labels":len(tokenizer.name_protected & chosen)}
+    focus=set(ALIASES)|set(ALIASES.values())|{"政治資金規正","政治資金","安全保障","子ども家庭","子ども家庭庁","男女共同","男女共同参画","生成AI","東日本大震災","消費税","原子力発電所","リーマンショック","経済","日本国憲法","森友学園","加計学園","袴田","袴田事件","安倍","安倍晋三","高市","高市早苗","林","菅","むつ","母体行","人勧","伺い","始め","取り"}
     report["normalization_focus"]=[{"word":w,"candidates":counts[w],"retained":w in chosen,
         "suppression":p.get(w),"member_count":result["words"][w]["member_count"] if w in chosen else None}
         for w in sorted(focus)]
@@ -93,5 +100,6 @@ def main():
     with tempfile.TemporaryDirectory(prefix="agon-metrics-") as d:
         run(dt.date.fromisoformat(args.from_date),dt.date.fromisoformat(args.until_date),Path(d),args.output,raw_archive=args.raw_archive)
 if __name__=="__main__":main()
+
 
 
