@@ -132,7 +132,7 @@ class NormalizeTests(unittest.TestCase):
                         Morph("を",part),Morph("議論",noun)]
         old=SudachiTerms.__new__(SudachiTerms);old.engine=Engine();old.mode=None
         new=m.MetricsTerms.__new__(m.MetricsTerms);new.engine=Engine();new.mode=None
-        new.pending=[];new.phrase_words=set()
+        new.pending=[];new.phrase_words=set();new.person_terms=Counter();new.name_protected=set()
         for name in ("base","nested","lexical","lexical_nested","alias_hits","diagnostics"):
             setattr(new,name,Counter())
         self.assertEqual(list(old("fixture")),list(new("fixture")))
@@ -150,4 +150,5 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(counts["資金規正法"],0)
 
 if __name__=="__main__":unittest.main()
+
 
