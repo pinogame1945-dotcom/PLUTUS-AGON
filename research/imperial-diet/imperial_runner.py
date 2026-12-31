@@ -13,7 +13,8 @@ import subprocess
 import sys
 import tempfile
 
-VERSIONS = ("ID-0.1.0", "ID-0.2.0", "ID-0.3.0")
+VERSIONS = ("ID-0.1.0", "ID-0.2.0", "ID-0.3.0", "ID-0.4.0")
+ID4_AUDIT_RUN = 53002054032
 CONTEXT_AUDIT_RUN = 53000789476
 UPSTREAM = "48b441ec7d0c82768d1c43fb9d81e036664526a7"
 RAW_RUN = 52999174077
@@ -64,8 +65,26 @@ ID3_RANK_ONLY = frozenset("""
 本員ハ 就イテ 就イテハ 是レハ 併シナガラ 直チニ ニナツテ居
 存ジマス ハ如何 於テモ 如キハ
 """.split())
-WATCH = frozenset(FORMS) | {"致", "辯", "置き", "本員", "御座", "座リマス", "馬手", "甚", "護", "至り", "說明", "説明", "弁護士", "弁護士法", "弁明"}
-SEARCH_WATCH = frozenset(ID3_RANK_ONLY) | {"商法","商法施行","予算","規則","議院法","裁判所","弁護士","弁護士法","弁護","弁明","說明","辯護士","辯護士法","投票","議院","議会","護豊","甚右衛門"}
+# ID-0.4.0: second 1890 source-context audit, run 53002054032.
+# Character sequences are NOT generic regexes. Require exact normalized form
+# and its attested analysis surface. Keep actual 馬手, political デモ, and イト
+# when the surrounding text does not establish grammatical use.
+ID4_FORMS = {
+    "馬手":("メテ",), "ヘテ":("ヘテ",), "ヘマス":("ヘマス",),
+    "ニナツテ":("ニナツテ",), "トシテ":("トシテ",), "レハ":("レハ",),
+    "ンデ":("ンデ",), "イテハ":("イテハ",), "デアルト":("デアルト",),
+    "ニシテ":("ニシテ",),
+}
+ID4_CONTEXT = {("存","存"):("ジ","シ"), ("問い","問"):("ヒマ",)}
+ID4_SURFACES = {"答辯":"答弁", "內務省":"内務省"}
+ID4_RESTORE_SEARCH = frozenset({"説明","答弁"})
+ID4_RANK_ONLY = frozenset("""
+カラ 存 問い 答弁 持ち伝 本員蛾 同県同国 望ミマス 於キマシテハ 於キマシテ
+云ヘバ 就キマシテハ 先キニ 答え辯 申シマスガ 座リマスカラ ムヲ得
+ノコトニ就 スルコトヲ得 座リマスガ
+""".split())
+WATCH = frozenset(FORMS) | frozenset(ID4_FORMS) | {"致", "辯", "置き", "本員", "御座", "座リマス", "馬手", "甚", "護", "至り", "說明", "説明", "弁護士", "弁護士法", "弁明", "デモ", "イト", "存", "問い", "蛾", "答弁", "内務省"}
+SEARCH_WATCH = frozenset(ID3_RANK_ONLY) | ID4_RANK_ONLY | ID4_RESTORE_SEARCH | frozenset(ID4_FORMS) | {"商法","商法施行","予算","規則","議院法","裁判所","弁護士","弁護士法","弁護","弁明","說明","辯護士","辯護士法","投票","議院","議会","護豊","甚右衛門","內務省","内務省","デモ","イト"}
 OBSERVED = Counter()
 BLOCKED = Counter()
 EXCLUDED = Counter()
@@ -74,17 +93,29 @@ def write_json(path, payload):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-def observe(version, surface, label, pos, following=""):
+def observe(version, surface, label, pos, following="", preceding=""):
     if label in WATCH:
         OBSERVED[(label, surface, "/".join(pos))] += 1
     # Require exactly an observed discourse form: preserve literal kanji
     # homographs and all other noun arrangements.
-    if version in ("ID-0.2.0","ID-0.3.0") and surface in FORMS.get(label, ()):
+    if version in VERSIONS[1:] and surface in FORMS.get(label, ()):
         BLOCKED[(label, surface, "/".join(pos))] += 1
         return True
-    if version == "ID-0.3.0" and any(following.startswith(prefix) for prefix in CONTEXT_FORMS.get((label,surface), ())):
+    if version in VERSIONS[2:] and any(following.startswith(prefix) for prefix in CONTEXT_FORMS.get((label,surface), ())):
         BLOCKED[(label, surface, "/".join(pos))] += 1
         return True
+    if version == "ID-0.4.0":
+        matched = surface in ID4_FORMS.get(label, ())
+        matched |= any(following.startswith(prefix) for prefix in ID4_CONTEXT.get((label,surface), ()))
+        # Limited documented forms of the grammatical particle and adjective
+        # ending; never reject a standalone event/name デモ or イト.
+        matched |= label=="デモ" and surface=="デモ" and (
+            following.startswith(("宜シ","御座","御坐","ゴザ")) or preceding.endswith(("どう","ドウ")))
+        matched |= label=="イト" and surface=="イト" and preceding.endswith(("無","ナ","な")) and following.startswith(("云","思","認","考","存"))
+        matched |= label=="蛾" and surface=="ガ" and preceding.endswith("本員")
+        if matched:
+            BLOCKED[(label,surface,"/".join(pos))]+=1
+            return True
     return False
 
 def check_raw(raw):
@@ -114,20 +145,31 @@ def stage_code(base, target, version):
             # Observe candidate-form provenance for both versions. Keep the
             # original baseline and denominator intact before candidate gating.
             anchor = "                if is_person and term is not None:\n"
-            patch = "                if observe_for_run(item.surface(), normalized, pos, part[item.end():item.end()+4]):\n                    flush();continue\n"
+            patch = "                if observe_for_run(item.surface(), normalized, pos, part[item.end():item.end()+4], part[max(0,item.begin()-4):item.begin()]):\n                    flush();continue\n"
             text = replace_once(text, anchor, patch+anchor)
         assert text != old
+        if version == "ID-0.4.0" and name == "trends_core.py":
+            text += "\n# ID-0.4.0 restore search-only vocabulary\nSTOP = STOP - frozenset(" + repr(sorted(ID4_RESTORE_SEARCH)) + ")\n"
         p.write_text(text, encoding="utf-8")
     p = target/"trends_normalize.py"
     text = p.read_text(encoding="utf-8")
     text = replace_once(text, "ANALYSIS_REVISION = 6", f"ANALYSIS_REVISION = {version!r}")
-    if version == "ID-0.3.0":
+    if version in VERSIONS[2:]:
         text += "\n# ID-0.3.0 contextual historical lexical spellings\nSURFACE_VARIANTS.update(" + repr(HISTORICAL_SURFACES) + ")\n"
+    if version == "ID-0.4.0":
+        text += "\n# ID-0.4.0 attested compound spellings\nSURFACE_VARIANTS.update(" + repr(ID4_SURFACES) + ")\n"
     p.write_text(text, encoding="utf-8")
-    if version == "ID-0.3.0":
+    if version in VERSIONS[2:]:
         p = target/"trends_stopwords.py"
         text = p.read_text(encoding="utf-8")
         text += "\n# ID-0.3.0 exact search-retained agenda exclusions\nRANKING_STOP = RANKING_STOP | frozenset(" + repr(sorted(ID3_RANK_ONLY)) + ")\n"
+        if version == "ID-0.4.0":
+            text += "\n# ID-0.4.0 exact discourse aliases; retain search\nRANKING_STOP = RANKING_STOP | frozenset(" + repr(sorted(ID4_RANK_ONLY)) + ")\n"
+        p.write_text(text, encoding="utf-8")
+    if version == "ID-0.4.0":
+        p = target/"trends_experiment.py"
+        text = p.read_text(encoding="utf-8")
+        text += "\n# ID-0.4.0 allow search-only vocabulary at candidate gate\nAGENDA_STOP = AGENDA_STOP - frozenset(" + repr(sorted(ID4_RESTORE_SEARCH)) + ")\n"
         p.write_text(text, encoding="utf-8")
     p = target/"benchmark_trends_metrics.py"
     text = p.read_text(encoding="utf-8")
@@ -139,13 +181,15 @@ def stage_code(base, target, version):
               "。戦後V6由来の形態素解析・集計規則を基準とし、原典は変更しない。")
     if version == "ID-0.2.0":
         method += " 文語の候補誤抽出を表層形と正規化形の完全一致で抑制する試験。名詞分母は基準版と同一。"
-    if version == "ID-0.3.0":
+    if version in VERSIONS[2:]:
         method += " 原典文脈で確認した活用断片を後続仮名により抑制。辯護士等の表記を分析用に限定統一。議事進行・曖昧な単独語は検索に残しランキングから除外。表記統一後の名詞分母を計測。"
+    if version == "ID-0.4.0":
+        method += " 残存する文語断片と辞書誤変換を原典表層形で抑制。デモ・イト等の曖昧語は限定的な文脈のみ対象。説明・答弁は検索に復帰しランキングから除外。"
     text = replace_once(text, '    detail={"version":1,', f'    report["method"]+={method!r}\n    detail={{"version":1,')
     p.write_text(text, encoding="utf-8")
 
-def observe_for_run(surface, label, pos, following=""):
-    return observe(os.environ["IMPERIAL_RESEARCH_VERSION"], surface, label, pos, following)
+def observe_for_run(surface, label, pos, following="", preceding=""):
+    return observe(os.environ["IMPERIAL_RESEARCH_VERSION"], surface, label, pos, following, preceding)
 
 def serialize_counter(counter):
     return [{"normalized": label, "surface": surface, "pos": pos, "count": count}
@@ -180,12 +224,20 @@ def single(raw, out, code, version):
                            "upstream_commit":UPSTREAM,"source_run":RAW_RUN,"source_artifact":RAW_ARTIFACT,
                            "research_commit":os.environ.get("GITHUB_SHA"), "raw_hashes":HASHES,
                            "rule": {VERSIONS[0]:"unchanged baseline",VERSIONS[1]:"exact surface + normalized form",
-                                    VERSIONS[2]:"context-validated morphology + lexical spelling + rank-only exact labels"}[version]}
-    if version == VERSIONS[2]:
+                                    VERSIONS[2]:"context-validated morphology + lexical spelling + rank-only exact labels",
+                                    VERSIONS[3]:"residual context audit + ambiguous particle protection + restored search-only terms"}[version]}
+    if version in VERSIONS[2:]:
         summary["research"]["context_audit_run"]=CONTEXT_AUDIT_RUN
         summary["research"]["context_forms"]=[{"label":k[0],"surface":k[1],"following":v} for k,v in sorted(CONTEXT_FORMS.items())]
         summary["research"]["historical_surface_variants"]=HISTORICAL_SURFACES
         summary["research"]["rank_only"]=sorted(ID3_RANK_ONLY)
+    if version == VERSIONS[3]:
+        summary["research"]["residual_context_audit_run"]=ID4_AUDIT_RUN
+        summary["research"]["residual_exact_forms"]=ID4_FORMS
+        summary["research"]["residual_context_rules"]=[{"label":k[0],"surface":k[1],"following":v} for k,v in sorted(ID4_CONTEXT.items())]
+        summary["research"]["historical_surface_variants"].update(ID4_SURFACES)
+        summary["research"]["rank_only"]=sorted(ID3_RANK_ONLY|ID4_RANK_ONLY)
+        summary["research"]["restored_search_terms"]=sorted(ID4_RESTORE_SEARCH)
     write_json(out/"summary.json", summary)
     word_index=json.loads((out/"public"/"words"/"index.json").read_text(encoding="utf-8"))
     search_watch={row[0]:row[1] for row in word_index if row[0] in SEARCH_WATCH}
@@ -223,6 +275,14 @@ def main():
     assert observe(VERSIONS[2], "甚", "甚", ("名詞",), "ダ要用")
     assert not observe(VERSIONS[2], "甚", "甚", ("名詞",), "右衞門")
     assert not observe(VERSIONS[2], "護", "護", ("名詞",), "豐")
+    assert observe(VERSIONS[3], "メテ", "馬手", ("名詞",))
+    assert not observe(VERSIONS[3], "馬手", "馬手", ("名詞",))
+    assert not observe(VERSIONS[3], "デモ", "デモ", ("名詞",), "行進", "反対")
+    assert observe(VERSIONS[3], "デモ", "デモ", ("名詞",), "宜シイ", "どう")
+    assert not observe(VERSIONS[3], "イト", "イト", ("名詞",), "氏", "")
+    assert observe(VERSIONS[3], "イト", "イト", ("名詞",), "認メ", "無")
+    assert observe(VERSIONS[3], "存", "存", ("名詞",), "ジマス")
+    assert not observe(VERSIONS[3], "存", "存", ("名詞",), "太郎")
     root = Path(__file__).resolve().parents[2]
     audits = []
     with tempfile.TemporaryDirectory(prefix="id-code-") as d:
@@ -232,7 +292,7 @@ def main():
             subprocess.run([sys.executable, str(Path(__file__).resolve()), "--raw", str(raw),
                             "--output", str(out/version), "--single", version, "--code", str(code)], check=True)
             audits.append(json.loads((out/version/"research-audit.json").read_text(encoding="utf-8")))
-    a,b,c = audits
+    a,b,c,d = audits
     assert (a["analyzed_speeches"],a["baseline_tokens"],a["retained_words"]) == (6539,267112,2438)
     assert a["top_frequent"][0]["word"]=="仕手" and a["top_frequent"][0]["count"]==4571
     assert a["excluded"]==b["excluded"] and a["baseline_tokens"]==b["baseline_tokens"]
@@ -245,6 +305,11 @@ def main():
     for term in ("賛成","反対","動議","本員","議場","商法","予算"):
         assert c["search_watch"].get(term,0)>0, term
     assert c["search_watch"].get("弁護士",0)>0
+    assert (c["analyzed_speeches"],c["baseline_tokens"],c["retained_words"])==(6538,266039,2209)
+    assert d["blocked_total"]>c["blocked_total"]
+    assert not ((ID3_RANK_ONLY|ID4_RANK_ONLY) & {r["word"] for r in d["top_frequent"]+d["top_phrases"]})
+    for term in ("説明","答弁","内務省","賛成","反対","商法","予算","弁護士"):
+        assert d["search_watch"].get(term,0)>0, term
     compare = {"versions":list(VERSIONS),"meetings":53,"speech_records":6769,"exclusions":a["excluded"],
                "analyzed_speeches":a["analyzed_speeches"],"baseline_tokens":a["baseline_tokens"],
                "retained_before":a["retained_words"],"retained_after":b["retained_words"],
@@ -262,7 +327,16 @@ def main():
                        "search_before":b["search_watch"],"search_after":c["search_watch"],
                        "rank_only":sorted(ID3_RANK_ONLY),"diagnostics":c["diagnostics"],
                        "context_audit_run":CONTEXT_AUDIT_RUN},
-               "note":"ID-0.3.0 is based on sampled 1890 contexts; not a validated cross-era model. No API calls or Pages deployment."}
+               "id4": {"analyzed_speeches":d["analyzed_speeches"],"exclusions":d["excluded"],
+                       "baseline_tokens":d["baseline_tokens"],"baseline_delta":d["baseline_tokens"]-c["baseline_tokens"],
+                       "retained_words":d["retained_words"],"blocked_morphemes":d["blocked_total"],
+                       "blocked_by_label":{label:sum(r["count"] for r in d["blocked_forms"] if r["normalized"]==label)
+                                            for label in sorted({r["normalized"] for r in d["blocked_forms"]})},
+                       "top_frequent":d["top_frequent"],"top_phrases":d["top_phrases"],
+                       "search_before":c["search_watch"],"search_after":d["search_watch"],
+                       "rank_only":sorted(ID3_RANK_ONLY|ID4_RANK_ONLY),"diagnostics":d["diagnostics"],
+                       "context_audit_run":ID4_AUDIT_RUN},
+               "note":"ID-0.4.0 is based on sampled 1890 contexts; not a validated cross-era model. No API calls or Pages deployment."}
     write_json(out/"comparison.json",compare)
     print("ID_RESEARCH_VERIFIED "+json.dumps(compare,ensure_ascii=False),flush=True)
 
