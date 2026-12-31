@@ -121,3 +121,44 @@ the final coverage step fail and are listed in the run summary. Subsequent
 manual run selections can target years/ranges independently. A separate
 long-term archive and correction-detection policy is still required.
 
+
+
+## Analysis revision 4: final agenda noise policy
+
+Reviewed all 80 completed v3 annual artifacts from run 52753397773. The
+exact-label audit found 1,704,940 occurrences of いま, 863,862 of 大体,
+597,341 of 次第, and 498,360 of 法律案 across retained word indices.
+The reviewed v4 policy (scripts/trends_stopwords.py) has:
+
+* 138 hard-stop labels (131 additional to v3; seven overlap existing stops).
+  These remove discourse, time references, procedural and unit noise but
+  never substrings of meaningful names. 17 unambiguous filler labels also
+  split candidate runs, so artificial combinations such as いま政府 stop
+  being produced. The baseline noun denominator is unchanged.
+* 51 exact ranking-only exclusions. Generic document/role/institution
+  labels such as 法律案, 審議会, 関係者 and 報告書 stay in the searchable
+  word/detail shards (subject to the usual minimum and containment rules).
+  They are excluded from annual overview, monthly rising/emerging, and
+  member/caucus/committee toplists. The index exposes
+  ranking_excluded_labels for consumers.
+* Restore 環境 and 情報 from the previous generic exclusion list: these
+  are substantive topics and must support cross-year exploration.
+* Preserve actual names and concepts, e.g. 安保条約, 公害, 宗教法人,
+  原子力発電所, 中央教育審議会 and 収支報告書.
+
+Applying only the new exact-label exclusions to the existing v3 top-50
+lists removed 958/4000 annual frequency slots and 690/4000 annual phrase
+slots. This is a preview of filtering existing results, **not** a v4
+reanalysis; the boundary changes, restored words, containment selection
+and profile refilling require recomputation from the saved raw archives.
+The new exact hard labels were present in 87 distinct retained v3 entries
+with 18,226,855 aggregate mentions (overlapping spans are possible).
+The 51 ranking-only labels had 8,027,113 aggregate mentions.
+
+Keep schema 1, mark analysis_revision 4, and retain the existing v3
+branch and all v3 artifacts unchanged. This revision is prepared in
+benchmark/diet-trends-v4; do not run the old v3 collection workflow with
+v4 code. The next deployment step must configure an **archive-only**
+reanalysis workflow, validate dates and source partitions, and upload v4
+artifacts separately. The previous raw run has 30-day retention; no
+NDL source recollection is necessary if those raw artifacts are available.
