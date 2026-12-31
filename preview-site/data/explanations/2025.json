@@ -1,1 +1,1974 @@
-{"year":2025,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"AI法と学術、物価・関税・サイバー安全保障","summary":"AI・日本学術会議・賃上げ・学術・半導体が上位。技術政策と経済・社会制度への関心が集中した。","period":{"from":"2025-01-01","until":"2025-12-31"},"source_rank_count":100,"themes":[{"title":"AIと学術政策","body":"AI法が成立・全面施行され、人工知能戦略本部が設置された。日本学術会議の組織のあり方、半導体産業への支援、技術開発とリスク対応も論点となった。","ranked_words":[{"word":"AI","rank":1,"count":7875,"lift":5.668228,"source_candidates":[{"date":"2025-05-22","speaker":"村上明子","count":73,"url":"https://kokkai.ndl.go.jp/txt/121714889X01620250522/3"},{"date":"2025-04-17","speaker":"今井翔太","count":72,"url":"https://kokkai.ndl.go.jp/txt/121714080X00420250417/14"},{"date":"2025-05-16","speaker":"城内実","count":70,"url":"https://kokkai.ndl.go.jp/txt/121715254X01920250516/6"}]},{"word":"日本学術会議","rank":2,"count":3684,"lift":16.485815,"source_candidates":[{"date":"2025-05-28","speaker":"坂井学","count":59,"url":"https://kokkai.ndl.go.jp/txt/121715254X02220250528/21"},{"date":"2025-04-18","speaker":"坂井学","count":47,"url":"https://kokkai.ndl.go.jp/txt/121705254X02220250418/17"},{"date":"2025-06-11","speaker":"石垣のりこ","count":30,"url":"https://kokkai.ndl.go.jp/txt/121715254X02620250611/43"}]},{"word":"学術","rank":4,"count":4352,"lift":8.672808,"source_candidates":[{"date":"2025-05-28","speaker":"坂井学","count":60,"url":"https://kokkai.ndl.go.jp/txt/121715254X02220250528/21"},{"date":"2025-04-18","speaker":"坂井学","count":48,"url":"https://kokkai.ndl.go.jp/txt/121705254X02220250418/17"},{"date":"2025-05-07","speaker":"梶田隆章","count":39,"url":"https://kokkai.ndl.go.jp/txt/121704889X01820250507/7"}]},{"word":"半導体","rank":5,"count":3295,"lift":14.380701,"source_candidates":[{"date":"2025-03-25","speaker":"斉木武志","count":42,"url":"https://kokkai.ndl.go.jp/txt/121705254X01120250325/22"},{"date":"2025-03-28","speaker":"早坂伸夫","count":38,"url":"https://kokkai.ndl.go.jp/txt/121704080X00520250328/4"},{"date":"2025-04-16","speaker":"武藤容治","count":36,"url":"https://kokkai.ndl.go.jp/txt/121715254X01320250416/6"}]},{"word":"人材","rank":7,"count":6030,"lift":4.459474,"source_candidates":[{"date":"2025-02-12","speaker":"藤波匠","count":22,"url":"https://kokkai.ndl.go.jp/txt/121715363X00220250212/3"},{"date":"2025-02-25","speaker":"福田玄","count":16,"url":"https://kokkai.ndl.go.jp/txt/121704601X00520250225/188"},{"date":"2025-03-11","speaker":"あべ俊子","count":13,"url":"https://kokkai.ndl.go.jp/txt/121715104X00120250311/9"}]},{"word":"デジタル","rank":19,"count":4545,"lift":3.599145,"source_candidates":[{"date":"2025-02-27","speaker":"仙田晃宏","count":17,"url":"https://kokkai.ndl.go.jp/txt/121705266X00120250227/270"},{"date":"2025-04-23","speaker":"嘉田由紀子","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715254X01520250423/10"},{"date":"2025-01-28","speaker":"重徳和彦","count":15,"url":"https://kokkai.ndl.go.jp/txt/121705254X00320250128/3"}]},{"word":"リスク","rank":20,"count":4403,"lift":3.683571,"source_candidates":[{"date":"2025-04-16","speaker":"松尾豊","count":16,"url":"https://kokkai.ndl.go.jp/txt/121704889X01420250416/2"},{"date":"2025-04-08","speaker":"城内実","count":14,"url":"https://kokkai.ndl.go.jp/txt/121705254X01720250408/29"},{"date":"2025-05-16","speaker":"城内実","count":13,"url":"https://kokkai.ndl.go.jp/txt/121715254X01920250516/11"}]},{"word":"投資","rank":21,"count":8455,"lift":2.309493,"source_candidates":[{"date":"2025-05-28","speaker":"前原誠司","count":21,"url":"https://kokkai.ndl.go.jp/txt/121705124X01420250528/94"},{"date":"2025-12-10","speaker":"吉良州司","count":21,"url":"https://kokkai.ndl.go.jp/txt/121905261X00720251210/380"},{"date":"2025-02-28","speaker":"吉良州司","count":18,"url":"https://kokkai.ndl.go.jp/txt/121705268X00220250228/172"}]},{"word":"ラピダス","rank":54,"count":1123,"lift":9.480927,"source_candidates":[{"date":"2025-03-25","speaker":"斉木武志","count":21,"url":"https://kokkai.ndl.go.jp/txt/121705254X01120250325/22"},{"date":"2025-04-16","speaker":"岩渕友","count":18,"url":"https://kokkai.ndl.go.jp/txt/121715254X01320250416/17"},{"date":"2025-04-17","speaker":"小池淳義","count":13,"url":"https://kokkai.ndl.go.jp/txt/121714080X00420250417/12"}]},{"word":"会員","rank":61,"count":1749,"lift":4.644925,"source_candidates":[{"date":"2025-05-28","speaker":"坂井学","count":31,"url":"https://kokkai.ndl.go.jp/txt/121715254X02220250528/14"},{"date":"2025-05-07","speaker":"福田護","count":30,"url":"https://kokkai.ndl.go.jp/txt/121704889X01820250507/11"},{"date":"2025-04-18","speaker":"坂井学","count":27,"url":"https://kokkai.ndl.go.jp/txt/121705254X02220250418/17"}]},{"word":"データ","rank":84,"count":4459,"lift":2.127398,"source_candidates":[{"date":"2025-04-04","speaker":"樋口亮介","count":25,"url":"https://kokkai.ndl.go.jp/txt/121705206X00820250404/6"},{"date":"2025-03-25","speaker":"平将明","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715360X00320250325/10"},{"date":"2025-04-23","speaker":"山本巧","count":11,"url":"https://kokkai.ndl.go.jp/txt/121704319X01020250423/116"}]},{"word":"分析","rank":85,"count":3336,"lift":2.459807,"source_candidates":[{"date":"2025-05-07","speaker":"浅野哲","count":9,"url":"https://kokkai.ndl.go.jp/txt/121704260X01320250507/139"},{"date":"2025-02-27","speaker":"井坂信彦","count":8,"url":"https://kokkai.ndl.go.jp/txt/121705271X00120250227/131"},{"date":"2025-04-18","speaker":"石破茂","count":8,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/19"}]},{"word":"アカデミー","rank":92,"count":686,"lift":14.204794,"source_candidates":[{"date":"2025-05-07","speaker":"梶田隆章","count":18,"url":"https://kokkai.ndl.go.jp/txt/121704889X01820250507/7"},{"date":"2025-06-03","speaker":"上山隆大","count":18,"url":"https://kokkai.ndl.go.jp/txt/121714889X01920250603/3"},{"date":"2025-05-28","speaker":"坂井学","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715254X02220250528/14"}]}],"sources":[{"label":"内閣府・AI法","url":"https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html","kind":"background"},{"label":"国立国会図書館 日本法令索引・日本学術会議法","url":"https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000168066","kind":"background"},{"label":"国会会議録・「AI」の代表発言候補（2025-05-22 村上明子）","url":"https://kokkai.ndl.go.jp/txt/121714889X01620250522/3","kind":"related_record"},{"label":"国会会議録・「日本学術会議」の代表発言候補（2025-05-28 坂井学）","url":"https://kokkai.ndl.go.jp/txt/121715254X02220250528/21","kind":"related_record"}]},{"title":"物価高と食料・関税","body":"政府備蓄米の売渡しなど、米価と食料供給への対応が行われた。米国の関税措置をめぐる交渉や賃金・価格転嫁、ガソリン税も主要な論点だった。","ranked_words":[{"word":"賃上げ","rank":3,"count":4294,"lift":11.169455,"source_candidates":[{"date":"2025-02-25","speaker":"渡辺努","count":19,"url":"https://kokkai.ndl.go.jp/txt/121705262X00120250225/4"},{"date":"2025-01-28","speaker":"大石あきこ","count":18,"url":"https://kokkai.ndl.go.jp/txt/121705254X00320250128/17"},{"date":"2025-12-10","speaker":"稲富修二","count":16,"url":"https://kokkai.ndl.go.jp/txt/121905261X00720251210/129"}]},{"word":"関税","rank":10,"count":4685,"lift":4.448059,"source_candidates":[{"date":"2025-04-09","speaker":"斎藤アレックス","count":22,"url":"https://kokkai.ndl.go.jp/txt/121704376X01520250409/100"},{"date":"2025-03-31","speaker":"藤巻健史","count":20,"url":"https://kokkai.ndl.go.jp/txt/121714370X00620250331/45"},{"date":"2025-03-12","speaker":"藤巻健史","count":17,"url":"https://kokkai.ndl.go.jp/txt/121715261X00620250312/219"}]},{"word":"備蓄米","rank":11,"count":1703,"lift":24.553226,"source_candidates":[{"date":"2025-05-30","speaker":"松野明美","count":12,"url":"https://kokkai.ndl.go.jp/txt/121715254X02320250530/8"},{"date":"2025-03-03","speaker":"渡辺創","count":10,"url":"https://kokkai.ndl.go.jp/txt/121705261X01820250303/119"},{"date":"2025-06-05","speaker":"緑川貴士","count":10,"url":"https://kokkai.ndl.go.jp/txt/121705007X01620250605/58"}]},{"word":"物価高","rank":15,"count":2296,"lift":9.136245,"source_candidates":[{"date":"2025-11-05","speaker":"松山政司","count":10,"url":"https://kokkai.ndl.go.jp/txt/121915254X00320251105/5"},{"date":"2025-01-28","speaker":"重徳和彦","count":8,"url":"https://kokkai.ndl.go.jp/txt/121705254X00320250128/3"},{"date":"2025-09-19","speaker":"吉田はるみ","count":8,"url":"https://kokkai.ndl.go.jp/txt/121805261X00320250919/66"}]},{"word":"転嫁","rank":22,"count":2603,"lift":5.825796,"source_candidates":[{"date":"2025-05-09","speaker":"村田享子","count":29,"url":"https://kokkai.ndl.go.jp/txt/121715254X01720250509/5"},{"date":"2025-04-11","speaker":"小山展弘","count":17,"url":"https://kokkai.ndl.go.jp/txt/121705254X01920250411/23"},{"date":"2025-11-19","speaker":"井坂信彦","count":14,"url":"https://kokkai.ndl.go.jp/txt/121904889X00220251119/112"}]},{"word":"暫定税率","rank":27,"count":1537,"lift":10.086713,"source_candidates":[{"date":"2025-06-18","speaker":"稲富修二","count":18,"url":"https://kokkai.ndl.go.jp/txt/121705254X03520250618/6"},{"date":"2025-06-20","speaker":"長谷川嘉一","count":14,"url":"https://kokkai.ndl.go.jp/txt/121705254X03620250620/14"},{"date":"2025-06-20","speaker":"柴愼一","count":12,"url":"https://kokkai.ndl.go.jp/txt/121715254X02920250620/13"}]},{"word":"高騰","rank":33,"count":2540,"lift":4.525884,"source_candidates":[{"date":"2025-06-20","speaker":"田村貴昭","count":11,"url":"https://kokkai.ndl.go.jp/txt/121705254X03620250620/24"},{"date":"2025-01-28","speaker":"西岡秀子","count":10,"url":"https://kokkai.ndl.go.jp/txt/121705254X00320250128/8"},{"date":"2025-05-30","speaker":"紙智子","count":8,"url":"https://kokkai.ndl.go.jp/txt/121715254X02320250530/15"}]},{"word":"価格転嫁","rank":37,"count":1976,"lift":5.682081,"source_candidates":[{"date":"2025-05-09","speaker":"村田享子","count":25,"url":"https://kokkai.ndl.go.jp/txt/121715254X01720250509/5"},{"date":"2025-04-11","speaker":"小山展弘","count":14,"url":"https://kokkai.ndl.go.jp/txt/121705254X01920250411/23"},{"date":"2025-02-20","speaker":"森ようすけ","count":10,"url":"https://kokkai.ndl.go.jp/txt/121705261X01320250220/156"}]},{"word":"食料","rank":38,"count":2747,"lift":3.936934,"source_candidates":[{"date":"2025-04-16","speaker":"江藤拓","count":42,"url":"https://kokkai.ndl.go.jp/txt/121705007X00920250416/2"},{"date":"2025-04-15","speaker":"江藤拓","count":41,"url":"https://kokkai.ndl.go.jp/txt/121715007X00620250415/8"},{"date":"2025-05-30","speaker":"横沢高徳","count":22,"url":"https://kokkai.ndl.go.jp/txt/121715254X02320250530/5"}]},{"word":"関税措置","rank":51,"count":903,"lift":15.659522,"source_candidates":[{"date":"2025-05-09","speaker":"武藤容治","count":7,"url":"https://kokkai.ndl.go.jp/txt/121715254X01720250509/23"},{"date":"2025-04-09","speaker":"片平聡","count":6,"url":"https://kokkai.ndl.go.jp/txt/121704889X01220250409/69"},{"date":"2025-02-12","speaker":"石破茂","count":5,"url":"https://kokkai.ndl.go.jp/txt/121715254X00420250212/18"}]},{"word":"ガソリン","rank":52,"count":1855,"lift":4.828006,"source_candidates":[{"date":"2025-06-20","speaker":"長谷川嘉一","count":19,"url":"https://kokkai.ndl.go.jp/txt/121705254X03620250620/14"},{"date":"2025-03-31","speaker":"浜口誠","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715254X00920250331/9"},{"date":"2025-06-18","speaker":"稲富修二","count":14,"url":"https://kokkai.ndl.go.jp/txt/121705254X03520250618/6"}]},{"word":"赤澤","rank":59,"count":972,"lift":11.223554,"source_candidates":[{"date":"2025-04-01","speaker":"岡島一正","count":5,"url":"https://kokkai.ndl.go.jp/txt/121705254X01420250401/5"},{"date":"2025-04-23","speaker":"野間健","count":5,"url":"https://kokkai.ndl.go.jp/txt/121705007X01120250423/41"},{"date":"2025-05-12","speaker":"大西健介","count":5,"url":"https://kokkai.ndl.go.jp/txt/121705261X02220250512/85"}]},{"word":"米国","rank":60,"count":4313,"lift":2.347828,"source_candidates":[{"date":"2025-02-13","speaker":"石破茂","count":17,"url":"https://kokkai.ndl.go.jp/txt/121705254X00420250213/10"},{"date":"2025-02-12","speaker":"石破茂","count":15,"url":"https://kokkai.ndl.go.jp/txt/121715254X00420250212/8"},{"date":"2025-04-15","speaker":"伊波洋一","count":12,"url":"https://kokkai.ndl.go.jp/txt/121713950X00720250415/334"}]},{"word":"トランプ大統領","rank":72,"count":1937,"lift":3.839298,"source_candidates":[{"date":"2025-02-12","speaker":"福山哲郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/121715254X00420250212/7"},{"date":"2025-02-13","speaker":"武正公一","count":19,"url":"https://kokkai.ndl.go.jp/txt/121705254X00420250213/9"},{"date":"2025-04-07","speaker":"赤池誠章","count":11,"url":"https://kokkai.ndl.go.jp/txt/121714103X00120250407/19"}]}],"sources":[{"label":"農林水産省・不測時における食料供給の確保","url":"https://www.maff.go.jp/j/wpaper/w_maff/r7/r7_h/trend/part2/t1_06.html","kind":"background"},{"label":"国会会議録・「賃上げ」の代表発言候補（2025-02-25 渡辺努）","url":"https://kokkai.ndl.go.jp/txt/121705262X00120250225/4","kind":"related_record"},{"label":"国会会議録・「関税」の代表発言候補（2025-04-09 斎藤アレックス）","url":"https://kokkai.ndl.go.jp/txt/121704376X01520250409/100","kind":"related_record"}]},{"title":"サイバー安全保障と法制度","body":"サイバー対処能力強化に向けた法律が成立し、通信情報の利用と権限・監督のあり方が議論された。刑事手続のデジタル化や公益通報制度の見直しも論点だった。","ranked_words":[{"word":"電磁的記録","rank":8,"count":1884,"lift":21.909404,"source_candidates":[{"date":"2025-05-08","speaker":"成瀬剛","count":54,"url":"https://kokkai.ndl.go.jp/txt/121715206X00720250508/2"},{"date":"2025-04-23","speaker":"鈴木馨祐","count":47,"url":"https://kokkai.ndl.go.jp/txt/121715254X01520250423/18"},{"date":"2025-03-27","speaker":"鈴木馨祐","count":30,"url":"https://kokkai.ndl.go.jp/txt/121705254X01220250327/21"}]},{"word":"通信情報","rank":14,"count":1340,"lift":37.597397,"source_candidates":[{"date":"2025-05-08","speaker":"齋藤裕","count":24,"url":"https://kokkai.ndl.go.jp/txt/121714889X01220250508/11"},{"date":"2025-05-16","speaker":"井上哲士","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715254X01920250516/49"},{"date":"2025-04-18","speaker":"平将明","count":14,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/3"}]},{"word":"安全保障","rank":17,"count":5579,"lift":3.19043,"source_candidates":[{"date":"2025-03-28","speaker":"高見澤將林","count":19,"url":"https://kokkai.ndl.go.jp/txt/121704889X00920250328/6"},{"date":"2025-11-04","speaker":"高市早苗","count":17,"url":"https://kokkai.ndl.go.jp/txt/121905254X00320251104/19"},{"date":"2025-01-27","speaker":"森山裕","count":16,"url":"https://kokkai.ndl.go.jp/txt/121705254X00220250127/9"}]},{"word":"無害化","rank":18,"count":1308,"lift":31.859344,"source_candidates":[{"date":"2025-03-18","speaker":"石破茂","count":19,"url":"https://kokkai.ndl.go.jp/txt/121705254X00920250318/41"},{"date":"2025-04-18","speaker":"木戸口英司","count":12,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/9"},{"date":"2025-03-28","speaker":"大澤淳","count":10,"url":"https://kokkai.ndl.go.jp/txt/121704889X00920250328/8"}]},{"word":"アクセス","rank":42,"count":2380,"lift":4.435279,"source_candidates":[{"date":"2025-03-18","speaker":"石破茂","count":19,"url":"https://kokkai.ndl.go.jp/txt/121705254X00920250318/41"},{"date":"2025-04-18","speaker":"木戸口英司","count":12,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/9"},{"date":"2025-05-15","speaker":"木戸口英司","count":10,"url":"https://kokkai.ndl.go.jp/txt/121714889X01420250515/302"}]},{"word":"セキュリティー","rank":45,"count":2107,"lift":4.826659,"source_candidates":[{"date":"2025-03-18","speaker":"石破茂","count":26,"url":"https://kokkai.ndl.go.jp/txt/121705254X00920250318/44"},{"date":"2025-04-22","speaker":"酒井庸行","count":19,"url":"https://kokkai.ndl.go.jp/txt/121714889X01020250422/25"},{"date":"2025-04-04","speaker":"市村浩一郎","count":17,"url":"https://kokkai.ndl.go.jp/txt/121704889X01120250404/154"}]},{"word":"通信","rank":46,"count":5324,"lift":2.350789,"source_candidates":[{"date":"2025-05-08","speaker":"齋藤裕","count":35,"url":"https://kokkai.ndl.go.jp/txt/121714889X01220250508/11"},{"date":"2025-04-18","speaker":"平将明","count":32,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/3"},{"date":"2025-03-18","speaker":"平将明","count":27,"url":"https://kokkai.ndl.go.jp/txt/121705254X00920250318/31"}]},{"word":"サイバー攻撃","rank":63,"count":1662,"lift":4.778918,"source_candidates":[{"date":"2025-03-18","speaker":"石破茂","count":22,"url":"https://kokkai.ndl.go.jp/txt/121705254X00920250318/41"},{"date":"2025-03-28","speaker":"大澤淳","count":14,"url":"https://kokkai.ndl.go.jp/txt/121704889X00920250328/8"},{"date":"2025-04-18","speaker":"石破茂","count":13,"url":"https://kokkai.ndl.go.jp/txt/121715254X01420250418/25"}]},{"word":"公益通報","rank":74,"count":1003,"lift":8.511192,"source_candidates":[{"date":"2025-05-23","speaker":"林尚美","count":30,"url":"https://kokkai.ndl.go.jp/txt/121714536X00720250523/11"},{"date":"2025-04-15","speaker":"尾辻かな子","count":15,"url":"https://kokkai.ndl.go.jp/txt/121705254X02020250415/9"},{"date":"2025-05-14","speaker":"松沢成文","count":14,"url":"https://kokkai.ndl.go.jp/txt/121715254X01820250514/10"}]},{"word":"通報者","rank":87,"count":969,"lift":7.92572,"source_candidates":[{"date":"2025-04-15","speaker":"尾辻かな子","count":25,"url":"https://kokkai.ndl.go.jp/txt/121705254X02020250415/9"},{"date":"2025-04-22","speaker":"志水芙美代","count":22,"url":"https://kokkai.ndl.go.jp/txt/121704536X00620250422/8"},{"date":"2025-05-14","speaker":"松沢成文","count":22,"url":"https://kokkai.ndl.go.jp/txt/121715254X01820250514/10"}]}],"sources":[{"label":"国会会議録・「電磁的記録」の代表発言候補（2025-05-08 成瀬剛）","url":"https://kokkai.ndl.go.jp/txt/121715206X00720250508/2","kind":"related_record"},{"label":"国会会議録・「通信情報」の代表発言候補（2025-05-08 齋藤裕）","url":"https://kokkai.ndl.go.jp/txt/121714889X01220250508/11","kind":"related_record"}]},{"title":"教育・社会保障・防災","body":"教員の勤務・処遇をめぐる給特法改正、年金・介護などの制度が議論された。能登半島地震の教訓を踏まえた災害対策基本法等の改正も進んだ。","ranked_words":[{"word":"教師","rank":23,"count":2749,"lift":5.33364,"source_candidates":[{"date":"2025-04-25","speaker":"渡辺陽平","count":40,"url":"https://kokkai.ndl.go.jp/txt/121705124X01120250425/6"},{"date":"2025-04-18","speaker":"貞広斎子","count":28,"url":"https://kokkai.ndl.go.jp/txt/121705124X00920250418/2"},{"date":"2025-05-21","speaker":"石破茂","count":23,"url":"https://kokkai.ndl.go.jp/txt/121715254X02020250521/49"}]},{"word":"避難","rank":24,"count":4141,"lift":3.177544,"source_candidates":[{"date":"2025-04-15","speaker":"阪本真由美","count":44,"url":"https://kokkai.ndl.go.jp/txt/121705379X00520250415/2"},{"date":"2025-04-25","speaker":"鬼木誠","count":30,"url":"https://kokkai.ndl.go.jp/txt/121715254X01620250425/5"},{"date":"2025-05-09","speaker":"鍵屋一","count":29,"url":"https://kokkai.ndl.go.jp/txt/121714339X00520250509/5"}]},{"word":"子ども","rank":28,"count":8410,"lift":2.071419,"source_candidates":[{"date":"2025-11-21","speaker":"黄川田仁志","count":32,"url":"https://kokkai.ndl.go.jp/txt/121915386X00220251121/2"},{"date":"2025-11-27","speaker":"黄川田仁志","count":29,"url":"https://kokkai.ndl.go.jp/txt/121905367X00220251127/7"},{"date":"2025-03-11","speaker":"三原じゅん子","count":28,"url":"https://kokkai.ndl.go.jp/txt/121714889X00120250311/13"}]},{"word":"処遇改善","rank":32,"count":1643,"lift":8.017814,"source_candidates":[{"date":"2025-11-04","speaker":"城井崇","count":12,"url":"https://kokkai.ndl.go.jp/txt/121905254X00320251104/15"},{"date":"2025-04-23","speaker":"山井和則","count":8,"url":"https://kokkai.ndl.go.jp/txt/121704260X01120250423/10"},{"date":"2025-02-17","speaker":"早稲田ゆき","count":7,"url":"https://kokkai.ndl.go.jp/txt/121705261X01120250217/172"}]},{"word":"防災","rank":35,"count":4284,"lift":2.863829,"source_candidates":[{"date":"2025-04-01","speaker":"岡島一正","count":33,"url":"https://kokkai.ndl.go.jp/txt/121705254X01420250401/5"},{"date":"2025-03-10","speaker":"坂井学","count":16,"url":"https://kokkai.ndl.go.jp/txt/121705379X00220250310/6"},{"date":"2025-03-14","speaker":"坂井学","count":16,"url":"https://kokkai.ndl.go.jp/txt/121714339X00220250314/3"}]},{"word":"介護","rank":53,"count":4516,"lift":2.387945,"source_candidates":[{"date":"2025-05-13","speaker":"村上久美子","count":30,"url":"https://kokkai.ndl.go.jp/txt/121704260X01520250513/4"},{"date":"2025-11-19","speaker":"日野紗里亜","count":23,"url":"https://kokkai.ndl.go.jp/txt/121904260X00220251119/281"},{"date":"2025-12-03","speaker":"中尾一久","count":19,"url":"https://kokkai.ndl.go.jp/txt/121914260X00520251203/7"}]},{"word":"基礎年金","rank":64,"count":1621,"lift":4.862943,"source_candidates":[{"date":"2025-06-11","speaker":"駒村康平","count":28,"url":"https://kokkai.ndl.go.jp/txt/121714260X02020250611/5"},{"date":"2025-05-27","speaker":"駒村康平","count":20,"url":"https://kokkai.ndl.go.jp/txt/121704260X02120250527/4"},{"date":"2025-05-23","speaker":"山井和則","count":14,"url":"https://kokkai.ndl.go.jp/txt/121704260X02020250523/146"}]},{"word":"老朽化","rank":65,"count":1237,"lift":6.820454,"source_candidates":[{"date":"2025-03-18","speaker":"長谷川淳二","count":8,"url":"https://kokkai.ndl.go.jp/txt/121705007X00320250318/6"},{"date":"2025-04-04","speaker":"中野洋昌","count":8,"url":"https://kokkai.ndl.go.jp/txt/121704319X00620250404/105"},{"date":"2025-03-14","speaker":"小宮山泰子","count":7,"url":"https://kokkai.ndl.go.jp/txt/121704319X00220250314/4"}]},{"word":"給特","rank":70,"count":1046,"lift":8.421914,"source_candidates":[{"date":"2025-04-10","speaker":"西岡義高","count":21,"url":"https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"},{"date":"2025-06-03","speaker":"青木栄一","count":13,"url":"https://kokkai.ndl.go.jp/txt/121715104X01120250603/3"},{"date":"2025-04-18","speaker":"青木栄一","count":12,"url":"https://kokkai.ndl.go.jp/txt/121705124X00920250418/6"}]},{"word":"災害時","rank":75,"count":1314,"lift":5.709416,"source_candidates":[{"date":"2025-04-25","speaker":"坂井学","count":6,"url":"https://kokkai.ndl.go.jp/txt/121715254X01620250425/6"},{"date":"2025-05-09","speaker":"加藤孝明","count":6,"url":"https://kokkai.ndl.go.jp/txt/121714339X00520250509/3"},{"date":"2025-05-12","speaker":"小川克巳","count":6,"url":"https://kokkai.ndl.go.jp/txt/121714281X00320250512/5"}]},{"word":"教員","rank":76,"count":3551,"lift":2.431063,"source_candidates":[{"date":"2025-04-18","speaker":"佐久間亜紀","count":66,"url":"https://kokkai.ndl.go.jp/txt/121705124X00920250418/4"},{"date":"2025-04-10","speaker":"西岡義高","count":44,"url":"https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"},{"date":"2025-05-27","speaker":"広田照幸","count":34,"url":"https://kokkai.ndl.go.jp/txt/121715104X00920250527/7"}]},{"word":"高校","rank":83,"count":2265,"lift":3.185887,"source_candidates":[{"date":"2025-02-25","speaker":"末冨芳","count":60,"url":"https://kokkai.ndl.go.jp/txt/121705262X00120250225/128"},{"date":"2025-03-24","speaker":"金子道仁","count":23,"url":"https://kokkai.ndl.go.jp/txt/121715104X00320250324/79"},{"date":"2025-03-19","speaker":"金子道仁","count":16,"url":"https://kokkai.ndl.go.jp/txt/121715261X01020250319/286"}]},{"word":"学校","rank":89,"count":8567,"lift":1.664196,"source_candidates":[{"date":"2025-06-03","speaker":"鍵本芳明","count":42,"url":"https://kokkai.ndl.go.jp/txt/121715104X01120250603/5"},{"date":"2025-04-18","speaker":"末冨芳","count":39,"url":"https://kokkai.ndl.go.jp/txt/121705124X00920250418/8"},{"date":"2025-04-25","speaker":"渡辺陽平","count":36,"url":"https://kokkai.ndl.go.jp/txt/121705124X01120250425/6"}]},{"word":"能登","rank":95,"count":937,"lift":7.600795,"source_candidates":[{"date":"2025-01-31","speaker":"近藤和也","count":8,"url":"https://kokkai.ndl.go.jp/txt/121705261X00220250131/305"},{"date":"2025-03-25","speaker":"木戸口英司","count":8,"url":"https://kokkai.ndl.go.jp/txt/121714339X00320250325/43"},{"date":"2025-05-28","speaker":"西田昭二","count":8,"url":"https://kokkai.ndl.go.jp/txt/121705007X01520250528/16"}]},{"word":"給特法","rank":96,"count":965,"lift":6.890885,"source_candidates":[{"date":"2025-04-10","speaker":"西岡義高","count":21,"url":"https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"},{"date":"2025-06-03","speaker":"青木栄一","count":13,"url":"https://kokkai.ndl.go.jp/txt/121715104X01120250603/3"},{"date":"2025-05-09","speaker":"大石あきこ","count":12,"url":"https://kokkai.ndl.go.jp/txt/121705124X01220250509/145"}]}],"sources":[{"label":"内閣府・第217回国会で成立した内閣府所管法律","url":"https://www.cao.go.jp/press/new_wave/20250729.html","kind":"background"},{"label":"国会会議録・「教師」の代表発言候補（2025-04-25 渡辺陽平）","url":"https://kokkai.ndl.go.jp/txt/121705124X01120250425/6","kind":"related_record"},{"label":"国会会議録・「避難」の代表発言候補（2025-04-15 阪本真由美）","url":"https://kokkai.ndl.go.jp/txt/121705379X00520250415/2","kind":"related_record"}]}],"remaining_review_words":[{"word":"石破","rank":6,"count":3040,"lift":13.926806,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"周知","rank":9,"count":4993,"lift":4.212079,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"オンライン","rank":12,"count":2893,"lift":7.767316,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"献金","rank":13,"count":2980,"lift":6.830384,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"女性","rank":16,"count":5581,"lift":3.226345,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"団体献金","rank":25,"count":1801,"lift":7.854879,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"処遇","rank":26,"count":3027,"lift":4.089377,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"発信","rank":29,"count":2430,"lift":4.919813,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"万博","rank":30,"count":1826,"lift":7.013803,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医療","rank":31,"count":9055,"lift":1.968312,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共有","rank":34,"count":2823,"lift":4.028259,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"検証","rank":36,"count":3434,"lift":3.350943,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"懸念","rank":39,"count":4617,"lift":2.645049,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高市","rank":40,"count":1950,"lift":5.617219,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"インフラ","rank":41,"count":3160,"lift":3.428774,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保障","rank":43,"count":7300,"lift":2.052383,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"マンション","rank":44,"count":1981,"lift":5.285575,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"想定","rank":47,"count":4740,"lift":2.435145,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"事案","rank":48,"count":3794,"lift":2.749603,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"外国人","rank":49,"count":3550,"lift":2.799134,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公表","rank":50,"count":4516,"lift":2.410987,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"記載","rank":55,"count":2826,"lift":3.166921,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"参画","rank":56,"count":2002,"lift":4.212685,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通報","rank":57,"count":1968,"lift":4.272285,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"子供達","rank":58,"count":3534,"lift":2.682261,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"維新","rank":62,"count":1240,"lift":7.136963,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医薬品","rank":66,"count":1812,"lift":4.216783,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保護司","rank":67,"count":1067,"lift":8.217627,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"実効性","rank":68,"count":2079,"lift":3.67671,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世代","rank":69,"count":2427,"lift":3.231658,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"負担軽減","rank":71,"count":1370,"lift":5.619831,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"策定","rank":73,"count":3946,"lift":2.340598,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"区分所有者","rank":77,"count":1241,"lift":5.998041,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"底上げ","rank":78,"count":874,"lift":10.310965,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"風力","rank":79,"count":1457,"lift":4.850119,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"減少","rank":80,"count":4219,"lift":2.202341,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通称","rank":81,"count":878,"lift":9.912417,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"軽減","rank":82,"count":3572,"lift":2.389123,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再生","rank":86,"count":3734,"lift":2.313213,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"戦略","rank":88,"count":3496,"lift":2.372958,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"加速","rank":90,"count":1862,"lift":3.599361,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"トランプ","rank":91,"count":1229,"lift":5.485706,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自衛官","rank":93,"count":1729,"lift":3.767904,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"要件","rank":94,"count":4234,"lift":2.10636,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"後押し","rank":97,"count":1659,"lift":3.683121,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"省庁","rank":98,"count":5260,"lift":1.88587,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"事業再生","rank":99,"count":895,"lift":7.492278,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人手不足","rank":100,"count":1096,"lift":5.546573,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":52,"remaining":48}}
+{
+  "year": 2025,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "AI法、学術会議の法人化と米価・関税",
+  "summary": "AI、日本学術会議、賃上げが上位3語。技術と学術の制度を変える議論の一方、備蓄米、関税、学校や医療など暮らしの課題が重なった。",
+  "period": {
+    "from": "2025-01-01",
+    "until": "2025-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "AIを育て、利用する国の仕組み",
+      "body": "生成AIの普及により、文章作成や事務、研究開発などに利用する企業が増えた。一方、誤情報や権利侵害、悪用などのリスクへの対応も必要になった。日本では2025年5月にAI法が成立し、9月の全面施行に伴い人工知能戦略本部が発足した。\n\n政府は開発と利活用の促進を目指し、人材の育成、データ、計算資源の確保を政策に位置づけた。次世代半導体の国内生産に向けて、11月にラピダスが金融支援対象の事業者に選ばれる。技術を利用するだけでなく、それを支える基盤へ投資できるかが国の競争力に関わる時代になった。",
+      "ranked_words": [
+        {
+          "word": "AI",
+          "rank": 1,
+          "count": 7875,
+          "lift": 5.668228,
+          "source_candidates": [
+            {
+              "date": "2025-05-22",
+              "speaker": "村上明子",
+              "count": 73,
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X01620250522/3"
+            },
+            {
+              "date": "2025-04-17",
+              "speaker": "今井翔太",
+              "count": 72,
+              "url": "https://kokkai.ndl.go.jp/txt/121714080X00420250417/14"
+            },
+            {
+              "date": "2025-05-16",
+              "speaker": "城内実",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01920250516/6"
+            }
+          ]
+        },
+        {
+          "word": "半導体",
+          "rank": 5,
+          "count": 3295,
+          "lift": 14.380701,
+          "source_candidates": [
+            {
+              "date": "2025-03-25",
+              "speaker": "斉木武志",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01120250325/22"
+            },
+            {
+              "date": "2025-03-28",
+              "speaker": "早坂伸夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/121704080X00520250328/4"
+            },
+            {
+              "date": "2025-04-16",
+              "speaker": "武藤容治",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01320250416/6"
+            }
+          ]
+        },
+        {
+          "word": "人材",
+          "rank": 7,
+          "count": 6030,
+          "lift": 4.459474,
+          "source_candidates": [
+            {
+              "date": "2025-02-12",
+              "speaker": "藤波匠",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121715363X00220250212/3"
+            },
+            {
+              "date": "2025-02-25",
+              "speaker": "福田玄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121704601X00520250225/188"
+            },
+            {
+              "date": "2025-03-11",
+              "speaker": "あべ俊子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715104X00120250311/9"
+            }
+          ]
+        },
+        {
+          "word": "リスク",
+          "rank": 20,
+          "count": 4403,
+          "lift": 3.683571,
+          "source_candidates": [
+            {
+              "date": "2025-04-16",
+              "speaker": "松尾豊",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X01420250416/2"
+            },
+            {
+              "date": "2025-04-08",
+              "speaker": "城内実",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01720250408/29"
+            },
+            {
+              "date": "2025-05-16",
+              "speaker": "城内実",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01920250516/11"
+            }
+          ]
+        },
+        {
+          "word": "投資",
+          "rank": 21,
+          "count": 8455,
+          "lift": 2.309493,
+          "source_candidates": [
+            {
+              "date": "2025-05-28",
+              "speaker": "前原誠司",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X01420250528/94"
+            },
+            {
+              "date": "2025-12-10",
+              "speaker": "吉良州司",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121905261X00720251210/380"
+            },
+            {
+              "date": "2025-02-28",
+              "speaker": "吉良州司",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121705268X00220250228/172"
+            }
+          ]
+        },
+        {
+          "word": "ラピダス",
+          "rank": 54,
+          "count": 1123,
+          "lift": 9.480927,
+          "source_candidates": [
+            {
+              "date": "2025-03-25",
+              "speaker": "斉木武志",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01120250325/22"
+            },
+            {
+              "date": "2025-04-16",
+              "speaker": "岩渕友",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01320250416/17"
+            },
+            {
+              "date": "2025-04-17",
+              "speaker": "小池淳義",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121714080X00420250417/12"
+            }
+          ]
+        },
+        {
+          "word": "データ",
+          "rank": 84,
+          "count": 4459,
+          "lift": 2.127398,
+          "source_candidates": [
+            {
+              "date": "2025-04-04",
+              "speaker": "樋口亮介",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/121705206X00820250404/6"
+            },
+            {
+              "date": "2025-03-25",
+              "speaker": "平将明",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121715360X00320250325/10"
+            },
+            {
+              "date": "2025-04-23",
+              "speaker": "山本巧",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121704319X01020250423/116"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・AI法",
+          "url": "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館 日本法令索引・日本学術会議法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000168066",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「AI」の代表発言候補（2025-05-22 村上明子）",
+          "url": "https://kokkai.ndl.go.jp/txt/121714889X01620250522/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「日本学術会議」の代表発言候補（2025-05-28 坂井学）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X02220250528/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "内閣府・AI法全面施行",
+          "url": "https://www.cao.go.jp/press/new_wave/20251003",
+          "kind": "background"
+        },
+        {
+          "label": "経済産業省・11月21日会見 半導体事業者選定",
+          "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251121001.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「AI」の代表発言候補（2025-04-17 今井翔太）",
+          "url": "https://kokkai.ndl.go.jp/txt/121714080X00420250417/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「半導体」の代表発言候補（2025-03-25 斉木武志）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705254X01120250325/22",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日本学術会議はどう独立するか",
+      "body": "2020年の日本学術会議の新会員候補6人の任命見送りを巡る問題から、同会議の組織のあり方についての議論が続いていた。2025年6月11日に新たな日本学術会議法が成立し、翌年10月に国の機関から特殊法人へ移ることが決まった。\n\n政府は法人化により独立性や自律性を高めると説明した。一方、会員の選考や監事、国による財政支援の仕組みによる科学者の活動への制約も懸念された。学術会議が特徴語2位、学術が4位に上がった背景には、科学者が政治からどのような距離を保つかという議論がある。",
+      "ranked_words": [
+        {
+          "word": "日本学術会議",
+          "rank": 2,
+          "count": 3684,
+          "lift": 16.485815,
+          "source_candidates": [
+            {
+              "date": "2025-05-28",
+              "speaker": "坂井学",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02220250528/21"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "坂井学",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X02220250418/17"
+            },
+            {
+              "date": "2025-06-11",
+              "speaker": "石垣のりこ",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02620250611/43"
+            }
+          ]
+        },
+        {
+          "word": "学術",
+          "rank": 4,
+          "count": 4352,
+          "lift": 8.672808,
+          "source_candidates": [
+            {
+              "date": "2025-05-28",
+              "speaker": "坂井学",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02220250528/21"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "坂井学",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X02220250418/17"
+            },
+            {
+              "date": "2025-05-07",
+              "speaker": "梶田隆章",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X01820250507/7"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・AI法",
+          "url": "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館 日本法令索引・日本学術会議法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000168066",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「AI」の代表発言候補（2025-05-22 村上明子）",
+          "url": "https://kokkai.ndl.go.jp/txt/121714889X01620250522/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「日本学術会議」の代表発言候補（2025-05-28 坂井学）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X02220250528/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "日本学術会議・法人化について",
+          "url": "https://www.scj.go.jp/ja/info/kohyo/division-21.html",
+          "kind": "background"
+        },
+        {
+          "label": "内閣府・日本学術会議法案に関する見解",
+          "url": "https://www.cao.go.jp/scjarikata/kenkai.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「日本学術会議」の代表発言候補（2025-04-18 坂井学）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705254X02220250418/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「学術」の代表発言候補（2025-05-07 梶田隆章）",
+          "url": "https://kokkai.ndl.go.jp/txt/121704889X01820250507/7",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "米価上昇と家計の負担",
+      "body": "前年からコメの流通量や価格が問題になり、2025年には店頭でコメを購入する家計の負担が増した。政府は備蓄米の売渡しを実施し、4月1日の会見で石破茂首相は14万トン分の引渡しを始めたと説明した。食料の流通や価格が、前年の食料安全保障の議論からさらに身近な問題へ発展した。\n\n物価高に対応するため賃上げと中小企業の価格転嫁が重視される一方、ガソリンの暫定税率の廃止も与野党の協議の争点となった。名目の給与が上がっても生活費も増えれば、家計の余裕は生まれにくい。賃上げが3位になるのは、実際の購買力をどう高めるかが問われ続けたからだ。",
+      "ranked_words": [
+        {
+          "word": "賃上げ",
+          "rank": 3,
+          "count": 4294,
+          "lift": 11.169455,
+          "source_candidates": [
+            {
+              "date": "2025-02-25",
+              "speaker": "渡辺努",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121705262X00120250225/4"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "大石あきこ",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00320250128/17"
+            },
+            {
+              "date": "2025-12-10",
+              "speaker": "稲富修二",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121905261X00720251210/129"
+            }
+          ]
+        },
+        {
+          "word": "石破",
+          "rank": 6,
+          "count": 3040,
+          "lift": 13.926806,
+          "source_candidates": [
+            {
+              "date": "2025-02-12",
+              "speaker": "柳ヶ瀬裕文",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00420250212/13"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "重徳和彦",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00320250128/3"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "水岡俊一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00220250128/2"
+            }
+          ]
+        },
+        {
+          "word": "備蓄米",
+          "rank": 11,
+          "count": 1703,
+          "lift": 24.553226,
+          "source_candidates": [
+            {
+              "date": "2025-05-30",
+              "speaker": "松野明美",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02320250530/8"
+            },
+            {
+              "date": "2025-03-03",
+              "speaker": "渡辺創",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X01820250303/119"
+            },
+            {
+              "date": "2025-06-05",
+              "speaker": "緑川貴士",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121705007X01620250605/58"
+            }
+          ]
+        },
+        {
+          "word": "物価高",
+          "rank": 15,
+          "count": 2296,
+          "lift": 9.136245,
+          "source_candidates": [
+            {
+              "date": "2025-11-05",
+              "speaker": "松山政司",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121915254X00320251105/5"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "重徳和彦",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00320250128/3"
+            },
+            {
+              "date": "2025-09-19",
+              "speaker": "吉田はるみ",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121805261X00320250919/66"
+            }
+          ]
+        },
+        {
+          "word": "転嫁",
+          "rank": 22,
+          "count": 2603,
+          "lift": 5.825796,
+          "source_candidates": [
+            {
+              "date": "2025-05-09",
+              "speaker": "村田享子",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01720250509/5"
+            },
+            {
+              "date": "2025-04-11",
+              "speaker": "小山展弘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01920250411/23"
+            },
+            {
+              "date": "2025-11-19",
+              "speaker": "井坂信彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121904889X00220251119/112"
+            }
+          ]
+        },
+        {
+          "word": "暫定税率",
+          "rank": 27,
+          "count": 1537,
+          "lift": 10.086713,
+          "source_candidates": [
+            {
+              "date": "2025-06-18",
+              "speaker": "稲富修二",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X03520250618/6"
+            },
+            {
+              "date": "2025-06-20",
+              "speaker": "長谷川嘉一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X03620250620/14"
+            },
+            {
+              "date": "2025-06-20",
+              "speaker": "柴愼一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02920250620/13"
+            }
+          ]
+        },
+        {
+          "word": "価格転嫁",
+          "rank": 37,
+          "count": 1976,
+          "lift": 5.682081,
+          "source_candidates": [
+            {
+              "date": "2025-05-09",
+              "speaker": "村田享子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01720250509/5"
+            },
+            {
+              "date": "2025-04-11",
+              "speaker": "小山展弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01920250411/23"
+            },
+            {
+              "date": "2025-02-20",
+              "speaker": "森ようすけ",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X01320250220/156"
+            }
+          ]
+        },
+        {
+          "word": "食料",
+          "rank": 38,
+          "count": 2747,
+          "lift": 3.936934,
+          "source_candidates": [
+            {
+              "date": "2025-04-16",
+              "speaker": "江藤拓",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/121705007X00920250416/2"
+            },
+            {
+              "date": "2025-04-15",
+              "speaker": "江藤拓",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/121715007X00620250415/8"
+            },
+            {
+              "date": "2025-05-30",
+              "speaker": "横沢高徳",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02320250530/5"
+            }
+          ]
+        },
+        {
+          "word": "ガソリン",
+          "rank": 52,
+          "count": 1855,
+          "lift": 4.828006,
+          "source_candidates": [
+            {
+              "date": "2025-06-20",
+              "speaker": "長谷川嘉一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X03620250620/14"
+            },
+            {
+              "date": "2025-03-31",
+              "speaker": "浜口誠",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00920250331/9"
+            },
+            {
+              "date": "2025-06-18",
+              "speaker": "稲富修二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X03520250618/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "農林水産省・不測時における食料供給の確保",
+          "url": "https://www.maff.go.jp/j/wpaper/w_maff/r7/r7_h/trend/part2/t1_06.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「賃上げ」の代表発言候補（2025-02-25 渡辺努）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705262X00120250225/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「関税」の代表発言候補（2025-04-09 斎藤アレックス）",
+          "url": "https://kokkai.ndl.go.jp/txt/121704376X01520250409/100",
+          "kind": "related_record"
+        },
+        {
+          "label": "首相官邸・4月1日 石破首相会見",
+          "url": "https://www.kantei.go.jp/jp/103/statement/2025/0401kaiken.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「賃上げ」の代表発言候補（2025-01-28 大石あきこ）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705254X00320250128/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「石破」の代表発言候補（2025-02-12 柳ヶ瀬裕文）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X00420250212/13",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "米国の関税と政権交代",
+      "body": "復帰したトランプ大統領の下、米国が日本を含む貿易相手国への関税を引き上げる措置を打ち出した。日本では自動車など輸出産業の収益や、関連する中小企業の雇用・事業継続に及ぶ影響が問題となった。赤澤亮正経済再生担当相らが米国との交渉に当たり、企業への支援や関税交渉の経過が国会で問われた。政府は緊急対応策として融資要件の緩和などをまとめ、利用できる支援策の周知も進めた。\n\n10月21日、石破内閣の総辞職を受け高市早苗氏が首相に指名された。議席構成が変化する中で、団体献金や物価対策をめぐる政党間の議論は続いた。6位に石破、40位に高市が現れるのは、年の途中で政権が交代したことも反映している。",
+      "ranked_words": [
+        {
+          "word": "周知",
+          "rank": 9,
+          "count": 4993,
+          "lift": 4.212079,
+          "source_candidates": [
+            {
+              "date": "2025-04-24",
+              "speaker": "角田秀穂",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121704536X00820250424/97"
+            },
+            {
+              "date": "2025-06-10",
+              "speaker": "水野素子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121715104X01320250610/95"
+            },
+            {
+              "date": "2025-05-07",
+              "speaker": "池田真紀",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121704260X01320250507/187"
+            }
+          ]
+        },
+        {
+          "word": "関税",
+          "rank": 10,
+          "count": 4685,
+          "lift": 4.448059,
+          "source_candidates": [
+            {
+              "date": "2025-04-09",
+              "speaker": "斎藤アレックス",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121704376X01520250409/100"
+            },
+            {
+              "date": "2025-03-31",
+              "speaker": "藤巻健史",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/121714370X00620250331/45"
+            },
+            {
+              "date": "2025-03-12",
+              "speaker": "藤巻健史",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121715261X00620250312/219"
+            }
+          ]
+        },
+        {
+          "word": "献金",
+          "rank": 13,
+          "count": 2980,
+          "lift": 6.830384,
+          "source_candidates": [
+            {
+              "date": "2025-03-10",
+              "speaker": "古川元久",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X00520250310/8"
+            },
+            {
+              "date": "2025-03-17",
+              "speaker": "中北浩爾",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X00820250317/2"
+            },
+            {
+              "date": "2025-06-19",
+              "speaker": "長谷川淳二",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X01620250619/4"
+            }
+          ]
+        },
+        {
+          "word": "団体献金",
+          "rank": 25,
+          "count": 1801,
+          "lift": 7.854879,
+          "source_candidates": [
+            {
+              "date": "2025-03-17",
+              "speaker": "中北浩爾",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X00820250317/2"
+            },
+            {
+              "date": "2025-03-10",
+              "speaker": "古川元久",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X00520250310/8"
+            },
+            {
+              "date": "2025-06-19",
+              "speaker": "塩川鉄也",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121704575X01620250619/16"
+            }
+          ]
+        },
+        {
+          "word": "高市",
+          "rank": 40,
+          "count": 1950,
+          "lift": 5.617219,
+          "source_candidates": [
+            {
+              "date": "2025-11-05",
+              "speaker": "玉木雄一郎",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00420251105/6"
+            },
+            {
+              "date": "2025-11-06",
+              "speaker": "渡辺猛之",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/121915254X00420251106/19"
+            },
+            {
+              "date": "2025-11-04",
+              "speaker": "城井崇",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00320251104/15"
+            }
+          ]
+        },
+        {
+          "word": "赤澤",
+          "rank": 59,
+          "count": 972,
+          "lift": 11.223554,
+          "source_candidates": [
+            {
+              "date": "2025-04-01",
+              "speaker": "岡島一正",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01420250401/5"
+            },
+            {
+              "date": "2025-04-23",
+              "speaker": "野間健",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/121705007X01120250423/41"
+            },
+            {
+              "date": "2025-05-12",
+              "speaker": "大西健介",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X02220250512/85"
+            }
+          ]
+        },
+        {
+          "word": "米国",
+          "rank": 60,
+          "count": 4313,
+          "lift": 2.347828,
+          "source_candidates": [
+            {
+              "date": "2025-02-13",
+              "speaker": "石破茂",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00420250213/10"
+            },
+            {
+              "date": "2025-02-12",
+              "speaker": "石破茂",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00420250212/8"
+            },
+            {
+              "date": "2025-04-15",
+              "speaker": "伊波洋一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121713950X00720250415/334"
+            }
+          ]
+        },
+        {
+          "word": "トランプ大統領",
+          "rank": 72,
+          "count": 1937,
+          "lift": 3.839298,
+          "source_candidates": [
+            {
+              "date": "2025-02-12",
+              "speaker": "福山哲郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00420250212/7"
+            },
+            {
+              "date": "2025-02-13",
+              "speaker": "武正公一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00420250213/9"
+            },
+            {
+              "date": "2025-04-07",
+              "speaker": "赤池誠章",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121714103X00120250407/19"
+            }
+          ]
+        },
+        {
+          "word": "トランプ",
+          "rank": 91,
+          "count": 1229,
+          "lift": 5.485706,
+          "source_candidates": [
+            {
+              "date": "2025-02-12",
+              "speaker": "山添拓",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00420250212/20"
+            },
+            {
+              "date": "2025-05-30",
+              "speaker": "マイク・モチヅキ",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121703815X01020250530/6"
+            },
+            {
+              "date": "2025-02-13",
+              "speaker": "深作ヘスス",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00420250213/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "農林水産省・不測時における食料供給の確保",
+          "url": "https://www.maff.go.jp/j/wpaper/w_maff/r7/r7_h/trend/part2/t1_06.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「賃上げ」の代表発言候補（2025-02-25 渡辺努）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705262X00120250225/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「関税」の代表発言候補（2025-04-09 斎藤アレックス）",
+          "url": "https://kokkai.ndl.go.jp/txt/121704376X01520250409/100",
+          "kind": "related_record"
+        },
+        {
+          "label": "首相官邸・4月22日 米国関税措置への対応",
+          "url": "https://www.kantei.go.jp/jp/103/statement/2025/0422kaiken.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院・10月21日 内閣総理大臣の指名",
+          "url": "https://www.sangiin.go.jp/japanese/ugoki/r7/251021.html",
+          "kind": "background"
+        },
+        {
+          "label": "経済産業省・5月27日 米国関税措置を受けた緊急対応策",
+          "url": "https://www.meti.go.jp/tariff_measures/pdf/250527_package_pr.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「周知」の代表発言候補（2025-04-24 角田秀穂）",
+          "url": "https://kokkai.ndl.go.jp/txt/121704536X00820250424/97",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「関税」の代表発言候補（2025-03-31 藤巻健史）",
+          "url": "https://kokkai.ndl.go.jp/txt/121714370X00620250331/45",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "サイバー攻撃と通信の秘密",
+      "body": "企業や政府機関に対するサイバー攻撃や重要インフラへの脅威が増す中、5月16日にサイバー対処能力強化法等が成立した。官民連携、通信情報の利用、攻撃への対処や無害化を進めるための枠組みが設けられた。\n\n国会では国家の安全保障のため通信情報を扱う範囲と、通信の秘密や権限濫用防止をどう両立するかが問われた。また刑事手続のデジタル化では、令状や訴訟書類を電磁的記録で取り扱う仕組みも法改正された。デジタル技術の利用拡大と、その利用に対する適切な監督は表裏一体の議題だった。",
+      "ranked_words": [
+        {
+          "word": "電磁的記録",
+          "rank": 8,
+          "count": 1884,
+          "lift": 21.909404,
+          "source_candidates": [
+            {
+              "date": "2025-05-08",
+              "speaker": "成瀬剛",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/121715206X00720250508/2"
+            },
+            {
+              "date": "2025-04-23",
+              "speaker": "鈴木馨祐",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01520250423/18"
+            },
+            {
+              "date": "2025-03-27",
+              "speaker": "鈴木馨祐",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01220250327/21"
+            }
+          ]
+        },
+        {
+          "word": "通信情報",
+          "rank": 14,
+          "count": 1340,
+          "lift": 37.597397,
+          "source_candidates": [
+            {
+              "date": "2025-05-08",
+              "speaker": "齋藤裕",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X01220250508/11"
+            },
+            {
+              "date": "2025-05-16",
+              "speaker": "井上哲士",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01920250516/49"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "平将明",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01420250418/3"
+            }
+          ]
+        },
+        {
+          "word": "安全保障",
+          "rank": 17,
+          "count": 5579,
+          "lift": 3.19043,
+          "source_candidates": [
+            {
+              "date": "2025-03-28",
+              "speaker": "高見澤將林",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X00920250328/6"
+            },
+            {
+              "date": "2025-11-04",
+              "speaker": "高市早苗",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00320251104/19"
+            },
+            {
+              "date": "2025-01-27",
+              "speaker": "森山裕",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00220250127/9"
+            }
+          ]
+        },
+        {
+          "word": "無害化",
+          "rank": 18,
+          "count": 1308,
+          "lift": 31.859344,
+          "source_candidates": [
+            {
+              "date": "2025-03-18",
+              "speaker": "石破茂",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00920250318/41"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "木戸口英司",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01420250418/9"
+            },
+            {
+              "date": "2025-03-28",
+              "speaker": "大澤淳",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X00920250328/8"
+            }
+          ]
+        },
+        {
+          "word": "デジタル",
+          "rank": 19,
+          "count": 4545,
+          "lift": 3.599145,
+          "source_candidates": [
+            {
+              "date": "2025-02-27",
+              "speaker": "仙田晃宏",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121705266X00120250227/270"
+            },
+            {
+              "date": "2025-04-23",
+              "speaker": "嘉田由紀子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01520250423/10"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "重徳和彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00320250128/3"
+            }
+          ]
+        },
+        {
+          "word": "インフラ",
+          "rank": 41,
+          "count": 3160,
+          "lift": 3.428774,
+          "source_candidates": [
+            {
+              "date": "2025-04-22",
+              "speaker": "酒井庸行",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X01020250422/25"
+            },
+            {
+              "date": "2025-03-11",
+              "speaker": "中野洋昌",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121714319X00220250311/4"
+            },
+            {
+              "date": "2025-03-12",
+              "speaker": "中野洋昌",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121704319X00120250312/4"
+            }
+          ]
+        },
+        {
+          "word": "保障",
+          "rank": 43,
+          "count": 7300,
+          "lift": 2.052383,
+          "source_candidates": [
+            {
+              "date": "2025-03-28",
+              "speaker": "高見澤將林",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X00920250328/6"
+            },
+            {
+              "date": "2025-11-04",
+              "speaker": "高市早苗",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00320251104/19"
+            },
+            {
+              "date": "2025-01-27",
+              "speaker": "森山裕",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00220250127/9"
+            }
+          ]
+        },
+        {
+          "word": "通信",
+          "rank": 46,
+          "count": 5324,
+          "lift": 2.350789,
+          "source_candidates": [
+            {
+              "date": "2025-05-08",
+              "speaker": "齋藤裕",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X01220250508/11"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "平将明",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01420250418/3"
+            },
+            {
+              "date": "2025-03-18",
+              "speaker": "平将明",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00920250318/31"
+            }
+          ]
+        },
+        {
+          "word": "サイバー攻撃",
+          "rank": 63,
+          "count": 1662,
+          "lift": 4.778918,
+          "source_candidates": [
+            {
+              "date": "2025-03-18",
+              "speaker": "石破茂",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X00920250318/41"
+            },
+            {
+              "date": "2025-03-28",
+              "speaker": "大澤淳",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121704889X00920250328/8"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "石破茂",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01420250418/25"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会会議録・「電磁的記録」の代表発言候補（2025-05-08 成瀬剛）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715206X00720250508/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「通信情報」の代表発言候補（2025-05-08 齋藤裕）",
+          "url": "https://kokkai.ndl.go.jp/txt/121714889X01220250508/11",
+          "kind": "related_record"
+        },
+        {
+          "label": "内閣官房・サイバー安全保障に関する取組",
+          "url": "https://www.cas.go.jp/jp/seisaku/cyber_anzen_hosyo_torikumi/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院法務委員会・4月18日",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「電磁的記録」の代表発言候補（2025-04-23 鈴木馨祐）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X01520250423/18",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「通信情報」の代表発言候補（2025-05-16 井上哲士）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X01920250516/49",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "学校の先生、社会保障と災害への備え",
+      "body": "長時間勤務や人手不足で学校の運営に負担がかかる中、6月に給特法等の改正が成立した。教員の教職調整額を段階的に引き上げ、業務量管理を進めることで教師の処遇改善を図る。子どもへの教育を維持するため、教員を確保できる勤務環境が必要だった。\n\nまた基礎年金や介護、医療などの社会保障制度、公益通報を行った通報者の保護が議論された。前年の能登半島地震を踏まえた防災や避難生活の改善も取り上げられた。生活を支える制度を整備することは、成長産業への支援と同様に重要な政策課題だった。",
+      "ranked_words": [
+        {
+          "word": "教師",
+          "rank": 23,
+          "count": 2749,
+          "lift": 5.33364,
+          "source_candidates": [
+            {
+              "date": "2025-04-25",
+              "speaker": "渡辺陽平",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X01120250425/6"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "貞広斎子",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X00920250418/2"
+            },
+            {
+              "date": "2025-05-21",
+              "speaker": "石破茂",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X02020250521/49"
+            }
+          ]
+        },
+        {
+          "word": "避難",
+          "rank": 24,
+          "count": 4141,
+          "lift": 3.177544,
+          "source_candidates": [
+            {
+              "date": "2025-04-15",
+              "speaker": "阪本真由美",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/121705379X00520250415/2"
+            },
+            {
+              "date": "2025-04-25",
+              "speaker": "鬼木誠",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01620250425/5"
+            },
+            {
+              "date": "2025-05-09",
+              "speaker": "鍵屋一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/121714339X00520250509/5"
+            }
+          ]
+        },
+        {
+          "word": "処遇",
+          "rank": 26,
+          "count": 3027,
+          "lift": 4.089377,
+          "source_candidates": [
+            {
+              "date": "2025-12-03",
+              "speaker": "今福章二",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121905206X00520251203/5"
+            },
+            {
+              "date": "2025-11-04",
+              "speaker": "城井崇",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00320251104/15"
+            },
+            {
+              "date": "2025-02-27",
+              "speaker": "小山定明",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121705268X00120250227/188"
+            }
+          ]
+        },
+        {
+          "word": "子ども",
+          "rank": 28,
+          "count": 8410,
+          "lift": 2.071419,
+          "source_candidates": [
+            {
+              "date": "2025-11-21",
+              "speaker": "黄川田仁志",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/121915386X00220251121/2"
+            },
+            {
+              "date": "2025-11-27",
+              "speaker": "黄川田仁志",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/121905367X00220251127/7"
+            },
+            {
+              "date": "2025-03-11",
+              "speaker": "三原じゅん子",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X00120250311/13"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 31,
+          "count": 9055,
+          "lift": 1.968312,
+          "source_candidates": [
+            {
+              "date": "2025-12-01",
+              "speaker": "小西洋之",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/121915254X00620251201/7"
+            },
+            {
+              "date": "2025-01-28",
+              "speaker": "武見敬三",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X00220250128/5"
+            },
+            {
+              "date": "2025-04-03",
+              "speaker": "猪口幸子",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01520250403/18"
+            }
+          ]
+        },
+        {
+          "word": "処遇改善",
+          "rank": 32,
+          "count": 1643,
+          "lift": 8.017814,
+          "source_candidates": [
+            {
+              "date": "2025-11-04",
+              "speaker": "城井崇",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121905254X00320251104/15"
+            },
+            {
+              "date": "2025-04-23",
+              "speaker": "山井和則",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121704260X01120250423/10"
+            },
+            {
+              "date": "2025-02-17",
+              "speaker": "早稲田ゆき",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X01120250217/172"
+            }
+          ]
+        },
+        {
+          "word": "防災",
+          "rank": 35,
+          "count": 4284,
+          "lift": 2.863829,
+          "source_candidates": [
+            {
+              "date": "2025-04-01",
+              "speaker": "岡島一正",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01420250401/5"
+            },
+            {
+              "date": "2025-03-10",
+              "speaker": "坂井学",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121705379X00220250310/6"
+            },
+            {
+              "date": "2025-03-14",
+              "speaker": "坂井学",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121714339X00220250314/3"
+            }
+          ]
+        },
+        {
+          "word": "介護",
+          "rank": 53,
+          "count": 4516,
+          "lift": 2.387945,
+          "source_candidates": [
+            {
+              "date": "2025-05-13",
+              "speaker": "村上久美子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121704260X01520250513/4"
+            },
+            {
+              "date": "2025-11-19",
+              "speaker": "日野紗里亜",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/121904260X00220251119/281"
+            },
+            {
+              "date": "2025-12-03",
+              "speaker": "中尾一久",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121914260X00520251203/7"
+            }
+          ]
+        },
+        {
+          "word": "通報",
+          "rank": 57,
+          "count": 1968,
+          "lift": 4.272285,
+          "source_candidates": [
+            {
+              "date": "2025-05-23",
+              "speaker": "山本隆司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/121714536X00720250523/3"
+            },
+            {
+              "date": "2025-06-04",
+              "speaker": "竹内千春",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121703968X01420250604/80"
+            },
+            {
+              "date": "2025-04-22",
+              "speaker": "山本隆司",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121704536X00620250422/2"
+            }
+          ]
+        },
+        {
+          "word": "基礎年金",
+          "rank": 64,
+          "count": 1621,
+          "lift": 4.862943,
+          "source_candidates": [
+            {
+              "date": "2025-06-11",
+              "speaker": "駒村康平",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/121714260X02020250611/5"
+            },
+            {
+              "date": "2025-05-27",
+              "speaker": "駒村康平",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/121704260X02120250527/4"
+            },
+            {
+              "date": "2025-05-23",
+              "speaker": "山井和則",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121704260X02020250523/146"
+            }
+          ]
+        },
+        {
+          "word": "給特",
+          "rank": 70,
+          "count": 1046,
+          "lift": 8.421914,
+          "source_candidates": [
+            {
+              "date": "2025-04-10",
+              "speaker": "西岡義高",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"
+            },
+            {
+              "date": "2025-06-03",
+              "speaker": "青木栄一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715104X01120250603/3"
+            },
+            {
+              "date": "2025-04-18",
+              "speaker": "青木栄一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X00920250418/6"
+            }
+          ]
+        },
+        {
+          "word": "公益通報",
+          "rank": 74,
+          "count": 1003,
+          "lift": 8.511192,
+          "source_candidates": [
+            {
+              "date": "2025-05-23",
+              "speaker": "林尚美",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121714536X00720250523/11"
+            },
+            {
+              "date": "2025-04-15",
+              "speaker": "尾辻かな子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X02020250415/9"
+            },
+            {
+              "date": "2025-05-14",
+              "speaker": "松沢成文",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01820250514/10"
+            }
+          ]
+        },
+        {
+          "word": "教員",
+          "rank": 76,
+          "count": 3551,
+          "lift": 2.431063,
+          "source_candidates": [
+            {
+              "date": "2025-04-18",
+              "speaker": "佐久間亜紀",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X00920250418/4"
+            },
+            {
+              "date": "2025-04-10",
+              "speaker": "西岡義高",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"
+            },
+            {
+              "date": "2025-05-27",
+              "speaker": "広田照幸",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/121715104X00920250527/7"
+            }
+          ]
+        },
+        {
+          "word": "通報者",
+          "rank": 87,
+          "count": 969,
+          "lift": 7.92572,
+          "source_candidates": [
+            {
+              "date": "2025-04-15",
+              "speaker": "尾辻かな子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X02020250415/9"
+            },
+            {
+              "date": "2025-04-22",
+              "speaker": "志水芙美代",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121704536X00620250422/8"
+            },
+            {
+              "date": "2025-05-14",
+              "speaker": "松沢成文",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121715254X01820250514/10"
+            }
+          ]
+        },
+        {
+          "word": "給特法",
+          "rank": 96,
+          "count": 965,
+          "lift": 6.890885,
+          "source_candidates": [
+            {
+              "date": "2025-04-10",
+              "speaker": "西岡義高",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121705254X01820250410/29"
+            },
+            {
+              "date": "2025-06-03",
+              "speaker": "青木栄一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121715104X01120250603/3"
+            },
+            {
+              "date": "2025-05-09",
+              "speaker": "大石あきこ",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121705124X01220250509/145"
+            }
+          ]
+        },
+        {
+          "word": "人手不足",
+          "rank": 100,
+          "count": 1096,
+          "lift": 5.546573,
+          "source_candidates": [
+            {
+              "date": "2025-03-03",
+              "speaker": "鈴木英敬",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X01820250303/34"
+            },
+            {
+              "date": "2025-02-04",
+              "speaker": "村上智信",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/121705261X00420250204/264"
+            },
+            {
+              "date": "2025-02-25",
+              "speaker": "渡辺努",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/121705262X00120250225/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・第217回国会で成立した内閣府所管法律",
+          "url": "https://www.cao.go.jp/press/new_wave/20250729.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「教師」の代表発言候補（2025-04-25 渡辺陽平）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705124X01120250425/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「避難」の代表発言候補（2025-04-15 阪本真由美）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705379X00520250415/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "文部科学省・給特法等改正の公布通知",
+          "url": "https://www.mext.go.jp/content/20250618-mxt_syoto01-000042920_8.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "政府広報・公益通報者保護法改正",
+          "url": "https://www.gov-online.go.jp/article/202402/entry-5717.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「教師」の代表発言候補（2025-04-18 貞広斎子）",
+          "url": "https://kokkai.ndl.go.jp/txt/121705124X00920250418/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「避難」の代表発言候補（2025-04-25 鬼木誠）",
+          "url": "https://kokkai.ndl.go.jp/txt/121715254X01620250425/5",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "オンライン",
+      "rank": 12,
+      "count": 2893,
+      "lift": 7.767316,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 16,
+      "count": 5581,
+      "lift": 3.226345,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "発信",
+      "rank": 29,
+      "count": 2430,
+      "lift": 4.919813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "万博",
+      "rank": 30,
+      "count": 1826,
+      "lift": 7.013803,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高騰",
+      "rank": 33,
+      "count": 2540,
+      "lift": 4.525884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共有",
+      "rank": 34,
+      "count": 2823,
+      "lift": 4.028259,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検証",
+      "rank": 36,
+      "count": 3434,
+      "lift": 3.350943,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "懸念",
+      "rank": 39,
+      "count": 4617,
+      "lift": 2.645049,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アクセス",
+      "rank": 42,
+      "count": 2380,
+      "lift": 4.435279,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "マンション",
+      "rank": 44,
+      "count": 1981,
+      "lift": 5.285575,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "セキュリティー",
+      "rank": 45,
+      "count": 2107,
+      "lift": 4.826659,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "想定",
+      "rank": 47,
+      "count": 4740,
+      "lift": 2.435145,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事案",
+      "rank": 48,
+      "count": 3794,
+      "lift": 2.749603,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外国人",
+      "rank": 49,
+      "count": 3550,
+      "lift": 2.799134,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公表",
+      "rank": 50,
+      "count": 4516,
+      "lift": 2.410987,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "関税措置",
+      "rank": 51,
+      "count": 903,
+      "lift": 15.659522,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "記載",
+      "rank": 55,
+      "count": 2826,
+      "lift": 3.166921,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "参画",
+      "rank": 56,
+      "count": 2002,
+      "lift": 4.212685,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子供達",
+      "rank": 58,
+      "count": 3534,
+      "lift": 2.682261,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会員",
+      "rank": 61,
+      "count": 1749,
+      "lift": 4.644925,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "維新",
+      "rank": 62,
+      "count": 1240,
+      "lift": 7.136963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "老朽化",
+      "rank": 65,
+      "count": 1237,
+      "lift": 6.820454,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医薬品",
+      "rank": 66,
+      "count": 1812,
+      "lift": 4.216783,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保護司",
+      "rank": 67,
+      "count": 1067,
+      "lift": 8.217627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "実効性",
+      "rank": 68,
+      "count": 2079,
+      "lift": 3.67671,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世代",
+      "rank": 69,
+      "count": 2427,
+      "lift": 3.231658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "負担軽減",
+      "rank": 71,
+      "count": 1370,
+      "lift": 5.619831,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "策定",
+      "rank": 73,
+      "count": 3946,
+      "lift": 2.340598,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "災害時",
+      "rank": 75,
+      "count": 1314,
+      "lift": 5.709416,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "区分所有者",
+      "rank": 77,
+      "count": 1241,
+      "lift": 5.998041,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "底上げ",
+      "rank": 78,
+      "count": 874,
+      "lift": 10.310965,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "風力",
+      "rank": 79,
+      "count": 1457,
+      "lift": 4.850119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "減少",
+      "rank": 80,
+      "count": 4219,
+      "lift": 2.202341,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通称",
+      "rank": 81,
+      "count": 878,
+      "lift": 9.912417,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "軽減",
+      "rank": 82,
+      "count": 3572,
+      "lift": 2.389123,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高校",
+      "rank": 83,
+      "count": 2265,
+      "lift": 3.185887,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "分析",
+      "rank": 85,
+      "count": 3336,
+      "lift": 2.459807,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再生",
+      "rank": 86,
+      "count": 3734,
+      "lift": 2.313213,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "戦略",
+      "rank": 88,
+      "count": 3496,
+      "lift": 2.372958,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学校",
+      "rank": 89,
+      "count": 8567,
+      "lift": 1.664196,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "加速",
+      "rank": 90,
+      "count": 1862,
+      "lift": 3.599361,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アカデミー",
+      "rank": 92,
+      "count": 686,
+      "lift": 14.204794,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自衛官",
+      "rank": 93,
+      "count": 1729,
+      "lift": 3.767904,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "要件",
+      "rank": 94,
+      "count": 4234,
+      "lift": 2.10636,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "能登",
+      "rank": 95,
+      "count": 937,
+      "lift": 7.600795,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "後押し",
+      "rank": 97,
+      "count": 1659,
+      "lift": 3.683121,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "省庁",
+      "rank": 98,
+      "count": 5260,
+      "lift": 1.88587,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事業再生",
+      "rank": 99,
+      "count": 895,
+      "lift": 7.492278,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 52,
+    "remaining": 48
+  }
+}
