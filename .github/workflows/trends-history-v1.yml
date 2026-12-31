@@ -1,0 +1,112 @@
+name: AGON 80-year history analytics v1
+on:
+  push:
+    branches: [benchmark/diet-history-v1]
+    paths:
+      - '.github/triggers/trends-history-v1.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: agon-history-v1
+  cancel-in-progress: false
+jobs:
+  history:
+    if: github.ref == 'refs/heads/benchmark/diet-history-v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      SOURCE_RUN: '52924030646'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test descriptive metrics and v5 data validation
+        run: python -m unittest discover -s tests -p 'test_trends_history.py' -v
+      - name: Verify pinned v5 artifact coverage
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" --jq '.conclusion')" = success
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" --jq '.head_sha')" = e8b03eebd475c1e83a6ff78764be6339a6161e5d
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/artifacts?per_page=100" --jq '.artifacts[] | {id,name,expired,size_in_bytes,digest,expires_at} | @json' > artifact-list.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=[json.loads(line) for line in Path('artifact-list.jsonl').read_text().splitlines() if line]
+          expected={f'diet-trends-normalized-v5-{y}' for y in range(1947,2027)}
+          valid=[r for r in rows if r['name'] in expected and not r['expired']]
+          if len(valid)!=80 or {r['name'] for r in valid}!=expected:
+              raise SystemExit('Missing, expired or duplicate v5 artifacts')
+          Path('source-artifacts.json').write_text(json.dumps(sorted(valid,key=lambda r:r['name']),indent=2)+'\n')
+          PY
+      - uses: actions/download-artifact@v4
+        name: Download v5 annual aggregates (no raw transcripts)
+        with:
+          pattern: diet-trends-normalized-v5-*
+          path: v5
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: '52924030646'
+          merge-multiple: false
+      - name: Build 80-year cross-year analytics
+        run: |
+          python scripts/trends_history.py --input v5 --output history
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          data=json.loads(Path('history/index.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              print('## Verified historical analysis',file=f)
+              for key in ('first_year','last_year','total_speech_records','total_word_year_rows','unique_retained_words'):
+                  print(f'- {key}: {data[key]:,}',file=f)
+              for year in (1947,1960,1970,1989,1995,2011,2020,2026):
+                  row=json.loads(Path(f'history/years/{year}.json').read_text())
+                  print(f"- {year}: "+', '.join(x['word'] for x in row['distinctive'][:5]),file=f)
+          PY
+      - uses: actions/upload-artifact@v4
+        name: Save history preview
+        with:
+          name: agon-history-v1-preview
+          path: |
+            history/
+            source-artifacts.json
+          retention-days: 30
+          if-no-files-found: error
+      - name: Package verified aggregates and historical indexes for durable draft archive
+        run: |
+          set -euo pipefail
+          mkdir archive
+          for decade in 1940 1950 1960 1970 1980 1990 2000 2010 2020; do
+            inputs=()
+            for year in $(seq "$decade" "$((decade+9))"); do
+              if (( year >= 1947 && year <= 2026 )); then inputs+=("diet-trends-normalized-v5-$year"); fi
+            done
+            tar -C v5 -czf "archive/agon-v5-aggregates-${decade}s.tar.gz" "${inputs[@]}"
+          done
+          tar -czf archive/agon-history-v1.tar.gz history source-artifacts.json
+          (cd archive; for f in *.tar.gz; do gzip -t "$f"; done; sha256sum *.tar.gz > SHA256SUMS.txt; sha256sum -c SHA256SUMS.txt)
+      - name: Save aggregates to a nonpublic draft release
+        run: |
+          set -euo pipefail
+          tag="agon-v5-history-archive-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$tag" --draft --target "$GITHUB_SHA" \
+            --title "AGON v5 aggregate archive and history v1 (draft)" \
+            --notes "Verified annual aggregate snapshots (1947–2026) from Actions run $SOURCE_RUN; cross-year history v1. No raw transcripts. Do not publish before review." \
+            archive/*.tar.gz archive/SHA256SUMS.txt
+          gh release view "$tag" --json isDraft,url,assets > release.json
+          python - <<'PY'
+          from pathlib import Path
+          import json,os
+          release=json.loads(Path('release.json').read_text())
+          expected={p.name:p.stat().st_size for p in Path('archive').iterdir() if p.is_file()}
+          actual={a['name']:a['size'] for a in release['assets']}
+          if not release['isDraft'] or actual!=expected:
+              raise SystemExit('Draft release asset mismatch')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f:
+              print('\n## Durable aggregate archive (draft, not published)\n',file=f)
+              print(release['url'],file=f)
+              print(f"Assets: {len(expected)} / {sum(expected.values()):,} bytes; SHA-256 manifest included.",file=f)
+          PY

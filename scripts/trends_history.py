@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Build reproducible cross-year views from verified v5 public aggregates.
+
+An absent annual row is UNOBSERVED, not zero; v5 drops low-count and
+nested terms independently in each year. No raw speech or API calls.
+"""
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
+import datetime as dt
+import hashlib
+import json
+import math
+from pathlib import Path
+
+FIRST, LAST, REVISION, RUN_ID = 1947, 2026, 5, 52924030646
+YEARS = tuple(range(FIRST, LAST + 1))
+MIN_COUNT, MIN_MEETINGS, MIN_REFERENCE_YEARS = 50, 3, 3
+LIMIT = 100
+PREFIX = "diet-trends-normalized-v5-"
+
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":"),
+                               allow_nan=False) + "\n", encoding="utf-8")
+
+
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def expected_period(year):
+    return {"from": f"{year}-01-01",
+            "until": f"{year}-12-30" if year == LAST else f"{year}-12-31"}
+
+
+def load_year(root, year):
+    folder = root / f"{PREFIX}{year}"
+    summary = read(folder / "summary.json")
+    manifest = read(folder / "public/index.json")
+    rows = read(folder / "public/words/index.json")
+    period = expected_period(year)
+    check(summary["period"] == manifest["period"] == period, f"{year}: period")
+    check(summary["normalization"]["version"] == manifest["analysis_revision"] == REVISION,
+          f"{year}: revision")
+    check(summary["source_mode"] == "archive" and summary["api_requests"] == 0,
+          f"{year}: source mode")
+    check(summary["source_snapshot"] == manifest["source_snapshot"], f"{year}: provenance")
+    check(summary["source_snapshot"]["run_id"] == 52753397773, f"{year}: raw source run")
+    tokens = manifest["tokens"]
+    check(type(tokens) is int and tokens > 0 and tokens == summary["baseline_tokens"],
+          f"{year}: tokens")
+    check(sum(manifest["month_tokens"]) == tokens, f"{year}: monthly denominator")
+    check(manifest["speech_records"] == summary["speech_records"] > 0, f"{year}: speeches")
+    check(manifest["meetings"] == summary["meetings"] > 0, f"{year}: meetings")
+    check(len(rows) == manifest["word_count"] == summary["retained_count"], f"{year}: word count")
+    fields = manifest["word_index_fields"]
+    for key in ("word", "count", "meeting_count", "speech_count"):
+        check(key in fields, f"{year}: missing field {key}")
+    parsed = {}
+    for index, values in enumerate(rows):
+        check(len(values) == len(fields), f"{year}: malformed row")
+        row = dict(zip(fields, values))
+        word, count = row["word"], row["count"]
+        check(isinstance(word, str) and word and word not in parsed, f"{year}: duplicate word")
+        check(type(count) is int and count >= summary["terms_min_count"], f"{year}: count")
+        check(0 < row["meeting_count"] <= row["speech_count"] <= count,
+              f"{year}: inconsistent frequency")
+        parsed[word] = (count, row["meeting_count"], index)
+    excluded = set(manifest["ranking_excluded_labels"])
+    return {
+        "year": year, "period": period, "tokens": tokens,
+        "speech_records": summary["speech_records"], "meetings": summary["meetings"],
+        "word_count": len(parsed), "terms_min_count": summary["terms_min_count"],
+        "partial_calendar_year": period["until"] != f"{year}-12-31",
+        "source_snapshot": summary["source_snapshot"],
+        "words": parsed, "excluded": excluded,
+    }
+
+
+def rate(count, tokens):
+    return 10000 * count / tokens
+
+
+def comparison(current_count, current_tokens, old_count, old_tokens, ref_years):
+    current, previous = rate(current_count, current_tokens), rate(old_count, old_tokens)
+    lift, gain = current / previous, current - previous
+    # Explicit descriptive composite, not a p-value. Favors real rate gain
+    # and avoids pure ratio rankings dominated by tiny reference counts.
+    return {
+        "reference_count": old_count, "reference_tokens": old_tokens,
+        "reference_years": list(ref_years), "reference_per_10000": round(previous, 6),
+        "lift": round(lift, 6), "gain_per_10000": round(gain, 6),
+        "score": round(max(0, gain) * max(0, math.log2(lift)), 6),
+    }
+
+
+def compare_if_positive(row, base_count, base_tokens, years, current_tokens):
+    if not base_count or not base_tokens:
+        return None
+    ref = comparison(row["count"], current_tokens, base_count, base_tokens, years)
+    if ref["lift"] < 1.5 or ref["gain_per_10000"] <= 0:
+        return None
+    return {**row, **ref}
+
+
+def build(annual, output):
+    check(bool(annual), "No annual datasets")
+    years = sorted(annual)
+    check(years == list(range(years[0], years[-1] + 1)), "Nonconsecutive year coverage")
+    check(not output.exists(), "Refusing to overwrite existing output")
+    output.mkdir(parents=True)
+    info = [{k:v for k,v in annual[y].items() if k not in ("words","excluded")} for y in years]
+    excluded = set.union(*(annual[y]["excluded"] for y in years))
+    check(all(annual[y]["excluded"] == excluded for y in years), "Rank exclusion policy varies")
+    all_series = defaultdict(dict)
+    for y in years:
+        for word, row in annual[y]["words"].items():
+            all_series[word][y] = row
+    # Search-only terms remain in the series, but not default rankings.
+    rankings = {y: {"year": y, "distinctive": [], "rising_yoy": [],
+                    "rising_5y": [], "newly_retained": [], "concentrated": []} for y in years}
+    shards = defaultdict(list)
+    for word, observations in sorted(all_series.items()):
+        # Sparse pairs preserve unobserved as null without inflating storage.
+        pairs = [[y, data[0]] for y, data in sorted(observations.items())]
+        shard = hashlib.sha256(word.encode()).hexdigest()[:2]
+        shards[shard].append([word, pairs])
+        if word in excluded:
+            continue
+        observed = sorted(observations)
+        total_count = sum(v[0] for v in observations.values())
+        total_tokens = sum(annual[y]["tokens"] for y in observed)
+        for y, (count, meetings, word_id) in observations.items():
+            if count < MIN_COUNT or meetings < MIN_MEETINGS:
+                continue
+            tokens = annual[y]["tokens"]
+            row = {"word": word, "word_id": word_id, "count": count,
+                   "meeting_count": meetings, "per_10000": round(rate(count,tokens),6),
+                   "observed_years": len(observed)}
+            yr = rankings[y]
+            other_years = [x for x in observed if x != y]
+            if len(other_years) >= MIN_REFERENCE_YEARS:
+                candidate = compare_if_positive(row,total_count-count,total_tokens-tokens,
+                                                other_years,tokens)
+                if candidate:
+                    yr["distinctive"].append(candidate)
+            # Sparse years are not called zero or declared first mentions.
+            # This is concentration among retained counts only.
+            if len(other_years) < MIN_REFERENCE_YEARS:
+                yr["concentrated"].append({**row,"observed_count_share":round(count/total_count,6)})
+            if y-1 in annual:
+                if y-1 in observations:
+                    candidate = compare_if_positive(row,observations[y-1][0],
+                                                     annual[y-1]["tokens"],[y-1],tokens)
+                    if candidate:
+                        yr["rising_yoy"].append(candidate)
+                else:
+                    yr["newly_retained"].append({**row,"previous_year":y-1,
+                                                   "previous_count":None,
+                                                   "first_retained_year":min(observed)})
+            prev = list(range(y-5,y))
+            if all(p in observations for p in prev):
+                candidate = compare_if_positive(row,sum(observations[p][0] for p in prev),
+                                                 sum(annual[p]["tokens"] for p in prev),prev,tokens)
+                if candidate:
+                    yr["rising_5y"].append(candidate)
+    for y, rank in rankings.items():
+        for kind in ("distinctive","rising_yoy","rising_5y"):
+            rank[kind].sort(key=lambda x:(-x["score"],-x["count"],x["word"]))
+        for kind in ("newly_retained","concentrated"):
+            rank[kind].sort(key=lambda x:(-x["per_10000"],-x["count"],x["word"]))
+        rank["candidate_counts"]={k:len(v) for k,v in rank.items() if isinstance(v,list)}
+        for k in rank["candidate_counts"]:
+            rank[k]=rank[k][:LIMIT]
+        write(output/"years"/f"{y}.json",rank)
+    for key, rows in sorted(shards.items()):
+        write(output/"series"/f"{key}.json",rows)
+    index = {
+        "schema":1,"analysis_revision":REVISION,"source_run":RUN_ID,"first_year":years[0],
+        "last_year":years[-1],"annual":info,"total_speech_records":sum(x["speech_records"] for x in info),
+        "total_word_year_rows":sum(x["word_count"] for x in info),"unique_retained_words":len(all_series),
+        "ranking_excluded_labels":sorted(excluded),"series_fields":["word","observed_year_count_pairs"],
+        "series_shard":"first two hex characters of SHA-256 of exact UTF-8 word",
+        "series_shards":sorted(shards),
+        "missing":"No retained row. Count unknown: below annual cutoff or suppressed; not zero.",
+        "source_word_id":"zero-based index into the same year's v5 public/words/index.json",
+        "method":{
+            "rate":"count per 10000 baseline noun tokens; overlapping compound occurrences allowed",
+            "distinctive":"current vs pooled other years in which the word is retained; at least three reference years",
+            "rising_yoy":"current vs previous calendar year; both retained",
+            "rising_5y":"current vs pooled five immediately preceding calendar years; all retained",
+            "newly_retained":"current retained, previous year not retained; not first occurrence",
+            "concentrated":"retained in at most three years; observed count share, not true historical share",
+            "score":"positive rate gain × log2(rate ratio), descriptive only; lift >= 1.5",
+            "min_count":MIN_COUNT,"min_meetings":MIN_MEETINGS,"limit":LIMIT,
+            "partial_year":"compare rates, not raw totals; 2026 cutoff is December 30; 1947 begins the corpus",
+        },
+    }
+    write(output/"index.json",index)
+    return index
+
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--input",required=True,type=Path)
+    p.add_argument("--output",required=True,type=Path)
+    args=p.parse_args()
+    expected={f"{PREFIX}{y}" for y in YEARS}
+    present={f.name for f in args.input.iterdir() if f.is_dir()}
+    check(present==expected, f"Annual artifacts mismatch: missing={sorted(expected-present)}, extra={sorted(present-expected)}")
+    index=build({year:load_year(args.input,year) for year in YEARS},args.output)
+    print(json.dumps({k:index[k] for k in ("first_year","last_year","total_speech_records","total_word_year_rows","unique_retained_words")}, ensure_ascii=False))
+
+
+if __name__=="__main__":
+    main()
