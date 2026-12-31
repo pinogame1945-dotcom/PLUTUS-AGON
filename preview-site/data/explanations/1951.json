@@ -1,1 +1,1581 @@
-{"year":1951,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"講和条約への道と占領期の制度改革","summary":"講和が特徴語1位。独立を取り戻す外交と、新しい警察・公益事業・保健制度の論点が重なる。","period":{"from":"1951-01-01","until":"1951-12-31"},"source_rank_count":100,"themes":[{"title":"講和と日米関係","body":"9月にサンフランシスコ平和条約と旧日米安全保障条約が調印された。全面講和か単独講和かという選択が議論を呼んだ。正式な発効と占領終結は翌年である。","ranked_words":[{"word":"講和","rank":1,"count":9560,"lift":28.010163,"source_candidates":[{"date":"1951-01-29","speaker":"黒田寿男","count":38,"url":"https://kokkai.ndl.go.jp/txt/101005254X00719510129/36"},{"date":"1951-05-10","speaker":"加藤シヅエ","count":38,"url":"https://kokkai.ndl.go.jp/txt/101015254X03919510510/10"},{"date":"1951-05-10","speaker":"鈴木茂三郎","count":35,"url":"https://kokkai.ndl.go.jp/txt/101005254X03319510510/8"}]},{"word":"条約","rank":5,"count":17209,"lift":2.757097,"source_candidates":[{"date":"1951-10-26","speaker":"田中萬逸","count":144,"url":"https://kokkai.ndl.go.jp/txt/101205254X00819511026/5"},{"date":"1951-11-18","speaker":"大隈信幸","count":132,"url":"https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"},{"date":"1951-10-26","speaker":"西村熊雄","count":123,"url":"https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"}]},{"word":"講和条約","rank":9,"count":3174,"lift":20.617172,"source_candidates":[{"date":"1951-10-25","speaker":"山下康雄","count":23,"url":"https://kokkai.ndl.go.jp/txt/101215185X00319511025/77"},{"date":"1951-10-16","speaker":"大山郁夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/101215254X00519511016/13"},{"date":"1951-01-29","speaker":"黒田寿男","count":12,"url":"https://kokkai.ndl.go.jp/txt/101005254X00719510129/36"}]},{"word":"連合国","rank":11,"count":3152,"lift":16.196099,"source_candidates":[{"date":"1951-10-26","speaker":"西村熊雄","count":70,"url":"https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"},{"date":"1951-10-26","speaker":"内田常雄","count":61,"url":"https://kokkai.ndl.go.jp/txt/101214629X00319511026/30"},{"date":"1951-10-17","speaker":"西村熊雄","count":58,"url":"https://kokkai.ndl.go.jp/txt/101205185X00219511017/6"}]},{"word":"平和条約","rank":34,"count":3097,"lift":5.816704,"source_candidates":[{"date":"1951-10-26","speaker":"西村熊雄","count":58,"url":"https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"},{"date":"1951-11-18","speaker":"大隈信幸","count":33,"url":"https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"},{"date":"1951-10-17","speaker":"西村熊雄","count":31,"url":"https://kokkai.ndl.go.jp/txt/101205185X00219511017/6"}]},{"word":"吉田","rank":35,"count":3747,"lift":4.329331,"source_candidates":[{"date":"1951-01-27","speaker":"勝間田清一","count":31,"url":"https://kokkai.ndl.go.jp/txt/101005254X00619510127/28"},{"date":"1951-01-30","speaker":"細川嘉六","count":26,"url":"https://kokkai.ndl.go.jp/txt/101015254X00719510130/3"},{"date":"1951-10-16","speaker":"井之口政雄","count":25,"url":"https://kokkai.ndl.go.jp/txt/101205254X00519511016/13"}]},{"word":"ダレス","rank":43,"count":1738,"lift":11.257929,"source_candidates":[{"date":"1951-05-10","speaker":"千葉三郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/101005254X03319510510/3"},{"date":"1951-02-14","speaker":"苫米地義三","count":17,"url":"https://kokkai.ndl.go.jp/txt/101005254X01319510214/3"},{"date":"1951-05-10","speaker":"加藤シヅエ","count":16,"url":"https://kokkai.ndl.go.jp/txt/101015254X03919510510/10"}]},{"word":"ポツダム","rank":55,"count":1705,"lift":8.703461,"source_candidates":[{"date":"1951-12-13","speaker":"佐藤達夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/101305206X00119511213/4"},{"date":"1951-10-16","speaker":"大山郁夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/101215254X00519511016/13"},{"date":"1951-12-14","speaker":"林修三","count":16,"url":"https://kokkai.ndl.go.jp/txt/101305206X00219511214/3"}]},{"word":"全権","rank":70,"count":1276,"lift":11.279986,"source_candidates":[{"date":"1951-08-16","speaker":"岡部史郎","count":28,"url":"https://kokkai.ndl.go.jp/txt/101114548X00119510816/6"},{"date":"1951-08-18","speaker":"山田佐一","count":19,"url":"https://kokkai.ndl.go.jp/txt/101115254X00319510818/52"},{"date":"1951-11-17","speaker":"廣瀬與兵衞","count":14,"url":"https://kokkai.ndl.go.jp/txt/101215254X01919511117/3"}]},{"word":"独立","rank":88,"count":4244,"lift":2.58247,"source_candidates":[{"date":"1951-11-18","speaker":"曾禰益","count":20,"url":"https://kokkai.ndl.go.jp/txt/101215254X02019511118/15"},{"date":"1951-03-09","speaker":"吉田茂","count":18,"url":"https://kokkai.ndl.go.jp/txt/101015261X02319510309/24"},{"date":"1951-01-27","speaker":"吉田茂","count":14,"url":"https://kokkai.ndl.go.jp/txt/101015254X00519510127/12"}]},{"word":"調印","rank":90,"count":1551,"lift":6.437392,"source_candidates":[{"date":"1951-10-26","speaker":"田中萬逸","count":24,"url":"https://kokkai.ndl.go.jp/txt/101205254X00819511026/5"},{"date":"1951-10-16","speaker":"鈴木義男","count":11,"url":"https://kokkai.ndl.go.jp/txt/101205254X00519511016/9"},{"date":"1951-11-18","speaker":"大隈信幸","count":11,"url":"https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"}]},{"word":"占領","rank":99,"count":1736,"lift":4.998133,"source_candidates":[{"date":"1951-09-21","speaker":"梨木作次郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/101105206X00319510921/43"},{"date":"1951-03-09","speaker":"梨木作次郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/101004780X00819510309/18"},{"date":"1951-10-25","speaker":"尾形昭二","count":11,"url":"https://kokkai.ndl.go.jp/txt/101215185X00319511025/73"}]}],"sources":[{"label":"国立公文書館・講和への道","url":"https://www.archives.go.jp/exhibition/digital/high-growth/contents/01/index.html","kind":"background"},{"label":"国会会議録・「講和」の代表発言候補（1951-01-29 黒田寿男）","url":"https://kokkai.ndl.go.jp/txt/101005254X00719510129/36","kind":"related_record"},{"label":"国会会議録・「条約」の代表発言候補（1951-10-26 田中萬逸）","url":"https://kokkai.ndl.go.jp/txt/101205254X00819511026/5","kind":"related_record"}]},{"title":"治安と地方自治","body":"占領期の警察制度では自治体警察と国家地方警察が並び、1950年に警察予備隊が設けられていた。国の治安維持と地方の自治をどう両立させるかが課題だった。","ranked_words":[{"word":"警察","rank":3,"count":15813,"lift":3.772634,"source_candidates":[{"date":"1951-05-24","speaker":"土屋正三","count":125,"url":"https://kokkai.ndl.go.jp/txt/101014720X04219510524/65"},{"date":"1951-05-12","speaker":"斎藤昇","count":121,"url":"https://kokkai.ndl.go.jp/txt/101004720X02919510512/5"},{"date":"1951-05-14","speaker":"斎藤昇","count":121,"url":"https://kokkai.ndl.go.jp/txt/101014718X00119510514/4"}]},{"word":"地方","rank":13,"count":26899,"lift":1.819518,"source_candidates":[{"date":"1951-02-22","speaker":"東條猛猪","count":70,"url":"https://kokkai.ndl.go.jp/txt/101004720X01419510222/2"},{"date":"1951-02-14","speaker":"杉田正三郎","count":66,"url":"https://kokkai.ndl.go.jp/txt/101014889X00319510214/3"},{"date":"1951-11-13","speaker":"辻原弘市","count":56,"url":"https://kokkai.ndl.go.jp/txt/101214720X00919511113/55"}]},{"word":"自治体警察","rank":22,"count":3130,"lift":8.085998,"source_candidates":[{"date":"1951-03-09","speaker":"大橋武夫","count":41,"url":"https://kokkai.ndl.go.jp/txt/101014720X02119510309/2"},{"date":"1951-02-16","speaker":"田中榮一","count":39,"url":"https://kokkai.ndl.go.jp/txt/101004720X01019510216/2"},{"date":"1951-05-24","speaker":"田畑忍","count":31,"url":"https://kokkai.ndl.go.jp/txt/101014720X04219510524/8"}]},{"word":"国家","rank":23,"count":11761,"lift":2.337633,"source_candidates":[{"date":"1951-02-20","speaker":"鈴木栄二","count":56,"url":"https://kokkai.ndl.go.jp/txt/101014720X01519510220/4"},{"date":"1951-05-18","speaker":"鈴木榮二","count":50,"url":"https://kokkai.ndl.go.jp/txt/101004733X00219510518/2"},{"date":"1951-06-02","speaker":"吉川末次郎","count":45,"url":"https://kokkai.ndl.go.jp/txt/101014720X04819510602/40"}]},{"word":"定員法","rank":72,"count":1544,"lift":7.920036,"source_candidates":[{"date":"1951-11-09","speaker":"森崎隆","count":14,"url":"https://kokkai.ndl.go.jp/txt/101214869X00219511109/2"},{"date":"1951-11-20","speaker":"小松勇次","count":11,"url":"https://kokkai.ndl.go.jp/txt/101204562X01519511120/53"},{"date":"1951-03-24","speaker":"河田賢治","count":10,"url":"https://kokkai.ndl.go.jp/txt/101005254X02319510324/59"}]},{"word":"警察予備隊","rank":78,"count":1917,"lift":5.413685,"source_candidates":[{"date":"1951-09-06","speaker":"大橋武夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/101115110X00219510906/52"},{"date":"1951-01-31","speaker":"大橋武夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/101003968X00219510131/129"},{"date":"1951-05-15","speaker":"大橋武夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/101004720X03119510515/35"}]},{"word":"官庁","rank":85,"count":3994,"lift":2.71168,"source_candidates":[{"date":"1951-11-14","speaker":"永岡光治","count":21,"url":"https://kokkai.ndl.go.jp/txt/101204548X00519511114/21"},{"date":"1951-11-16","speaker":"久保等","count":16,"url":"https://kokkai.ndl.go.jp/txt/101214548X00819511116/2"},{"date":"1951-10-25","speaker":"瀧本忠男","count":14,"url":"https://kokkai.ndl.go.jp/txt/101214548X00219511025/13"}]},{"word":"行政整理","rank":98,"count":1950,"lift":4.46703,"source_candidates":[{"date":"1951-11-09","speaker":"齋藤邦吉","count":26,"url":"https://kokkai.ndl.go.jp/txt/101215289X00319511109/2"},{"date":"1951-11-12","speaker":"川島金次","count":13,"url":"https://kokkai.ndl.go.jp/txt/101204889X01219511112/6"},{"date":"1951-09-18","speaker":"花村四郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/101105206X00219510918/22"}]}],"sources":[{"label":"国立公文書館・独立以後の日本","url":"https://www.archives.go.jp/exhibition/digital/high-growth/independence.html","kind":"background"},{"label":"国会会議録・「警察」の代表発言候補（1951-05-24 土屋正三）","url":"https://kokkai.ndl.go.jp/txt/101014720X04219510524/65","kind":"related_record"},{"label":"国会会議録・「地方」の代表発言候補（1951-02-22 東條猛猪）","url":"https://kokkai.ndl.go.jp/txt/101004720X01419510222/2","kind":"related_record"}]},{"title":"公益事業と価格","body":"1951年に地域別の電力会社が発足した。公益事業委員会の監督や料金をめぐる語から、戦後の経済統制を緩めつつ生活インフラを安定させる問題が見える。","ranked_words":[{"word":"公益事業","rank":6,"count":3827,"lift":17.452559,"source_candidates":[{"date":"1951-08-14","speaker":"林誠一","count":43,"url":"https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"},{"date":"1951-02-19","speaker":"佐々木良作","count":24,"url":"https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"},{"date":"1951-03-05","speaker":"藤田進","count":17,"url":"https://kokkai.ndl.go.jp/txt/101014853X00819510305/161"}]},{"word":"電力","rank":8,"count":9077,"lift":4.232904,"source_candidates":[{"date":"1951-10-31","speaker":"松田太郎","count":51,"url":"https://kokkai.ndl.go.jp/txt/101215261X00619511031/2"},{"date":"1951-10-29","speaker":"藤波收","count":40,"url":"https://kokkai.ndl.go.jp/txt/101214853X00319511029/5"},{"date":"1951-06-14","speaker":"河津吉兵衛","count":39,"url":"https://kokkai.ndl.go.jp/txt/101014853X00219510614/6"}]},{"word":"公益","rank":20,"count":5184,"lift":4.421414,"source_candidates":[{"date":"1951-08-14","speaker":"林誠一","count":46,"url":"https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"},{"date":"1951-02-19","speaker":"佐々木良作","count":24,"url":"https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"},{"date":"1951-02-08","speaker":"松田太郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/101015261X00419510208/14"}]},{"word":"公益事業委員会","rank":26,"count":3143,"lift":6.689229,"source_candidates":[{"date":"1951-08-14","speaker":"林誠一","count":39,"url":"https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"},{"date":"1951-02-19","speaker":"佐々木良作","count":20,"url":"https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"},{"date":"1951-03-05","speaker":"藤田進","count":14,"url":"https://kokkai.ndl.go.jp/txt/101014853X00819510305/161"}]},{"word":"統制撤廃","rank":52,"count":1782,"lift":8.969026,"source_candidates":[{"date":"1951-11-08","speaker":"井上良二","count":19,"url":"https://kokkai.ndl.go.jp/txt/101205254X01319511108/19"},{"date":"1951-11-07","speaker":"荷見安","count":13,"url":"https://kokkai.ndl.go.jp/txt/101204889X00919511107/27"},{"date":"1951-11-09","speaker":"山本米治","count":13,"url":"https://kokkai.ndl.go.jp/txt/101215254X01519511109/14"}]},{"word":"電気","rank":53,"count":5906,"lift":2.593016,"source_candidates":[{"date":"1951-08-07","speaker":"辻寛一","count":36,"url":"https://kokkai.ndl.go.jp/txt/101004847X02219510807/8"},{"date":"1951-10-30","speaker":"山本善次","count":32,"url":"https://kokkai.ndl.go.jp/txt/101214853X00419511030/6"},{"date":"1951-06-15","speaker":"須藤五郎","count":31,"url":"https://kokkai.ndl.go.jp/txt/101014853X00319510615/18"}]},{"word":"料金","rank":54,"count":6947,"lift":2.347233,"source_candidates":[{"date":"1951-06-13","speaker":"中川哲郎","count":75,"url":"https://kokkai.ndl.go.jp/txt/101014853X00119510613/84"},{"date":"1951-08-14","speaker":"渡邊一郎","count":51,"url":"https://kokkai.ndl.go.jp/txt/101014853X01019510814/14"},{"date":"1951-07-17","speaker":"川上為治","count":49,"url":"https://kokkai.ndl.go.jp/txt/101014853X00719510717/2"}]},{"word":"会社","rank":62,"count":13726,"lift":1.695741,"source_candidates":[{"date":"1951-05-17","speaker":"野木新一","count":63,"url":"https://kokkai.ndl.go.jp/txt/101015206X01519510517/2"},{"date":"1951-09-06","speaker":"野木新一","count":60,"url":"https://kokkai.ndl.go.jp/txt/101115217X00219510906/2"},{"date":"1951-10-29","speaker":"大浜信泉","count":51,"url":"https://kokkai.ndl.go.jp/txt/101215217X00119511029/6"}]},{"word":"値上がり","rank":66,"count":2662,"lift":4.193777,"source_candidates":[{"date":"1951-02-26","speaker":"竹村奈良一","count":13,"url":"https://kokkai.ndl.go.jp/txt/101005254X01519510226/9"},{"date":"1951-03-06","speaker":"郡祐一","count":13,"url":"https://kokkai.ndl.go.jp/txt/101004073X01119510306/2"},{"date":"1951-10-23","speaker":"天日光一","count":13,"url":"https://kokkai.ndl.go.jp/txt/101214793X00419511023/8"}]},{"word":"物価","rank":77,"count":7704,"lift":1.997806,"source_candidates":[{"date":"1951-02-26","speaker":"松尾トシ子","count":31,"url":"https://kokkai.ndl.go.jp/txt/101005254X01519510226/5"},{"date":"1951-01-29","speaker":"木村禧八郎","count":30,"url":"https://kokkai.ndl.go.jp/txt/101015254X00619510129/20"},{"date":"1951-05-22","speaker":"郡祐一","count":30,"url":"https://kokkai.ndl.go.jp/txt/101014853X01519510522/6"}]}],"sources":[{"label":"国会会議録・「公益事業」の代表発言候補（1951-08-14 林誠一）","url":"https://kokkai.ndl.go.jp/txt/101014853X01019510814/3","kind":"related_record"},{"label":"国会会議録・「電力」の代表発言候補（1951-10-31 松田太郎）","url":"https://kokkai.ndl.go.jp/txt/101215261X00619511031/2","kind":"related_record"}]},{"title":"結核予防と生活","body":"結核は当時の国民の健康を脅かす大きな問題であり、結核予防法が制定された。BCGなどの語は、感染症予防が戦後社会の重要課題であったことを示す。","ranked_words":[{"word":"食糧","rank":17,"count":7633,"lift":3.464122,"source_candidates":[{"date":"1951-03-09","speaker":"安孫子藤吉","count":45,"url":"https://kokkai.ndl.go.jp/txt/101014988X01719510309/2"},{"date":"1951-02-14","speaker":"杉田正三郎","count":44,"url":"https://kokkai.ndl.go.jp/txt/101014889X00319510214/3"},{"date":"1951-10-31","speaker":"奧野健一","count":41,"url":"https://kokkai.ndl.go.jp/txt/101214988X00619511031/50"}]},{"word":"結核","rank":25,"count":3199,"lift":7.598919,"source_candidates":[{"date":"1951-10-20","speaker":"浜野規矩雄","count":46,"url":"https://kokkai.ndl.go.jp/txt/101214237X00419511020/7"},{"date":"1951-03-31","speaker":"河崎ナツ","count":45,"url":"https://kokkai.ndl.go.jp/txt/101015254X03519510331/58"},{"date":"1951-03-10","speaker":"山口正義","count":35,"url":"https://kokkai.ndl.go.jp/txt/101004237X00719510310/12"}]},{"word":"BCG","rank":29,"count":1358,"lift":34.985541,"source_candidates":[{"date":"1951-10-25","speaker":"柳沢謙","count":61,"url":"https://kokkai.ndl.go.jp/txt/101214237X00619511025/127"},{"date":"1951-10-24","speaker":"海老名敏明","count":41,"url":"https://kokkai.ndl.go.jp/txt/101214237X00519511024/24"},{"date":"1951-10-20","speaker":"浜野規矩雄","count":26,"url":"https://kokkai.ndl.go.jp/txt/101214237X00419511020/7"}]},{"word":"肥料","rank":76,"count":2762,"lift":3.756645,"source_candidates":[{"date":"1951-09-06","speaker":"東畑四郎","count":38,"url":"https://kokkai.ndl.go.jp/txt/101114793X00119510906/4"},{"date":"1951-11-28","speaker":"河野謙三","count":33,"url":"https://kokkai.ndl.go.jp/txt/101204988X01419511128/6"},{"date":"1951-03-06","speaker":"三橋八次郎","count":30,"url":"https://kokkai.ndl.go.jp/txt/101014988X01419510306/52"}]},{"word":"農林","rank":80,"count":9358,"lift":1.841826,"source_candidates":[{"date":"1951-11-22","speaker":"田口長治郎","count":51,"url":"https://kokkai.ndl.go.jp/txt/101214562X00919511122/12"},{"date":"1951-11-27","speaker":"徳久三種","count":24,"url":"https://kokkai.ndl.go.jp/txt/101214562X01119511127/5"},{"date":"1951-06-01","speaker":"溝口三郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/101014868X00219510601/63"}]},{"word":"調剤","rank":91,"count":1164,"lift":10.028031,"source_candidates":[{"date":"1951-05-15","speaker":"榊原亨","count":31,"url":"https://kokkai.ndl.go.jp/txt/101014237X02719510515/40"},{"date":"1951-05-08","speaker":"竹内薫兵","count":24,"url":"https://kokkai.ndl.go.jp/txt/101014237X02519510508/47"},{"date":"1951-05-11","speaker":"齋藤齊","count":23,"url":"https://kokkai.ndl.go.jp/txt/101014237X02619510511/32"}]}],"sources":[{"label":"国会会議録・「食糧」の代表発言候補（1951-03-09 安孫子藤吉）","url":"https://kokkai.ndl.go.jp/txt/101014988X01719510309/2","kind":"related_record"},{"label":"国会会議録・「結核」の代表発言候補（1951-10-20 浜野規矩雄）","url":"https://kokkai.ndl.go.jp/txt/101214237X00419511020/7","kind":"related_record"}]}],"remaining_review_words":[{"word":"統制","rank":2,"count":8435,"lift":8.479325,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"平衡","rank":4,"count":5627,"lift":11.553569,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"請願","rank":7,"count":7195,"lift":5.650851,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"平衡交付金","rank":10,"count":5250,"lift":7.41701,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"整理","rank":12,"count":10909,"lift":2.835408,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"資金","rank":14,"count":19235,"lift":2.059508,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"予算","rank":15,"count":36279,"lift":1.648834,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"終戦","rank":16,"count":4257,"lift":6.992539,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"見返り","rank":18,"count":2691,"lift":14.261512,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改訂","rank":19,"count":3747,"lift":7.039505,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地方財政","rank":21,"count":6552,"lift":3.491429,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵","rank":24,"count":9614,"lift":2.606613,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"割り当て","rank":27,"count":3827,"lift":4.920062,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"希望","rank":28,"count":8777,"lift":2.479801,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"交付金","rank":30,"count":5791,"lift":3.183222,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"朝鮮","rank":31,"count":4140,"lift":4.22492,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"予備","rank":32,"count":3832,"lift":4.568189,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"証人","rank":33,"count":4147,"lift":4.206244,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":36,"count":9107,"lift":2.267462,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"宗教","rank":37,"count":2544,"lift":6.635256,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"北海道","rank":38,"count":6770,"lift":2.637798,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"常任","rank":39,"count":2267,"lift":7.710329,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"勧告","rank":40,"count":6887,"lift":2.584062,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共産党","rank":41,"count":3011,"lift":5.171027,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"人事院","rank":42,"count":4961,"lift":3.159595,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再評価","rank":44,"count":2132,"lift":7.834996,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"物資","rank":45,"count":4025,"lift":3.612592,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"輸入","rank":46,"count":9212,"lift":2.141293,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"撤廃","rank":47,"count":3299,"lift":4.348615,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際連合","rank":48,"count":1991,"lift":8.196863,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"司令部","rank":49,"count":2148,"lift":7.19168,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"常任委員会専門","rank":50,"count":1360,"lift":16.424961,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"更生","rank":51,"count":2570,"lift":5.336834,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"陳情","rank":56,"count":3271,"lift":3.806804,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"追放","rank":57,"count":1588,"lift":9.624937,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"漁業","rank":58,"count":6627,"lift":2.299601,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"戦争","rank":59,"count":6344,"lift":2.344775,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"需用","rank":60,"count":1684,"lift":8.058739,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"買い","rank":61,"count":1867,"lift":6.871805,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"松永","rank":63,"count":1390,"lift":10.449699,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"総裁","rank":64,"count":5664,"lift":2.417076,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"折衝","rank":65,"count":4045,"lift":2.963684,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"増産","rank":67,"count":2635,"lift":4.194065,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水産","rank":68,"count":3759,"lift":3.076874,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地財","rank":69,"count":1212,"lift":12.570765,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"動乱","rank":71,"count":1226,"lift":12.206524,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"償却","rank":73,"count":2644,"lift":4.00543,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"証言","rank":74,"count":2866,"lift":3.706005,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水産庁","rank":75,"count":2595,"lift":4.015636,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"融通","rank":79,"count":1995,"lift":5.130114,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"建て前","rank":81,"count":5145,"lift":2.383372,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"賛成","rank":82,"count":7988,"lift":1.934748,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自由党","rank":83,"count":3610,"lift":2.919093,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共事業費","rank":84,"count":1687,"lift":6.032317,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"補正予算","rank":86,"count":4104,"lift":2.661631,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ポツダム宣言","rank":87,"count":1239,"lift":9.484801,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"漁業権","rank":89,"count":1729,"lift":5.629264,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"総合開発","rank":92,"count":2106,"lift":4.380603,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"補正","rank":93,"count":5805,"lift":2.140086,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"代理","rank":94,"count":2102,"lift":4.228329,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"定員","rank":95,"count":4443,"lift":2.416085,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"平和","rank":96,"count":7232,"lift":1.924349,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"運賃","rank":97,"count":3937,"lift":2.568731,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大橋","rank":100,"count":1404,"lift":6.461798,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":36,"remaining":64}}
+{
+  "year": 1951,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "講和条約への道と占領期の制度改革",
+  "summary": "講和が特徴語1位。独立の条件を決める外交と、自治体警察、電力料金、結核予防、食糧輸入の議論が続いた。",
+  "period": {
+    "from": "1951-01-01",
+    "until": "1951-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "サンフランシスコで独立への道を開く",
+      "body": "1945年の終戦、ポツダム宣言受諾以来、日本は連合国の占領下に置かれた。1950年の朝鮮戦争で冷戦の対立が強まり、どの国々とどのような条件で講和するのかが一層重要になった。米国のダレス特使との交渉を進めた吉田茂首相は日本側の全権を務め、9月のサンフランシスコ会議で平和条約が調印された。同日に日米安全保障条約も署名された。\n\n争点は独立の回復を急ぐことと、ソ連や中国を含めた全面的な講和を求めることとの間にあった。日本社会党もこの問題をめぐって分裂する。講和条約は翌年4月に発効するが、米軍の駐留や未解決の対外関係は独立後も残ることになる。特徴語1位の講和と上位の条約関連語は、占領を終わらせるための外交と、戦後日本の進路を決める国会の議論を映している。",
+      "ranked_words": [
+        {
+          "word": "講和",
+          "rank": 1,
+          "count": 9560,
+          "lift": 28.010163,
+          "source_candidates": [
+            {
+              "date": "1951-01-29",
+              "speaker": "黒田寿男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X00719510129/36"
+            },
+            {
+              "date": "1951-05-10",
+              "speaker": "加藤シヅエ",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X03919510510/10"
+            },
+            {
+              "date": "1951-05-10",
+              "speaker": "鈴木茂三郎",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X03319510510/8"
+            }
+          ]
+        },
+        {
+          "word": "条約",
+          "rank": 5,
+          "count": 17209,
+          "lift": 2.757097,
+          "source_candidates": [
+            {
+              "date": "1951-10-26",
+              "speaker": "田中萬逸",
+              "count": 144,
+              "url": "https://kokkai.ndl.go.jp/txt/101205254X00819511026/5"
+            },
+            {
+              "date": "1951-11-18",
+              "speaker": "大隈信幸",
+              "count": 132,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"
+            },
+            {
+              "date": "1951-10-26",
+              "speaker": "西村熊雄",
+              "count": 123,
+              "url": "https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"
+            }
+          ]
+        },
+        {
+          "word": "講和条約",
+          "rank": 9,
+          "count": 3174,
+          "lift": 20.617172,
+          "source_candidates": [
+            {
+              "date": "1951-10-25",
+              "speaker": "山下康雄",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101215185X00319511025/77"
+            },
+            {
+              "date": "1951-10-16",
+              "speaker": "大山郁夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X00519511016/13"
+            },
+            {
+              "date": "1951-01-29",
+              "speaker": "黒田寿男",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X00719510129/36"
+            }
+          ]
+        },
+        {
+          "word": "連合国",
+          "rank": 11,
+          "count": 3152,
+          "lift": 16.196099,
+          "source_candidates": [
+            {
+              "date": "1951-10-26",
+              "speaker": "西村熊雄",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"
+            },
+            {
+              "date": "1951-10-26",
+              "speaker": "内田常雄",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/101214629X00319511026/30"
+            },
+            {
+              "date": "1951-10-17",
+              "speaker": "西村熊雄",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/101205185X00219511017/6"
+            }
+          ]
+        },
+        {
+          "word": "終戦",
+          "rank": 16,
+          "count": 4257,
+          "lift": 6.992539
+        },
+        {
+          "word": "朝鮮",
+          "rank": 31,
+          "count": 4140,
+          "lift": 4.22492
+        },
+        {
+          "word": "平和条約",
+          "rank": 34,
+          "count": 3097,
+          "lift": 5.816704,
+          "source_candidates": [
+            {
+              "date": "1951-10-26",
+              "speaker": "西村熊雄",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/101215185X00419511026/4"
+            },
+            {
+              "date": "1951-11-18",
+              "speaker": "大隈信幸",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"
+            },
+            {
+              "date": "1951-10-17",
+              "speaker": "西村熊雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101205185X00219511017/6"
+            }
+          ]
+        },
+        {
+          "word": "吉田",
+          "rank": 35,
+          "count": 3747,
+          "lift": 4.329331,
+          "source_candidates": [
+            {
+              "date": "1951-01-27",
+              "speaker": "勝間田清一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X00619510127/28"
+            },
+            {
+              "date": "1951-01-30",
+              "speaker": "細川嘉六",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X00719510130/3"
+            },
+            {
+              "date": "1951-10-16",
+              "speaker": "井之口政雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101205254X00519511016/13"
+            }
+          ]
+        },
+        {
+          "word": "ダレス",
+          "rank": 43,
+          "count": 1738,
+          "lift": 11.257929,
+          "source_candidates": [
+            {
+              "date": "1951-05-10",
+              "speaker": "千葉三郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X03319510510/3"
+            },
+            {
+              "date": "1951-02-14",
+              "speaker": "苫米地義三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X01319510214/3"
+            },
+            {
+              "date": "1951-05-10",
+              "speaker": "加藤シヅエ",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X03919510510/10"
+            }
+          ]
+        },
+        {
+          "word": "全権",
+          "rank": 70,
+          "count": 1276,
+          "lift": 11.279986,
+          "source_candidates": [
+            {
+              "date": "1951-08-16",
+              "speaker": "岡部史郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101114548X00119510816/6"
+            },
+            {
+              "date": "1951-08-18",
+              "speaker": "山田佐一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101115254X00319510818/52"
+            },
+            {
+              "date": "1951-11-17",
+              "speaker": "廣瀬與兵衞",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X01919511117/3"
+            }
+          ]
+        },
+        {
+          "word": "ポツダム宣言",
+          "rank": 87,
+          "count": 1239,
+          "lift": 9.484801
+        },
+        {
+          "word": "独立",
+          "rank": 88,
+          "count": 4244,
+          "lift": 2.58247,
+          "source_candidates": [
+            {
+              "date": "1951-11-18",
+              "speaker": "曾禰益",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X02019511118/15"
+            },
+            {
+              "date": "1951-03-09",
+              "speaker": "吉田茂",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101015261X02319510309/24"
+            },
+            {
+              "date": "1951-01-27",
+              "speaker": "吉田茂",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X00519510127/12"
+            }
+          ]
+        },
+        {
+          "word": "調印",
+          "rank": 90,
+          "count": 1551,
+          "lift": 6.437392,
+          "source_candidates": [
+            {
+              "date": "1951-10-26",
+              "speaker": "田中萬逸",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101205254X00819511026/5"
+            },
+            {
+              "date": "1951-10-16",
+              "speaker": "鈴木義男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101205254X00519511016/9"
+            },
+            {
+              "date": "1951-11-18",
+              "speaker": "大隈信幸",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X02019511118/4"
+            }
+          ]
+        },
+        {
+          "word": "占領",
+          "rank": 99,
+          "count": 1736,
+          "lift": 4.998133,
+          "source_candidates": [
+            {
+              "date": "1951-09-21",
+              "speaker": "梨木作次郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101105206X00319510921/43"
+            },
+            {
+              "date": "1951-03-09",
+              "speaker": "梨木作次郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101004780X00819510309/18"
+            },
+            {
+              "date": "1951-10-25",
+              "speaker": "尾形昭二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101215185X00319511025/73"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・社会党の分裂と講和",
+          "url": "https://www.ndl.go.jp/modern/cha5/description14.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・講和条約の批准",
+          "url": "https://www.archives.go.jp/learning/archive_collection_7/collection_2/",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・講和への道",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/contents/01/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「講和」の代表発言候補（1951-01-29 黒田寿男）",
+          "url": "https://kokkai.ndl.go.jp/txt/101005254X00719510129/36",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「条約」の代表発言候補（1951-10-26 田中萬逸）",
+          "url": "https://kokkai.ndl.go.jp/txt/101205254X00819511026/5",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "終戦": "終戦",
+        "ポツダム宣言": "ポツダム宣言",
+        "連合国": "連合国",
+        "占領": "占領",
+        "朝鮮": "朝鮮",
+        "講和": "講和",
+        "ダレス": "ダレス",
+        "吉田": "吉田",
+        "全権": "全権",
+        "平和条約": "平和条約",
+        "調印": "調印",
+        "条約": "条約",
+        "独立": "独立",
+        "講和条約": "講和条約"
+      }
+    },
+    {
+      "title": "自治体警察の財政負担と国家警察",
+      "body": "戦後の警察制度は、中央に権力を集中させないために国家地方警察と自治体警察に分かれていた。しかし小規模な町村で独自の警察を維持するには、職員や庁舎などの費用が重い。そのため地方の実情に合わせ、どの警察が担当するべきかの再検討が進んだ。\n\n6月4日の参議院本会議では、町村の住民投票によって自治体警察を廃止し、国家地方警察に事務を移す仕組みなどが説明された。平衡交付金を含む地方財政の問題も、行政サービスの維持に関係する。同時に朝鮮戦争の余波で創設された警察予備隊のあり方や、占領期に設けられた各官庁・人員の行政整理や人員の定員も課題となった。独立後の国内治安をどの規模、どの権限で維持するかを考える時期だった。",
+      "ranked_words": [
+        {
+          "word": "警察",
+          "rank": 3,
+          "count": 15813,
+          "lift": 3.772634,
+          "source_candidates": [
+            {
+              "date": "1951-05-24",
+              "speaker": "土屋正三",
+              "count": 125,
+              "url": "https://kokkai.ndl.go.jp/txt/101014720X04219510524/65"
+            },
+            {
+              "date": "1951-05-12",
+              "speaker": "斎藤昇",
+              "count": 121,
+              "url": "https://kokkai.ndl.go.jp/txt/101004720X02919510512/5"
+            },
+            {
+              "date": "1951-05-14",
+              "speaker": "斎藤昇",
+              "count": 121,
+              "url": "https://kokkai.ndl.go.jp/txt/101014718X00119510514/4"
+            }
+          ]
+        },
+        {
+          "word": "平衡交付金",
+          "rank": 10,
+          "count": 5250,
+          "lift": 7.41701
+        },
+        {
+          "word": "地方",
+          "rank": 13,
+          "count": 26899,
+          "lift": 1.819518,
+          "source_candidates": [
+            {
+              "date": "1951-02-22",
+              "speaker": "東條猛猪",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/101004720X01419510222/2"
+            },
+            {
+              "date": "1951-02-14",
+              "speaker": "杉田正三郎",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/101014889X00319510214/3"
+            },
+            {
+              "date": "1951-11-13",
+              "speaker": "辻原弘市",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/101214720X00919511113/55"
+            }
+          ]
+        },
+        {
+          "word": "地方財政",
+          "rank": 21,
+          "count": 6552,
+          "lift": 3.491429
+        },
+        {
+          "word": "自治体警察",
+          "rank": 22,
+          "count": 3130,
+          "lift": 8.085998,
+          "source_candidates": [
+            {
+              "date": "1951-03-09",
+              "speaker": "大橋武夫",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101014720X02119510309/2"
+            },
+            {
+              "date": "1951-02-16",
+              "speaker": "田中榮一",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101004720X01019510216/2"
+            },
+            {
+              "date": "1951-05-24",
+              "speaker": "田畑忍",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101014720X04219510524/8"
+            }
+          ]
+        },
+        {
+          "word": "国家",
+          "rank": 23,
+          "count": 11761,
+          "lift": 2.337633,
+          "source_candidates": [
+            {
+              "date": "1951-02-20",
+              "speaker": "鈴木栄二",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/101014720X01519510220/4"
+            },
+            {
+              "date": "1951-05-18",
+              "speaker": "鈴木榮二",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/101004733X00219510518/2"
+            },
+            {
+              "date": "1951-06-02",
+              "speaker": "吉川末次郎",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101014720X04819510602/40"
+            }
+          ]
+        },
+        {
+          "word": "警察予備隊",
+          "rank": 78,
+          "count": 1917,
+          "lift": 5.413685,
+          "source_candidates": [
+            {
+              "date": "1951-09-06",
+              "speaker": "大橋武夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101115110X00219510906/52"
+            },
+            {
+              "date": "1951-01-31",
+              "speaker": "大橋武夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101003968X00219510131/129"
+            },
+            {
+              "date": "1951-05-15",
+              "speaker": "大橋武夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101004720X03119510515/35"
+            }
+          ]
+        },
+        {
+          "word": "官庁",
+          "rank": 85,
+          "count": 3994,
+          "lift": 2.71168,
+          "source_candidates": [
+            {
+              "date": "1951-11-14",
+              "speaker": "永岡光治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101204548X00519511114/21"
+            },
+            {
+              "date": "1951-11-16",
+              "speaker": "久保等",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101214548X00819511116/2"
+            },
+            {
+              "date": "1951-10-25",
+              "speaker": "瀧本忠男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101214548X00219511025/13"
+            }
+          ]
+        },
+        {
+          "word": "定員",
+          "rank": 95,
+          "count": 4443,
+          "lift": 2.416085
+        },
+        {
+          "word": "行政整理",
+          "rank": 98,
+          "count": 1950,
+          "lift": 4.46703,
+          "source_candidates": [
+            {
+              "date": "1951-11-09",
+              "speaker": "齋藤邦吉",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101215289X00319511109/2"
+            },
+            {
+              "date": "1951-11-12",
+              "speaker": "川島金次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101204889X01219511112/6"
+            },
+            {
+              "date": "1951-09-18",
+              "speaker": "花村四郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101105206X00219510918/22"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・警察法改正と自治体警察（6月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101015254X05219510604&spkNum=41",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立公文書館・独立以後の日本",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/independence.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「警察」の代表発言候補（1951-05-24 土屋正三）",
+          "url": "https://kokkai.ndl.go.jp/txt/101014720X04219510524/65",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「地方」の代表発言候補（1951-02-22 東條猛猪）",
+          "url": "https://kokkai.ndl.go.jp/txt/101004720X01419510222/2",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "警察": "警察",
+        "自治体警察": "自治体警察",
+        "地方": "地方",
+        "国家": "国家",
+        "平衡交付金": "平衡交付金",
+        "地方財政": "地方財政",
+        "警察予備隊": "警察予備隊",
+        "官庁": "官庁",
+        "行政整理": "行政整理",
+        "定員": "定員"
+      }
+    },
+    {
+      "title": "九つの電力会社と、生活を左右する料金",
+      "body": "1951年5月、戦時中の日本発送電と配電会社を再編し、地域別の9電力会社による体制が発足した。新しい会社は発電から供給までを担うが、設備投資や燃料費を回収できる料金が必要になる。一方、電気代の上昇は家計にも工場の生産費にも影響する。\n\n公益事業委員会は電気・ガスなどの公益事業を監督し、料金を審査する役割を担った。国会では電気の供給能力や経営の問題、統制撤廃にともなう物価への影響が議論された。単純に値上がりを抑えることだけでは、設備を整え安定供給を続けるための財源が不足する。公益性を確保する規制と企業としての経営をどう両立するかが焦点となった。",
+      "ranked_words": [
+        {
+          "word": "公益事業",
+          "rank": 6,
+          "count": 3827,
+          "lift": 17.452559,
+          "source_candidates": [
+            {
+              "date": "1951-08-14",
+              "speaker": "林誠一",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"
+            },
+            {
+              "date": "1951-02-19",
+              "speaker": "佐々木良作",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"
+            },
+            {
+              "date": "1951-03-05",
+              "speaker": "藤田進",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00819510305/161"
+            }
+          ]
+        },
+        {
+          "word": "電力",
+          "rank": 8,
+          "count": 9077,
+          "lift": 4.232904,
+          "source_candidates": [
+            {
+              "date": "1951-10-31",
+              "speaker": "松田太郎",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/101215261X00619511031/2"
+            },
+            {
+              "date": "1951-10-29",
+              "speaker": "藤波收",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101214853X00319511029/5"
+            },
+            {
+              "date": "1951-06-14",
+              "speaker": "河津吉兵衛",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00219510614/6"
+            }
+          ]
+        },
+        {
+          "word": "公益",
+          "rank": 20,
+          "count": 5184,
+          "lift": 4.421414,
+          "source_candidates": [
+            {
+              "date": "1951-08-14",
+              "speaker": "林誠一",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"
+            },
+            {
+              "date": "1951-02-19",
+              "speaker": "佐々木良作",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"
+            },
+            {
+              "date": "1951-02-08",
+              "speaker": "松田太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101015261X00419510208/14"
+            }
+          ]
+        },
+        {
+          "word": "公益事業委員会",
+          "rank": 26,
+          "count": 3143,
+          "lift": 6.689229,
+          "source_candidates": [
+            {
+              "date": "1951-08-14",
+              "speaker": "林誠一",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X01019510814/3"
+            },
+            {
+              "date": "1951-02-19",
+              "speaker": "佐々木良作",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X01519510219/22"
+            },
+            {
+              "date": "1951-03-05",
+              "speaker": "藤田進",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00819510305/161"
+            }
+          ]
+        },
+        {
+          "word": "統制撤廃",
+          "rank": 52,
+          "count": 1782,
+          "lift": 8.969026,
+          "source_candidates": [
+            {
+              "date": "1951-11-08",
+              "speaker": "井上良二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101205254X01319511108/19"
+            },
+            {
+              "date": "1951-11-07",
+              "speaker": "荷見安",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101204889X00919511107/27"
+            },
+            {
+              "date": "1951-11-09",
+              "speaker": "山本米治",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101215254X01519511109/14"
+            }
+          ]
+        },
+        {
+          "word": "電気",
+          "rank": 53,
+          "count": 5906,
+          "lift": 2.593016,
+          "source_candidates": [
+            {
+              "date": "1951-08-07",
+              "speaker": "辻寛一",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/101004847X02219510807/8"
+            },
+            {
+              "date": "1951-10-30",
+              "speaker": "山本善次",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101214853X00419511030/6"
+            },
+            {
+              "date": "1951-06-15",
+              "speaker": "須藤五郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00319510615/18"
+            }
+          ]
+        },
+        {
+          "word": "料金",
+          "rank": 54,
+          "count": 6947,
+          "lift": 2.347233,
+          "source_candidates": [
+            {
+              "date": "1951-06-13",
+              "speaker": "中川哲郎",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00119510613/84"
+            },
+            {
+              "date": "1951-08-14",
+              "speaker": "渡邊一郎",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X01019510814/14"
+            },
+            {
+              "date": "1951-07-17",
+              "speaker": "川上為治",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X00719510717/2"
+            }
+          ]
+        },
+        {
+          "word": "会社",
+          "rank": 62,
+          "count": 13726,
+          "lift": 1.695741,
+          "source_candidates": [
+            {
+              "date": "1951-05-17",
+              "speaker": "野木新一",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/101015206X01519510517/2"
+            },
+            {
+              "date": "1951-09-06",
+              "speaker": "野木新一",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/101115217X00219510906/2"
+            },
+            {
+              "date": "1951-10-29",
+              "speaker": "大浜信泉",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/101215217X00119511029/6"
+            }
+          ]
+        },
+        {
+          "word": "値上がり",
+          "rank": 66,
+          "count": 2662,
+          "lift": 4.193777,
+          "source_candidates": [
+            {
+              "date": "1951-02-26",
+              "speaker": "竹村奈良一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X01519510226/9"
+            },
+            {
+              "date": "1951-03-06",
+              "speaker": "郡祐一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101004073X01119510306/2"
+            },
+            {
+              "date": "1951-10-23",
+              "speaker": "天日光一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101214793X00419511023/8"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 77,
+          "count": 7704,
+          "lift": 1.997806,
+          "source_candidates": [
+            {
+              "date": "1951-02-26",
+              "speaker": "松尾トシ子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X01519510226/5"
+            },
+            {
+              "date": "1951-01-29",
+              "speaker": "木村禧八郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X00619510129/20"
+            },
+            {
+              "date": "1951-05-22",
+              "speaker": "郡祐一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101014853X01519510522/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・高度成長期の年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「公益事業」の代表発言候補（1951-08-14 林誠一）",
+          "url": "https://kokkai.ndl.go.jp/txt/101014853X01019510814/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「電力」の代表発言候補（1951-10-31 松田太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/101215261X00619511031/2",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "電力": "電力",
+        "会社": "会社",
+        "料金": "料金",
+        "公益事業委員会": "公益事業委員会",
+        "公益事業": "公益事業",
+        "電気": "電気",
+        "統制撤廃": "統制撤廃",
+        "物価": "物価",
+        "値上がり": "値上がり",
+        "公益": "公益"
+      }
+    },
+    {
+      "title": "結核の予防と治療を、社会保障の一部に",
+      "body": "栄養や住環境が厳しかった戦後には、結核への対策が極めて重要だった。従来の結核予防法は1919年に制定され、感染の防止に重点を置いていたが、医学の進歩により予防・診断・治療の方法は大きく変わっていた。\n\n3月17日の衆議院厚生委員会で政府は、新しい予防法案についてBCG接種やツベルクリン検査、エックス線検査、新薬などを行政に取り入れ、患者の医療費負担も軽減する狙いを説明した。学校や職場などでの健康診断も制度化され、病気を早く見つけて治療につなげようとした。食糧の供給や栄養の問題とともに、国民の健康を維持する制度づくりが戦後復興を支えた。",
+      "ranked_words": [
+        {
+          "word": "食糧",
+          "rank": 17,
+          "count": 7633,
+          "lift": 3.464122,
+          "source_candidates": [
+            {
+              "date": "1951-03-09",
+              "speaker": "安孫子藤吉",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101014988X01719510309/2"
+            },
+            {
+              "date": "1951-02-14",
+              "speaker": "杉田正三郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/101014889X00319510214/3"
+            },
+            {
+              "date": "1951-10-31",
+              "speaker": "奧野健一",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101214988X00619511031/50"
+            }
+          ]
+        },
+        {
+          "word": "結核",
+          "rank": 25,
+          "count": 3199,
+          "lift": 7.598919,
+          "source_candidates": [
+            {
+              "date": "1951-10-20",
+              "speaker": "浜野規矩雄",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/101214237X00419511020/7"
+            },
+            {
+              "date": "1951-03-31",
+              "speaker": "河崎ナツ",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101015254X03519510331/58"
+            },
+            {
+              "date": "1951-03-10",
+              "speaker": "山口正義",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101004237X00719510310/12"
+            }
+          ]
+        },
+        {
+          "word": "BCG",
+          "rank": 29,
+          "count": 1358,
+          "lift": 34.985541,
+          "source_candidates": [
+            {
+              "date": "1951-10-25",
+              "speaker": "柳沢謙",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/101214237X00619511025/127"
+            },
+            {
+              "date": "1951-10-24",
+              "speaker": "海老名敏明",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101214237X00519511024/24"
+            },
+            {
+              "date": "1951-10-20",
+              "speaker": "浜野規矩雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101214237X00419511020/7"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院厚生委員会・結核予防法案の提案説明（3月17日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101004237X01219510317&spkNum=20",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「食糧」の代表発言候補（1951-03-09 安孫子藤吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/101014988X01719510309/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「結核」の代表発言候補（1951-10-20 浜野規矩雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/101214237X00419511020/7",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "結核": "結核",
+        "BCG": "BCG",
+        "食糧": "食糧"
+      }
+    },
+    {
+      "title": "食料の輸入と農業の増産",
+      "body": "独立の準備が進んでも、食料の安定供給は重要だった。農林行政では国内の増産を進めるための肥料の確保と、不足する穀物の輸入が必要だった。11月15日の衆議院大蔵委員会では、政府が当初320万トンだった外国食糧の輸入計画を385万4千トンへ増やし、補正予算で財源を確保しようとした経過を説明した。大蔵行政にとって、食料の供給量を保つために十分な予算を用意することは、物価の安定にも関わる。戦後からの統制をどう見直すかは、まだ続く課題であった。",
+      "ranked_words": [
+        {
+          "word": "統制",
+          "rank": 2,
+          "count": 8435,
+          "lift": 8.479325
+        },
+        {
+          "word": "予算",
+          "rank": 15,
+          "count": 36279,
+          "lift": 1.648834
+        },
+        {
+          "word": "大蔵",
+          "rank": 24,
+          "count": 9614,
+          "lift": 2.606613
+        },
+        {
+          "word": "輸入",
+          "rank": 46,
+          "count": 9212,
+          "lift": 2.141293
+        },
+        {
+          "word": "増産",
+          "rank": 67,
+          "count": 2635,
+          "lift": 4.194065
+        },
+        {
+          "word": "肥料",
+          "rank": 76,
+          "count": 2762,
+          "lift": 3.756645,
+          "source_candidates": [
+            {
+              "date": "1951-09-06",
+              "speaker": "東畑四郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101114793X00119510906/4"
+            },
+            {
+              "date": "1951-11-28",
+              "speaker": "河野謙三",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101204988X01419511128/6"
+            },
+            {
+              "date": "1951-03-06",
+              "speaker": "三橋八次郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101014988X01419510306/52"
+            }
+          ]
+        },
+        {
+          "word": "農林",
+          "rank": 80,
+          "count": 9358,
+          "lift": 1.841826,
+          "source_candidates": [
+            {
+              "date": "1951-11-22",
+              "speaker": "田口長治郎",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/101214562X00919511122/12"
+            },
+            {
+              "date": "1951-11-27",
+              "speaker": "徳久三種",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101214562X01119511127/5"
+            },
+            {
+              "date": "1951-06-01",
+              "speaker": "溝口三郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101014868X00219510601/63"
+            }
+          ]
+        },
+        {
+          "word": "補正予算",
+          "rank": 86,
+          "count": 4104,
+          "lift": 2.661631
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院大蔵委員会・外国食糧の輸入計画（11月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101204629X01719511115&spkNum=3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「食糧」の代表発言候補（1951-03-09 安孫子藤吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/101014988X01719510309/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「結核」の代表発言候補（1951-10-20 浜野規矩雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/101214237X00419511020/7",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "農林": "農林",
+        "増産": "増産",
+        "肥料": "肥料",
+        "輸入": "輸入",
+        "補正予算": "補正予算",
+        "大蔵": "大蔵",
+        "予算": "予算",
+        "統制": "統制"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "平衡",
+      "rank": 4,
+      "count": 5627,
+      "lift": 11.553569,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "請願",
+      "rank": 7,
+      "count": 7195,
+      "lift": 5.650851,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "整理",
+      "rank": 12,
+      "count": 10909,
+      "lift": 2.835408,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資金",
+      "rank": 14,
+      "count": 19235,
+      "lift": 2.059508,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見返り",
+      "rank": 18,
+      "count": 2691,
+      "lift": 14.261512,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改訂",
+      "rank": 19,
+      "count": 3747,
+      "lift": 7.039505,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "割り当て",
+      "rank": 27,
+      "count": 3827,
+      "lift": 4.920062,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 28,
+      "count": 8777,
+      "lift": 2.479801,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "交付金",
+      "rank": 30,
+      "count": 5791,
+      "lift": 3.183222,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "予備",
+      "rank": 32,
+      "count": 3832,
+      "lift": 4.568189,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "証人",
+      "rank": 33,
+      "count": 4147,
+      "lift": 4.206244,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 36,
+      "count": 9107,
+      "lift": 2.267462,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宗教",
+      "rank": 37,
+      "count": 2544,
+      "lift": 6.635256,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北海道",
+      "rank": 38,
+      "count": 6770,
+      "lift": 2.637798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "常任",
+      "rank": 39,
+      "count": 2267,
+      "lift": 7.710329,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勧告",
+      "rank": 40,
+      "count": 6887,
+      "lift": 2.584062,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共産党",
+      "rank": 41,
+      "count": 3011,
+      "lift": 5.171027,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事院",
+      "rank": 42,
+      "count": 4961,
+      "lift": 3.159595,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再評価",
+      "rank": 44,
+      "count": 2132,
+      "lift": 7.834996,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物資",
+      "rank": 45,
+      "count": 4025,
+      "lift": 3.612592,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "撤廃",
+      "rank": 47,
+      "count": 3299,
+      "lift": 4.348615,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際連合",
+      "rank": 48,
+      "count": 1991,
+      "lift": 8.196863,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "司令部",
+      "rank": 49,
+      "count": 2148,
+      "lift": 7.19168,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "常任委員会専門",
+      "rank": 50,
+      "count": 1360,
+      "lift": 16.424961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "更生",
+      "rank": 51,
+      "count": 2570,
+      "lift": 5.336834,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ポツダム",
+      "rank": 55,
+      "count": 1705,
+      "lift": 8.703461,
+      "source_candidates": [
+        {
+          "date": "1951-12-13",
+          "speaker": "佐藤達夫",
+          "count": 21,
+          "url": "https://kokkai.ndl.go.jp/txt/101305206X00119511213/4"
+        },
+        {
+          "date": "1951-10-16",
+          "speaker": "大山郁夫",
+          "count": 17,
+          "url": "https://kokkai.ndl.go.jp/txt/101215254X00519511016/13"
+        },
+        {
+          "date": "1951-12-14",
+          "speaker": "林修三",
+          "count": 16,
+          "url": "https://kokkai.ndl.go.jp/txt/101305206X00219511214/3"
+        }
+      ]
+    },
+    {
+      "word": "陳情",
+      "rank": 56,
+      "count": 3271,
+      "lift": 3.806804,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "追放",
+      "rank": 57,
+      "count": 1588,
+      "lift": 9.624937,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業",
+      "rank": 58,
+      "count": 6627,
+      "lift": 2.299601,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "戦争",
+      "rank": 59,
+      "count": 6344,
+      "lift": 2.344775,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "需用",
+      "rank": 60,
+      "count": 1684,
+      "lift": 8.058739,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "買い",
+      "rank": 61,
+      "count": 1867,
+      "lift": 6.871805,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "松永",
+      "rank": 63,
+      "count": 1390,
+      "lift": 10.449699,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "総裁",
+      "rank": 64,
+      "count": 5664,
+      "lift": 2.417076,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 65,
+      "count": 4045,
+      "lift": 2.963684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水産",
+      "rank": 68,
+      "count": 3759,
+      "lift": 3.076874,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地財",
+      "rank": 69,
+      "count": 1212,
+      "lift": 12.570765,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "動乱",
+      "rank": 71,
+      "count": 1226,
+      "lift": 12.206524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定員法",
+      "rank": 72,
+      "count": 1544,
+      "lift": 7.920036,
+      "source_candidates": [
+        {
+          "date": "1951-11-09",
+          "speaker": "森崎隆",
+          "count": 14,
+          "url": "https://kokkai.ndl.go.jp/txt/101214869X00219511109/2"
+        },
+        {
+          "date": "1951-11-20",
+          "speaker": "小松勇次",
+          "count": 11,
+          "url": "https://kokkai.ndl.go.jp/txt/101204562X01519511120/53"
+        },
+        {
+          "date": "1951-03-24",
+          "speaker": "河田賢治",
+          "count": 10,
+          "url": "https://kokkai.ndl.go.jp/txt/101005254X02319510324/59"
+        }
+      ]
+    },
+    {
+      "word": "償却",
+      "rank": 73,
+      "count": 2644,
+      "lift": 4.00543,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "証言",
+      "rank": 74,
+      "count": 2866,
+      "lift": 3.706005,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水産庁",
+      "rank": 75,
+      "count": 2595,
+      "lift": 4.015636,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "融通",
+      "rank": 79,
+      "count": 1995,
+      "lift": 5.130114,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 81,
+      "count": 5145,
+      "lift": 2.383372,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賛成",
+      "rank": 82,
+      "count": 7988,
+      "lift": 1.934748,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自由党",
+      "rank": 83,
+      "count": 3610,
+      "lift": 2.919093,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共事業費",
+      "rank": 84,
+      "count": 1687,
+      "lift": 6.032317,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業権",
+      "rank": 89,
+      "count": 1729,
+      "lift": 5.629264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調剤",
+      "rank": 91,
+      "count": 1164,
+      "lift": 10.028031,
+      "source_candidates": [
+        {
+          "date": "1951-05-15",
+          "speaker": "榊原亨",
+          "count": 31,
+          "url": "https://kokkai.ndl.go.jp/txt/101014237X02719510515/40"
+        },
+        {
+          "date": "1951-05-08",
+          "speaker": "竹内薫兵",
+          "count": 24,
+          "url": "https://kokkai.ndl.go.jp/txt/101014237X02519510508/47"
+        },
+        {
+          "date": "1951-05-11",
+          "speaker": "齋藤齊",
+          "count": 23,
+          "url": "https://kokkai.ndl.go.jp/txt/101014237X02619510511/32"
+        }
+      ]
+    },
+    {
+      "word": "総合開発",
+      "rank": 92,
+      "count": 2106,
+      "lift": 4.380603,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補正",
+      "rank": 93,
+      "count": 5805,
+      "lift": 2.140086,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "代理",
+      "rank": 94,
+      "count": 2102,
+      "lift": 4.228329,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平和",
+      "rank": 96,
+      "count": 7232,
+      "lift": 1.924349,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運賃",
+      "rank": 97,
+      "count": 3937,
+      "lift": 2.568731,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大橋",
+      "rank": 100,
+      "count": 1404,
+      "lift": 6.461798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 45,
+    "remaining": 55
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}

@@ -1,1 +1,1598 @@
-{"year":1954,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"再軍備と警察制度、政治の信頼をめぐる攻防","summary":"警察、MSA、保安庁が突出。防衛と治安の制度変更、政治資金・捜査、経済引締めをめぐる論争が重なった。","period":{"from":"1954-01-01","until":"1954-12-31"},"source_rank_count":100,"themes":[{"title":"保安庁から自衛隊へ","body":"3月に日米相互防衛援助協定（MSA協定）が署名され、7月には防衛庁と自衛隊が発足した。保安庁からの制度転換を背景に、軍隊、戦力、自衛力と憲法の関係が論点になった。ランキングはその議論の集中を示すが、発言者の賛否までは表さない。","ranked_words":[{"word":"MSA","rank":3,"count":6137,"lift":9.123824,"source_candidates":[{"date":"1954-03-25","speaker":"田畑忍","count":46,"url":"https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"},{"date":"1954-03-11","speaker":"喜多壯一郎","count":40,"url":"https://kokkai.ndl.go.jp/txt/101905254X01819540311/12"},{"date":"1954-03-31","speaker":"並木芳雄","count":38,"url":"https://kokkai.ndl.go.jp/txt/101905254X03119540331/36"}]},{"word":"秘密","rank":4,"count":7785,"lift":5.306532,"source_candidates":[{"date":"1954-04-27","speaker":"大竹武七郎","count":54,"url":"https://kokkai.ndl.go.jp/txt/101915206X02419540427/2"},{"date":"1954-03-26","speaker":"長谷山行毅","count":44,"url":"https://kokkai.ndl.go.jp/txt/101915254X02319540326/20"},{"date":"1954-05-26","speaker":"青木一男","count":42,"url":"https://kokkai.ndl.go.jp/txt/101915254X05119540526/39"}]},{"word":"保安庁","rank":5,"count":3991,"lift":13.58763,"source_candidates":[{"date":"1954-05-14","speaker":"加藤陽三","count":80,"url":"https://kokkai.ndl.go.jp/txt/101914889X03419540514/11"},{"date":"1954-03-16","speaker":"増原恵吉","count":35,"url":"https://kokkai.ndl.go.jp/txt/101904889X00919540316/7"},{"date":"1954-06-02","speaker":"小酒井義男","count":32,"url":"https://kokkai.ndl.go.jp/txt/101915254X05719540602/4"}]},{"word":"協定","rank":10,"count":14782,"lift":2.32553,"source_candidates":[{"date":"1954-04-28","speaker":"佐藤尚武","count":74,"url":"https://kokkai.ndl.go.jp/txt/101915254X04019540428/20"},{"date":"1954-03-19","speaker":"羽生三七","count":58,"url":"https://kokkai.ndl.go.jp/txt/101915254X02119540319/15"},{"date":"1954-03-25","speaker":"田畑忍","count":54,"url":"https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"}]},{"word":"軍隊","rank":18,"count":4368,"lift":5.265023,"source_candidates":[{"date":"1954-03-23","speaker":"遠藤三郎","count":49,"url":"https://kokkai.ndl.go.jp/txt/101903981X00219540323/19"},{"date":"1954-04-16","speaker":"津田実","count":44,"url":"https://kokkai.ndl.go.jp/txt/101915206X02019540416/8"},{"date":"1954-04-14","speaker":"遠藤三郎","count":41,"url":"https://kokkai.ndl.go.jp/txt/101904914X00219540414/2"}]},{"word":"MSA協定","rank":28,"count":1922,"lift":13.655247,"source_candidates":[{"date":"1954-03-25","speaker":"田畑忍","count":32,"url":"https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"},{"date":"1954-03-11","speaker":"喜多壯一郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/101905254X01819540311/12"},{"date":"1954-03-31","speaker":"戸叶里子","count":19,"url":"https://kokkai.ndl.go.jp/txt/101905254X03119540331/34"}]},{"word":"憲法","rank":32,"count":13817,"lift":1.931053,"source_candidates":[{"date":"1954-11-12","speaker":"中村宗雄","count":119,"url":"https://kokkai.ndl.go.jp/txt/101905233X02719541112/27"},{"date":"1954-08-02","speaker":"金森徳次郎","count":92,"url":"https://kokkai.ndl.go.jp/txt/101905233X00619540802/2"},{"date":"1954-03-22","speaker":"鈴木安蔵","count":74,"url":"https://kokkai.ndl.go.jp/txt/101903981X00119540322/2"}]},{"word":"戦力","rank":36,"count":2374,"lift":6.980332,"source_candidates":[{"date":"1954-03-25","speaker":"佐藤功","count":28,"url":"https://kokkai.ndl.go.jp/txt/101913968X01119540325/2"},{"date":"1954-05-10","speaker":"楠見義男","count":23,"url":"https://kokkai.ndl.go.jp/txt/101915206X03219540510/52"},{"date":"1954-03-05","speaker":"森八三一","count":20,"url":"https://kokkai.ndl.go.jp/txt/101915261X00519540305/67"}]},{"word":"駐留軍","rank":60,"count":2234,"lift":5.091994,"source_candidates":[{"date":"1954-08-14","speaker":"福島愼太郎","count":41,"url":"https://kokkai.ndl.go.jp/txt/101914548X00819540814/3"},{"date":"1954-05-26","speaker":"川畑政男","count":22,"url":"https://kokkai.ndl.go.jp/txt/101905289X02719540526/63"},{"date":"1954-09-21","speaker":"千葉信","count":18,"url":"https://kokkai.ndl.go.jp/txt/101914548X01719540921/12"}]},{"word":"援助","rank":88,"count":7486,"lift":1.911996,"source_candidates":[{"date":"1954-04-28","speaker":"佐多忠隆","count":35,"url":"https://kokkai.ndl.go.jp/txt/101915254X04019540428/23"},{"date":"1954-03-22","speaker":"内海丁三","count":34,"url":"https://kokkai.ndl.go.jp/txt/101903981X00119540322/93"},{"date":"1954-03-25","speaker":"田畑茂二郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/101913968X01119540325/72"}]},{"word":"自衛力","rank":97,"count":1496,"lift":5.626227,"source_candidates":[{"date":"1954-04-28","speaker":"佐藤尚武","count":10,"url":"https://kokkai.ndl.go.jp/txt/101915254X04019540428/20"},{"date":"1954-06-02","speaker":"小酒井義男","count":10,"url":"https://kokkai.ndl.go.jp/txt/101915254X05719540602/4"},{"date":"1954-04-13","speaker":"佐藤達夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/101913968X02119540413/3"}]}],"sources":[{"label":"国立公文書館・MSA協定","url":"https://www.archives.go.jp/ayumi/kobetsu/s29_1954_01.html"},{"label":"国立公文書館・自衛隊発足","url":"https://www.archives.go.jp/ayumi/kobetsu/s29_1954_02.html"}]},{"title":"警察法の改正","body":"戦後の自治体警察と国家地方警察から、都道府県を単位とする警察制度へ再編された。改正警察法は7月に施行。警察が特徴語1位になった年には、治安を担う組織のあり方と民主的な管理をめぐる議論が集中的に現れた。","ranked_words":[{"word":"警察","rank":1,"count":19932,"lift":3.6901,"source_candidates":[{"date":"1954-03-06","speaker":"柴田達夫","count":158,"url":"https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"},{"date":"1954-05-20","speaker":"高橋雄豺","count":137,"url":"https://kokkai.ndl.go.jp/txt/101914720X04019540520/6"},{"date":"1954-05-21","speaker":"杉村章三郎","count":83,"url":"https://kokkai.ndl.go.jp/txt/101914720X04119540521/4"}]},{"word":"警察法","rank":7,"count":3384,"lift":13.090438,"source_candidates":[{"date":"1954-02-16","speaker":"西村力弥","count":21,"url":"https://kokkai.ndl.go.jp/txt/101905254X01019540216/22"},{"date":"1954-02-17","speaker":"松澤兼人","count":20,"url":"https://kokkai.ndl.go.jp/txt/101915254X01019540217/24"},{"date":"1954-05-21","speaker":"土井彦一郎","count":18,"url":"https://kokkai.ndl.go.jp/txt/101914720X04119540521/48"}]},{"word":"公安委員会","rank":27,"count":2770,"lift":7.347303,"source_candidates":[{"date":"1954-03-06","speaker":"柴田達夫","count":54,"url":"https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"},{"date":"1954-05-21","speaker":"土井彦一郎","count":31,"url":"https://kokkai.ndl.go.jp/txt/101914720X04119540521/48"},{"date":"1954-05-17","speaker":"斎藤昇","count":16,"url":"https://kokkai.ndl.go.jp/txt/101914720X03819540517/8"}]},{"word":"自治","rank":41,"count":7322,"lift":2.40159,"source_candidates":[{"date":"1954-03-17","speaker":"秋山長造","count":20,"url":"https://kokkai.ndl.go.jp/txt/101915254X01919540317/36"},{"date":"1954-04-17","speaker":"門司亮","count":20,"url":"https://kokkai.ndl.go.jp/txt/101904720X04619540417/35"},{"date":"1954-10-21","speaker":"後藤博","count":18,"url":"https://kokkai.ndl.go.jp/txt/101904720X08319541021/38"}]},{"word":"国家公安委員会","rank":83,"count":1475,"lift":6.93983,"source_candidates":[{"date":"1954-03-04","speaker":"柴田達夫","count":32,"url":"https://kokkai.ndl.go.jp/txt/101904720X02219540304/14"},{"date":"1954-03-06","speaker":"柴田達夫","count":25,"url":"https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"},{"date":"1954-03-05","speaker":"柴田達夫","count":22,"url":"https://kokkai.ndl.go.jp/txt/101904720X02319540305/6"}]},{"word":"警察官","rank":92,"count":3370,"lift":2.8007,"source_candidates":[{"date":"1954-03-06","speaker":"柴田達夫","count":44,"url":"https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"},{"date":"1954-11-27","speaker":"市川誠","count":21,"url":"https://kokkai.ndl.go.jp/txt/101905289X04819541127/39"},{"date":"1954-02-04","speaker":"田中栄一","count":16,"url":"https://kokkai.ndl.go.jp/txt/101914720X00219540204/22"}]}],"sources":[{"label":"警察庁・警察制度の変遷","url":"https://www.npa.go.jp/about/overview/sikumi.html"},{"label":"警察白書・警察法","url":"https://www.npa.go.jp/hakusyo/h16/hakusho/h16/html/F2102000.html"}]},{"title":"造船疑獄と捜査の独立","body":"造船疑獄をめぐり、国会では法務大臣の指揮権と検察の捜査への政治の関与が問われた。5月28日の委員会会議録にも指揮権をめぐる質疑が残る。政治と捜査の距離が、具体的な事件を通して論じられた年である。","ranked_words":[{"word":"造船","rank":6,"count":4602,"lift":8.43258,"source_candidates":[{"date":"1954-04-16","speaker":"堂森芳夫","count":36,"url":"https://kokkai.ndl.go.jp/txt/101915254X03519540416/27"},{"date":"1954-05-12","speaker":"竹谷源太郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/101905254X04719540512/13"},{"date":"1954-03-25","speaker":"石井光次郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/101915266X00219540325/11"}]},{"word":"疑獄","rank":49,"count":1442,"lift":12.616391,"source_candidates":[{"date":"1954-04-16","speaker":"堂森芳夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/101915254X03519540416/27"},{"date":"1954-12-03","speaker":"今澄勇","count":15,"url":"https://kokkai.ndl.go.jp/txt/102005261X00219541203/58"},{"date":"1954-02-24","speaker":"春日一幸","count":11,"url":"https://kokkai.ndl.go.jp/txt/101905254X01219540224/44"}]},{"word":"汚職","rank":51,"count":2035,"lift":6.763531,"source_candidates":[{"date":"1954-04-09","speaker":"戸叶武","count":13,"url":"https://kokkai.ndl.go.jp/txt/101915254X03119540409/7"},{"date":"1954-04-07","speaker":"亀田得治","count":12,"url":"https://kokkai.ndl.go.jp/txt/101915254X03019540407/7"},{"date":"1954-04-24","speaker":"鈴木茂三郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/101905254X04119540424/13"}]},{"word":"指揮権","rank":52,"count":1457,"lift":11.588389,"source_candidates":[{"date":"1954-12-01","speaker":"猪俣浩三","count":19,"url":"https://kokkai.ndl.go.jp/txt/102005254X00219541201/27"},{"date":"1954-09-11","speaker":"高橋禎一","count":10,"url":"https://kokkai.ndl.go.jp/txt/101905206X06819540911/96"},{"date":"1954-09-24","speaker":"高橋禎一","count":10,"url":"https://kokkai.ndl.go.jp/txt/101905206X07319540924/33"}]},{"word":"船会社","rank":56,"count":1343,"lift":11.940704,"source_candidates":[{"date":"1954-03-26","speaker":"一松政二","count":12,"url":"https://kokkai.ndl.go.jp/txt/101913830X01719540326/52"},{"date":"1954-04-02","speaker":"岡田修一","count":11,"url":"https://kokkai.ndl.go.jp/txt/101904103X02219540402/182"},{"date":"1954-03-01","speaker":"岡田修一","count":10,"url":"https://kokkai.ndl.go.jp/txt/101914103X01019540301/39"}]},{"word":"検事","rank":63,"count":2550,"lift":4.265503,"source_candidates":[{"date":"1954-08-03","speaker":"天野武一","count":33,"url":"https://kokkai.ndl.go.jp/txt/101905233X00719540803/4"},{"date":"1954-09-07","speaker":"河野一郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/101904103X04519540907/36"},{"date":"1954-03-11","speaker":"猪俣浩三","count":13,"url":"https://kokkai.ndl.go.jp/txt/101905206X01719540311/8"}]},{"word":"検察庁","rank":66,"count":2761,"lift":3.872024,"source_candidates":[{"date":"1954-09-11","speaker":"小原直","count":12,"url":"https://kokkai.ndl.go.jp/txt/101905206X06819540911/113"},{"date":"1954-04-24","speaker":"高橋禎一","count":10,"url":"https://kokkai.ndl.go.jp/txt/101905206X04419540424/12"},{"date":"1954-09-16","speaker":"小原直","count":10,"url":"https://kokkai.ndl.go.jp/txt/101915206X00419540916/3"}]},{"word":"指揮","rank":90,"count":2469,"lift":3.55208,"source_candidates":[{"date":"1954-05-14","speaker":"加藤陽三","count":19,"url":"https://kokkai.ndl.go.jp/txt/101914889X03419540514/7"},{"date":"1954-06-01","speaker":"斎藤昇","count":15,"url":"https://kokkai.ndl.go.jp/txt/101914720X04819540601/484"},{"date":"1954-09-24","speaker":"小原直","count":13,"url":"https://kokkai.ndl.go.jp/txt/101905206X07319540924/71"}]},{"word":"検事総長","rank":95,"count":1114,"lift":8.998102,"source_candidates":[{"date":"1954-02-25","speaker":"犬養健","count":9,"url":"https://kokkai.ndl.go.jp/txt/101905206X01119540225/55"},{"date":"1954-10-11","speaker":"柴田義男","count":9,"url":"https://kokkai.ndl.go.jp/txt/101904103X05319541011/215"},{"date":"1954-09-18","speaker":"棚橋小虎","count":8,"url":"https://kokkai.ndl.go.jp/txt/101915206X00619540918/35"}]}],"sources":[{"label":"1954年5月28日の国会会議録","url":"https://kokkai.ndl.go.jp/simple/detail?minId=101914720X04619540528"}]},{"title":"経済安定化と緊縮","body":"国際収支の改善を目指す経済政策の下で、いわゆる一兆円予算や金融引締めが実施された。輸出、輸入、外貨という語は国内の生産だけでなく対外的な支払能力をめぐる議論の重要性を示す。翌年の国会でも1954年度の経済引締めが振り返られている。","ranked_words":[{"word":"外貨","rank":9,"count":4863,"lift":6.06426,"source_candidates":[{"date":"1954-11-11","speaker":"堀江薫雄","count":21,"url":"https://kokkai.ndl.go.jp/txt/101914629X00719541111/7"},{"date":"1954-04-06","speaker":"愛知揆一","count":18,"url":"https://kokkai.ndl.go.jp/txt/101914793X02819540406/17"},{"date":"1954-02-26","speaker":"牛場信彦","count":17,"url":"https://kokkai.ndl.go.jp/txt/101914793X01419540226/66"}]},{"word":"食糧","rank":11,"count":8901,"lift":3.115318,"source_candidates":[{"date":"1954-01-29","speaker":"佐竹新市","count":34,"url":"https://kokkai.ndl.go.jp/txt/101905254X00719540129/21"},{"date":"1954-04-16","speaker":"森荘三郎","count":27,"url":"https://kokkai.ndl.go.jp/txt/101914103X02219540416/2"},{"date":"1954-06-14","speaker":"前谷重夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/101914988X05319540614/39"}]},{"word":"緊縮","rank":13,"count":2256,"lift":22.399044,"source_candidates":[{"date":"1954-02-25","speaker":"鈴木武雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/101915261X00319540225/4"},{"date":"1954-02-12","speaker":"湯河元威","count":9,"url":"https://kokkai.ndl.go.jp/txt/101905262X00119540212/31"},{"date":"1954-03-18","speaker":"廣瀬久忠","count":9,"url":"https://kokkai.ndl.go.jp/txt/101915254X02019540318/9"}]},{"word":"輸出","rank":22,"count":10978,"lift":2.276123,"source_candidates":[{"date":"1954-09-07","speaker":"石原武夫","count":74,"url":"https://kokkai.ndl.go.jp/txt/101914073X00319540907/2"},{"date":"1954-09-07","speaker":"愛知揆一","count":64,"url":"https://kokkai.ndl.go.jp/txt/101914793X00619540907/2"},{"date":"1954-04-14","speaker":"三井弘三","count":57,"url":"https://kokkai.ndl.go.jp/txt/101904803X00619540414/4"}]},{"word":"大蔵省","rank":26,"count":11351,"lift":2.178985,"source_candidates":[{"date":"1954-11-11","speaker":"羽田武嗣郎","count":25,"url":"https://kokkai.ndl.go.jp/txt/101914988X01819541111/111"},{"date":"1954-06-30","speaker":"赤木正雄","count":16,"url":"https://kokkai.ndl.go.jp/txt/101914149X00119540630/11"},{"date":"1954-09-02","speaker":"井谷正吉","count":13,"url":"https://kokkai.ndl.go.jp/txt/101905004X00719540902/90"}]},{"word":"節約","rank":35,"count":3324,"lift":4.727694,"source_candidates":[{"date":"1954-03-11","speaker":"田中重五","count":24,"url":"https://kokkai.ndl.go.jp/txt/101904806X00219540311/4"},{"date":"1954-07-01","speaker":"渡部伍良","count":22,"url":"https://kokkai.ndl.go.jp/txt/101904988X06019540701/7"},{"date":"1954-12-02","speaker":"森永貞一郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/102005261X00119541202/7"}]},{"word":"輸入","rank":57,"count":10467,"lift":1.868292,"source_candidates":[{"date":"1954-03-15","speaker":"北島武雄","count":41,"url":"https://kokkai.ndl.go.jp/txt/101914629X01819540315/11"},{"date":"1954-02-09","speaker":"愛知揆一","count":29,"url":"https://kokkai.ndl.go.jp/txt/101904073X00219540209/3"},{"date":"1954-04-06","speaker":"愛知揆一","count":28,"url":"https://kokkai.ndl.go.jp/txt/101914793X02819540406/17"}]},{"word":"肥料","rank":67,"count":3218,"lift":3.377866,"source_candidates":[{"date":"1954-05-30","speaker":"片柳眞吉","count":53,"url":"https://kokkai.ndl.go.jp/txt/101915254X05419540530/33"},{"date":"1954-05-29","speaker":"河野謙三","count":40,"url":"https://kokkai.ndl.go.jp/txt/101914988X04619540529/8"},{"date":"1954-05-18","speaker":"金子與重郎","count":39,"url":"https://kokkai.ndl.go.jp/txt/101914988X03719540518/2"}]},{"word":"ドル","rank":76,"count":7327,"lift":1.981188,"source_candidates":[{"date":"1954-02-23","speaker":"松尾金藏","count":70,"url":"https://kokkai.ndl.go.jp/txt/101904073X00519540223/2"},{"date":"1954-09-07","speaker":"板垣修","count":42,"url":"https://kokkai.ndl.go.jp/txt/101914793X00619540907/4"},{"date":"1954-02-19","speaker":"愛知揆一","count":38,"url":"https://kokkai.ndl.go.jp/txt/101904073X00419540219/2"}]},{"word":"緊縮予算","rank":82,"count":901,"lift":17.894548,"source_candidates":[{"date":"1954-03-18","speaker":"廣瀬久忠","count":8,"url":"https://kokkai.ndl.go.jp/txt/101915254X02019540318/9"},{"date":"1954-02-20","speaker":"松原喜之次","count":7,"url":"https://kokkai.ndl.go.jp/txt/101905261X01619540220/59"},{"date":"1954-02-19","speaker":"小笠原三九郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/101904629X01019540219/40"}]}],"sources":[{"label":"1955年4月30日の国会会議録（前年の経済政策）","url":"https://kokkai.ndl.go.jp/simple/detail?minId=102215254X01219550430&spkNum=4"}]},{"title":"教育と政治の関係","body":"教育の政治的中立性をめぐって、教員組織や教育行政のあり方が争点になった。4月28日の国会会議録では、偏向教育という表現そのものを含めて議論されている。これは一方の主張が正しいという意味ではなく、教育と政治の境界が問われていたことを示す。","ranked_words":[{"word":"偏向","rank":12,"count":2299,"lift":22.596214,"source_candidates":[{"date":"1954-03-12","speaker":"松平忠久","count":25,"url":"https://kokkai.ndl.go.jp/txt/101905115X01619540312/15"},{"date":"1954-03-26","speaker":"原田憲","count":16,"url":"https://kokkai.ndl.go.jp/txt/101905254X02719540326/16"},{"date":"1954-05-14","speaker":"剱木亨弘","count":15,"url":"https://kokkai.ndl.go.jp/txt/101915254X04619540514/32"}]},{"word":"日教組","rank":16,"count":2977,"lift":10.220995,"source_candidates":[{"date":"1954-03-13","speaker":"滝川幸辰","count":33,"url":"https://kokkai.ndl.go.jp/txt/101905118X00119540313/70"},{"date":"1954-12-05","speaker":"大達茂雄","count":29,"url":"https://kokkai.ndl.go.jp/txt/102015261X00319541205/219"},{"date":"1954-03-18","speaker":"大達茂雄","count":22,"url":"https://kokkai.ndl.go.jp/txt/101905115X02019540318/37"}]},{"word":"偏向教育","rank":24,"count":1426,"lift":36.072121,"source_candidates":[{"date":"1954-03-12","speaker":"松平忠久","count":24,"url":"https://kokkai.ndl.go.jp/txt/101905115X01619540312/15"},{"date":"1954-04-16","speaker":"荒木正三郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/101915115X02219540416/78"},{"date":"1954-05-14","speaker":"剱木亨弘","count":14,"url":"https://kokkai.ndl.go.jp/txt/101915254X04619540514/32"}]},{"word":"教育委員会","rank":81,"count":4186,"lift":2.595847,"source_candidates":[{"date":"1954-02-15","speaker":"辻原弘市","count":27,"url":"https://kokkai.ndl.go.jp/txt/101905115X00419540215/2"},{"date":"1954-05-26","speaker":"加瀬完","count":25,"url":"https://kokkai.ndl.go.jp/txt/101915254X05119540526/9"},{"date":"1954-03-12","speaker":"森荘三郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/101914105X00719540312/2"}]},{"word":"文部","rank":84,"count":4793,"lift":2.395197,"source_candidates":[{"date":"1954-02-17","speaker":"小林進","count":23,"url":"https://kokkai.ndl.go.jp/txt/101905115X00519540217/54"},{"date":"1954-03-20","speaker":"勝間田清一","count":19,"url":"https://kokkai.ndl.go.jp/txt/101905254X02219540320/5"},{"date":"1954-05-21","speaker":"川崎秀二","count":19,"url":"https://kokkai.ndl.go.jp/txt/101905115X03219540521/57"}]}],"sources":[{"label":"1954年4月28日の国会会議録","url":"https://kokkai.ndl.go.jp/simple/detail?current=5&minId=101915115X03119540428"}]}],"remaining_review_words":[{"word":"吉田","rank":2,"count":7596,"lift":7.190745},{"word":"二十八","rank":8,"count":3106,"lift":13.249571},{"word":"組合","rank":14,"count":12223,"lift":2.429707},{"word":"おつ","rank":15,"count":7670,"lift":3.290483},{"word":"解釈","rank":17,"count":12139,"lift":2.369184},{"word":"自由党","rank":19,"count":5795,"lift":3.778621},{"word":"上告","rank":20,"count":2150,"lift":16.091537},{"word":"再評価","rank":21,"count":2880,"lift":8.45091},{"word":"買い","rank":23,"count":2744,"lift":8.118891},{"word":"農林","rank":25,"count":13423,"lift":2.044386},{"word":"入場税","rank":29,"count":2337,"lift":9.273828},{"word":"緒方","rank":30,"count":2094,"lift":10.76363},{"word":"会社","rank":31,"count":18416,"lift":1.754699},{"word":"整理","rank":33,"count":10723,"lift":2.129229},{"word":"建て前","rank":34,"count":7240,"lift":2.602081},{"word":"処置","rank":37,"count":6768,"lift":2.579028},{"word":"裁判所","rank":38,"count":8479,"lift":2.277218},{"word":"硫安","rank":39,"count":2716,"lift":5.663709},{"word":"外遊","rank":40,"count":1387,"lift":18.461637},{"word":"国家","rank":42,"count":12385,"lift":1.885515},{"word":"砂糖","rank":43,"count":2870,"lift":4.973904},{"word":"修正","rank":44,"count":7721,"lift":2.291179},{"word":"譲与","rank":45,"count":2200,"lift":6.66631},{"word":"農林省","rank":46,"count":6932,"lift":2.392834},{"word":"折衝","rank":47,"count":5036,"lift":2.852056},{"word":"犬養","rank":48,"count":1477,"lift":12.025968},{"word":"小麦","rank":50,"count":2399,"lift":5.467304},{"word":"開発銀行","rank":53,"count":2387,"lift":5.218329},{"word":"政治的","rank":54,"count":5643,"lift":2.514848},{"word":"割り当て","rank":55,"count":3536,"lift":3.456041},{"word":"立法","rank":58,"count":7438,"lift":2.129058},{"word":"最高裁判所","rank":59,"count":2634,"lift":4.324763},{"word":"酪農","rank":61,"count":2573,"lift":4.33737},{"word":"はつ","rank":62,"count":19577,"lift":1.525249},{"word":"根本","rank":64,"count":4216,"lift":2.79785},{"word":"重油","rank":65,"count":2191,"lift":4.906912},{"word":"銀行","rank":68,"count":9824,"lift":1.843887},{"word":"協同組合","rank":69,"count":3033,"lift":3.527891},{"word":"ピケ","rank":70,"count":1479,"lift":8.090846},{"word":"損害","rank":71,"count":3870,"lift":2.87562},{"word":"黄変米","rank":72,"count":1951,"lift":5.267983},{"word":"希望","rank":73,"count":8729,"lift":1.885114},{"word":"増産","rank":74,"count":2857,"lift":3.495181},{"word":"買い付け","rank":75,"count":1472,"lift":7.172015},{"word":"査定","rank":77,"count":3168,"lift":3.147125},{"word":"最高","rank":78,"count":5953,"lift":2.165136},{"word":"食糧庁","rank":79,"count":2206,"lift":4.306689},{"word":"制限","rank":80,"count":8290,"lift":1.883998},{"word":"麻袋","rank":85,"count":1103,"lift":11.297559},{"word":"たか","rank":86,"count":1385,"lift":7.263978},{"word":"教唆","rank":87,"count":1279,"lift":7.982436},{"word":"利子補給","rank":89,"count":2005,"lift":4.384698},{"word":"譲与税","rank":91,"count":1431,"lift":6.365575},{"word":"木村","rank":93,"count":2050,"lift":4.155895},{"word":"逮捕","rank":94,"count":2874,"lift":3.079121},{"word":"分業","rank":96,"count":1382,"lift":6.424689},{"word":"水爆","rank":98,"count":1100,"lift":8.766992},{"word":"待命","rank":99,"count":1113,"lift":8.515652},{"word":"ビルマ","rank":100,"count":1441,"lift":5.765504}],"method_note":"特徴語上位100語を確認し、歴史的背景を確認できる語群をテーマに整理した。順位・回数はv6集計値。関連語の回数は重複し得る。発言の賛否や因果関係を示すものではない。未使用語はランキングに残る。代表発言は検索・確認の入口であり、全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":41,"remaining":59}}
+{
+  "year": 1954,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "再軍備と警察制度、政治の信頼をめぐる攻防",
+  "summary": "警察が1位。自衛隊発足、警察法改正、造船疑獄と指揮権、外貨をめぐる緊縮、教育の政治的中立が大きな争点となった。",
+  "period": {
+    "from": "1954-01-01",
+    "until": "1954-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "保安隊から自衛隊へ、防衛の制度が変わる",
+      "body": "独立後の日本では米軍の駐留を維持しながら、日本自身がどこまで防衛の責任を担うのかが問題になった。前年から続いた米国との交渉の結果、3月にはMSA協定（日米相互防衛援助協定）が署名された。米国から援助を受けることにより防衛装備等の整備を進め、日本も自国の防衛能力の発展に努めることとなった。\n\n保安庁の下に置かれた保安隊・警備隊は、7月に自衛隊へ改編される。吉田内閣は、憲法が禁じる戦力と、自衛目的の必要な自衛力を区別する考え方で制度を整えたが、野党などは実質的な軍隊への移行を批判した。3月19日の衆議院外務委員会でもMSAと自衛の関係が議論されている。さらに援助協定の下で提供される情報の保護のため、特別防衛秘密に関わる法律が整備された。駐留軍に依存する安全保障から、自衛の組織を持つ体制への転換が国会を二分した。",
+      "ranked_words": [
+        {
+          "word": "吉田",
+          "rank": 2,
+          "count": 7596,
+          "lift": 7.190745
+        },
+        {
+          "word": "MSA",
+          "rank": 3,
+          "count": 6137,
+          "lift": 9.123824,
+          "source_candidates": [
+            {
+              "date": "1954-03-25",
+              "speaker": "田畑忍",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"
+            },
+            {
+              "date": "1954-03-11",
+              "speaker": "喜多壯一郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X01819540311/12"
+            },
+            {
+              "date": "1954-03-31",
+              "speaker": "並木芳雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X03119540331/36"
+            }
+          ]
+        },
+        {
+          "word": "秘密",
+          "rank": 4,
+          "count": 7785,
+          "lift": 5.306532,
+          "source_candidates": [
+            {
+              "date": "1954-04-27",
+              "speaker": "大竹武七郎",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/101915206X02419540427/2"
+            },
+            {
+              "date": "1954-03-26",
+              "speaker": "長谷山行毅",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X02319540326/20"
+            },
+            {
+              "date": "1954-05-26",
+              "speaker": "青木一男",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X05119540526/39"
+            }
+          ]
+        },
+        {
+          "word": "保安庁",
+          "rank": 5,
+          "count": 3991,
+          "lift": 13.58763,
+          "source_candidates": [
+            {
+              "date": "1954-05-14",
+              "speaker": "加藤陽三",
+              "count": 80,
+              "url": "https://kokkai.ndl.go.jp/txt/101914889X03419540514/11"
+            },
+            {
+              "date": "1954-03-16",
+              "speaker": "増原恵吉",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101904889X00919540316/7"
+            },
+            {
+              "date": "1954-06-02",
+              "speaker": "小酒井義男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X05719540602/4"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 10,
+          "count": 14782,
+          "lift": 2.32553,
+          "source_candidates": [
+            {
+              "date": "1954-04-28",
+              "speaker": "佐藤尚武",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X04019540428/20"
+            },
+            {
+              "date": "1954-03-19",
+              "speaker": "羽生三七",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X02119540319/15"
+            },
+            {
+              "date": "1954-03-25",
+              "speaker": "田畑忍",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"
+            }
+          ]
+        },
+        {
+          "word": "軍隊",
+          "rank": 18,
+          "count": 4368,
+          "lift": 5.265023,
+          "source_candidates": [
+            {
+              "date": "1954-03-23",
+              "speaker": "遠藤三郎",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/101903981X00219540323/19"
+            },
+            {
+              "date": "1954-04-16",
+              "speaker": "津田実",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/101915206X02019540416/8"
+            },
+            {
+              "date": "1954-04-14",
+              "speaker": "遠藤三郎",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101904914X00219540414/2"
+            }
+          ]
+        },
+        {
+          "word": "MSA協定",
+          "rank": 28,
+          "count": 1922,
+          "lift": 13.655247,
+          "source_candidates": [
+            {
+              "date": "1954-03-25",
+              "speaker": "田畑忍",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X01119540325/10"
+            },
+            {
+              "date": "1954-03-11",
+              "speaker": "喜多壯一郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X01819540311/12"
+            },
+            {
+              "date": "1954-03-31",
+              "speaker": "戸叶里子",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X03119540331/34"
+            }
+          ]
+        },
+        {
+          "word": "憲法",
+          "rank": 32,
+          "count": 13817,
+          "lift": 1.931053,
+          "source_candidates": [
+            {
+              "date": "1954-11-12",
+              "speaker": "中村宗雄",
+              "count": 119,
+              "url": "https://kokkai.ndl.go.jp/txt/101905233X02719541112/27"
+            },
+            {
+              "date": "1954-08-02",
+              "speaker": "金森徳次郎",
+              "count": 92,
+              "url": "https://kokkai.ndl.go.jp/txt/101905233X00619540802/2"
+            },
+            {
+              "date": "1954-03-22",
+              "speaker": "鈴木安蔵",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/101903981X00119540322/2"
+            }
+          ]
+        },
+        {
+          "word": "戦力",
+          "rank": 36,
+          "count": 2374,
+          "lift": 6.980332,
+          "source_candidates": [
+            {
+              "date": "1954-03-25",
+              "speaker": "佐藤功",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X01119540325/2"
+            },
+            {
+              "date": "1954-05-10",
+              "speaker": "楠見義男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101915206X03219540510/52"
+            },
+            {
+              "date": "1954-03-05",
+              "speaker": "森八三一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101915261X00519540305/67"
+            }
+          ]
+        },
+        {
+          "word": "駐留軍",
+          "rank": 60,
+          "count": 2234,
+          "lift": 5.091994,
+          "source_candidates": [
+            {
+              "date": "1954-08-14",
+              "speaker": "福島愼太郎",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101914548X00819540814/3"
+            },
+            {
+              "date": "1954-05-26",
+              "speaker": "川畑政男",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101905289X02719540526/63"
+            },
+            {
+              "date": "1954-09-21",
+              "speaker": "千葉信",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101914548X01719540921/12"
+            }
+          ]
+        },
+        {
+          "word": "援助",
+          "rank": 88,
+          "count": 7486,
+          "lift": 1.911996,
+          "source_candidates": [
+            {
+              "date": "1954-04-28",
+              "speaker": "佐多忠隆",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X04019540428/23"
+            },
+            {
+              "date": "1954-03-22",
+              "speaker": "内海丁三",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/101903981X00119540322/93"
+            },
+            {
+              "date": "1954-03-25",
+              "speaker": "田畑茂二郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X01119540325/72"
+            }
+          ]
+        },
+        {
+          "word": "自衛力",
+          "rank": 97,
+          "count": 1496,
+          "lift": 5.626227,
+          "source_candidates": [
+            {
+              "date": "1954-04-28",
+              "speaker": "佐藤尚武",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X04019540428/20"
+            },
+            {
+              "date": "1954-06-02",
+              "speaker": "小酒井義男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X05719540602/4"
+            },
+            {
+              "date": "1954-04-13",
+              "speaker": "佐藤達夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101913968X02119540413/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院外務委員会・MSAと自衛（3月19日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101903968X02019540319&spkNum=61",
+          "kind": "related_record"
+        },
+        {
+          "label": "参議院内閣委員会・防衛秘密（4月7日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101904889X02119540407",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立公文書館・MSA協定",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s29_1954_01.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・自衛隊発足",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s29_1954_02.html",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "MSA協定": "MSA協定",
+        "援助": "援助",
+        "保安庁": "保安庁",
+        "吉田": "吉田",
+        "憲法": "憲法",
+        "戦力": "戦力",
+        "自衛力": "自衛力",
+        "軍隊": "軍隊",
+        "MSA": "MSA",
+        "協定": "協定",
+        "秘密": "秘密",
+        "駐留軍": "駐留軍"
+      }
+    },
+    {
+      "title": "自治体警察から都道府県単位の警察へ",
+      "body": "戦後の警察制度では、国家地方警察と自治体警察が併存していた。地域の自治に配慮した仕組みだったが、小さな自治体にとって警察の維持は財政的な負担も大きく、広域での犯罪への対応や指揮系統の調整も課題となった。1951年から町村単位で自治体警察を廃止できる仕組みが導入され、1954年にはさらに大きな改正が行われる。\n\n新警察法により、都道府県警察を基本とする制度へ移行し、国には警察庁が設けられた。各地の警察は都道府県公安委員会が管理し、国の国家公安委員会の下で警察庁が全国的な調整を担う。警察官の活動を効率的に組み合わせながら、政治権力に警察が従属しないようにする制度設計だった。警察が特徴語1位、警察法が7位となったこの年には、戦後に作った治安制度をどう修正するかが大きな論点だった。",
+      "ranked_words": [
+        {
+          "word": "警察",
+          "rank": 1,
+          "count": 19932,
+          "lift": 3.6901,
+          "source_candidates": [
+            {
+              "date": "1954-03-06",
+              "speaker": "柴田達夫",
+              "count": 158,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"
+            },
+            {
+              "date": "1954-05-20",
+              "speaker": "高橋雄豺",
+              "count": 137,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X04019540520/6"
+            },
+            {
+              "date": "1954-05-21",
+              "speaker": "杉村章三郎",
+              "count": 83,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X04119540521/4"
+            }
+          ]
+        },
+        {
+          "word": "警察法",
+          "rank": 7,
+          "count": 3384,
+          "lift": 13.090438,
+          "source_candidates": [
+            {
+              "date": "1954-02-16",
+              "speaker": "西村力弥",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X01019540216/22"
+            },
+            {
+              "date": "1954-02-17",
+              "speaker": "松澤兼人",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X01019540217/24"
+            },
+            {
+              "date": "1954-05-21",
+              "speaker": "土井彦一郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X04119540521/48"
+            }
+          ]
+        },
+        {
+          "word": "公安委員会",
+          "rank": 27,
+          "count": 2770,
+          "lift": 7.347303,
+          "source_candidates": [
+            {
+              "date": "1954-03-06",
+              "speaker": "柴田達夫",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"
+            },
+            {
+              "date": "1954-05-21",
+              "speaker": "土井彦一郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X04119540521/48"
+            },
+            {
+              "date": "1954-05-17",
+              "speaker": "斎藤昇",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X03819540517/8"
+            }
+          ]
+        },
+        {
+          "word": "自治",
+          "rank": 41,
+          "count": 7322,
+          "lift": 2.40159,
+          "source_candidates": [
+            {
+              "date": "1954-03-17",
+              "speaker": "秋山長造",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X01919540317/36"
+            },
+            {
+              "date": "1954-04-17",
+              "speaker": "門司亮",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X04619540417/35"
+            },
+            {
+              "date": "1954-10-21",
+              "speaker": "後藤博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X08319541021/38"
+            }
+          ]
+        },
+        {
+          "word": "国家公安委員会",
+          "rank": 83,
+          "count": 1475,
+          "lift": 6.93983,
+          "source_candidates": [
+            {
+              "date": "1954-03-04",
+              "speaker": "柴田達夫",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02219540304/14"
+            },
+            {
+              "date": "1954-03-06",
+              "speaker": "柴田達夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"
+            },
+            {
+              "date": "1954-03-05",
+              "speaker": "柴田達夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02319540305/6"
+            }
+          ]
+        },
+        {
+          "word": "警察官",
+          "rank": 92,
+          "count": 3370,
+          "lift": 2.8007,
+          "source_candidates": [
+            {
+              "date": "1954-03-06",
+              "speaker": "柴田達夫",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/101904720X02419540306/2"
+            },
+            {
+              "date": "1954-11-27",
+              "speaker": "市川誠",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101905289X04819541127/39"
+            },
+            {
+              "date": "1954-02-04",
+              "speaker": "田中栄一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X00219540204/22"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・警察法（制定時条文）",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/01919540608162.htm",
+          "kind": "background"
+        },
+        {
+          "label": "警察庁・警察制度の変遷",
+          "url": "https://www.npa.go.jp/about/overview/sikumi.html",
+          "kind": "background"
+        },
+        {
+          "label": "警察白書・警察法",
+          "url": "https://www.npa.go.jp/hakusyo/h16/hakusho/h16/html/F2102000.html",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "警察": "警察",
+        "自治": "自治",
+        "警察法": "警察法",
+        "公安委員会": "公安委員会",
+        "国家公安委員会": "国家公安委員会",
+        "警察官": "警察官"
+      }
+    },
+    {
+      "title": "造船疑獄と指揮権、行政は捜査に介入できるのか",
+      "body": "戦後の海運・造船業の再建では計画造船や融資、利子補給など国の政策支援が行われた。政治と産業界の関係が深くなるなか、1954年には船会社や造船業界から政界への資金提供をめぐる疑獄が表面化した。検察庁の捜査は与党自由党の幹事長だった佐藤栄作らにも及んだ。\n\n4月、犬養健法務大臣は検察庁法14条に基づく指揮権を発動し、佐藤の逮捕許諾請求を見送らせた。法務大臣は個々の事件については検事総長を通じてのみ指揮できる仕組みだが、この権限を政治家に関する捜査で使ったことに大きな反発が起きた。4月23日の参議院本会議で社会党の菊川孝夫は、これを行政権の不当な介入と批判した。検事の捜査の独立性、政権の説明責任、汚職をめぐる行政と政治の関係が争われた。年末には吉田内閣が退陣する。",
+      "ranked_words": [
+        {
+          "word": "造船",
+          "rank": 6,
+          "count": 4602,
+          "lift": 8.43258,
+          "source_candidates": [
+            {
+              "date": "1954-04-16",
+              "speaker": "堂森芳夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X03519540416/27"
+            },
+            {
+              "date": "1954-05-12",
+              "speaker": "竹谷源太郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X04719540512/13"
+            },
+            {
+              "date": "1954-03-25",
+              "speaker": "石井光次郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101915266X00219540325/11"
+            }
+          ]
+        },
+        {
+          "word": "自由党",
+          "rank": 19,
+          "count": 5795,
+          "lift": 3.778621
+        },
+        {
+          "word": "疑獄",
+          "rank": 49,
+          "count": 1442,
+          "lift": 12.616391,
+          "source_candidates": [
+            {
+              "date": "1954-04-16",
+              "speaker": "堂森芳夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X03519540416/27"
+            },
+            {
+              "date": "1954-12-03",
+              "speaker": "今澄勇",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102005261X00219541203/58"
+            },
+            {
+              "date": "1954-02-24",
+              "speaker": "春日一幸",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X01219540224/44"
+            }
+          ]
+        },
+        {
+          "word": "汚職",
+          "rank": 51,
+          "count": 2035,
+          "lift": 6.763531,
+          "source_candidates": [
+            {
+              "date": "1954-04-09",
+              "speaker": "戸叶武",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X03119540409/7"
+            },
+            {
+              "date": "1954-04-07",
+              "speaker": "亀田得治",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X03019540407/7"
+            },
+            {
+              "date": "1954-04-24",
+              "speaker": "鈴木茂三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X04119540424/13"
+            }
+          ]
+        },
+        {
+          "word": "指揮権",
+          "rank": 52,
+          "count": 1457,
+          "lift": 11.588389,
+          "source_candidates": [
+            {
+              "date": "1954-12-01",
+              "speaker": "猪俣浩三",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102005254X00219541201/27"
+            },
+            {
+              "date": "1954-09-11",
+              "speaker": "高橋禎一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X06819540911/96"
+            },
+            {
+              "date": "1954-09-24",
+              "speaker": "高橋禎一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X07319540924/33"
+            }
+          ]
+        },
+        {
+          "word": "船会社",
+          "rank": 56,
+          "count": 1343,
+          "lift": 11.940704,
+          "source_candidates": [
+            {
+              "date": "1954-03-26",
+              "speaker": "一松政二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101913830X01719540326/52"
+            },
+            {
+              "date": "1954-04-02",
+              "speaker": "岡田修一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101904103X02219540402/182"
+            },
+            {
+              "date": "1954-03-01",
+              "speaker": "岡田修一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101914103X01019540301/39"
+            }
+          ]
+        },
+        {
+          "word": "検事",
+          "rank": 63,
+          "count": 2550,
+          "lift": 4.265503,
+          "source_candidates": [
+            {
+              "date": "1954-08-03",
+              "speaker": "天野武一",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101905233X00719540803/4"
+            },
+            {
+              "date": "1954-09-07",
+              "speaker": "河野一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101904103X04519540907/36"
+            },
+            {
+              "date": "1954-03-11",
+              "speaker": "猪俣浩三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X01719540311/8"
+            }
+          ]
+        },
+        {
+          "word": "検察庁",
+          "rank": 66,
+          "count": 2761,
+          "lift": 3.872024,
+          "source_candidates": [
+            {
+              "date": "1954-09-11",
+              "speaker": "小原直",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X06819540911/113"
+            },
+            {
+              "date": "1954-04-24",
+              "speaker": "高橋禎一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X04419540424/12"
+            },
+            {
+              "date": "1954-09-16",
+              "speaker": "小原直",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101915206X00419540916/3"
+            }
+          ]
+        },
+        {
+          "word": "指揮",
+          "rank": 90,
+          "count": 2469,
+          "lift": 3.55208,
+          "source_candidates": [
+            {
+              "date": "1954-05-14",
+              "speaker": "加藤陽三",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101914889X03419540514/7"
+            },
+            {
+              "date": "1954-06-01",
+              "speaker": "斎藤昇",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/101914720X04819540601/484"
+            },
+            {
+              "date": "1954-09-24",
+              "speaker": "小原直",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X07319540924/71"
+            }
+          ]
+        },
+        {
+          "word": "検事総長",
+          "rank": 95,
+          "count": 1114,
+          "lift": 8.998102,
+          "source_candidates": [
+            {
+              "date": "1954-02-25",
+              "speaker": "犬養健",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101905206X01119540225/55"
+            },
+            {
+              "date": "1954-10-11",
+              "speaker": "柴田義男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101904103X05319541011/215"
+            },
+            {
+              "date": "1954-09-18",
+              "speaker": "棚橋小虎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/101915206X00619540918/35"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・指揮権発動に対する討論（4月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101915254X03819540423&spkNum=43",
+          "kind": "related_record"
+        },
+        {
+          "label": "1954年5月28日の国会会議録",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101914720X04619540528",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "造船": "造船",
+        "船会社": "船会社",
+        "疑獄": "疑獄",
+        "検察庁": "検察庁",
+        "自由党": "自由党",
+        "指揮権": "指揮権",
+        "検事総長": "検事総長",
+        "指揮": "指揮",
+        "検事": "検事",
+        "汚職": "汚職"
+      }
+    },
+    {
+      "title": "外貨不足と一兆円予算、経済を引き締める",
+      "body": "朝鮮戦争による特需で経済は回復したが、戦争休戦後は特需収入の減少が懸念された。日本は必要な原材料や食糧を輸入する一方、海外への輸出で十分な外貨を稼がなければならない。1954年度は大蔵省を中心に歳出を抑える一兆円規模の緊縮予算が組まれ、国内の需要を抑えて国際収支を改善しようとした。\n\n8月4日の参議院通商産業委員会で小笠原三九郎大蔵相は、想定していた特需収入が減れば輸入をさらに圧縮する可能性もある、と説明した。当初の想定は7億1千万ドルだった。輸入に使える資金が少なければ、小麦や肥料など生活と生産に欠かせない物資への影響も避けられない。財政の緊縮と経費の節約が、企業と国民生活にどのような負担をもたらすかもまた問題だった。",
+      "ranked_words": [
+        {
+          "word": "外貨",
+          "rank": 9,
+          "count": 4863,
+          "lift": 6.06426,
+          "source_candidates": [
+            {
+              "date": "1954-11-11",
+              "speaker": "堀江薫雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101914629X00719541111/7"
+            },
+            {
+              "date": "1954-04-06",
+              "speaker": "愛知揆一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101914793X02819540406/17"
+            },
+            {
+              "date": "1954-02-26",
+              "speaker": "牛場信彦",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101914793X01419540226/66"
+            }
+          ]
+        },
+        {
+          "word": "食糧",
+          "rank": 11,
+          "count": 8901,
+          "lift": 3.115318,
+          "source_candidates": [
+            {
+              "date": "1954-01-29",
+              "speaker": "佐竹新市",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X00719540129/21"
+            },
+            {
+              "date": "1954-04-16",
+              "speaker": "森荘三郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/101914103X02219540416/2"
+            },
+            {
+              "date": "1954-06-14",
+              "speaker": "前谷重夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101914988X05319540614/39"
+            }
+          ]
+        },
+        {
+          "word": "緊縮",
+          "rank": 13,
+          "count": 2256,
+          "lift": 22.399044,
+          "source_candidates": [
+            {
+              "date": "1954-02-25",
+              "speaker": "鈴木武雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101915261X00319540225/4"
+            },
+            {
+              "date": "1954-02-12",
+              "speaker": "湯河元威",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101905262X00119540212/31"
+            },
+            {
+              "date": "1954-03-18",
+              "speaker": "廣瀬久忠",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X02019540318/9"
+            }
+          ]
+        },
+        {
+          "word": "輸出",
+          "rank": 22,
+          "count": 10978,
+          "lift": 2.276123,
+          "source_candidates": [
+            {
+              "date": "1954-09-07",
+              "speaker": "石原武夫",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/101914073X00319540907/2"
+            },
+            {
+              "date": "1954-09-07",
+              "speaker": "愛知揆一",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/101914793X00619540907/2"
+            },
+            {
+              "date": "1954-04-14",
+              "speaker": "三井弘三",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/101904803X00619540414/4"
+            }
+          ]
+        },
+        {
+          "word": "大蔵省",
+          "rank": 26,
+          "count": 11351,
+          "lift": 2.178985,
+          "source_candidates": [
+            {
+              "date": "1954-11-11",
+              "speaker": "羽田武嗣郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101914988X01819541111/111"
+            },
+            {
+              "date": "1954-06-30",
+              "speaker": "赤木正雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101914149X00119540630/11"
+            },
+            {
+              "date": "1954-09-02",
+              "speaker": "井谷正吉",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101905004X00719540902/90"
+            }
+          ]
+        },
+        {
+          "word": "節約",
+          "rank": 35,
+          "count": 3324,
+          "lift": 4.727694,
+          "source_candidates": [
+            {
+              "date": "1954-03-11",
+              "speaker": "田中重五",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101904806X00219540311/4"
+            },
+            {
+              "date": "1954-07-01",
+              "speaker": "渡部伍良",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101904988X06019540701/7"
+            },
+            {
+              "date": "1954-12-02",
+              "speaker": "森永貞一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102005261X00119541202/7"
+            }
+          ]
+        },
+        {
+          "word": "輸入",
+          "rank": 57,
+          "count": 10467,
+          "lift": 1.868292,
+          "source_candidates": [
+            {
+              "date": "1954-03-15",
+              "speaker": "北島武雄",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101914629X01819540315/11"
+            },
+            {
+              "date": "1954-02-09",
+              "speaker": "愛知揆一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/101904073X00219540209/3"
+            },
+            {
+              "date": "1954-04-06",
+              "speaker": "愛知揆一",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101914793X02819540406/17"
+            }
+          ]
+        },
+        {
+          "word": "肥料",
+          "rank": 67,
+          "count": 3218,
+          "lift": 3.377866,
+          "source_candidates": [
+            {
+              "date": "1954-05-30",
+              "speaker": "片柳眞吉",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X05419540530/33"
+            },
+            {
+              "date": "1954-05-29",
+              "speaker": "河野謙三",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101914988X04619540529/8"
+            },
+            {
+              "date": "1954-05-18",
+              "speaker": "金子與重郎",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101914988X03719540518/2"
+            }
+          ]
+        },
+        {
+          "word": "ドル",
+          "rank": 76,
+          "count": 7327,
+          "lift": 1.981188,
+          "source_candidates": [
+            {
+              "date": "1954-02-23",
+              "speaker": "松尾金藏",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/101904073X00519540223/2"
+            },
+            {
+              "date": "1954-09-07",
+              "speaker": "板垣修",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/101914793X00619540907/4"
+            },
+            {
+              "date": "1954-02-19",
+              "speaker": "愛知揆一",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101904073X00419540219/2"
+            }
+          ]
+        },
+        {
+          "word": "緊縮予算",
+          "rank": 82,
+          "count": 901,
+          "lift": 17.894548,
+          "source_candidates": [
+            {
+              "date": "1954-03-18",
+              "speaker": "廣瀬久忠",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X02019540318/9"
+            },
+            {
+              "date": "1954-02-20",
+              "speaker": "松原喜之次",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/101905261X01619540220/59"
+            },
+            {
+              "date": "1954-02-19",
+              "speaker": "小笠原三九郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/101904629X01019540219/40"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院通商産業委員会・外貨予算（8月4日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101914793X00519540804&spkNum=80",
+          "kind": "related_record"
+        },
+        {
+          "label": "1955年4月30日の国会会議録（前年の経済政策）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102215254X01219550430&spkNum=4",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "食糧": "食糧",
+        "輸入": "輸入",
+        "輸出": "輸出",
+        "外貨": "外貨",
+        "大蔵省": "大蔵省",
+        "緊縮予算": "緊縮予算",
+        "ドル": "ドル",
+        "肥料": "肥料",
+        "緊縮": "緊縮",
+        "節約": "節約"
+      }
+    },
+    {
+      "title": "教育の政治的中立をめぐる対立",
+      "body": "社会の冷戦対立は学校にも及んだ。政府側は一部の教育活動を偏向教育として問題視し、日本教職員組合（日教組）などの活動と教員の政治教育をどのように扱うかを議論した。教育が特定の立場に偏向することを防ぐという目的と、教員の活動や教育の自由を制限する懸念とが対立した。\n\n1954年には教育の政治的中立の確保に関する法律と、教育公務員特例法の改正が成立した。文部行政と地方の教育委員会との関係も重要になる。政治と学校の間にどのような境界を設けるかという争点は翌年の教科書論争、1956年の教育委員任命制への変更にもつながった。",
+      "ranked_words": [
+        {
+          "word": "偏向",
+          "rank": 12,
+          "count": 2299,
+          "lift": 22.596214,
+          "source_candidates": [
+            {
+              "date": "1954-03-12",
+              "speaker": "松平忠久",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X01619540312/15"
+            },
+            {
+              "date": "1954-03-26",
+              "speaker": "原田憲",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X02719540326/16"
+            },
+            {
+              "date": "1954-05-14",
+              "speaker": "剱木亨弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X04619540514/32"
+            }
+          ]
+        },
+        {
+          "word": "日教組",
+          "rank": 16,
+          "count": 2977,
+          "lift": 10.220995,
+          "source_candidates": [
+            {
+              "date": "1954-03-13",
+              "speaker": "滝川幸辰",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101905118X00119540313/70"
+            },
+            {
+              "date": "1954-12-05",
+              "speaker": "大達茂雄",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/102015261X00319541205/219"
+            },
+            {
+              "date": "1954-03-18",
+              "speaker": "大達茂雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X02019540318/37"
+            }
+          ]
+        },
+        {
+          "word": "偏向教育",
+          "rank": 24,
+          "count": 1426,
+          "lift": 36.072121,
+          "source_candidates": [
+            {
+              "date": "1954-03-12",
+              "speaker": "松平忠久",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X01619540312/15"
+            },
+            {
+              "date": "1954-04-16",
+              "speaker": "荒木正三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101915115X02219540416/78"
+            },
+            {
+              "date": "1954-05-14",
+              "speaker": "剱木亨弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X04619540514/32"
+            }
+          ]
+        },
+        {
+          "word": "政治的",
+          "rank": 54,
+          "count": 5643,
+          "lift": 2.514848
+        },
+        {
+          "word": "教育委員会",
+          "rank": 81,
+          "count": 4186,
+          "lift": 2.595847,
+          "source_candidates": [
+            {
+              "date": "1954-02-15",
+              "speaker": "辻原弘市",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X00419540215/2"
+            },
+            {
+              "date": "1954-05-26",
+              "speaker": "加瀬完",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101915254X05119540526/9"
+            },
+            {
+              "date": "1954-03-12",
+              "speaker": "森荘三郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101914105X00719540312/2"
+            }
+          ]
+        },
+        {
+          "word": "文部",
+          "rank": 84,
+          "count": 4793,
+          "lift": 2.395197,
+          "source_candidates": [
+            {
+              "date": "1954-02-17",
+              "speaker": "小林進",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X00519540217/54"
+            },
+            {
+              "date": "1954-03-20",
+              "speaker": "勝間田清一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101905254X02219540320/5"
+            },
+            {
+              "date": "1954-05-21",
+              "speaker": "川崎秀二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101905115X03219540521/57"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "1954年4月28日の国会会議録",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?current=5&minId=101915115X03119540428",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "偏向教育": "偏向教育",
+        "日教組": "日教組",
+        "偏向": "偏向",
+        "政治的": "政治的",
+        "文部": "文部",
+        "教育委員会": "教育委員会"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "二十八",
+      "rank": 8,
+      "count": 3106,
+      "lift": 13.249571
+    },
+    {
+      "word": "組合",
+      "rank": 14,
+      "count": 12223,
+      "lift": 2.429707
+    },
+    {
+      "word": "おつ",
+      "rank": 15,
+      "count": 7670,
+      "lift": 3.290483
+    },
+    {
+      "word": "解釈",
+      "rank": 17,
+      "count": 12139,
+      "lift": 2.369184
+    },
+    {
+      "word": "上告",
+      "rank": 20,
+      "count": 2150,
+      "lift": 16.091537
+    },
+    {
+      "word": "再評価",
+      "rank": 21,
+      "count": 2880,
+      "lift": 8.45091
+    },
+    {
+      "word": "買い",
+      "rank": 23,
+      "count": 2744,
+      "lift": 8.118891
+    },
+    {
+      "word": "農林",
+      "rank": 25,
+      "count": 13423,
+      "lift": 2.044386
+    },
+    {
+      "word": "入場税",
+      "rank": 29,
+      "count": 2337,
+      "lift": 9.273828
+    },
+    {
+      "word": "緒方",
+      "rank": 30,
+      "count": 2094,
+      "lift": 10.76363
+    },
+    {
+      "word": "会社",
+      "rank": 31,
+      "count": 18416,
+      "lift": 1.754699
+    },
+    {
+      "word": "整理",
+      "rank": 33,
+      "count": 10723,
+      "lift": 2.129229
+    },
+    {
+      "word": "建て前",
+      "rank": 34,
+      "count": 7240,
+      "lift": 2.602081
+    },
+    {
+      "word": "処置",
+      "rank": 37,
+      "count": 6768,
+      "lift": 2.579028
+    },
+    {
+      "word": "裁判所",
+      "rank": 38,
+      "count": 8479,
+      "lift": 2.277218
+    },
+    {
+      "word": "硫安",
+      "rank": 39,
+      "count": 2716,
+      "lift": 5.663709
+    },
+    {
+      "word": "外遊",
+      "rank": 40,
+      "count": 1387,
+      "lift": 18.461637
+    },
+    {
+      "word": "国家",
+      "rank": 42,
+      "count": 12385,
+      "lift": 1.885515
+    },
+    {
+      "word": "砂糖",
+      "rank": 43,
+      "count": 2870,
+      "lift": 4.973904
+    },
+    {
+      "word": "修正",
+      "rank": 44,
+      "count": 7721,
+      "lift": 2.291179
+    },
+    {
+      "word": "譲与",
+      "rank": 45,
+      "count": 2200,
+      "lift": 6.66631
+    },
+    {
+      "word": "農林省",
+      "rank": 46,
+      "count": 6932,
+      "lift": 2.392834
+    },
+    {
+      "word": "折衝",
+      "rank": 47,
+      "count": 5036,
+      "lift": 2.852056
+    },
+    {
+      "word": "犬養",
+      "rank": 48,
+      "count": 1477,
+      "lift": 12.025968
+    },
+    {
+      "word": "小麦",
+      "rank": 50,
+      "count": 2399,
+      "lift": 5.467304
+    },
+    {
+      "word": "開発銀行",
+      "rank": 53,
+      "count": 2387,
+      "lift": 5.218329
+    },
+    {
+      "word": "割り当て",
+      "rank": 55,
+      "count": 3536,
+      "lift": 3.456041
+    },
+    {
+      "word": "立法",
+      "rank": 58,
+      "count": 7438,
+      "lift": 2.129058
+    },
+    {
+      "word": "最高裁判所",
+      "rank": 59,
+      "count": 2634,
+      "lift": 4.324763
+    },
+    {
+      "word": "酪農",
+      "rank": 61,
+      "count": 2573,
+      "lift": 4.33737
+    },
+    {
+      "word": "はつ",
+      "rank": 62,
+      "count": 19577,
+      "lift": 1.525249
+    },
+    {
+      "word": "根本",
+      "rank": 64,
+      "count": 4216,
+      "lift": 2.79785
+    },
+    {
+      "word": "重油",
+      "rank": 65,
+      "count": 2191,
+      "lift": 4.906912
+    },
+    {
+      "word": "銀行",
+      "rank": 68,
+      "count": 9824,
+      "lift": 1.843887
+    },
+    {
+      "word": "協同組合",
+      "rank": 69,
+      "count": 3033,
+      "lift": 3.527891
+    },
+    {
+      "word": "ピケ",
+      "rank": 70,
+      "count": 1479,
+      "lift": 8.090846
+    },
+    {
+      "word": "損害",
+      "rank": 71,
+      "count": 3870,
+      "lift": 2.87562
+    },
+    {
+      "word": "黄変米",
+      "rank": 72,
+      "count": 1951,
+      "lift": 5.267983
+    },
+    {
+      "word": "希望",
+      "rank": 73,
+      "count": 8729,
+      "lift": 1.885114
+    },
+    {
+      "word": "増産",
+      "rank": 74,
+      "count": 2857,
+      "lift": 3.495181
+    },
+    {
+      "word": "買い付け",
+      "rank": 75,
+      "count": 1472,
+      "lift": 7.172015
+    },
+    {
+      "word": "査定",
+      "rank": 77,
+      "count": 3168,
+      "lift": 3.147125
+    },
+    {
+      "word": "最高",
+      "rank": 78,
+      "count": 5953,
+      "lift": 2.165136
+    },
+    {
+      "word": "食糧庁",
+      "rank": 79,
+      "count": 2206,
+      "lift": 4.306689
+    },
+    {
+      "word": "制限",
+      "rank": 80,
+      "count": 8290,
+      "lift": 1.883998
+    },
+    {
+      "word": "麻袋",
+      "rank": 85,
+      "count": 1103,
+      "lift": 11.297559
+    },
+    {
+      "word": "たか",
+      "rank": 86,
+      "count": 1385,
+      "lift": 7.263978
+    },
+    {
+      "word": "教唆",
+      "rank": 87,
+      "count": 1279,
+      "lift": 7.982436
+    },
+    {
+      "word": "利子補給",
+      "rank": 89,
+      "count": 2005,
+      "lift": 4.384698
+    },
+    {
+      "word": "譲与税",
+      "rank": 91,
+      "count": 1431,
+      "lift": 6.365575
+    },
+    {
+      "word": "木村",
+      "rank": 93,
+      "count": 2050,
+      "lift": 4.155895
+    },
+    {
+      "word": "逮捕",
+      "rank": 94,
+      "count": 2874,
+      "lift": 3.079121
+    },
+    {
+      "word": "分業",
+      "rank": 96,
+      "count": 1382,
+      "lift": 6.424689
+    },
+    {
+      "word": "水爆",
+      "rank": 98,
+      "count": 1100,
+      "lift": 8.766992
+    },
+    {
+      "word": "待命",
+      "rank": 99,
+      "count": 1113,
+      "lift": 8.515652
+    },
+    {
+      "word": "ビルマ",
+      "rank": 100,
+      "count": 1441,
+      "lift": 5.765504
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 44,
+    "remaining": 56
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}

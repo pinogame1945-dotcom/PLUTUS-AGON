@@ -1,1 +1,1666 @@
-{"year":1955,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"保守合同、地方財政と経済再建","summary":"鳩山が最上位。地方の財政難、農産物・貿易、対外関係が並んだ。","period":{"from":"1955-01-01","until":"1955-12-31"},"source_rank_count":100,"themes":[{"title":"政党と鳩山政権","body":"自由党と日本民主党の合同によって自由民主党が成立した。鳩山内閣のもと日ソ交渉も進み、国内政治の枠組みと戦後外交の再編が重なった。","ranked_words":[{"word":"鳩山","rank":1,"count":5071,"lift":15.985438,"source_candidates":[{"date":"1955-12-05","speaker":"河野密","count":37,"url":"https://kokkai.ndl.go.jp/txt/102305254X00419551205/25"},{"date":"1955-01-23","speaker":"河上丈太郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/102105254X00819550123/13"},{"date":"1955-01-24","speaker":"長正路","count":28,"url":"https://kokkai.ndl.go.jp/txt/102105254X00919550124/48"}]},{"word":"交渉","rank":14,"count":9165,"lift":2.312422,"source_candidates":[{"date":"1955-07-22","speaker":"北島武雄","count":38,"url":"https://kokkai.ndl.go.jp/txt/102214461X03019550722/2"},{"date":"1955-07-12","speaker":"北島武雄","count":31,"url":"https://kokkai.ndl.go.jp/txt/102214629X02719550712/15"},{"date":"1955-07-15","speaker":"北島武雄","count":27,"url":"https://kokkai.ndl.go.jp/txt/102204629X03319550715/80"}]},{"word":"鳩山内閣","rank":17,"count":2204,"lift":8.971552,"source_candidates":[{"date":"1955-01-23","speaker":"河上丈太郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/102105254X00819550123/13"},{"date":"1955-04-06","speaker":"大橋武夫","count":13,"url":"https://kokkai.ndl.go.jp/txt/102203968X00319550406/282"},{"date":"1955-12-05","speaker":"河野密","count":13,"url":"https://kokkai.ndl.go.jp/txt/102305254X00419551205/25"}]},{"word":"重光","rank":41,"count":1249,"lift":10.944844,"source_candidates":[{"date":"1955-12-16","speaker":"穗積七郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/102305254X01119551216/15"},{"date":"1955-04-28","speaker":"小滝彬","count":21,"url":"https://kokkai.ndl.go.jp/txt/102215254X01119550428/19"},{"date":"1955-04-27","speaker":"野溝勝","count":13,"url":"https://kokkai.ndl.go.jp/txt/102215254X01019550427/18"}]},{"word":"国交","rank":62,"count":2003,"lift":4.246741,"source_candidates":[{"date":"1955-05-27","speaker":"曾禰益","count":19,"url":"https://kokkai.ndl.go.jp/txt/102215254X01619550527/20"},{"date":"1955-05-26","speaker":"大橋武夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/102205254X01919550526/33"},{"date":"1955-01-23","speaker":"津島壽一","count":15,"url":"https://kokkai.ndl.go.jp/txt/102115254X00619550123/3"}]},{"word":"日ソ","rank":88,"count":1820,"lift":3.639894,"source_candidates":[{"date":"1955-05-26","speaker":"松本七郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/102205254X01919550526/40"},{"date":"1955-05-27","speaker":"梶原茂嘉","count":19,"url":"https://kokkai.ndl.go.jp/txt/102215254X01619550527/10"},{"date":"1955-03-24","speaker":"福田篤泰","count":13,"url":"https://kokkai.ndl.go.jp/txt/102205254X00519550324/4"}]},{"word":"自由党","rank":90,"count":2905,"lift":2.585571,"source_candidates":[{"date":"1955-07-14","speaker":"橋本登美三郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/102214816X01219550714/20"},{"date":"1955-06-08","speaker":"綱島正興","count":10,"url":"https://kokkai.ndl.go.jp/txt/102205007X02219550608/1"},{"date":"1955-01-23","speaker":"森崎隆","count":9,"url":"https://kokkai.ndl.go.jp/txt/102115254X00619550123/19"}]},{"word":"ソ連","rank":99,"count":3654,"lift":2.210162,"source_candidates":[{"date":"1955-06-17","speaker":"園田直","count":20,"url":"https://kokkai.ndl.go.jp/txt/102203933X00519550617/3"},{"date":"1955-01-23","speaker":"津島壽一","count":18,"url":"https://kokkai.ndl.go.jp/txt/102115254X00619550123/3"},{"date":"1955-12-16","speaker":"江崎真澄","count":17,"url":"https://kokkai.ndl.go.jp/txt/102305254X01119551216/13"}]}],"sources":[{"label":"国立公文書館・高度成長の時代へ 年表","url":"https://www.archives.go.jp/exhibition/digital/high-growth/history.html","kind":"background"},{"label":"国会会議録・「鳩山」の代表発言候補（1955-12-05 河野密）","url":"https://kokkai.ndl.go.jp/txt/102305254X00419551205/25","kind":"related_record"},{"label":"国会会議録・「交渉」の代表発言候補（1955-07-22 北島武雄）","url":"https://kokkai.ndl.go.jp/txt/102214461X03019550722/2","kind":"related_record"}]},{"title":"地方財政の赤字","body":"市町村の合併を進める政策と並行して、地方の赤字や財源不足が問題となった。自治体が行政サービスを担うための規模と財源という、今につながる論点である。","ranked_words":[{"word":"赤字","rank":5,"count":8952,"lift":3.095008,"source_candidates":[{"date":"1955-06-16","speaker":"三好重夫","count":38,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"},{"date":"1955-11-07","speaker":"後藤博","count":33,"url":"https://kokkai.ndl.go.jp/txt/102204768X00319551107/2"},{"date":"1955-06-09","speaker":"滝井義高","count":32,"url":"https://kokkai.ndl.go.jp/txt/102205254X02619550609/35"}]},{"word":"地方財政","rank":6,"count":6487,"lift":3.865721,"source_candidates":[{"date":"1955-06-16","speaker":"三好重夫","count":52,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"},{"date":"1955-12-15","speaker":"松岡平市","count":33,"url":"https://kokkai.ndl.go.jp/txt/102315254X00719551215/60"},{"date":"1955-07-22","speaker":"荻田保","count":30,"url":"https://kokkai.ndl.go.jp/txt/102214720X02419550722/4"}]},{"word":"地方","rank":9,"count":22544,"lift":1.698693,"source_candidates":[{"date":"1955-06-16","speaker":"三好重夫","count":91,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"},{"date":"1955-07-22","speaker":"荻田保","count":51,"url":"https://kokkai.ndl.go.jp/txt/102214720X02419550722/4"},{"date":"1955-05-16","speaker":"二階堂進","count":49,"url":"https://kokkai.ndl.go.jp/txt/102204149X00819550516/8"}]},{"word":"補助金","rank":12,"count":6847,"lift":2.771081,"source_candidates":[{"date":"1955-07-19","speaker":"村上孝太郎","count":107,"url":"https://kokkai.ndl.go.jp/txt/102214629X02919550719/8"},{"date":"1955-07-22","speaker":"村上孝太郎","count":38,"url":"https://kokkai.ndl.go.jp/txt/102214616X00119550722/4"},{"date":"1955-07-30","speaker":"青木一男","count":32,"url":"https://kokkai.ndl.go.jp/txt/102215254X04319550730/141"}]},{"word":"自治","rank":26,"count":5736,"lift":2.725521,"source_candidates":[{"date":"1955-07-14","speaker":"山崎巖","count":25,"url":"https://kokkai.ndl.go.jp/txt/102204720X04019550714/2"},{"date":"1955-06-20","speaker":"高橋進太郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/102215254X02519550620/7"},{"date":"1955-07-18","speaker":"後藤博","count":16,"url":"https://kokkai.ndl.go.jp/txt/102204720X04319550718/281"}]},{"word":"自治庁","rank":54,"count":4690,"lift":2.402095,"source_candidates":[{"date":"1955-07-18","speaker":"後藤博","count":16,"url":"https://kokkai.ndl.go.jp/txt/102204720X04319550718/281"},{"date":"1955-12-10","speaker":"後藤博","count":14,"url":"https://kokkai.ndl.go.jp/txt/102314720X00519551210/3"},{"date":"1955-06-08","speaker":"門司亮","count":11,"url":"https://kokkai.ndl.go.jp/txt/102204720X01619550608/79"}]},{"word":"町村合併","rank":57,"count":1337,"lift":7.269153,"source_candidates":[{"date":"1955-07-29","speaker":"石村幸作","count":15,"url":"https://kokkai.ndl.go.jp/txt/102215254X04219550729/16"},{"date":"1955-03-31","speaker":"石村幸作","count":13,"url":"https://kokkai.ndl.go.jp/txt/102204720X00419550331/124"},{"date":"1955-05-20","speaker":"久保等","count":13,"url":"https://kokkai.ndl.go.jp/txt/102214816X00519550520/49"}]},{"word":"合併","rank":63,"count":3614,"lift":2.629146,"source_candidates":[{"date":"1955-03-31","speaker":"水谷登免吉","count":43,"url":"https://kokkai.ndl.go.jp/txt/102204720X00419550331/4"},{"date":"1955-07-29","speaker":"石村幸作","count":35,"url":"https://kokkai.ndl.go.jp/txt/102215254X04219550729/16"},{"date":"1955-05-26","speaker":"小林与三次","count":33,"url":"https://kokkai.ndl.go.jp/txt/102214720X00719550526/2"}]},{"word":"起債","rank":64,"count":2136,"lift":3.905013,"source_candidates":[{"date":"1955-07-18","speaker":"門司亮","count":26,"url":"https://kokkai.ndl.go.jp/txt/102204720X04319550718/170"},{"date":"1955-05-20","speaker":"後藤博","count":17,"url":"https://kokkai.ndl.go.jp/txt/102204720X00919550520/41"},{"date":"1955-10-14","speaker":"後藤博","count":16,"url":"https://kokkai.ndl.go.jp/txt/102214720X00819551014/107"}]},{"word":"財政計画","rank":66,"count":2167,"lift":3.777693,"source_candidates":[{"date":"1955-06-16","speaker":"三好重夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"},{"date":"1955-05-20","speaker":"林虎雄","count":19,"url":"https://kokkai.ndl.go.jp/txt/102205262X00219550520/68"},{"date":"1955-05-26","speaker":"友末洋治","count":17,"url":"https://kokkai.ndl.go.jp/txt/102204720X01119550526/3"}]},{"word":"地方道路","rank":81,"count":894,"lift":9.209271,"source_candidates":[{"date":"1955-05-17","speaker":"塩崎潤","count":27,"url":"https://kokkai.ndl.go.jp/txt/102214629X00619550517/6"},{"date":"1955-07-30","speaker":"青木一男","count":18,"url":"https://kokkai.ndl.go.jp/txt/102215254X04319550730/63"},{"date":"1955-07-25","speaker":"加藤高藏","count":14,"url":"https://kokkai.ndl.go.jp/txt/102205254X04619550725/54"}]}],"sources":[{"label":"国会会議録・「赤字」の代表発言候補（1955-06-16 三好重夫）","url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/15","kind":"related_record"}]},{"title":"米価と輸入農産物","body":"食糧供給と国内農業保護を両立しながら、米国の余剰農産物の受入れや貿易が議論された。輸入と国内生産のバランスはその後の農政にも続く課題となった。","ranked_words":[{"word":"農林","rank":7,"count":11387,"lift":2.52275,"source_candidates":[{"date":"1955-05-19","speaker":"安田善一郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/102215007X00819550519/112"},{"date":"1955-11-30","speaker":"谷垣專一","count":22,"url":"https://kokkai.ndl.go.jp/txt/102305007X00119551130/10"},{"date":"1955-07-13","speaker":"足鹿覺","count":21,"url":"https://kokkai.ndl.go.jp/txt/102205007X03919550713/2"}]},{"word":"米価","rank":13,"count":3970,"lift":4.256173,"source_candidates":[{"date":"1955-06-22","speaker":"棚橋小虎","count":36,"url":"https://kokkai.ndl.go.jp/txt/102215254X02619550622/18"},{"date":"1955-07-06","speaker":"石田宥全","count":36,"url":"https://kokkai.ndl.go.jp/txt/102205007X03519550706/108"},{"date":"1955-06-28","speaker":"足立篤郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/102205254X03419550628/9"}]},{"word":"余剰","rank":21,"count":1991,"lift":9.247084,"source_candidates":[{"date":"1955-07-22","speaker":"木村禧八郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"},{"date":"1955-06-24","speaker":"三橋八次郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/102215254X02719550624/5"},{"date":"1955-06-11","speaker":"松本七郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"}]},{"word":"余剰農産物","rank":29,"count":1621,"lift":10.727223,"source_candidates":[{"date":"1955-06-24","speaker":"三橋八次郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/102215254X02719550624/5"},{"date":"1955-06-11","speaker":"松本七郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"},{"date":"1955-07-22","speaker":"木村禧八郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"}]},{"word":"外貨","rank":36,"count":2533,"lift":4.372845,"source_candidates":[{"date":"1955-06-21","speaker":"大堀弘","count":20,"url":"https://kokkai.ndl.go.jp/txt/102205252X01119550621/40"},{"date":"1955-06-09","speaker":"新沢寧","count":17,"url":"https://kokkai.ndl.go.jp/txt/102215007X01619550609/2"},{"date":"1955-07-22","speaker":"木村禧八郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"}]},{"word":"農産物","rank":38,"count":2831,"lift":3.818458,"source_candidates":[{"date":"1955-06-10","speaker":"佐藤清一郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/102215254X02219550610/7"},{"date":"1955-07-22","speaker":"木村禧八郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"},{"date":"1955-06-11","speaker":"松本七郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"}]},{"word":"農林省","rank":42,"count":4971,"lift":2.478254,"source_candidates":[{"date":"1955-07-19","speaker":"小峰保榮","count":17,"url":"https://kokkai.ndl.go.jp/txt/102204103X02619550719/2"},{"date":"1955-10-19","speaker":"田口長治郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/102205050X00319551019/17"},{"date":"1955-06-09","speaker":"安田善一郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/102215007X01619550609/25"}]},{"word":"貿易","rank":45,"count":5741,"lift":2.271862,"source_candidates":[{"date":"1955-06-06","speaker":"堀越禎三","count":40,"url":"https://kokkai.ndl.go.jp/txt/102205252X00719550606/2"},{"date":"1955-04-28","speaker":"田中伊三次","count":35,"url":"https://kokkai.ndl.go.jp/txt/102205254X01419550428/3"},{"date":"1955-07-19","speaker":"浜野恭平","count":35,"url":"https://kokkai.ndl.go.jp/txt/102214816X01319550719/106"}]},{"word":"集荷","rank":69,"count":1228,"lift":6.783624,"source_candidates":[{"date":"1955-05-17","speaker":"清井正","count":30,"url":"https://kokkai.ndl.go.jp/txt/102215007X00719550517/8"},{"date":"1955-05-31","speaker":"清井正","count":22,"url":"https://kokkai.ndl.go.jp/txt/102215007X01319550531/86"},{"date":"1955-05-12","speaker":"清井正","count":16,"url":"https://kokkai.ndl.go.jp/txt/102205007X01119550512/2"}]},{"word":"輸出入","rank":78,"count":1422,"lift":4.87434,"source_candidates":[{"date":"1955-07-28","speaker":"三輪貞治","count":20,"url":"https://kokkai.ndl.go.jp/txt/102214461X03519550728/285"},{"date":"1955-07-21","speaker":"野崎一郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/102214461X02919550721/13"},{"date":"1955-07-29","speaker":"三輪貞治","count":12,"url":"https://kokkai.ndl.go.jp/txt/102215254X04219550729/64"}]},{"word":"食糧","rank":80,"count":4329,"lift":2.149735,"source_candidates":[{"date":"1955-05-20","speaker":"楠見義男","count":27,"url":"https://kokkai.ndl.go.jp/txt/102205262X00219550520/82"},{"date":"1955-04-30","speaker":"西村彰一","count":26,"url":"https://kokkai.ndl.go.jp/txt/102205254X01519550430/37"},{"date":"1955-05-19","speaker":"安田善一郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/102215007X00819550519/112"}]}],"sources":[{"label":"国会会議録・「農林」の代表発言候補（1955-05-19 安田善一郎）","url":"https://kokkai.ndl.go.jp/txt/102215007X00819550519/112","kind":"related_record"},{"label":"国会会議録・「米価」の代表発言候補（1955-06-22 棚橋小虎）","url":"https://kokkai.ndl.go.jp/txt/102215254X02619550622/18","kind":"related_record"}]},{"title":"防衛と科学技術","body":"防衛費の分担と自衛隊の整備に加え、原子力平和利用の研究が浮上した。1955年に原子力基本法が制定された。科学技術の利用と国際関係が絡む転機である。","ranked_words":[{"word":"防衛","rank":37,"count":9966,"lift":1.84742,"source_candidates":[{"date":"1955-06-03","speaker":"石原周夫","count":53,"url":"https://kokkai.ndl.go.jp/txt/102205266X00119550603/16"},{"date":"1955-06-28","speaker":"石原周夫","count":52,"url":"https://kokkai.ndl.go.jp/txt/102215272X00119550628/7"},{"date":"1955-06-16","speaker":"島恭彦","count":38,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/48"}]},{"word":"軍人","rank":43,"count":2183,"lift":4.715866,"source_candidates":[{"date":"1955-07-07","speaker":"眞崎勝次","count":30,"url":"https://kokkai.ndl.go.jp/txt/102204889X03619550707/17"},{"date":"1955-06-25","speaker":"下川儀太郎","count":27,"url":"https://kokkai.ndl.go.jp/txt/102205254X03319550625/9"},{"date":"1955-07-27","speaker":"新谷寅三郎","count":26,"url":"https://kokkai.ndl.go.jp/txt/102215254X04119550727/36"}]},{"word":"防衛分担金","rank":44,"count":1222,"lift":10.938841,"source_candidates":[{"date":"1955-06-16","speaker":"島恭彦","count":12,"url":"https://kokkai.ndl.go.jp/txt/102215262X00119550616/48"},{"date":"1955-03-28","speaker":"野田卯一","count":8,"url":"https://kokkai.ndl.go.jp/txt/102205261X00419550328/315"},{"date":"1955-07-15","speaker":"下川儀太郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/102204889X04119550715/12"}]},{"word":"濃縮","rank":68,"count":1247,"lift":6.922922,"source_candidates":[{"date":"1955-06-13","speaker":"藤岡由夫","count":44,"url":"https://kokkai.ndl.go.jp/txt/102213968X00919550613/2"},{"date":"1955-05-25","speaker":"藤岡由夫","count":31,"url":"https://kokkai.ndl.go.jp/txt/102203968X00919550525/90"},{"date":"1955-05-17","speaker":"駒形作次","count":16,"url":"https://kokkai.ndl.go.jp/txt/102204480X00119550517/2"}]},{"word":"国防","rank":73,"count":2285,"lift":3.267272,"source_candidates":[{"date":"1955-07-25","speaker":"佐藤功","count":51,"url":"https://kokkai.ndl.go.jp/txt/102204914X00119550725/6"},{"date":"1955-06-03","speaker":"植竹春彦","count":27,"url":"https://kokkai.ndl.go.jp/txt/102215254X01919550603/7"},{"date":"1955-06-27","speaker":"森三樹二","count":26,"url":"https://kokkai.ndl.go.jp/txt/102204889X02819550627/208"}]},{"word":"調達庁","rank":82,"count":2122,"lift":3.293496,"source_candidates":[{"date":"1955-01-24","speaker":"福島慎太郎","count":18,"url":"https://kokkai.ndl.go.jp/txt/102114889X00319550124/33"},{"date":"1955-03-29","speaker":"福島慎太郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/102204889X00319550329/28"},{"date":"1955-03-31","speaker":"福島慎太郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/102204889X00419550331/9"}]},{"word":"研究","rank":85,"count":12360,"lift":1.515311,"source_candidates":[{"date":"1955-08-18","speaker":"大政正隆","count":55,"url":"https://kokkai.ndl.go.jp/txt/102215007X00219550818/10"},{"date":"1955-12-15","speaker":"中曽根康弘","count":38,"url":"https://kokkai.ndl.go.jp/txt/102314461X00519551215/4"},{"date":"1955-12-13","speaker":"中曽根康弘","count":30,"url":"https://kokkai.ndl.go.jp/txt/102303913X00419551213/2"}]},{"word":"飛行場","rank":95,"count":1963,"lift":3.260592,"source_candidates":[{"date":"1955-06-17","speaker":"福島慎太郎","count":31,"url":"https://kokkai.ndl.go.jp/txt/102214889X01419550617/97"},{"date":"1955-07-14","speaker":"藤戸翼","count":28,"url":"https://kokkai.ndl.go.jp/txt/102214889X02619550714/13"},{"date":"1955-09-21","speaker":"野本品吉","count":26,"url":"https://kokkai.ndl.go.jp/txt/102214889X00319550921/2"}]},{"word":"濃縮ウラン","rank":98,"count":863,"lift":8.184239,"source_candidates":[{"date":"1955-06-13","speaker":"藤岡由夫","count":40,"url":"https://kokkai.ndl.go.jp/txt/102213968X00919550613/2"},{"date":"1955-05-25","speaker":"藤岡由夫","count":31,"url":"https://kokkai.ndl.go.jp/txt/102203968X00919550525/90"},{"date":"1955-05-17","speaker":"駒形作次","count":15,"url":"https://kokkai.ndl.go.jp/txt/102204480X00119550517/2"}]}],"sources":[{"label":"国立公文書館・高度成長の時代へ 年表","url":"https://www.archives.go.jp/exhibition/digital/high-growth/history.html","kind":"background"},{"label":"国会会議録・「防衛」の代表発言候補（1955-06-03 石原周夫）","url":"https://kokkai.ndl.go.jp/txt/102205266X00119550603/16","kind":"related_record"},{"label":"国会会議録・「軍人」の代表発言候補（1955-07-07 眞崎勝次）","url":"https://kokkai.ndl.go.jp/txt/102204889X03619550707/17","kind":"related_record"}]}],"remaining_review_words":[{"word":"移民","rank":2,"count":3763,"lift":20.659507,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"予算","rank":3,"count":36666,"lift":1.86502,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"教科書","rank":4,"count":4714,"lift":6.017883,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"重油","rank":8,"count":2814,"lift":9.508734,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵","rank":10,"count":8394,"lift":2.533684,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"分担金","rank":11,"count":1794,"lift":14.74451,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"処置","rank":15,"count":5634,"lift":3.11551,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"箇年計画","rank":16,"count":4804,"lift":3.526755,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"恩給","rank":18,"count":3951,"lift":4.071382,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"売春","rank":19,"count":2067,"lift":8.893783,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"拡張","rank":20,"count":2487,"lift":6.616228,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"失業","rank":22,"count":3503,"lift":4.296263,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"会社","rank":23,"count":13443,"lift":1.857236,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"暫定予算","rank":24,"count":2026,"lift":7.999999,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"財政","rank":25,"count":19197,"lift":1.635554,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"修正","rank":27,"count":6071,"lift":2.611412,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"協定","rank":28,"count":9198,"lift":2.081777,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"資金","rank":30,"count":14604,"lift":1.736602,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"折衝","rank":31,"count":3864,"lift":3.161322,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"予約","rank":32,"count":1544,"lift":9.123478,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"失業対策","rank":33,"count":1847,"lift":6.862547,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"希望","rank":34,"count":6933,"lift":2.174634,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"節約","rank":35,"count":2347,"lift":4.755354,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"石炭","rank":39,"count":5359,"lift":2.398756,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":40,"count":7410,"lift":2.051236,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"失業者","rank":46,"count":2090,"lift":4.882106,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"暫定","rank":47,"count":2757,"lift":3.699266,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態度","rank":48,"count":6415,"lift":2.144847,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"輸出","rank":49,"count":6932,"lift":2.069264,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"調達","rank":50,"count":3663,"lift":2.930619,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"割り当て","rank":51,"count":2664,"lift":3.747772,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"建て前","rank":52,"count":4749,"lift":2.454684,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"砂糖","rank":53,"count":1951,"lift":4.789537,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"組合","rank":55,"count":6986,"lift":1.991563,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再建","rank":56,"count":4670,"lift":2.366519,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"二十八","rank":58,"count":1340,"lift":7.239799,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"採択","rank":59,"count":2631,"lift":3.394784,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"査定","rank":60,"count":2479,"lift":3.55623,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"根本","rank":61,"count":3102,"lift":2.969534,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"根本的","rank":65,"count":3880,"lift":2.49309,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"増産","rank":67,"count":2147,"lift":3.779433,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"経費","rank":70,"count":7829,"lift":1.776867,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"健康保険","rank":71,"count":1762,"lift":4.244085,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"賠償","rank":72,"count":2757,"lift":2.888203,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"注意","rank":74,"count":4286,"lift":2.218233,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"経審","rank":75,"count":1006,"lift":8.121257,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"結核","rank":76,"count":1663,"lift":4.174806,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中共","rank":77,"count":2927,"lift":2.665384,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"原案","rank":79,"count":3378,"lift":2.448791,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"数量","rank":83,"count":2640,"lift":2.812803,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"少年院","rank":84,"count":1127,"lift":6.369928,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"解釈","rank":86,"count":6496,"lift":1.816129,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"言明","rank":87,"count":1754,"lift":3.780184,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"森永","rank":89,"count":821,"lift":9.969612,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"紫雲","rank":91,"count":651,"lift":15.591301,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"町村","rank":92,"count":1170,"lift":5.631737,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"処方","rank":93,"count":931,"lift":7.401342,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"本予算","rank":94,"count":1041,"lift":6.284343,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"金額","rank":96,"count":5895,"lift":1.823573,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"話し合い","rank":97,"count":4791,"lift":1.969781,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"けい肺","rank":100,"count":935,"lift":7.148678,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":39,"remaining":61}}
+{
+  "year": 1955,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "保守合同、地方財政と経済再建",
+  "summary": "鳩山・移民・予算・教科書が上位。保守合同と日ソ交渉の始まり、自治体の赤字、農業・海外移住、原子力研究をたどる。",
+  "period": {
+    "from": "1955-01-01",
+    "until": "1955-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "保守合同と社会党統一、55年体制の出発",
+      "body": "前年末に吉田内閣が退陣し、鳩山一郎が首相に就任した。1955年2月の総選挙では日本民主党と自由党がそれぞれ議席を得たが、単独で衆議院の過半数を占める政党はなかった。分裂していた社会党は10月に再統一し、これに対抗する形で11月には日本民主党・自由党による保守合同が行われ、自由民主党が発足した。第3次鳩山内閣は新党を基盤に政権を運営することとなる。\n\n外交でも変化がある。独立回復時に平和条約へ署名しなかったソ連との戦争状態を終わらせ、国交を回復するため、6月からロンドンで日ソの交渉が始まった。重光葵外相らの下で、領土や抑留者の帰還が重要な課題となった。翌年に国交回復が実現するが、この年は国内の政党再編と新しい外交方針の始動が重なった。",
+      "ranked_words": [
+        {
+          "word": "鳩山",
+          "rank": 1,
+          "count": 5071,
+          "lift": 15.985438,
+          "source_candidates": [
+            {
+              "date": "1955-12-05",
+              "speaker": "河野密",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/102305254X00419551205/25"
+            },
+            {
+              "date": "1955-01-23",
+              "speaker": "河上丈太郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/102105254X00819550123/13"
+            },
+            {
+              "date": "1955-01-24",
+              "speaker": "長正路",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/102105254X00919550124/48"
+            }
+          ]
+        },
+        {
+          "word": "交渉",
+          "rank": 14,
+          "count": 9165,
+          "lift": 2.312422,
+          "source_candidates": [
+            {
+              "date": "1955-07-22",
+              "speaker": "北島武雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102214461X03019550722/2"
+            },
+            {
+              "date": "1955-07-12",
+              "speaker": "北島武雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102214629X02719550712/15"
+            },
+            {
+              "date": "1955-07-15",
+              "speaker": "北島武雄",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102204629X03319550715/80"
+            }
+          ]
+        },
+        {
+          "word": "鳩山内閣",
+          "rank": 17,
+          "count": 2204,
+          "lift": 8.971552,
+          "source_candidates": [
+            {
+              "date": "1955-01-23",
+              "speaker": "河上丈太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102105254X00819550123/13"
+            },
+            {
+              "date": "1955-04-06",
+              "speaker": "大橋武夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102203968X00319550406/282"
+            },
+            {
+              "date": "1955-12-05",
+              "speaker": "河野密",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102305254X00419551205/25"
+            }
+          ]
+        },
+        {
+          "word": "重光",
+          "rank": 41,
+          "count": 1249,
+          "lift": 10.944844,
+          "source_candidates": [
+            {
+              "date": "1955-12-16",
+              "speaker": "穗積七郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102305254X01119551216/15"
+            },
+            {
+              "date": "1955-04-28",
+              "speaker": "小滝彬",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X01119550428/19"
+            },
+            {
+              "date": "1955-04-27",
+              "speaker": "野溝勝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X01019550427/18"
+            }
+          ]
+        },
+        {
+          "word": "国交",
+          "rank": 62,
+          "count": 2003,
+          "lift": 4.246741,
+          "source_candidates": [
+            {
+              "date": "1955-05-27",
+              "speaker": "曾禰益",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X01619550527/20"
+            },
+            {
+              "date": "1955-05-26",
+              "speaker": "大橋武夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X01919550526/33"
+            },
+            {
+              "date": "1955-01-23",
+              "speaker": "津島壽一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102115254X00619550123/3"
+            }
+          ]
+        },
+        {
+          "word": "日ソ",
+          "rank": 88,
+          "count": 1820,
+          "lift": 3.639894,
+          "source_candidates": [
+            {
+              "date": "1955-05-26",
+              "speaker": "松本七郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X01919550526/40"
+            },
+            {
+              "date": "1955-05-27",
+              "speaker": "梶原茂嘉",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X01619550527/10"
+            },
+            {
+              "date": "1955-03-24",
+              "speaker": "福田篤泰",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X00519550324/4"
+            }
+          ]
+        },
+        {
+          "word": "自由党",
+          "rank": 90,
+          "count": 2905,
+          "lift": 2.585571,
+          "source_candidates": [
+            {
+              "date": "1955-07-14",
+              "speaker": "橋本登美三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102214816X01219550714/20"
+            },
+            {
+              "date": "1955-06-08",
+              "speaker": "綱島正興",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102205007X02219550608/1"
+            },
+            {
+              "date": "1955-01-23",
+              "speaker": "森崎隆",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102115254X00619550123/19"
+            }
+          ]
+        },
+        {
+          "word": "ソ連",
+          "rank": 99,
+          "count": 3654,
+          "lift": 2.210162,
+          "source_candidates": [
+            {
+              "date": "1955-06-17",
+              "speaker": "園田直",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102203933X00519550617/3"
+            },
+            {
+              "date": "1955-01-23",
+              "speaker": "津島壽一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102115254X00619550123/3"
+            },
+            {
+              "date": "1955-12-16",
+              "speaker": "江崎真澄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102305254X01119551216/13"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・55年体制の成立",
+          "url": "https://www.ndl.go.jp/modern/cha6",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・高度成長の時代へ 年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「鳩山」の代表発言候補（1955-12-05 河野密）",
+          "url": "https://kokkai.ndl.go.jp/txt/102305254X00419551205/25",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「交渉」の代表発言候補（1955-07-22 北島武雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/102214461X03019550722/2",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "鳩山": "鳩山",
+        "自由党": "自由党",
+        "鳩山内閣": "鳩山内閣",
+        "ソ連": "ソ連",
+        "国交": "国交",
+        "日ソ": "日ソ",
+        "交渉": "交渉",
+        "重光": "重光"
+      }
+    },
+    {
+      "title": "自治体の赤字と昭和の大合併",
+      "body": "戦後の自治体には教育、警察、福祉など多くの行政事務が割り当てられたが、税収だけで必要な予算を賄えない地域も多かった。1954年に地方交付税制度が始まった後も地方財政の赤字は深刻で、地方の行政を維持するための補助金や借金、国の財政計画をどう見直すかが議論された。\n\n6月15日の衆議院地方行政委員会では、政府側から1953年度の赤字団体が1,724に達したと説明があった。府県の約8割、市の約7割、町村の約2割が赤字という状況だった。自治庁は自治体の規模や財政を再編する政策を進め、1953年の町村合併促進法を背景に町村合併が加速した。合併によって職員や行政施設を集約する一方、新しい自治体では学校・地方道路などの整備費も必要になる。さらに12月には地方財政再建促進特別措置法が制定され、起債や財政再建計画を通じて赤字の解消を図った。自治の実現には、継続して行政サービスを提供できる財源が必要だった。",
+      "ranked_words": [
+        {
+          "word": "予算",
+          "rank": 3,
+          "count": 36666,
+          "lift": 1.86502
+        },
+        {
+          "word": "赤字",
+          "rank": 5,
+          "count": 8952,
+          "lift": 3.095008,
+          "source_candidates": [
+            {
+              "date": "1955-06-16",
+              "speaker": "三好重夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"
+            },
+            {
+              "date": "1955-11-07",
+              "speaker": "後藤博",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102204768X00319551107/2"
+            },
+            {
+              "date": "1955-06-09",
+              "speaker": "滝井義高",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X02619550609/35"
+            }
+          ]
+        },
+        {
+          "word": "地方財政",
+          "rank": 6,
+          "count": 6487,
+          "lift": 3.865721,
+          "source_candidates": [
+            {
+              "date": "1955-06-16",
+              "speaker": "三好重夫",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"
+            },
+            {
+              "date": "1955-12-15",
+              "speaker": "松岡平市",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102315254X00719551215/60"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "荻田保",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102214720X02419550722/4"
+            }
+          ]
+        },
+        {
+          "word": "地方",
+          "rank": 9,
+          "count": 22544,
+          "lift": 1.698693,
+          "source_candidates": [
+            {
+              "date": "1955-06-16",
+              "speaker": "三好重夫",
+              "count": 91,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "荻田保",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/102214720X02419550722/4"
+            },
+            {
+              "date": "1955-05-16",
+              "speaker": "二階堂進",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/102204149X00819550516/8"
+            }
+          ]
+        },
+        {
+          "word": "補助金",
+          "rank": 12,
+          "count": 6847,
+          "lift": 2.771081,
+          "source_candidates": [
+            {
+              "date": "1955-07-19",
+              "speaker": "村上孝太郎",
+              "count": 107,
+              "url": "https://kokkai.ndl.go.jp/txt/102214629X02919550719/8"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "村上孝太郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102214616X00119550722/4"
+            },
+            {
+              "date": "1955-07-30",
+              "speaker": "青木一男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X04319550730/141"
+            }
+          ]
+        },
+        {
+          "word": "自治",
+          "rank": 26,
+          "count": 5736,
+          "lift": 2.725521,
+          "source_candidates": [
+            {
+              "date": "1955-07-14",
+              "speaker": "山崎巖",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X04019550714/2"
+            },
+            {
+              "date": "1955-06-20",
+              "speaker": "高橋進太郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X02519550620/7"
+            },
+            {
+              "date": "1955-07-18",
+              "speaker": "後藤博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X04319550718/281"
+            }
+          ]
+        },
+        {
+          "word": "自治庁",
+          "rank": 54,
+          "count": 4690,
+          "lift": 2.402095,
+          "source_candidates": [
+            {
+              "date": "1955-07-18",
+              "speaker": "後藤博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X04319550718/281"
+            },
+            {
+              "date": "1955-12-10",
+              "speaker": "後藤博",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102314720X00519551210/3"
+            },
+            {
+              "date": "1955-06-08",
+              "speaker": "門司亮",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X01619550608/79"
+            }
+          ]
+        },
+        {
+          "word": "町村合併",
+          "rank": 57,
+          "count": 1337,
+          "lift": 7.269153,
+          "source_candidates": [
+            {
+              "date": "1955-07-29",
+              "speaker": "石村幸作",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X04219550729/16"
+            },
+            {
+              "date": "1955-03-31",
+              "speaker": "石村幸作",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X00419550331/124"
+            },
+            {
+              "date": "1955-05-20",
+              "speaker": "久保等",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102214816X00519550520/49"
+            }
+          ]
+        },
+        {
+          "word": "合併",
+          "rank": 63,
+          "count": 3614,
+          "lift": 2.629146,
+          "source_candidates": [
+            {
+              "date": "1955-03-31",
+              "speaker": "水谷登免吉",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X00419550331/4"
+            },
+            {
+              "date": "1955-07-29",
+              "speaker": "石村幸作",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X04219550729/16"
+            },
+            {
+              "date": "1955-05-26",
+              "speaker": "小林与三次",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102214720X00719550526/2"
+            }
+          ]
+        },
+        {
+          "word": "起債",
+          "rank": 64,
+          "count": 2136,
+          "lift": 3.905013,
+          "source_candidates": [
+            {
+              "date": "1955-07-18",
+              "speaker": "門司亮",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X04319550718/170"
+            },
+            {
+              "date": "1955-05-20",
+              "speaker": "後藤博",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X00919550520/41"
+            },
+            {
+              "date": "1955-10-14",
+              "speaker": "後藤博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102214720X00819551014/107"
+            }
+          ]
+        },
+        {
+          "word": "財政計画",
+          "rank": 66,
+          "count": 2167,
+          "lift": 3.777693,
+          "source_candidates": [
+            {
+              "date": "1955-06-16",
+              "speaker": "三好重夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/15"
+            },
+            {
+              "date": "1955-05-20",
+              "speaker": "林虎雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102205262X00219550520/68"
+            },
+            {
+              "date": "1955-05-26",
+              "speaker": "友末洋治",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102204720X01119550526/3"
+            }
+          ]
+        },
+        {
+          "word": "地方道路",
+          "rank": 81,
+          "count": 894,
+          "lift": 9.209271,
+          "source_candidates": [
+            {
+              "date": "1955-05-17",
+              "speaker": "塩崎潤",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102214629X00619550517/6"
+            },
+            {
+              "date": "1955-07-30",
+              "speaker": "青木一男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X04319550730/63"
+            },
+            {
+              "date": "1955-07-25",
+              "speaker": "加藤高藏",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X04619550725/54"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院地方行政委員会・赤字団体の状況（6月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102204720X02119550615&spkNum=22",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院・地方財政再建促進特別措置法",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/02319551229195.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「赤字」の代表発言候補（1955-06-16 三好重夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/15",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "予算": "予算",
+        "地方財政": "地方財政",
+        "赤字": "赤字",
+        "地方": "地方",
+        "補助金": "補助金",
+        "財政計画": "財政計画",
+        "自治庁": "自治庁",
+        "町村合併": "町村合併",
+        "合併": "合併",
+        "地方道路": "地方道路",
+        "起債": "起債",
+        "自治": "自治"
+      }
+    },
+    {
+      "title": "コメの生産者価格と、米国の余剰農産物",
+      "body": "1950年代半ばには、農林行政の中心的課題が戦後の食糧不足への対処から、生産者の所得や農産物価格の維持へと移りつつあった。政府は米を買い入れる米価を定めており、値段が低ければ農家の所得を圧迫し、高ければ消費者や政府の費用に影響する。5月26日の参議院農林水産委員会では河野一郎農林相が、この年の産米の買入れ目標を2,350万石として予約を進めると説明した。集荷の確保は政府と生産者の双方にとって重要だった。\n\n同時に、米国で過剰となった余剰農産物を日本に供給する協定が締結された。小麦などの農産物を受け入れれば、食糧供給や外貨負担の点で利点がある一方、国内の生産者への影響を考えなければならない。農林省には国内生産の振興と輸出入を通じた食料確保を両立する役割があった。貿易政策のなかで米価や食糧供給が扱われるようになったこともこの年の特徴である。",
+      "ranked_words": [
+        {
+          "word": "農林",
+          "rank": 7,
+          "count": 11387,
+          "lift": 2.52275,
+          "source_candidates": [
+            {
+              "date": "1955-05-19",
+              "speaker": "安田善一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X00819550519/112"
+            },
+            {
+              "date": "1955-11-30",
+              "speaker": "谷垣專一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102305007X00119551130/10"
+            },
+            {
+              "date": "1955-07-13",
+              "speaker": "足鹿覺",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102205007X03919550713/2"
+            }
+          ]
+        },
+        {
+          "word": "米価",
+          "rank": 13,
+          "count": 3970,
+          "lift": 4.256173,
+          "source_candidates": [
+            {
+              "date": "1955-06-22",
+              "speaker": "棚橋小虎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X02619550622/18"
+            },
+            {
+              "date": "1955-07-06",
+              "speaker": "石田宥全",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/102205007X03519550706/108"
+            },
+            {
+              "date": "1955-06-28",
+              "speaker": "足立篤郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X03419550628/9"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 28,
+          "count": 9198,
+          "lift": 2.081777
+        },
+        {
+          "word": "余剰農産物",
+          "rank": 29,
+          "count": 1621,
+          "lift": 10.727223,
+          "source_candidates": [
+            {
+              "date": "1955-06-24",
+              "speaker": "三橋八次郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X02719550624/5"
+            },
+            {
+              "date": "1955-06-11",
+              "speaker": "松本七郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "木村禧八郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"
+            }
+          ]
+        },
+        {
+          "word": "予約",
+          "rank": 32,
+          "count": 1544,
+          "lift": 9.123478
+        },
+        {
+          "word": "外貨",
+          "rank": 36,
+          "count": 2533,
+          "lift": 4.372845,
+          "source_candidates": [
+            {
+              "date": "1955-06-21",
+              "speaker": "大堀弘",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102205252X01119550621/40"
+            },
+            {
+              "date": "1955-06-09",
+              "speaker": "新沢寧",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X01619550609/2"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "木村禧八郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"
+            }
+          ]
+        },
+        {
+          "word": "農産物",
+          "rank": 38,
+          "count": 2831,
+          "lift": 3.818458,
+          "source_candidates": [
+            {
+              "date": "1955-06-10",
+              "speaker": "佐藤清一郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X02219550610/7"
+            },
+            {
+              "date": "1955-07-22",
+              "speaker": "木村禧八郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"
+            },
+            {
+              "date": "1955-06-11",
+              "speaker": "松本七郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"
+            }
+          ]
+        },
+        {
+          "word": "農林省",
+          "rank": 42,
+          "count": 4971,
+          "lift": 2.478254,
+          "source_candidates": [
+            {
+              "date": "1955-07-19",
+              "speaker": "小峰保榮",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102204103X02619550719/2"
+            },
+            {
+              "date": "1955-10-19",
+              "speaker": "田口長治郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102205050X00319551019/17"
+            },
+            {
+              "date": "1955-06-09",
+              "speaker": "安田善一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X01619550609/25"
+            }
+          ]
+        },
+        {
+          "word": "貿易",
+          "rank": 45,
+          "count": 5741,
+          "lift": 2.271862,
+          "source_candidates": [
+            {
+              "date": "1955-06-06",
+              "speaker": "堀越禎三",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/102205252X00719550606/2"
+            },
+            {
+              "date": "1955-04-28",
+              "speaker": "田中伊三次",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X01419550428/3"
+            },
+            {
+              "date": "1955-07-19",
+              "speaker": "浜野恭平",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/102214816X01319550719/106"
+            }
+          ]
+        },
+        {
+          "word": "集荷",
+          "rank": 69,
+          "count": 1228,
+          "lift": 6.783624,
+          "source_candidates": [
+            {
+              "date": "1955-05-17",
+              "speaker": "清井正",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X00719550517/8"
+            },
+            {
+              "date": "1955-05-31",
+              "speaker": "清井正",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X01319550531/86"
+            },
+            {
+              "date": "1955-05-12",
+              "speaker": "清井正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102205007X01119550512/2"
+            }
+          ]
+        },
+        {
+          "word": "輸出入",
+          "rank": 78,
+          "count": 1422,
+          "lift": 4.87434,
+          "source_candidates": [
+            {
+              "date": "1955-07-28",
+              "speaker": "三輪貞治",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102214461X03519550728/285"
+            },
+            {
+              "date": "1955-07-21",
+              "speaker": "野崎一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102214461X02919550721/13"
+            },
+            {
+              "date": "1955-07-29",
+              "speaker": "三輪貞治",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X04219550729/64"
+            }
+          ]
+        },
+        {
+          "word": "食糧",
+          "rank": 80,
+          "count": 4329,
+          "lift": 2.149735,
+          "source_candidates": [
+            {
+              "date": "1955-05-20",
+              "speaker": "楠見義男",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102205262X00219550520/82"
+            },
+            {
+              "date": "1955-04-30",
+              "speaker": "西村彰一",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102205254X01519550430/37"
+            },
+            {
+              "date": "1955-05-19",
+              "speaker": "安田善一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X00819550519/112"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院農林水産委員会・米の予約買入れ（5月26日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102215007X01119550526&spkNum=3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「農林」の代表発言候補（1955-05-19 安田善一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102215007X00819550519/112",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「米価」の代表発言候補（1955-06-22 棚橋小虎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102215254X02619550622/18",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "農林": "農林",
+        "米価": "米価",
+        "予約": "予約",
+        "集荷": "集荷",
+        "余剰農産物": "余剰農産物",
+        "協定": "協定",
+        "農産物": "農産物",
+        "食糧": "食糧",
+        "外貨": "外貨",
+        "農林省": "農林省",
+        "輸出入": "輸出入",
+        "貿易": "貿易"
+      }
+    },
+    {
+      "title": "特徴語2位の移民、海外での生活再建",
+      "body": "戦後には復員・引揚げが重なり、特に農村の人口をどのように産業へ吸収するかが課題だった。失業問題や耕地不足を背景に、海外への移民が再び政策の対象となった。1952年末には戦後初のブラジルへの集団移民が送り出され、以後、南米などへの移住を進めるための交渉や支援が議論された。\n\n6月29日の衆議院外務委員会では、政府がブラジルへの移民の実情について説明した。集団で農地を開拓する移民と、現地で雇用される移民を区別し、地域によって開拓移民の受入れ状況が異なることを報告している。移民を送り出すことには、渡航の費用、現地での定着、移住先との交渉まで含まれる。国内の失業対策と海外で生活基盤を築く政策は、別の課題を伴いながら同じ時代の人口・雇用問題に関係していた。",
+      "ranked_words": [
+        {
+          "word": "移民",
+          "rank": 2,
+          "count": 3763,
+          "lift": 20.659507
+        },
+        {
+          "word": "失業",
+          "rank": 22,
+          "count": 3503,
+          "lift": 4.296263
+        },
+        {
+          "word": "失業対策",
+          "rank": 33,
+          "count": 1847,
+          "lift": 6.862547
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院外務委員会・ブラジル移民（6月29日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102203968X02519550629",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院農林水産委員会・海外移民の経緯（3月31日）",
+          "url": "https://kokkai.ndl.go.jp/minutes/api/v1/detailPDF/img/102205007X00519550331#page=2",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "失業": "失業",
+        "移民": "移民",
+        "失業対策": "失業対策"
+      }
+    },
+    {
+      "title": "教科書の内容を誰が決めるのか",
+      "body": "1954年の教育の政治的中立をめぐる論争を受け、1955年には教科書の内容や種類、検定のあり方が大きな争点となった。この語は特徴語4位に入る。6月24日の衆議院文教委員会では、教科書の種類が多いことをどのように整理するかについての質疑が行われた。7月5日の参議院文教委員会では、学習指導要領の変更が出版会社の教科書内容に影響するため、慎重に検討するよう求める意見が出された。\n\n多様な教科書を利用できることと、学校教育で一定の水準を確保することとの調整が課題となっていた。翌年には教科書制度と地方教育行政の改編が、さらに大きな論争となる。",
+      "ranked_words": [
+        {
+          "word": "教科書",
+          "rank": 4,
+          "count": 4714,
+          "lift": 6.017883
+        },
+        {
+          "word": "会社",
+          "rank": 23,
+          "count": 13443,
+          "lift": 1.857236
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院文教委員会・教科書の種類と検定（6月24日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102205077X01919550624",
+          "kind": "related_record"
+        },
+        {
+          "label": "参議院文教委員会・学習指導要領と教科書（7月5日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102215077X01819550705",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "教科書": "教科書",
+        "会社": "会社"
+      }
+    },
+    {
+      "title": "売春防止法案と生活困窮への対処",
+      "body": "戦後の混乱と貧困を背景に、売春を取り巻く人身売買や女性の生活環境が社会問題となっていた。6月23日の衆議院法務委員会では、売春をした側と相手方をともに処罰する内容を含む法案が説明され、人身売買や女性の拘束を防ぐための規定も論じられた。法案の内容をめぐる調整は続き、翌1956年に売春防止法が成立する。",
+      "ranked_words": [
+        {
+          "word": "売春",
+          "rank": 19,
+          "count": 2067,
+          "lift": 8.893783
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院法務委員会・売春防止法案（6月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102205206X02619550623",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "売春": "売春"
+      }
+    },
+    {
+      "title": "防衛負担をめぐる交渉と原子力研究の始動",
+      "body": "自衛隊の発足後、防衛力をどの程度維持し、米軍駐留に関する防衛分担金（分担金）をいくら負担するかが課題になった。米軍用施設の整備・提供に関わる調達庁の業務や、飛行場の使用・拡張などは国の安全保障と地方住民の生活に関係した。\n\n一方、科学技術の分野では原子力の平和利用を進める動きが始まった。6月14日の参議院外務委員会では実験用原子炉への米国の技術援助と燃料の貸与に関する政府の説明があり、濃縮ウランが特徴語上位に登場する背景の一つとなっている。年末には原子力基本法が制定され、平和目的に限った研究・開発の枠組みが設けられた。新しい国際関係の下で、国防と科学技術の制度が同時に整えられていった。",
+      "ranked_words": [
+        {
+          "word": "分担金",
+          "rank": 11,
+          "count": 1794,
+          "lift": 14.74451
+        },
+        {
+          "word": "防衛",
+          "rank": 37,
+          "count": 9966,
+          "lift": 1.84742,
+          "source_candidates": [
+            {
+              "date": "1955-06-03",
+              "speaker": "石原周夫",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/102205266X00119550603/16"
+            },
+            {
+              "date": "1955-06-28",
+              "speaker": "石原周夫",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/102215272X00119550628/7"
+            },
+            {
+              "date": "1955-06-16",
+              "speaker": "島恭彦",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/48"
+            }
+          ]
+        },
+        {
+          "word": "防衛分担金",
+          "rank": 44,
+          "count": 1222,
+          "lift": 10.938841,
+          "source_candidates": [
+            {
+              "date": "1955-06-16",
+              "speaker": "島恭彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102215262X00119550616/48"
+            },
+            {
+              "date": "1955-03-28",
+              "speaker": "野田卯一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/102205261X00419550328/315"
+            },
+            {
+              "date": "1955-07-15",
+              "speaker": "下川儀太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/102204889X04119550715/12"
+            }
+          ]
+        },
+        {
+          "word": "国防",
+          "rank": 73,
+          "count": 2285,
+          "lift": 3.267272,
+          "source_candidates": [
+            {
+              "date": "1955-07-25",
+              "speaker": "佐藤功",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/102204914X00119550725/6"
+            },
+            {
+              "date": "1955-06-03",
+              "speaker": "植竹春彦",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102215254X01919550603/7"
+            },
+            {
+              "date": "1955-06-27",
+              "speaker": "森三樹二",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102204889X02819550627/208"
+            }
+          ]
+        },
+        {
+          "word": "調達庁",
+          "rank": 82,
+          "count": 2122,
+          "lift": 3.293496,
+          "source_candidates": [
+            {
+              "date": "1955-01-24",
+              "speaker": "福島慎太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102114889X00319550124/33"
+            },
+            {
+              "date": "1955-03-29",
+              "speaker": "福島慎太郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102204889X00319550329/28"
+            },
+            {
+              "date": "1955-03-31",
+              "speaker": "福島慎太郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102204889X00419550331/9"
+            }
+          ]
+        },
+        {
+          "word": "研究",
+          "rank": 85,
+          "count": 12360,
+          "lift": 1.515311,
+          "source_candidates": [
+            {
+              "date": "1955-08-18",
+              "speaker": "大政正隆",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/102215007X00219550818/10"
+            },
+            {
+              "date": "1955-12-15",
+              "speaker": "中曽根康弘",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102314461X00519551215/4"
+            },
+            {
+              "date": "1955-12-13",
+              "speaker": "中曽根康弘",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102303913X00419551213/2"
+            }
+          ]
+        },
+        {
+          "word": "飛行場",
+          "rank": 95,
+          "count": 1963,
+          "lift": 3.260592,
+          "source_candidates": [
+            {
+              "date": "1955-06-17",
+              "speaker": "福島慎太郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102214889X01419550617/97"
+            },
+            {
+              "date": "1955-07-14",
+              "speaker": "藤戸翼",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/102214889X02619550714/13"
+            },
+            {
+              "date": "1955-09-21",
+              "speaker": "野本品吉",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102214889X00319550921/2"
+            }
+          ]
+        },
+        {
+          "word": "濃縮ウラン",
+          "rank": 98,
+          "count": 863,
+          "lift": 8.184239,
+          "source_candidates": [
+            {
+              "date": "1955-06-13",
+              "speaker": "藤岡由夫",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/102213968X00919550613/2"
+            },
+            {
+              "date": "1955-05-25",
+              "speaker": "藤岡由夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102203968X00919550525/90"
+            },
+            {
+              "date": "1955-05-17",
+              "speaker": "駒形作次",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102204480X00119550517/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院外務委員会・原子力平和利用協定交渉（6月14日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102213968X01019550614",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立公文書館・高度成長の時代へ 年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「防衛」の代表発言候補（1955-06-03 石原周夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/102205266X00119550603/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「軍人」の代表発言候補（1955-07-07 眞崎勝次）",
+          "url": "https://kokkai.ndl.go.jp/txt/102204889X03619550707/17",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "防衛": "防衛",
+        "防衛分担金": "防衛分担金",
+        "分担金": "分担金",
+        "調達庁": "調達庁",
+        "飛行場": "飛行場",
+        "濃縮ウラン": "濃縮ウラン",
+        "研究": "研究",
+        "国防": "国防"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "重油",
+      "rank": 8,
+      "count": 2814,
+      "lift": 9.508734,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 10,
+      "count": 8394,
+      "lift": 2.533684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 15,
+      "count": 5634,
+      "lift": 3.11551,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "箇年計画",
+      "rank": 16,
+      "count": 4804,
+      "lift": 3.526755,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "恩給",
+      "rank": 18,
+      "count": 3951,
+      "lift": 4.071382,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拡張",
+      "rank": 20,
+      "count": 2487,
+      "lift": 6.616228,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "余剰",
+      "rank": 21,
+      "count": 1991,
+      "lift": 9.247084,
+      "source_candidates": [
+        {
+          "date": "1955-07-22",
+          "speaker": "木村禧八郎",
+          "count": 14,
+          "url": "https://kokkai.ndl.go.jp/txt/102215261X04219550722/139"
+        },
+        {
+          "date": "1955-06-24",
+          "speaker": "三橋八次郎",
+          "count": 13,
+          "url": "https://kokkai.ndl.go.jp/txt/102215254X02719550624/5"
+        },
+        {
+          "date": "1955-06-11",
+          "speaker": "松本七郎",
+          "count": 11,
+          "url": "https://kokkai.ndl.go.jp/txt/102205254X02719550611/19"
+        }
+      ]
+    },
+    {
+      "word": "暫定予算",
+      "rank": 24,
+      "count": 2026,
+      "lift": 7.999999,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政",
+      "rank": 25,
+      "count": 19197,
+      "lift": 1.635554,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "修正",
+      "rank": 27,
+      "count": 6071,
+      "lift": 2.611412,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資金",
+      "rank": 30,
+      "count": 14604,
+      "lift": 1.736602,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 31,
+      "count": 3864,
+      "lift": 3.161322,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 34,
+      "count": 6933,
+      "lift": 2.174634,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "節約",
+      "rank": 35,
+      "count": 2347,
+      "lift": 4.755354,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "石炭",
+      "rank": 39,
+      "count": 5359,
+      "lift": 2.398756,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 40,
+      "count": 7410,
+      "lift": 2.051236,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "軍人",
+      "rank": 43,
+      "count": 2183,
+      "lift": 4.715866,
+      "source_candidates": [
+        {
+          "date": "1955-07-07",
+          "speaker": "眞崎勝次",
+          "count": 30,
+          "url": "https://kokkai.ndl.go.jp/txt/102204889X03619550707/17"
+        },
+        {
+          "date": "1955-06-25",
+          "speaker": "下川儀太郎",
+          "count": 27,
+          "url": "https://kokkai.ndl.go.jp/txt/102205254X03319550625/9"
+        },
+        {
+          "date": "1955-07-27",
+          "speaker": "新谷寅三郎",
+          "count": 26,
+          "url": "https://kokkai.ndl.go.jp/txt/102215254X04119550727/36"
+        }
+      ]
+    },
+    {
+      "word": "失業者",
+      "rank": 46,
+      "count": 2090,
+      "lift": 4.882106,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暫定",
+      "rank": 47,
+      "count": 2757,
+      "lift": 3.699266,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 48,
+      "count": 6415,
+      "lift": 2.144847,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "輸出",
+      "rank": 49,
+      "count": 6932,
+      "lift": 2.069264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調達",
+      "rank": 50,
+      "count": 3663,
+      "lift": 2.930619,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "割り当て",
+      "rank": 51,
+      "count": 2664,
+      "lift": 3.747772,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 52,
+      "count": 4749,
+      "lift": 2.454684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "砂糖",
+      "rank": 53,
+      "count": 1951,
+      "lift": 4.789537,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "組合",
+      "rank": 55,
+      "count": 6986,
+      "lift": 1.991563,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再建",
+      "rank": 56,
+      "count": 4670,
+      "lift": 2.366519,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "二十八",
+      "rank": 58,
+      "count": 1340,
+      "lift": 7.239799,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "採択",
+      "rank": 59,
+      "count": 2631,
+      "lift": 3.394784,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "査定",
+      "rank": 60,
+      "count": 2479,
+      "lift": 3.55623,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本",
+      "rank": 61,
+      "count": 3102,
+      "lift": 2.969534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本的",
+      "rank": 65,
+      "count": 3880,
+      "lift": 2.49309,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増産",
+      "rank": 67,
+      "count": 2147,
+      "lift": 3.779433,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "濃縮",
+      "rank": 68,
+      "count": 1247,
+      "lift": 6.922922,
+      "source_candidates": [
+        {
+          "date": "1955-06-13",
+          "speaker": "藤岡由夫",
+          "count": 44,
+          "url": "https://kokkai.ndl.go.jp/txt/102213968X00919550613/2"
+        },
+        {
+          "date": "1955-05-25",
+          "speaker": "藤岡由夫",
+          "count": 31,
+          "url": "https://kokkai.ndl.go.jp/txt/102203968X00919550525/90"
+        },
+        {
+          "date": "1955-05-17",
+          "speaker": "駒形作次",
+          "count": 16,
+          "url": "https://kokkai.ndl.go.jp/txt/102204480X00119550517/2"
+        }
+      ]
+    },
+    {
+      "word": "経費",
+      "rank": 70,
+      "count": 7829,
+      "lift": 1.776867,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "健康保険",
+      "rank": 71,
+      "count": 1762,
+      "lift": 4.244085,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賠償",
+      "rank": 72,
+      "count": 2757,
+      "lift": 2.888203,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "注意",
+      "rank": 74,
+      "count": 4286,
+      "lift": 2.218233,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経審",
+      "rank": 75,
+      "count": 1006,
+      "lift": 8.121257,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "結核",
+      "rank": 76,
+      "count": 1663,
+      "lift": 4.174806,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中共",
+      "rank": 77,
+      "count": 2927,
+      "lift": 2.665384,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原案",
+      "rank": 79,
+      "count": 3378,
+      "lift": 2.448791,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "数量",
+      "rank": 83,
+      "count": 2640,
+      "lift": 2.812803,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "少年院",
+      "rank": 84,
+      "count": 1127,
+      "lift": 6.369928,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解釈",
+      "rank": 86,
+      "count": 6496,
+      "lift": 1.816129,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "言明",
+      "rank": 87,
+      "count": 1754,
+      "lift": 3.780184,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "森永",
+      "rank": 89,
+      "count": 821,
+      "lift": 9.969612,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "紫雲",
+      "rank": 91,
+      "count": 651,
+      "lift": 15.591301,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "町村",
+      "rank": 92,
+      "count": 1170,
+      "lift": 5.631737,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処方",
+      "rank": 93,
+      "count": 931,
+      "lift": 7.401342,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "本予算",
+      "rank": 94,
+      "count": 1041,
+      "lift": 6.284343,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金額",
+      "rank": 96,
+      "count": 5895,
+      "lift": 1.823573,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 97,
+      "count": 4791,
+      "lift": 1.969781,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "けい肺",
+      "rank": 100,
+      "count": 935,
+      "lift": 7.148678,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 46,
+    "remaining": 54
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}
