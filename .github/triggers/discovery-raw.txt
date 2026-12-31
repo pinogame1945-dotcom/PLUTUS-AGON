@@ -1,1 +1,1 @@
-Scan all 2017–2026 saved transcript artifacts
+Re-run saved archive scan with exact 2026 partial calendar cutoff
