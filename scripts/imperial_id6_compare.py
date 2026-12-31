@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Compare 20 complete same-source ID-0.5.0 and ID-0.6.0 years.
+The katakana/formula pattern is a review metric, not precision or recall.
+"""
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+
+FIRST,LAST=1890,1909
+OLD,NEW="ID-0.5.0","ID-0.6.0"
+CONTROL_GROUPS={
+    "台湾":["台湾","臺灣"],"鉄道":["鉄道","鐵道","鐡道"],"公債":["公債"],"銀行":["銀行"],"地租":["地租"],
+    "抵当":["抵当","抵當"],"抵当権":["抵当権","抵當権"],"鉱業":["鉱業","鑛業"],"鉱山":["鉱山","鑛山"],
+    "大蔵省":["大蔵省","大藏省"],"内地":["内地","內地"],"拡張":["拡張","擴張"],"奨励":["奨励","奬勵"],
+    "銭":["銭","錢"],"収入":["収入","收入","收入り","収入り"],"タバコ":["タバコ"],"煙草":["煙草"],
+    "刑法":["刑法"],"耕地整理":["耕地整理"],"鉄道財団":["鉄道財団"],"財団":["財団"],"会社":["会社"],
+    "スト":["スト"],"デモ":["デモ"],"イト":["イト"],
+}
+def read(p):return json.loads(p.read_text(encoding="utf-8"))
+def flagged(word):
+    return bool(re.fullmatch(r"[ァ-ヺー・ヽヾ]+",word) or re.search(r"(マス|マシテ|マシタ|デアル|デアリマス|ゴザイマス|リマス)(カラ|ガ|ハ)?$",word))
+def metrics(a):
+    return {k:a[k] for k in ("meetings","speech_records","analyzed_speeches","baseline_tokens","retained_words","blocked_morphemes")}|{
+        "review_flags_top50":sum(flagged(r["word"]) for r in a["top_frequent"])}
+def lookup(a,group):
+    # Read actual retained search index counts (not top-N truncation).
+    counts=a["search_watch"]
+    return {w:counts[w] for w in group if w in counts}
+def analyze():
+    years=[];review=defaultdict(dict);old_review=defaultdict(dict)
+    for year in range(FIRST,LAST+1):
+        old=read(Path("baseline")/("first" if year<1900 else "second")/f"imperial-diet-id-0.5.0-year-{year}"/"year-audit.json")
+        new=read(Path("batch")/f"imperial-diet-id-0.6.0-year-{year}"/"year-audit.json")
+        assert old["version"]==OLD and new["version"]==NEW and old["year"]==new["year"]==year
+        assert old["provenance"]["rules_blob"]=="7a1a906df447fed1f54fd2b2fe73586a650cffe9"
+        # Exactly the same immutable input manifest, not just the same year.
+        for k in ("source_run","source_artifact","source_manifest_sha256"):
+            assert old["provenance"][k]==new["provenance"][k],(year,k)
+        assert (old["meetings"],old["speech_records"])==(new["meetings"],new["speech_records"])
+        for a,r in ((old,old_review),(new,review)):
+            for row in a["top_frequent"][:40]+a["top_phrases"][:30]:
+                if flagged(row["word"]):
+                    r[row["word"]][year]=max(r[row["word"]].get(year,0),row["count"])
+        bm,am=metrics(old),metrics(new)
+        controls={}
+        for label,variants in CONTROL_GROUPS.items():
+            before=lookup(old,variants);after=lookup(new,variants)
+            if before or after:controls[label]={"before_search_counts":before,"after_search_counts":after}
+        old_top=old["top_frequent"][:20];new_top=new["top_frequent"][:20]
+        years.append({"year":year,"before":bm,"after":am,"delta":{k:am[k]-bm[k] for k in bm},
+                      "old_top":old_top,"new_top":new_top,"new_phrases":new["top_phrases"][:15],
+                      "controls":controls,"source_manifest_sha256":new["provenance"]["source_manifest_sha256"],
+                      "new_policy_blob":new["provenance"]["rules_blob"]})
+    assert len(years)==20
+    assert len({a["new_policy_blob"] for a in years})==1
+    def candidates(r):
+        return [{"word":w,"years":sorted(c),"total_occurrences_in_flagged_years":sum(c.values())}
+                    for w,c in sorted(r.items(),key=lambda kv:(-len(kv[1]),-sum(kv[1].values()),kv[0]))[:80]]
+    def combine(items):
+        return {side:{k:sum(y[side][k] for y in items) for k in items[0][side]} for side in ("before","after")}
+    total=combine(years)
+    result={"period":[FIRST,LAST],"versions":[OLD,NEW],"completed_years":[y["year"] for y in years],
+            "total":total,"decades":{"1890s":combine(years[:10]),"1900s":combine(years[10:])},"years":years,
+            "old_review_candidates":candidates(old_review),"new_review_candidates":candidates(review),
+            "note":"Same source manifests; sampled control groups are diagnostic. Searches may differ because tokenization changes. Top 50 flags are review flags, not measured errors. No publication."}
+    out=Path("batch-review");out.mkdir(exist_ok=True)
+    (out/"comparison.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    # Full source-linked audits are artifacts. Compact summaries remain in logs.
+    print("ID6_INTEGRATION_VERIFIED "+json.dumps({**result,"years":[{"year":y["year"],"before":y["before"],"after":y["after"],
+        "old_top":y["old_top"][:10],"new_top":y["new_top"][:10],"new_phrases":y["new_phrases"][:5],
+        "controls":y["controls"]} for y in years]},ensure_ascii=False),flush=True)
+
+if __name__=="__main__":analyze()
