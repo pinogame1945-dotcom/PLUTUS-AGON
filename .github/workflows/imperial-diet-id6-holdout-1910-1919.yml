@@ -1,0 +1,190 @@
+name: Imperial Diet ID-0.6.0 third-decade validation
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-id6-holdout-1910-1919.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id6-holdout-1910-1919
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      first: ${{ steps.plan.outputs.first }}
+      last: ${{ steps.plan.outputs.last }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'b9b23c59972209fa2e798da381b261bff9f1b32e'
+      - name: Preflight policy and staging tests
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python - <<'PY'
+          import tempfile
+          from pathlib import Path
+          import imperial_id6_policy as p
+          import py_compile
+          p.self_test()
+          py_compile.compile("scripts/imperial_id6_batch.py",doraise=True)
+          with tempfile.TemporaryDirectory() as d:
+              target=Path(d)/"stage"
+              p.stage_code(Path("scripts"),target,p.VERSION)
+              for n in ("trends_normalize.py","trends_metrics.py","trends_stopwords.py","benchmark_trends_metrics.py"):
+                  py_compile.compile(str(target/n),doraise=True)
+          PY
+      - name: Plan exactly one ten-year block and resolve verified archive origins
+        id: plan
+        env:
+          FIRST: '1910'
+          RAW_RUN: '53004426248'
+        run: |
+          python - <<'PY'
+          import json,os
+          first=int(os.environ["FIRST"]);raw_run=int(os.environ["RAW_RUN"])
+          assert first==1910
+          last=first+9
+          pilot={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          include=[]
+          for year in range(first,last+1):
+              run,name=pilot.get(year,(raw_run,f"imperial-diet-raw-{year}-full"))
+              include.append({"year":year,"raw_run":str(run),"raw_artifact":name})
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("matrix="+json.dumps({"include":include},separators=(",",":"))+"\n")
+              f.write(f"first={first}\nlast={last}\n")
+          PY
+      - name: Await completed verified archive artifacts if collector is still running
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,json,subprocess,time
+          repo=os.environ["GITHUB_REPOSITORY"]
+          required={53004426248:{f"imperial-diet-raw-{y}-full" for y in range(1910,1920)}}
+          for attempt in range(60):
+              missing=set()
+              for run,names in required.items():
+                  pages=subprocess.check_output(["gh","api","--paginate","--slurp",f"repos/{repo}/actions/runs/{run}/artifacts?per_page=100"],text=True)
+                  found={a["name"] for p in json.loads(pages) for a in p["artifacts"] if not a["expired"] and a["size_in_bytes"]>0}
+                  missing.update(names-found)
+              if not missing:
+                  print("All ten source archives are available",flush=True)
+                  break
+              print("Waiting for verified archive artifacts: "+", ".join(sorted(missing)),flush=True)
+              time.sleep(15)
+          else:
+              raise SystemExit("One or more source archives have not arrived; no partial decade passed off as complete")
+          PY
+  normalize:
+    needs: plan
+    name: ID-0.6.0 — ${{ matrix.year }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'b9b23c59972209fa2e798da381b261bff9f1b32e'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download verified archive without new NDL requests
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.raw_artifact }}
+          run-id: ${{ matrix.raw_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Normalize complete year using integrated ID-0.6.0
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id6_batch.py --year ${{ matrix.year }} --raw raw --output normalized --raw-run ${{ matrix.raw_run }} --raw-artifact '${{ matrix.raw_artifact }}'
+      - name: Store year research aggregate and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.6.0-year-${{ matrix.year }}
+          path: normalized/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  compare:
+    needs: [plan, normalize]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.6.0-year-*
+          path: batch
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-id-0.6.0-integrated-1890-1909
+          run-id: '53014335112'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: baseline
+      - name: Compare frozen policy across the third decade
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from collections import defaultdict
+          import json,re
+          def read(p):return json.loads(p.read_text(encoding="utf-8"))
+          def flagged(w):
+              return bool(re.fullmatch(r"[ァ-ヺー・ヽヾ]+",w) or re.search(r"(マス|マシテ|マシタ|デアル|デアリマス|ゴザイマス|リマス)(カラ|ガ|ハ)?$",w))
+          policy="897d23a766eabe4e1d3a208b4ebba593dbdbacf6"
+          baseline=read(Path("baseline/comparison.json"))
+          assert baseline["versions"]==["ID-0.5.0","ID-0.6.0"]
+          assert baseline["completed_years"]==list(range(1890,1910))
+          assert {y["new_policy_blob"] for y in baseline["years"]}=={policy}
+          years=[];review=defaultdict(dict)
+          watch="鉄道 公債 銀行 台湾 朝鮮 内地 米 米価 物価 米騒動 食糧 賃金 労働 労働者 労働組合 選挙 選挙法 普通選挙 戦争 軍事 陸軍 海軍 外交 政党 鉱業 鉱山 抵当 抵当権 タバコ デモ スト マス アル".split()
+          for year in range(1910,1920):
+              root=Path("batch")/f"imperial-diet-id-0.6.0-year-{year}"
+              a=read(root/"year-audit.json")
+              assert a["year"]==year and a["version"]=="ID-0.6.0"
+              prov=a["provenance"]
+              assert prov["rules_blob"]==policy and prov["previous_rules_blob"]=="7a1a906df447fed1f54fd2b2fe73586a650cffe9"
+              assert prov["source_run"]==53004426248 and prov["source_artifact"]==f"imperial-diet-raw-{year}-full"
+              assert a["analyzed_speeches"]+sum(a["excluded"].values())==a["speech_records"]
+              freq=a["top_frequent"];phrases=a["top_phrases"]
+              for r in freq[:40]+phrases[:30]:
+                  if flagged(r["word"]):
+                      review[r["word"]][year]=max(review[r["word"]].get(year,0),r["count"])
+              words={r[0]:r[1] for r in read(root/"public/words/index.json")}
+              months=[m.get("speech_records",0) for m in a["monthly"]]
+              years.append({"year":year,**{k:a[k] for k in ("meetings","speech_records","analyzed_speeches","baseline_tokens","blocked_morphemes","retained_words")},
+                  "review_flags_top50":sum(flagged(r["word"]) for r in freq),
+                  "peak_month_share":round(max(months,default=0)/a["speech_records"],4) if a["speech_records"] else None,
+                  "top_frequent":freq[:20],"top_phrases":phrases[:15],"retained_topic_counts":{w:words[w] for w in watch if w in words},
+                  "source_manifest_sha256":prov["source_manifest_sha256"]})
+          assert len(years)==10
+          total={k:sum(y[k] for y in years) for k in ("meetings","speech_records","analyzed_speeches","baseline_tokens","blocked_morphemes","retained_words","review_flags_top50")}
+          candidates=[{"word":w,"years":sorted(c),"total_occurrences_in_flagged_years":sum(c.values())}
+                        for w,c in sorted(review.items(),key=lambda kv:(-len(kv[1]),-sum(kv[1].values()),kv[0]))[:80]]
+          old_labels={r["word"] for r in baseline["new_review_candidates"]}
+          payload={"period":[1910,1919],"version":"ID-0.6.0","completed_years":[y["year"] for y in years],
+                   "analysis_checkout_commit":"b9b23c59972209fa2e798da381b261bff9f1b32e","policy_blob":policy,"total":total,
+                   "development_period":{"period":[1890,1909],"total":baseline["total"]["after"],
+                       "decades":{k:v["after"] for k,v in baseline["decades"].items()}},
+                   "years":years,"review_candidates":candidates,
+                   "new_review_labels":[r for r in candidates if r["word"] not in old_labels],
+                   "note":"Frozen ID-0.6.0 and dictionary. Review flags are not accuracy estimates; absent retained topic labels are not proof an issue was absent. No new NDL requests or publication."}
+          out=Path("batch-review");out.mkdir()
+          (out/"comparison.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+          print("ID6_HELDOUT_TEN_YEAR_VERIFIED "+json.dumps(payload,ensure_ascii=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.6.0-batch-1910-1919
+          path: batch-review/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
