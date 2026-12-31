@@ -84,7 +84,7 @@ def audit():
                             analyzed=part[a:b]
                             pos="+".join("/".join(t.part_of_speech()) for t in items[i:j+1])
                             ag=all_rows[label];ag["forms"][(actual,analyzed,pos)]+=1;matched.add(label)
-                            if len(ag["samples"])<10 and sum(z["year"]==year for z in ag["samples"])<2:
+                            if len(ag["samples"])<20 and sum(z["year"]==year for z in ag["samples"])<2:
                                 ag["samples"].append({"year":year,"speech_id":sid,"url":speech.get("speechURL"),
                                     "context":orig[max(0,a-9):a]+"【"+actual+"】"+orig[b:b+9],
                                     "surface":analyzed,"pos":pos})
