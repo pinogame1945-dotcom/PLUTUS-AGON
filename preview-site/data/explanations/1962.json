@@ -1,1 +1,1688 @@
-{"year":1962,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"対外経済と新産業都市、成長の地域格差","summary":"タイ・石炭・GARIOAが目立つ。戦後援助の整理から産業都市の整備まで、成長の制度が具体化した。","period":{"from":"1962-01-01","until":"1962-12-31"},"source_rank_count":100,"themes":[{"title":"戦後援助と外交","body":"占領期の米国による援助を指すGARIOA・EROAの債務処理が議題となった。対外援助の整理とアジアとの経済関係の発展が同時に議論された。","ranked_words":[{"word":"タイ","rank":1,"count":3478,"lift":13.266405,"source_candidates":[{"date":"1962-03-29","speaker":"田村幸策","count":52,"url":"https://kokkai.ndl.go.jp/txt/104003968X01919620329/24"},{"date":"1962-04-21","speaker":"堀深","count":51,"url":"https://kokkai.ndl.go.jp/txt/104013968X01619620421/7"},{"date":"1962-04-10","speaker":"小坂善太郎","count":44,"url":"https://kokkai.ndl.go.jp/txt/104013968X01119620410/4"}]},{"word":"GARIOA","rank":4,"count":2404,"lift":16.399716,"source_candidates":[{"date":"1962-04-06","speaker":"黒田寿男","count":61,"url":"https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"},{"date":"1962-03-28","speaker":"福島慎太郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/104003968X01819620328/25"},{"date":"1962-04-20","speaker":"野々村一雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"}]},{"word":"債務","rank":6,"count":5104,"lift":3.657859,"source_candidates":[{"date":"1962-03-28","speaker":"風早八十二","count":33,"url":"https://kokkai.ndl.go.jp/txt/104003968X01819620328/27"},{"date":"1962-04-06","speaker":"黒田寿男","count":31,"url":"https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"},{"date":"1962-03-20","speaker":"黒田寿男","count":30,"url":"https://kokkai.ndl.go.jp/txt/104003968X01419620320/119"}]},{"word":"EROA","rank":8,"count":1442,"lift":17.646042,"source_candidates":[{"date":"1962-03-28","speaker":"福島慎太郎","count":17,"url":"https://kokkai.ndl.go.jp/txt/104003968X01819620328/25"},{"date":"1962-08-14","speaker":"佐藤觀次郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/104105254X00519620814/11"},{"date":"1962-08-23","speaker":"広瀬秀吉","count":14,"url":"https://kokkai.ndl.go.jp/txt/104105254X00619620823/34"}]},{"word":"ドル","rank":10,"count":6517,"lift":2.534089,"source_candidates":[{"date":"1962-08-31","speaker":"北山愛郎","count":36,"url":"https://kokkai.ndl.go.jp/txt/104105254X01019620831/13"},{"date":"1962-04-19","speaker":"木村禧八郎","count":31,"url":"https://kokkai.ndl.go.jp/txt/104014629X02719620419/48"},{"date":"1962-04-20","speaker":"野々村一雄","count":26,"url":"https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"}]},{"word":"援助","rank":12,"count":6518,"lift":2.392688,"source_candidates":[{"date":"1962-04-06","speaker":"黒田寿男","count":48,"url":"https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"},{"date":"1962-04-20","speaker":"野々村一雄","count":41,"url":"https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"},{"date":"1962-03-28","speaker":"大平善梧","count":39,"url":"https://kokkai.ndl.go.jp/txt/104003968X01819620328/29"}]},{"word":"貿易","rank":27,"count":5347,"lift":2.083745,"source_candidates":[{"date":"1962-01-29","speaker":"田中伊三次","count":25,"url":"https://kokkai.ndl.go.jp/txt/104005261X00219620129/50"},{"date":"1962-08-11","speaker":"矢尾喜三郎","count":25,"url":"https://kokkai.ndl.go.jp/txt/104105254X00419620811/3"},{"date":"1962-02-15","speaker":"堀江薫雄","count":24,"url":"https://kokkai.ndl.go.jp/txt/104014629X00719620215/4"}]},{"word":"請求権","rank":28,"count":1622,"lift":4.87099,"source_candidates":[{"date":"1962-10-31","speaker":"曾禰益","count":20,"url":"https://kokkai.ndl.go.jp/txt/104113968X00119621031/99"},{"date":"1962-09-02","speaker":"宇都宮徳馬","count":14,"url":"https://kokkai.ndl.go.jp/txt/104103968X00519620902/19"},{"date":"1962-03-16","speaker":"岡田春夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/104003968X01319620316/213"}]},{"word":"無償","rank":32,"count":2026,"lift":3.75068,"source_candidates":[{"date":"1962-03-23","speaker":"上村千一郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/104005254X02719620323/27"},{"date":"1962-03-29","speaker":"木下一雄","count":24,"url":"https://kokkai.ndl.go.jp/txt/104015077X01119620329/49"},{"date":"1962-02-23","speaker":"小林信一","count":20,"url":"https://kokkai.ndl.go.jp/txt/104005254X01519620223/23"}]},{"word":"国際収支","rank":57,"count":1662,"lift":3.603954,"source_candidates":[{"date":"1962-02-13","speaker":"堀江薫雄","count":21,"url":"https://kokkai.ndl.go.jp/txt/104005262X00119620213/2"},{"date":"1962-01-19","speaker":"水田三喜男","count":12,"url":"https://kokkai.ndl.go.jp/txt/104005254X00519620119/7"},{"date":"1962-01-19","speaker":"水田三喜男","count":12,"url":"https://kokkai.ndl.go.jp/txt/104015254X00519620119/9"}]},{"word":"援助物資","rank":59,"count":821,"lift":8.261581,"source_candidates":[{"date":"1962-02-27","speaker":"池田勇人","count":10,"url":"https://kokkai.ndl.go.jp/txt/104003968X00619620227/206"},{"date":"1962-04-17","speaker":"水田三喜男","count":9,"url":"https://kokkai.ndl.go.jp/txt/104004629X03219620417/153"},{"date":"1962-02-27","speaker":"水田三喜男","count":8,"url":"https://kokkai.ndl.go.jp/txt/104005266X00819620227/193"}]}],"sources":[{"label":"国会会議録・「タイ」の代表発言候補（1962-03-29 田村幸策）","url":"https://kokkai.ndl.go.jp/txt/104003968X01919620329/24","kind":"related_record"},{"label":"国会会議録・「GARIOA」の代表発言候補（1962-04-06 黒田寿男）","url":"https://kokkai.ndl.go.jp/txt/104005254X03319620406/3","kind":"related_record"}]},{"title":"新産業都市と産炭地","body":"新産業都市建設促進法が制定され、成長の拠点を地方に整備する政策が進む。一方、石炭から石油へのエネルギー転換に伴う産炭地域の雇用問題も大きかった。","ranked_words":[{"word":"石炭","rank":3,"count":7813,"lift":3.502908,"source_candidates":[{"date":"1962-03-13","speaker":"勝間田清一","count":74,"url":"https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"},{"date":"1962-03-20","speaker":"岡田利春","count":66,"url":"https://kokkai.ndl.go.jp/txt/104014461X01319620320/3"},{"date":"1962-08-24","speaker":"中野正一","count":62,"url":"https://kokkai.ndl.go.jp/txt/104113809X00219620824/7"}]},{"word":"産業都市","rank":7,"count":1746,"lift":14.524323,"source_candidates":[{"date":"1962-02-09","speaker":"吉田法晴","count":23,"url":"https://kokkai.ndl.go.jp/txt/104015254X00819620209/15"},{"date":"1962-02-06","speaker":"藤山愛一郎","count":17,"url":"https://kokkai.ndl.go.jp/txt/104005254X00919620206/18"},{"date":"1962-02-09","speaker":"藤山愛一郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/104004461X00619620209/3"}]},{"word":"炭鉱","rank":9,"count":3871,"lift":3.705059,"source_candidates":[{"date":"1962-03-07","speaker":"東海林秋男","count":78,"url":"https://kokkai.ndl.go.jp/txt/104004589X01319620307/4"},{"date":"1962-03-13","speaker":"勝間田清一","count":42,"url":"https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"},{"date":"1962-03-08","speaker":"原茂","count":27,"url":"https://kokkai.ndl.go.jp/txt/104014410X01219620308/19"}]},{"word":"鉱業","rank":33,"count":1885,"lift":3.988868,"source_candidates":[{"date":"1962-03-13","speaker":"勝間田清一","count":31,"url":"https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"},{"date":"1962-03-20","speaker":"岡田利春","count":26,"url":"https://kokkai.ndl.go.jp/txt/104014461X01319620320/3"},{"date":"1962-03-07","speaker":"福島武雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/104004589X01319620307/8"}]},{"word":"石油","rank":38,"count":4819,"lift":2.043488,"source_candidates":[{"date":"1962-03-13","speaker":"板川正吾","count":56,"url":"https://kokkai.ndl.go.jp/txt/104005254X02319620313/5"},{"date":"1962-03-29","speaker":"三村起一","count":51,"url":"https://kokkai.ndl.go.jp/txt/104004461X02419620329/4"},{"date":"1962-03-23","speaker":"中田吉雄","count":49,"url":"https://kokkai.ndl.go.jp/txt/104015254X01319620323/21"}]},{"word":"産炭","rank":39,"count":1928,"lift":3.553877,"source_candidates":[{"date":"1962-04-05","speaker":"今井博","count":46,"url":"https://kokkai.ndl.go.jp/txt/104014461X01819620405/109"},{"date":"1962-04-18","speaker":"坂田九十百","count":23,"url":"https://kokkai.ndl.go.jp/txt/104014461X02319620418/37"},{"date":"1962-02-20","speaker":"川上為治","count":17,"url":"https://kokkai.ndl.go.jp/txt/104014461X00519620220/13"}]},{"word":"離職者","rank":45,"count":1488,"lift":4.238578,"source_candidates":[{"date":"1962-02-01","speaker":"住栄作","count":25,"url":"https://kokkai.ndl.go.jp/txt/104014410X00419620201/3"},{"date":"1962-01-30","speaker":"和田勝美","count":21,"url":"https://kokkai.ndl.go.jp/txt/104004410X00219620130/6"},{"date":"1962-08-24","speaker":"中野正一","count":18,"url":"https://kokkai.ndl.go.jp/txt/104113809X00219620824/7"}]},{"word":"工業","rank":52,"count":3528,"lift":2.242185,"source_candidates":[{"date":"1962-04-12","speaker":"水野岑","count":41,"url":"https://kokkai.ndl.go.jp/txt/104014149X02219620412/6"},{"date":"1962-04-06","speaker":"山崎善雄","count":28,"url":"https://kokkai.ndl.go.jp/txt/104004487X00519620406/2"},{"date":"1962-04-17","speaker":"水野岑","count":19,"url":"https://kokkai.ndl.go.jp/txt/104014149X02319620417/6"}]},{"word":"産炭地","rank":67,"count":1188,"lift":4.240814,"source_candidates":[{"date":"1962-02-20","speaker":"川上為治","count":15,"url":"https://kokkai.ndl.go.jp/txt/104014461X00519620220/13"},{"date":"1962-02-21","speaker":"今井博","count":13,"url":"https://kokkai.ndl.go.jp/txt/104004589X01019620221/3"},{"date":"1962-02-27","speaker":"今井博","count":12,"url":"https://kokkai.ndl.go.jp/txt/104004589X01119620227/5"}]},{"word":"都市","rank":77,"count":6210,"lift":1.645242,"source_candidates":[{"date":"1962-11-10","speaker":"高田富與","count":50,"url":"https://kokkai.ndl.go.jp/txt/104104720X01019621110/2"},{"date":"1962-02-09","speaker":"吉田法晴","count":36,"url":"https://kokkai.ndl.go.jp/txt/104015254X00819620209/15"},{"date":"1962-03-14","speaker":"大久保伝藏","count":26,"url":"https://kokkai.ndl.go.jp/txt/104004461X01819620314/13"}]},{"word":"都市建設","rank":88,"count":553,"lift":9.742595,"source_candidates":[{"date":"1962-11-10","speaker":"高田富與","count":10,"url":"https://kokkai.ndl.go.jp/txt/104104720X01019621110/2"},{"date":"1962-03-14","speaker":"齋藤壽夫","count":7,"url":"https://kokkai.ndl.go.jp/txt/104004461X01819620314/11"},{"date":"1962-02-06","speaker":"藤山愛一郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/104005254X00919620206/18"}]},{"word":"造成","rank":91,"count":1614,"lift":2.871188,"source_candidates":[{"date":"1962-04-12","speaker":"水野岑","count":73,"url":"https://kokkai.ndl.go.jp/txt/104014149X02219620412/6"},{"date":"1962-04-05","speaker":"中村梅吉","count":21,"url":"https://kokkai.ndl.go.jp/txt/104014149X02019620405/2"},{"date":"1962-04-25","speaker":"中村梅吉","count":21,"url":"https://kokkai.ndl.go.jp/txt/104004149X01919620425/2"}]}],"sources":[{"label":"国会会議録・「石炭」の代表発言候補（1962-03-13 勝間田清一）","url":"https://kokkai.ndl.go.jp/txt/104004589X01519620313/6","kind":"related_record"},{"label":"国会会議録・「産業都市」の代表発言候補（1962-02-09 吉田法晴）","url":"https://kokkai.ndl.go.jp/txt/104015254X00819620209/15","kind":"related_record"}]},{"title":"税と行政訴訟","body":"国税通則法と行政事件訴訟法が制定された。税の共通手続や行政処分を争うための裁判制度が整備され、行政の活動を法的手続で律する枠組みが強化された。","ranked_words":[{"word":"通則","rank":20,"count":983,"lift":15.665399,"source_candidates":[{"date":"1962-03-31","speaker":"村山達雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/104014629X02219620331/48"},{"date":"1962-03-23","speaker":"村山達雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"},{"date":"1962-04-02","speaker":"永末英一","count":14,"url":"https://kokkai.ndl.go.jp/txt/104014629X02319620402/217"}]},{"word":"通則法","rank":35,"count":933,"lift":9.789466,"source_candidates":[{"date":"1962-03-31","speaker":"村山達雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/104014629X02219620331/48"},{"date":"1962-03-23","speaker":"村山達雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"},{"date":"1962-03-27","speaker":"鴨田宗一","count":13,"url":"https://kokkai.ndl.go.jp/txt/104005254X02819620327/20"}]},{"word":"行政事件","rank":40,"count":746,"lift":12.588007,"source_candidates":[{"date":"1962-02-08","speaker":"濱本一夫","count":22,"url":"https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"},{"date":"1962-02-13","speaker":"浜本一夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"},{"date":"1962-03-22","speaker":"浜本一夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/104005206X01719620322/5"}]},{"word":"訴訟","rank":47,"count":3019,"lift":2.448453,"source_candidates":[{"date":"1962-02-08","speaker":"濱本一夫","count":229,"url":"https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"},{"date":"1962-02-13","speaker":"浜本一夫","count":182,"url":"https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"},{"date":"1962-03-22","speaker":"浜本一夫","count":47,"url":"https://kokkai.ndl.go.jp/txt/104005206X01719620322/5"}]},{"word":"訴願","rank":63,"count":910,"lift":6.382378,"source_candidates":[{"date":"1962-03-02","speaker":"橋本公亘","count":26,"url":"https://kokkai.ndl.go.jp/txt/104005206X01119620302/2"},{"date":"1962-02-13","speaker":"浜本一夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"},{"date":"1962-02-08","speaker":"濱本一夫","count":20,"url":"https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"}]},{"word":"執行停止","rank":87,"count":599,"lift":8.578034,"source_candidates":[{"date":"1962-02-08","speaker":"濱本一夫","count":28,"url":"https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"},{"date":"1962-02-13","speaker":"浜本一夫","count":28,"url":"https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"},{"date":"1962-03-29","speaker":"松井誠","count":14,"url":"https://kokkai.ndl.go.jp/txt/104005206X01819620329/100"}]},{"word":"国税通則法","rank":89,"count":550,"lift":9.615012,"source_candidates":[{"date":"1962-03-27","speaker":"鴨田宗一","count":12,"url":"https://kokkai.ndl.go.jp/txt/104005254X02819620327/20"},{"date":"1962-03-23","speaker":"村山達雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"},{"date":"1962-03-31","speaker":"木村禧八郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/104014629X02219620331/47"}]},{"word":"行政庁","rank":100,"count":873,"lift":4.404844,"source_candidates":[{"date":"1962-02-08","speaker":"濱本一夫","count":38,"url":"https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"},{"date":"1962-02-13","speaker":"浜本一夫","count":24,"url":"https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"},{"date":"1962-03-02","speaker":"白石健三","count":15,"url":"https://kokkai.ndl.go.jp/txt/104005206X01119620302/71"}]}],"sources":[{"label":"国会会議録・「通則」の代表発言候補（1962-03-31 村山達雄）","url":"https://kokkai.ndl.go.jp/txt/104014629X02219620331/48","kind":"related_record"}]},{"title":"農業と教育・スポーツ","body":"農業基本法を受けた農政の実施や、教科書をめぐる教育政策、東京オリンピックへの準備も国会の論点に現れた。成長を支える生活と教育の政策である。","ranked_words":[{"word":"農林","rank":19,"count":8678,"lift":1.882108,"source_candidates":[{"date":"1962-02-23","speaker":"小林誠一","count":37,"url":"https://kokkai.ndl.go.jp/txt/104015007X01019620223/8"},{"date":"1962-02-13","speaker":"大島清","count":25,"url":"https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"},{"date":"1962-08-31","speaker":"有馬輝武","count":22,"url":"https://kokkai.ndl.go.jp/txt/104104889X00919620831/96"}]},{"word":"オリンピック","rank":21,"count":2508,"lift":3.837692,"source_candidates":[{"date":"1962-08-24","speaker":"梶本保邦","count":25,"url":"https://kokkai.ndl.go.jp/txt/104113811X00419620824/12"},{"date":"1962-02-02","speaker":"鈴木俊一","count":24,"url":"https://kokkai.ndl.go.jp/txt/104013811X00219620202/5"},{"date":"1962-03-20","speaker":"佐々木秀世","count":23,"url":"https://kokkai.ndl.go.jp/txt/104004461X02019620320/85"}]},{"word":"教科書","rank":51,"count":2342,"lift":2.835081,"source_candidates":[{"date":"1962-02-23","speaker":"三木喜夫","count":50,"url":"https://kokkai.ndl.go.jp/txt/104005254X01519620223/21"},{"date":"1962-03-23","speaker":"上村千一郎","count":26,"url":"https://kokkai.ndl.go.jp/txt/104005254X02719620323/27"},{"date":"1962-03-29","speaker":"今井兼文","count":21,"url":"https://kokkai.ndl.go.jp/txt/104015077X01119620329/51"}]},{"word":"農事組合","rank":60,"count":603,"lift":14.873993,"source_candidates":[{"date":"1962-04-26","speaker":"藤野繁雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/104015007X03319620426/3"},{"date":"1962-05-02","speaker":"森八三一","count":16,"url":"https://kokkai.ndl.go.jp/txt/104015007X03619620502/31"},{"date":"1962-01-30","speaker":"坂村吉正","count":11,"url":"https://kokkai.ndl.go.jp/txt/104005007X00219620130/8"}]},{"word":"競技","rank":62,"count":1205,"lift":4.545162,"source_candidates":[{"date":"1962-08-31","speaker":"東龍太郎","count":38,"url":"https://kokkai.ndl.go.jp/txt/104113811X00519620831/41"},{"date":"1962-09-13","speaker":"津島壽一","count":36,"url":"https://kokkai.ndl.go.jp/txt/104113811X00119620913/2"},{"date":"1962-04-26","speaker":"大島鎌吉","count":22,"url":"https://kokkai.ndl.go.jp/txt/104003812X00519620426/6"}]},{"word":"機械化","rank":69,"count":1135,"lift":4.384543,"source_candidates":[{"date":"1962-02-20","speaker":"齋藤誠","count":46,"url":"https://kokkai.ndl.go.jp/txt/104015007X00819620220/8"},{"date":"1962-03-29","speaker":"近藤頼巳","count":30,"url":"https://kokkai.ndl.go.jp/txt/104005007X02619620329/77"},{"date":"1962-01-30","speaker":"中馬辰猪","count":22,"url":"https://kokkai.ndl.go.jp/txt/104005007X00219620130/2"}]},{"word":"選手","rank":76,"count":1101,"lift":4.233938,"source_candidates":[{"date":"1962-04-26","speaker":"大島鎌吉","count":32,"url":"https://kokkai.ndl.go.jp/txt/104003812X00519620426/6"},{"date":"1962-03-27","speaker":"島田喜仁","count":19,"url":"https://kokkai.ndl.go.jp/txt/104004461X02219620327/42"},{"date":"1962-07-31","speaker":"田畑政治","count":15,"url":"https://kokkai.ndl.go.jp/txt/104003812X00619620731/30"}]},{"word":"構造改善","rank":96,"count":1718,"lift":2.692234,"source_candidates":[{"date":"1962-11-12","speaker":"湯山勇","count":31,"url":"https://kokkai.ndl.go.jp/txt/104105007X01119621112/2"},{"date":"1962-02-13","speaker":"大島清","count":24,"url":"https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"},{"date":"1962-11-13","speaker":"大久保毅一","count":23,"url":"https://kokkai.ndl.go.jp/txt/104105007X01219621113/10"}]},{"word":"農民","rank":98,"count":3017,"lift":1.991673,"source_candidates":[{"date":"1962-11-13","speaker":"宮原幸雄","count":25,"url":"https://kokkai.ndl.go.jp/txt/104105007X01219621113/6"},{"date":"1962-02-13","speaker":"大島清","count":22,"url":"https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"},{"date":"1962-02-22","speaker":"淡谷悠藏","count":18,"url":"https://kokkai.ndl.go.jp/txt/104005268X00419620222/39"}]},{"word":"農業基本法","rank":99,"count":927,"lift":4.176989,"source_candidates":[{"date":"1962-02-22","speaker":"北山愛郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/104005007X01019620222/7"},{"date":"1962-03-01","speaker":"北山愛郎","count":13,"url":"https://kokkai.ndl.go.jp/txt/104015007X01119620301/54"},{"date":"1962-02-09","speaker":"藤田義光","count":8,"url":"https://kokkai.ndl.go.jp/txt/104005254X01019620209/17"}]}],"sources":[{"label":"国会会議録・「農林」の代表発言候補（1962-02-23 小林誠一）","url":"https://kokkai.ndl.go.jp/txt/104015007X01019620223/8","kind":"related_record"},{"label":"国会会議録・「オリンピック」の代表発言候補（1962-08-24 梶本保邦）","url":"https://kokkai.ndl.go.jp/txt/104113811X00419620824/12","kind":"related_record"}]}],"remaining_review_words":[{"word":"池田","rank":2,"count":4074,"lift":7.506319,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"組合","rank":5,"count":8850,"lift":2.507672,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"移住","rank":11,"count":1890,"lift":8.241715,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"麻薬","rank":13,"count":1833,"lift":7.836318,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"選挙","rank":14,"count":8120,"lift":2.072832,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"資金","rank":15,"count":14324,"lift":1.680149,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"産投げ","rank":16,"count":1270,"lift":12.017105,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"三十五","rank":17,"count":1566,"lift":7.746152,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自由化","rank":18,"count":3860,"lift":2.886382,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"機械","rank":22,"count":3972,"lift":2.65303,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"建て前","rank":23,"count":4599,"lift":2.343439,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"買収","rank":24,"count":2263,"lift":3.741444,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"格好","rank":25,"count":2100,"lift":3.940851,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"出資","rank":26,"count":3305,"lift":2.72792,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"合理化","rank":29,"count":4650,"lift":2.217564,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"海運","rank":30,"count":1966,"lift":3.874442,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"事業団","rank":31,"count":3908,"lift":2.384728,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"見返り","rank":34,"count":1226,"lift":6.414397,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公庫","rank":36,"count":4015,"lift":2.300774,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"鉱山","rank":37,"count":1961,"lift":3.662687,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"競馬","rank":41,"count":1354,"lift":4.922107,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"振興","rank":42,"count":6123,"lift":1.843231,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地区","rank":43,"count":4639,"lift":2.046033,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"産業","rank":44,"count":10488,"lift":1.555831,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"物資","rank":46,"count":2711,"lift":2.639857,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"オート","rank":48,"count":721,"lift":11.366477,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"漁業権","rank":49,"count":1321,"lift":4.642037,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態度","rank":50,"count":5626,"lift":1.849743,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"閣僚懇談会","rank":53,"count":770,"lift":9.683876,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"交通","rank":54,"count":5799,"lift":1.821254,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"産投げ会計","rank":55,"count":823,"lift":8.570909,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林省","rank":56,"count":4199,"lift":2.055211,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ドミニカ","rank":58,"count":794,"lift":8.86024,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"倍増","rank":61,"count":1444,"lift":3.834989,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"金融公庫","rank":64,"count":2414,"lift":2.547264,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"企画","rank":65,"count":2933,"lift":2.276853,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農事","rank":66,"count":659,"lift":9.64658,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"移住者","rank":68,"count":719,"lift":7.880586,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":70,"count":6172,"lift":1.678328,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公明","rank":71,"count":864,"lift":5.952215,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"急増対策","rank":72,"count":638,"lift":9.378829,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"漁業","rank":73,"count":4736,"lift":1.796865,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"石炭産業","rank":74,"count":898,"lift":5.378467,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"計算","rank":75,"count":5748,"lift":1.682962,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"畜産","rank":78,"count":1962,"lift":2.673774,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"組合員","rank":79,"count":2142,"lift":2.533658,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"調査団","rank":80,"count":1226,"lift":3.767849,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"EEC","rank":81,"count":1078,"lift":4.253121,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"解決","rank":82,"count":8592,"lift":1.506773,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"会計","rank":83,"count":4968,"lift":1.74319,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"アラーム","rank":84,"count":668,"lift":7.544475,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保安","rank":85,"count":2693,"lift":2.207396,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"答申案","rank":86,"count":818,"lift":5.605813,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"近代化","rank":90,"count":2100,"lift":2.446878,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通信士","rank":92,"count":843,"lift":5.083745,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"工場","rank":93,"count":4282,"lift":1.786656,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態勢","rank":94,"count":1754,"lift":2.672945,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"研究所","rank":95,"count":2444,"lift":2.227796,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"気象","rank":97,"count":1391,"lift":3.040855,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":41,"remaining":59}}
+{
+  "year": 1962,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "対外経済と新産業都市、成長の地域格差",
+  "summary": "タイ・池田・石炭・GARIOAが上位。戦後援助精算、新産業都市と炭鉱再編、税・行政救済、海外移住、麻薬対策をたどる。",
+  "period": {
+    "from": "1962-01-01",
+    "until": "1962-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "タイの特別円問題と米国援助の返済",
+      "body": "特徴語1位はタイ。戦時中、日本の現地での支払いに関係して生じたタイの特別円勘定について、1955年に両国が結んだ協定の後も追加的な処理が課題として残っていた。1962年には新たな協定により問題の最終的な解決を図った。戦争中の経済関係から生じた請求権・債権関係の整理は、タイとの経済協力や貿易を拡大するための基盤ともなった。\n\nまた占領期に米国から受けた食料・原材料などの援助物資のうち、どの程度を無償援助とし、どの程度を日本の返済すべき債務とするかが決まった。GARIOA（占領地域救済政府資金）とEROA（占領地域経済復興資金）という二つの援助関連語が4位・8位に並んでいる。4月24日の衆議院本会議では、返済元金4億9,600万ドルに相当する額を産業投資特別会計の債務として計上する方針が説明された。かつて日本の復興を支えた援助を、独立国家がどのように精算するかという問題だった。",
+      "ranked_words": [
+        {
+          "word": "タイ",
+          "rank": 1,
+          "count": 3478,
+          "lift": 13.266405,
+          "source_candidates": [
+            {
+              "date": "1962-03-29",
+              "speaker": "田村幸策",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01919620329/24"
+            },
+            {
+              "date": "1962-04-21",
+              "speaker": "堀深",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/104013968X01619620421/7"
+            },
+            {
+              "date": "1962-04-10",
+              "speaker": "小坂善太郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/104013968X01119620410/4"
+            }
+          ]
+        },
+        {
+          "word": "GARIOA",
+          "rank": 4,
+          "count": 2404,
+          "lift": 16.399716,
+          "source_candidates": [
+            {
+              "date": "1962-04-06",
+              "speaker": "黒田寿男",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"
+            },
+            {
+              "date": "1962-03-28",
+              "speaker": "福島慎太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01819620328/25"
+            },
+            {
+              "date": "1962-04-20",
+              "speaker": "野々村一雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"
+            }
+          ]
+        },
+        {
+          "word": "債務",
+          "rank": 6,
+          "count": 5104,
+          "lift": 3.657859,
+          "source_candidates": [
+            {
+              "date": "1962-03-28",
+              "speaker": "風早八十二",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01819620328/27"
+            },
+            {
+              "date": "1962-04-06",
+              "speaker": "黒田寿男",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"
+            },
+            {
+              "date": "1962-03-20",
+              "speaker": "黒田寿男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01419620320/119"
+            }
+          ]
+        },
+        {
+          "word": "EROA",
+          "rank": 8,
+          "count": 1442,
+          "lift": 17.646042,
+          "source_candidates": [
+            {
+              "date": "1962-03-28",
+              "speaker": "福島慎太郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01819620328/25"
+            },
+            {
+              "date": "1962-08-14",
+              "speaker": "佐藤觀次郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104105254X00519620814/11"
+            },
+            {
+              "date": "1962-08-23",
+              "speaker": "広瀬秀吉",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104105254X00619620823/34"
+            }
+          ]
+        },
+        {
+          "word": "ドル",
+          "rank": 10,
+          "count": 6517,
+          "lift": 2.534089,
+          "source_candidates": [
+            {
+              "date": "1962-08-31",
+              "speaker": "北山愛郎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104105254X01019620831/13"
+            },
+            {
+              "date": "1962-04-19",
+              "speaker": "木村禧八郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X02719620419/48"
+            },
+            {
+              "date": "1962-04-20",
+              "speaker": "野々村一雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"
+            }
+          ]
+        },
+        {
+          "word": "援助",
+          "rank": 12,
+          "count": 6518,
+          "lift": 2.392688,
+          "source_candidates": [
+            {
+              "date": "1962-04-06",
+              "speaker": "黒田寿男",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X03319620406/3"
+            },
+            {
+              "date": "1962-04-20",
+              "speaker": "野々村一雄",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/104013968X01519620420/11"
+            },
+            {
+              "date": "1962-03-28",
+              "speaker": "大平善梧",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01819620328/29"
+            }
+          ]
+        },
+        {
+          "word": "貿易",
+          "rank": 27,
+          "count": 5347,
+          "lift": 2.083745,
+          "source_candidates": [
+            {
+              "date": "1962-01-29",
+              "speaker": "田中伊三次",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104005261X00219620129/50"
+            },
+            {
+              "date": "1962-08-11",
+              "speaker": "矢尾喜三郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104105254X00419620811/3"
+            },
+            {
+              "date": "1962-02-15",
+              "speaker": "堀江薫雄",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X00719620215/4"
+            }
+          ]
+        },
+        {
+          "word": "請求権",
+          "rank": 28,
+          "count": 1622,
+          "lift": 4.87099,
+          "source_candidates": [
+            {
+              "date": "1962-10-31",
+              "speaker": "曾禰益",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104113968X00119621031/99"
+            },
+            {
+              "date": "1962-09-02",
+              "speaker": "宇都宮徳馬",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104103968X00519620902/19"
+            },
+            {
+              "date": "1962-03-16",
+              "speaker": "岡田春夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X01319620316/213"
+            }
+          ]
+        },
+        {
+          "word": "無償",
+          "rank": 32,
+          "count": 2026,
+          "lift": 3.75068,
+          "source_candidates": [
+            {
+              "date": "1962-03-23",
+              "speaker": "上村千一郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X02719620323/27"
+            },
+            {
+              "date": "1962-03-29",
+              "speaker": "木下一雄",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104015077X01119620329/49"
+            },
+            {
+              "date": "1962-02-23",
+              "speaker": "小林信一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X01519620223/23"
+            }
+          ]
+        },
+        {
+          "word": "援助物資",
+          "rank": 59,
+          "count": 821,
+          "lift": 8.261581,
+          "source_candidates": [
+            {
+              "date": "1962-02-27",
+              "speaker": "池田勇人",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/104003968X00619620227/206"
+            },
+            {
+              "date": "1962-04-17",
+              "speaker": "水田三喜男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/104004629X03219620417/153"
+            },
+            {
+              "date": "1962-02-27",
+              "speaker": "水田三喜男",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/104005266X00819620227/193"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・タイ特別円問題と戦後経済援助処理関係",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1962/s37-shiryou-2.htm",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院本会議・GARIOA・EROA返済の財政処理（4月24日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104005254X04019620424",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「タイ」の代表発言候補（1962-03-29 田村幸策）",
+          "url": "https://kokkai.ndl.go.jp/txt/104003968X01919620329/24",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「GARIOA」の代表発言候補（1962-04-06 黒田寿男）",
+          "url": "https://kokkai.ndl.go.jp/txt/104005254X03319620406/3",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "タイ": "タイ",
+        "請求権": "請求権",
+        "貿易": "貿易",
+        "援助物資": "援助物資",
+        "無償": "無償",
+        "債務": "債務",
+        "GARIOA": "GARIOA",
+        "EROA": "EROA",
+        "ドル": "ドル",
+        "援助": "援助"
+      }
+    },
+    {
+      "title": "新産業都市、地方にも工業の拠点をつくる",
+      "body": "池田内閣の所得倍増計画に沿って工場の建設が進んだが、京浜・阪神などの既成工業地帯への人口と産業の集中は、住宅難や交通難、地盤沈下、水不足をもたらした。その反面、他の地域は十分な雇用機会や財源を得にくくなっていた。\n\n2月6日の衆議院本会議で藤山愛一郎経済企画庁長官は新産業都市建設促進法案の趣旨として、工業地域の過度な集中と地域間格差を是正する必要性を説明した。同年に制定された同法は、地域を新たな産業都市として指定し、工業用地の造成、道路や港湾などの交通基盤、住宅整備を一体的に進める構想である。都市建設によって企業と人口を集める政策は、地方にも成長を波及させることが狙いだったが、今度は新興都市で公害や住民生活への影響をどう防ぐかという課題を伴った。",
+      "ranked_words": [
+        {
+          "word": "池田",
+          "rank": 2,
+          "count": 4074,
+          "lift": 7.506319
+        },
+        {
+          "word": "産業都市",
+          "rank": 7,
+          "count": 1746,
+          "lift": 14.524323,
+          "source_candidates": [
+            {
+              "date": "1962-02-09",
+              "speaker": "吉田法晴",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104015254X00819620209/15"
+            },
+            {
+              "date": "1962-02-06",
+              "speaker": "藤山愛一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X00919620206/18"
+            },
+            {
+              "date": "1962-02-09",
+              "speaker": "藤山愛一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X00619620209/3"
+            }
+          ]
+        },
+        {
+          "word": "産業",
+          "rank": 44,
+          "count": 10488,
+          "lift": 1.555831
+        },
+        {
+          "word": "工業",
+          "rank": 52,
+          "count": 3528,
+          "lift": 2.242185,
+          "source_candidates": [
+            {
+              "date": "1962-04-12",
+              "speaker": "水野岑",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/104014149X02219620412/6"
+            },
+            {
+              "date": "1962-04-06",
+              "speaker": "山崎善雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/104004487X00519620406/2"
+            },
+            {
+              "date": "1962-04-17",
+              "speaker": "水野岑",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104014149X02319620417/6"
+            }
+          ]
+        },
+        {
+          "word": "交通",
+          "rank": 54,
+          "count": 5799,
+          "lift": 1.821254
+        },
+        {
+          "word": "倍増",
+          "rank": 61,
+          "count": 1444,
+          "lift": 3.834989
+        },
+        {
+          "word": "都市",
+          "rank": 77,
+          "count": 6210,
+          "lift": 1.645242,
+          "source_candidates": [
+            {
+              "date": "1962-11-10",
+              "speaker": "高田富與",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/104104720X01019621110/2"
+            },
+            {
+              "date": "1962-02-09",
+              "speaker": "吉田法晴",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104015254X00819620209/15"
+            },
+            {
+              "date": "1962-03-14",
+              "speaker": "大久保伝藏",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X01819620314/13"
+            }
+          ]
+        },
+        {
+          "word": "都市建設",
+          "rank": 88,
+          "count": 553,
+          "lift": 9.742595,
+          "source_candidates": [
+            {
+              "date": "1962-11-10",
+              "speaker": "高田富與",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/104104720X01019621110/2"
+            },
+            {
+              "date": "1962-03-14",
+              "speaker": "齋藤壽夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X01819620314/11"
+            },
+            {
+              "date": "1962-02-06",
+              "speaker": "藤山愛一郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X00919620206/18"
+            }
+          ]
+        },
+        {
+          "word": "造成",
+          "rank": 91,
+          "count": 1614,
+          "lift": 2.871188,
+          "source_candidates": [
+            {
+              "date": "1962-04-12",
+              "speaker": "水野岑",
+              "count": 73,
+              "url": "https://kokkai.ndl.go.jp/txt/104014149X02219620412/6"
+            },
+            {
+              "date": "1962-04-05",
+              "speaker": "中村梅吉",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104014149X02019620405/2"
+            },
+            {
+              "date": "1962-04-25",
+              "speaker": "中村梅吉",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104004149X01919620425/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院本会議・新産業都市建設促進法案（2月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104005254X00919620206",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「産業都市」の代表発言候補（1962-02-09 吉田法晴）",
+          "url": "https://kokkai.ndl.go.jp/txt/104015254X00819620209/15",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "池田": "池田",
+        "倍増": "倍増",
+        "産業": "産業",
+        "産業都市": "産業都市",
+        "工業": "工業",
+        "造成": "造成",
+        "交通": "交通",
+        "都市建設": "都市建設",
+        "都市": "都市"
+      }
+    },
+    {
+      "title": "石炭産業の合理化と産炭地域の再建",
+      "body": "石炭に代わって石油がエネルギー供給の中心となりつつあり、石炭産業は競争力を維持するための合理化を迫られた。機械の導入や採掘条件の良い炭鉱への生産集中が進むと、閉山する炭鉱周辺では多くの離職者が生まれ、商店や自治体の財政にも影響が及ぶ。鉱業への依存度が高かった産炭地にとって、別の産業を誘致することは地域の存続に関わる問題だった。\n\n前年の産炭地域振興臨時措置法に続き、1962年には産炭地域振興事業団が設けられた。企業導入に向けた工場用地の整備や資金供給によって、産炭地域の雇用を再構築する政策である。国のエネルギー政策と地域経済・労働者の救済を、同時に進める必要があった。",
+      "ranked_words": [
+        {
+          "word": "石炭",
+          "rank": 3,
+          "count": 7813,
+          "lift": 3.502908,
+          "source_candidates": [
+            {
+              "date": "1962-03-13",
+              "speaker": "勝間田清一",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"
+            },
+            {
+              "date": "1962-03-20",
+              "speaker": "岡田利春",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X01319620320/3"
+            },
+            {
+              "date": "1962-08-24",
+              "speaker": "中野正一",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/104113809X00219620824/7"
+            }
+          ]
+        },
+        {
+          "word": "炭鉱",
+          "rank": 9,
+          "count": 3871,
+          "lift": 3.705059,
+          "source_candidates": [
+            {
+              "date": "1962-03-07",
+              "speaker": "東海林秋男",
+              "count": 78,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01319620307/4"
+            },
+            {
+              "date": "1962-03-13",
+              "speaker": "勝間田清一",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"
+            },
+            {
+              "date": "1962-03-08",
+              "speaker": "原茂",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/104014410X01219620308/19"
+            }
+          ]
+        },
+        {
+          "word": "資金",
+          "rank": 15,
+          "count": 14324,
+          "lift": 1.680149
+        },
+        {
+          "word": "合理化",
+          "rank": 29,
+          "count": 4650,
+          "lift": 2.217564
+        },
+        {
+          "word": "事業団",
+          "rank": 31,
+          "count": 3908,
+          "lift": 2.384728
+        },
+        {
+          "word": "鉱業",
+          "rank": 33,
+          "count": 1885,
+          "lift": 3.988868,
+          "source_candidates": [
+            {
+              "date": "1962-03-13",
+              "speaker": "勝間田清一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01519620313/6"
+            },
+            {
+              "date": "1962-03-20",
+              "speaker": "岡田利春",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X01319620320/3"
+            },
+            {
+              "date": "1962-03-07",
+              "speaker": "福島武雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01319620307/8"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 38,
+          "count": 4819,
+          "lift": 2.043488,
+          "source_candidates": [
+            {
+              "date": "1962-03-13",
+              "speaker": "板川正吾",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X02319620313/5"
+            },
+            {
+              "date": "1962-03-29",
+              "speaker": "三村起一",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X02419620329/4"
+            },
+            {
+              "date": "1962-03-23",
+              "speaker": "中田吉雄",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/104015254X01319620323/21"
+            }
+          ]
+        },
+        {
+          "word": "産炭",
+          "rank": 39,
+          "count": 1928,
+          "lift": 3.553877,
+          "source_candidates": [
+            {
+              "date": "1962-04-05",
+              "speaker": "今井博",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X01819620405/109"
+            },
+            {
+              "date": "1962-04-18",
+              "speaker": "坂田九十百",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X02319620418/37"
+            },
+            {
+              "date": "1962-02-20",
+              "speaker": "川上為治",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X00519620220/13"
+            }
+          ]
+        },
+        {
+          "word": "離職者",
+          "rank": 45,
+          "count": 1488,
+          "lift": 4.238578,
+          "source_candidates": [
+            {
+              "date": "1962-02-01",
+              "speaker": "住栄作",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104014410X00419620201/3"
+            },
+            {
+              "date": "1962-01-30",
+              "speaker": "和田勝美",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104004410X00219620130/6"
+            },
+            {
+              "date": "1962-08-24",
+              "speaker": "中野正一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104113809X00219620824/7"
+            }
+          ]
+        },
+        {
+          "word": "産炭地",
+          "rank": 67,
+          "count": 1188,
+          "lift": 4.240814,
+          "source_candidates": [
+            {
+              "date": "1962-02-20",
+              "speaker": "川上為治",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104014461X00519620220/13"
+            },
+            {
+              "date": "1962-02-21",
+              "speaker": "今井博",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01019620221/3"
+            },
+            {
+              "date": "1962-02-27",
+              "speaker": "今井博",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104004589X01119620227/5"
+            }
+          ]
+        },
+        {
+          "word": "石炭産業",
+          "rank": 74,
+          "count": 898,
+          "lift": 5.378467
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会会議録・「石炭」の代表発言候補（1962-03-13 勝間田清一）",
+          "url": "https://kokkai.ndl.go.jp/txt/104004589X01519620313/6",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "石炭": "石炭",
+        "石油": "石油",
+        "石炭産業": "石炭産業",
+        "合理化": "合理化",
+        "炭鉱": "炭鉱",
+        "離職者": "離職者",
+        "鉱業": "鉱業",
+        "産炭地": "産炭地",
+        "事業団": "事業団",
+        "資金": "資金",
+        "産炭": "産炭"
+      }
+    },
+    {
+      "title": "国税通則法と行政事件訴訟、国民と行政のルール",
+      "body": "税は所得税・法人税など税の種類ごとに仕組みが異なるが、納付期限、申告の訂正、徴収手続などに共通した規則を設ける必要があった。1962年に国税通則法が制定され、国税に共通する通則が体系化された。個々の税法に分散していた規定を整理する通則法は、税務行政を適正に運営するための基盤となった。\n\n行政の処分に不服があるときの制度も見直された。従来の訴願制度に代わって行政不服審査法が制定され、さらに行政事件訴訟法により、裁判所で行政処分の取消しなどを求める訴訟の仕組みが整った。4月20日の衆議院法務委員会では、行政庁の処分などを争う場合の執行停止と民事訴訟での仮処分の違いが論じられた。国民の権利を救済する制度において、行政に対する不服申立てと司法による審査がどのような役割を持つのかが重要だった。",
+      "ranked_words": [
+        {
+          "word": "通則",
+          "rank": 20,
+          "count": 983,
+          "lift": 15.665399,
+          "source_candidates": [
+            {
+              "date": "1962-03-31",
+              "speaker": "村山達雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X02219620331/48"
+            },
+            {
+              "date": "1962-03-23",
+              "speaker": "村山達雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"
+            },
+            {
+              "date": "1962-04-02",
+              "speaker": "永末英一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X02319620402/217"
+            }
+          ]
+        },
+        {
+          "word": "通則法",
+          "rank": 35,
+          "count": 933,
+          "lift": 9.789466,
+          "source_candidates": [
+            {
+              "date": "1962-03-31",
+              "speaker": "村山達雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X02219620331/48"
+            },
+            {
+              "date": "1962-03-23",
+              "speaker": "村山達雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"
+            },
+            {
+              "date": "1962-03-27",
+              "speaker": "鴨田宗一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X02819620327/20"
+            }
+          ]
+        },
+        {
+          "word": "行政事件",
+          "rank": 40,
+          "count": 746,
+          "lift": 12.588007,
+          "source_candidates": [
+            {
+              "date": "1962-02-08",
+              "speaker": "濱本一夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "浜本一夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"
+            },
+            {
+              "date": "1962-03-22",
+              "speaker": "浜本一夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X01719620322/5"
+            }
+          ]
+        },
+        {
+          "word": "訴訟",
+          "rank": 47,
+          "count": 3019,
+          "lift": 2.448453,
+          "source_candidates": [
+            {
+              "date": "1962-02-08",
+              "speaker": "濱本一夫",
+              "count": 229,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "浜本一夫",
+              "count": 182,
+              "url": "https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"
+            },
+            {
+              "date": "1962-03-22",
+              "speaker": "浜本一夫",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X01719620322/5"
+            }
+          ]
+        },
+        {
+          "word": "訴願",
+          "rank": 63,
+          "count": 910,
+          "lift": 6.382378,
+          "source_candidates": [
+            {
+              "date": "1962-03-02",
+              "speaker": "橋本公亘",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X01119620302/2"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "浜本一夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"
+            },
+            {
+              "date": "1962-02-08",
+              "speaker": "濱本一夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"
+            }
+          ]
+        },
+        {
+          "word": "執行停止",
+          "rank": 87,
+          "count": 599,
+          "lift": 8.578034,
+          "source_candidates": [
+            {
+              "date": "1962-02-08",
+              "speaker": "濱本一夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "浜本一夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"
+            },
+            {
+              "date": "1962-03-29",
+              "speaker": "松井誠",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X01819620329/100"
+            }
+          ]
+        },
+        {
+          "word": "国税通則法",
+          "rank": 89,
+          "count": 550,
+          "lift": 9.615012,
+          "source_candidates": [
+            {
+              "date": "1962-03-27",
+              "speaker": "鴨田宗一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X02819620327/20"
+            },
+            {
+              "date": "1962-03-23",
+              "speaker": "村山達雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104004629X02619620323/163"
+            },
+            {
+              "date": "1962-03-31",
+              "speaker": "木村禧八郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104014629X02219620331/47"
+            }
+          ]
+        },
+        {
+          "word": "行政庁",
+          "rank": 100,
+          "count": 873,
+          "lift": 4.404844,
+          "source_candidates": [
+            {
+              "date": "1962-02-08",
+              "speaker": "濱本一夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X00319620208/5"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "浜本一夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104015206X00619620213/3"
+            },
+            {
+              "date": "1962-03-02",
+              "speaker": "白石健三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104005206X01119620302/71"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院法務委員会・行政事件訴訟法案（4月20日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104005206X02019620420&spkNum=47",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「通則」の代表発言候補（1962-03-31 村山達雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/104014629X02219620331/48",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "国税通則法": "国税通則法",
+        "通則": "通則",
+        "通則法": "通則法",
+        "訴願": "訴願",
+        "行政事件": "行政事件",
+        "訴訟": "訴訟",
+        "行政庁": "行政庁",
+        "執行停止": "執行停止"
+      }
+    },
+    {
+      "title": "ドミニカ移住者と移住政策の責任",
+      "body": "戦後に再開された海外移住政策では、移住先で生活できる土地や仕事が確保されていることが前提となる。1956年から移住が始まったドミニカ共和国では、移住地での生活条件や同国の政情変化により困難が生じた。日本政府が政策として募集・送り出した以上、移住者の定着や帰国をどのように支援するかが問題になった。\n\n2月6日の衆議院内閣委員会では、政府がドミニカへの移住開始の経緯と、国際情勢の変化によって海運・交通に影響が及んだ事情を説明した。移住政策は単なる人口移動ではなく、海外に渡った国民の生活を支える制度でもある。翌1963年には海外移住事業団が発足し、移住に関する実務機関の一元化が進む。",
+      "ranked_words": [
+        {
+          "word": "移住",
+          "rank": 11,
+          "count": 1890,
+          "lift": 8.241715
+        },
+        {
+          "word": "ドミニカ",
+          "rank": 58,
+          "count": 794,
+          "lift": 8.86024
+        },
+        {
+          "word": "移住者",
+          "rank": 68,
+          "count": 719,
+          "lift": 7.880586
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院内閣委員会・ドミニカ移住者問題（2月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104004889X00419620206",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "移住": "移住",
+        "ドミニカ": "ドミニカ",
+        "移住者": "移住者"
+      }
+    },
+    {
+      "title": "農事組合法人と東京五輪・教科書の準備",
+      "body": "前年に制定された農業基本法の実施に向けて、農林行政を担う農林省は農業の機械化、共同経営による規模拡大、畜産など需要の伸びる分野の振興を進めた。農業協同組合法改正によって農事組合法人の制度が整えられ、農民が組合を通じ共同で農業や施設の利用を行う法人を設けられるようになった。個々の小さな経営だけでは難しい投資を共同化する構造改善策だった。\n\n教育・スポーツでは1964年の東京オリンピックに向けて競技施設整備・選手の強化が進む。義務教育の負担軽減のため、3月には教科用図書の無償に関する法律が制定され、教科書を無償とする方針が法律で確立された。こうした暮らしに関する政策は翌年以降、具体的な予算や実施制度の審議へ移っていく。",
+      "ranked_words": [
+        {
+          "word": "組合",
+          "rank": 5,
+          "count": 8850,
+          "lift": 2.507672
+        },
+        {
+          "word": "農林",
+          "rank": 19,
+          "count": 8678,
+          "lift": 1.882108,
+          "source_candidates": [
+            {
+              "date": "1962-02-23",
+              "speaker": "小林誠一",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/104015007X01019620223/8"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "大島清",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"
+            },
+            {
+              "date": "1962-08-31",
+              "speaker": "有馬輝武",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104104889X00919620831/96"
+            }
+          ]
+        },
+        {
+          "word": "オリンピック",
+          "rank": 21,
+          "count": 2508,
+          "lift": 3.837692,
+          "source_candidates": [
+            {
+              "date": "1962-08-24",
+              "speaker": "梶本保邦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104113811X00419620824/12"
+            },
+            {
+              "date": "1962-02-02",
+              "speaker": "鈴木俊一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104013811X00219620202/5"
+            },
+            {
+              "date": "1962-03-20",
+              "speaker": "佐々木秀世",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X02019620320/85"
+            }
+          ]
+        },
+        {
+          "word": "振興",
+          "rank": 42,
+          "count": 6123,
+          "lift": 1.843231
+        },
+        {
+          "word": "教科書",
+          "rank": 51,
+          "count": 2342,
+          "lift": 2.835081,
+          "source_candidates": [
+            {
+              "date": "1962-02-23",
+              "speaker": "三木喜夫",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X01519620223/21"
+            },
+            {
+              "date": "1962-03-23",
+              "speaker": "上村千一郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X02719620323/27"
+            },
+            {
+              "date": "1962-03-29",
+              "speaker": "今井兼文",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104015077X01119620329/51"
+            }
+          ]
+        },
+        {
+          "word": "農林省",
+          "rank": 56,
+          "count": 4199,
+          "lift": 2.055211
+        },
+        {
+          "word": "農事組合",
+          "rank": 60,
+          "count": 603,
+          "lift": 14.873993,
+          "source_candidates": [
+            {
+              "date": "1962-04-26",
+              "speaker": "藤野繁雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104015007X03319620426/3"
+            },
+            {
+              "date": "1962-05-02",
+              "speaker": "森八三一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/104015007X03619620502/31"
+            },
+            {
+              "date": "1962-01-30",
+              "speaker": "坂村吉正",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104005007X00219620130/8"
+            }
+          ]
+        },
+        {
+          "word": "競技",
+          "rank": 62,
+          "count": 1205,
+          "lift": 4.545162,
+          "source_candidates": [
+            {
+              "date": "1962-08-31",
+              "speaker": "東龍太郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104113811X00519620831/41"
+            },
+            {
+              "date": "1962-09-13",
+              "speaker": "津島壽一",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104113811X00119620913/2"
+            },
+            {
+              "date": "1962-04-26",
+              "speaker": "大島鎌吉",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104003812X00519620426/6"
+            }
+          ]
+        },
+        {
+          "word": "機械化",
+          "rank": 69,
+          "count": 1135,
+          "lift": 4.384543,
+          "source_candidates": [
+            {
+              "date": "1962-02-20",
+              "speaker": "齋藤誠",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/104015007X00819620220/8"
+            },
+            {
+              "date": "1962-03-29",
+              "speaker": "近藤頼巳",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/104005007X02619620329/77"
+            },
+            {
+              "date": "1962-01-30",
+              "speaker": "中馬辰猪",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104005007X00219620130/2"
+            }
+          ]
+        },
+        {
+          "word": "選手",
+          "rank": 76,
+          "count": 1101,
+          "lift": 4.233938,
+          "source_candidates": [
+            {
+              "date": "1962-04-26",
+              "speaker": "大島鎌吉",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/104003812X00519620426/6"
+            },
+            {
+              "date": "1962-03-27",
+              "speaker": "島田喜仁",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104004461X02219620327/42"
+            },
+            {
+              "date": "1962-07-31",
+              "speaker": "田畑政治",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104003812X00619620731/30"
+            }
+          ]
+        },
+        {
+          "word": "畜産",
+          "rank": 78,
+          "count": 1962,
+          "lift": 2.673774
+        },
+        {
+          "word": "構造改善",
+          "rank": 96,
+          "count": 1718,
+          "lift": 2.692234,
+          "source_candidates": [
+            {
+              "date": "1962-11-12",
+              "speaker": "湯山勇",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104105007X01119621112/2"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "大島清",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"
+            },
+            {
+              "date": "1962-11-13",
+              "speaker": "大久保毅一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104105007X01219621113/10"
+            }
+          ]
+        },
+        {
+          "word": "農民",
+          "rank": 98,
+          "count": 3017,
+          "lift": 1.991673,
+          "source_candidates": [
+            {
+              "date": "1962-11-13",
+              "speaker": "宮原幸雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104105007X01219621113/6"
+            },
+            {
+              "date": "1962-02-13",
+              "speaker": "大島清",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104005262X00119620213/55"
+            },
+            {
+              "date": "1962-02-22",
+              "speaker": "淡谷悠藏",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104005268X00419620222/39"
+            }
+          ]
+        },
+        {
+          "word": "農業基本法",
+          "rank": 99,
+          "count": 927,
+          "lift": 4.176989,
+          "source_candidates": [
+            {
+              "date": "1962-02-22",
+              "speaker": "北山愛郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104005007X01019620222/7"
+            },
+            {
+              "date": "1962-03-01",
+              "speaker": "北山愛郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104015007X01119620301/54"
+            },
+            {
+              "date": "1962-02-09",
+              "speaker": "藤田義光",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/104005254X01019620209/17"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・義務教育諸学校の教科用図書の無償に関する法律",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620331060.htm",
+          "kind": "background"
+        },
+        {
+          "label": "参議院農林水産委員会・農事組合の法人化（1961年10月26日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=103915007X01119611026&spkNum=41",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「農林」の代表発言候補（1962-02-23 小林誠一）",
+          "url": "https://kokkai.ndl.go.jp/txt/104015007X01019620223/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「オリンピック」の代表発言候補（1962-08-24 梶本保邦）",
+          "url": "https://kokkai.ndl.go.jp/txt/104113811X00419620824/12",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "農業基本法": "農業基本法",
+        "農林": "農林",
+        "農林省": "農林省",
+        "機械化": "機械化",
+        "畜産": "畜産",
+        "振興": "振興",
+        "農事組合": "農事組合",
+        "農民": "農民",
+        "組合": "組合",
+        "構造改善": "構造改善",
+        "オリンピック": "オリンピック",
+        "競技": "競技",
+        "選手": "選手",
+        "教科書": "教科書"
+      }
+    },
+    {
+      "title": "麻薬被害の広がりと国会の対策強化決議",
+      "body": "この年の麻薬問題は、犯罪の取締りに加え、依存症となった人への医療や社会的支援をどう充実するかという大きな社会問題だった。昭和37年度の厚生白書によると、国会の委員会が京浜・阪神・北九州などで実態調査を行い、4月27日に衆議院社会労働委員会、5月7日に衆議院本会議で対策強化に関する決議が行われた。政府は10月に関係閣僚会議を設置して対策を調整し、翌年の法改正につなげた。",
+      "ranked_words": [
+        {
+          "word": "麻薬",
+          "rank": 13,
+          "count": 1833,
+          "lift": 7.836318
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・昭和37年度厚生白書（麻薬対策）",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1962/dl/09.pdf#page=71",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "麻薬": "麻薬"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "選挙",
+      "rank": 14,
+      "count": 8120,
+      "lift": 2.072832,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "産投げ",
+      "rank": 16,
+      "count": 1270,
+      "lift": 12.017105,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "三十五",
+      "rank": 17,
+      "count": 1566,
+      "lift": 7.746152,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自由化",
+      "rank": 18,
+      "count": 3860,
+      "lift": 2.886382,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機械",
+      "rank": 22,
+      "count": 3972,
+      "lift": 2.65303,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 23,
+      "count": 4599,
+      "lift": 2.343439,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "買収",
+      "rank": 24,
+      "count": 2263,
+      "lift": 3.741444,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "格好",
+      "rank": 25,
+      "count": 2100,
+      "lift": 3.940851,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出資",
+      "rank": 26,
+      "count": 3305,
+      "lift": 2.72792,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海運",
+      "rank": 30,
+      "count": 1966,
+      "lift": 3.874442,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見返り",
+      "rank": 34,
+      "count": 1226,
+      "lift": 6.414397,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公庫",
+      "rank": 36,
+      "count": 4015,
+      "lift": 2.300774,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉱山",
+      "rank": 37,
+      "count": 1961,
+      "lift": 3.662687,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "競馬",
+      "rank": 41,
+      "count": 1354,
+      "lift": 4.922107,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地区",
+      "rank": 43,
+      "count": 4639,
+      "lift": 2.046033,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物資",
+      "rank": 46,
+      "count": 2711,
+      "lift": 2.639857,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オート",
+      "rank": 48,
+      "count": 721,
+      "lift": 11.366477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業権",
+      "rank": 49,
+      "count": 1321,
+      "lift": 4.642037,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 50,
+      "count": 5626,
+      "lift": 1.849743,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "閣僚懇談会",
+      "rank": 53,
+      "count": 770,
+      "lift": 9.683876,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "産投げ会計",
+      "rank": 55,
+      "count": 823,
+      "lift": 8.570909,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際収支",
+      "rank": 57,
+      "count": 1662,
+      "lift": 3.603954,
+      "source_candidates": [
+        {
+          "date": "1962-02-13",
+          "speaker": "堀江薫雄",
+          "count": 21,
+          "url": "https://kokkai.ndl.go.jp/txt/104005262X00119620213/2"
+        },
+        {
+          "date": "1962-01-19",
+          "speaker": "水田三喜男",
+          "count": 12,
+          "url": "https://kokkai.ndl.go.jp/txt/104005254X00519620119/7"
+        },
+        {
+          "date": "1962-01-19",
+          "speaker": "水田三喜男",
+          "count": 12,
+          "url": "https://kokkai.ndl.go.jp/txt/104015254X00519620119/9"
+        }
+      ]
+    },
+    {
+      "word": "金融公庫",
+      "rank": 64,
+      "count": 2414,
+      "lift": 2.547264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "企画",
+      "rank": 65,
+      "count": 2933,
+      "lift": 2.276853,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農事",
+      "rank": 66,
+      "count": 659,
+      "lift": 9.64658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 70,
+      "count": 6172,
+      "lift": 1.678328,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公明",
+      "rank": 71,
+      "count": 864,
+      "lift": 5.952215,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "急増対策",
+      "rank": 72,
+      "count": 638,
+      "lift": 9.378829,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業",
+      "rank": 73,
+      "count": 4736,
+      "lift": 1.796865,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "計算",
+      "rank": 75,
+      "count": 5748,
+      "lift": 1.682962,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "組合員",
+      "rank": 79,
+      "count": 2142,
+      "lift": 2.533658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調査団",
+      "rank": 80,
+      "count": 1226,
+      "lift": 3.767849,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "EEC",
+      "rank": 81,
+      "count": 1078,
+      "lift": 4.253121,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解決",
+      "rank": 82,
+      "count": 8592,
+      "lift": 1.506773,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会計",
+      "rank": 83,
+      "count": 4968,
+      "lift": 1.74319,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アラーム",
+      "rank": 84,
+      "count": 668,
+      "lift": 7.544475,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保安",
+      "rank": 85,
+      "count": 2693,
+      "lift": 2.207396,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "答申案",
+      "rank": 86,
+      "count": 818,
+      "lift": 5.605813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "近代化",
+      "rank": 90,
+      "count": 2100,
+      "lift": 2.446878,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通信士",
+      "rank": 92,
+      "count": 843,
+      "lift": 5.083745,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工場",
+      "rank": 93,
+      "count": 4282,
+      "lift": 1.786656,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態勢",
+      "rank": 94,
+      "count": 1754,
+      "lift": 2.672945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "研究所",
+      "rank": 95,
+      "count": 2444,
+      "lift": 2.227796,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "気象",
+      "rank": 97,
+      "count": 1391,
+      "lift": 3.040855,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 56,
+    "remaining": 44
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}

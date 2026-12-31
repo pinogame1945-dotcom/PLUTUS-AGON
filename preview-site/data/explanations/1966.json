@@ -1,1 +1,1656 @@
-{"year":1966,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"物価と公共料金、文化・アジア協力","summary":"近代化・物価・ベトナムに続き、劇場と芸能が上位。成長の政策と文化制度が交差した。","period":{"from":"1966-01-01","until":"1966-12-31"},"source_rank_count":100,"themes":[{"title":"物価・公共料金","body":"交通・通信料金と生活物資の価格が議題になった。成長による所得の増加だけでなく、生活費の上昇への対応が課題だった。","ranked_words":[{"word":"物価","rank":2,"count":9188,"lift":2.596086,"source_candidates":[{"date":"1966-06-01","speaker":"山本勝市","count":45,"url":"https://kokkai.ndl.go.jp/txt/105105063X01519660601/2"},{"date":"1966-04-06","speaker":"渡辺佐平","count":39,"url":"https://kokkai.ndl.go.jp/txt/105105063X01019660406/6"},{"date":"1966-03-17","speaker":"羽間乙彦","count":34,"url":"https://kokkai.ndl.go.jp/txt/105115262X00119660317/6"}]},{"word":"運賃","rank":9,"count":4319,"lift":3.064133,"source_candidates":[{"date":"1966-02-28","speaker":"山家和子","count":49,"url":"https://kokkai.ndl.go.jp/txt/105113856X00119660228/8"},{"date":"1966-02-10","speaker":"磯崎叡","count":28,"url":"https://kokkai.ndl.go.jp/txt/105103830X00719660210/19"},{"date":"1966-02-17","speaker":"堀井利勝","count":25,"url":"https://kokkai.ndl.go.jp/txt/105103830X01219660217/8"}]},{"word":"料金","rank":10,"count":6458,"lift":2.357869,"source_candidates":[{"date":"1966-04-19","speaker":"竹中龍雄","count":33,"url":"https://kokkai.ndl.go.jp/txt/105104816X02419660419/371"},{"date":"1966-04-21","speaker":"畑和","count":31,"url":"https://kokkai.ndl.go.jp/txt/105105254X04319660421/26"},{"date":"1966-03-17","speaker":"栗原俊夫","count":24,"url":"https://kokkai.ndl.go.jp/txt/105105254X02819660317/50"}]},{"word":"値上げ","rank":12,"count":4980,"lift":2.596777,"source_candidates":[{"date":"1966-02-17","speaker":"堀井利勝","count":27,"url":"https://kokkai.ndl.go.jp/txt/105103830X01219660217/8"},{"date":"1966-06-02","speaker":"鈴木市藏","count":27,"url":"https://kokkai.ndl.go.jp/txt/105114816X02319660602/131"},{"date":"1966-02-17","speaker":"竹谷源太郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/105105254X01619660217/10"}]},{"word":"国鉄","rank":15,"count":7604,"lift":1.96623,"source_candidates":[{"date":"1966-02-28","speaker":"前田清","count":65,"url":"https://kokkai.ndl.go.jp/txt/105113856X00119660228/5"},{"date":"1966-02-17","speaker":"竹谷源太郎","count":33,"url":"https://kokkai.ndl.go.jp/txt/105105254X01619660217/10"},{"date":"1966-03-03","speaker":"中村正雄","count":28,"url":"https://kokkai.ndl.go.jp/txt/105113830X01219660303/13"}]},{"word":"郵便","rank":21,"count":3761,"lift":2.675055,"source_candidates":[{"date":"1966-04-15","speaker":"秋山龍","count":27,"url":"https://kokkai.ndl.go.jp/txt/105104816X02319660415/2"},{"date":"1966-02-15","speaker":"郡祐一","count":24,"url":"https://kokkai.ndl.go.jp/txt/105114816X00319660215/3"},{"date":"1966-02-18","speaker":"郡祐一","count":24,"url":"https://kokkai.ndl.go.jp/txt/105104816X00319660218/2"}]},{"word":"価格","rank":27,"count":12156,"lift":1.57138,"source_candidates":[{"date":"1966-04-19","speaker":"兒玉末男","count":35,"url":"https://kokkai.ndl.go.jp/txt/105105254X04219660419/22"},{"date":"1966-06-01","speaker":"山本勝市","count":35,"url":"https://kokkai.ndl.go.jp/txt/105105063X01519660601/8"},{"date":"1966-02-25","speaker":"竹中喜満太","count":34,"url":"https://kokkai.ndl.go.jp/txt/105115061X00419660225/6"}]},{"word":"野菜","rank":45,"count":1562,"lift":3.650794,"source_candidates":[{"date":"1966-06-23","speaker":"小林誠一","count":65,"url":"https://kokkai.ndl.go.jp/txt/105115007X03319660623/4"},{"date":"1966-05-24","speaker":"小林誠一","count":37,"url":"https://kokkai.ndl.go.jp/txt/105105007X03819660524/2"},{"date":"1966-04-19","speaker":"坂田英一","count":27,"url":"https://kokkai.ndl.go.jp/txt/105105254X04219660419/20"}]},{"word":"郵便料金","rank":83,"count":764,"lift":5.196432,"source_candidates":[{"date":"1966-04-19","speaker":"栗原俊夫","count":11,"url":"https://kokkai.ndl.go.jp/txt/105104816X02419660419/352"},{"date":"1966-04-21","speaker":"畑和","count":10,"url":"https://kokkai.ndl.go.jp/txt/105105254X04319660421/26"},{"date":"1966-04-13","speaker":"田代富士男","count":9,"url":"https://kokkai.ndl.go.jp/txt/105115254X02119660413/25"}]},{"word":"物価問題","rank":86,"count":984,"lift":3.818373,"source_candidates":[{"date":"1966-03-17","speaker":"羽間乙彦","count":20,"url":"https://kokkai.ndl.go.jp/txt/105115262X00119660317/6"},{"date":"1966-04-13","speaker":"中林貞男","count":15,"url":"https://kokkai.ndl.go.jp/txt/105105063X01119660413/5"},{"date":"1966-04-02","speaker":"藤山愛一郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/105115261X02319660402/7"}]},{"word":"消費者物価","rank":92,"count":1128,"lift":3.335156,"source_candidates":[{"date":"1966-06-01","speaker":"山本勝市","count":20,"url":"https://kokkai.ndl.go.jp/txt/105105063X01519660601/2"},{"date":"1966-04-06","speaker":"渡辺佐平","count":14,"url":"https://kokkai.ndl.go.jp/txt/105105063X01019660406/6"},{"date":"1966-01-28","speaker":"藤山愛一郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/105105254X01019660128/9"}]}],"sources":[{"label":"国会会議録・「物価」の代表発言候補（1966-06-01 山本勝市）","url":"https://kokkai.ndl.go.jp/txt/105105063X01519660601/2","kind":"related_record"},{"label":"国会会議録・「運賃」の代表発言候補（1966-02-28 山家和子）","url":"https://kokkai.ndl.go.jp/txt/105113856X00119660228/8","kind":"related_record"}]},{"title":"財政と産業近代化","body":"景気対策と公債発行、企業支援をめぐる議論が続いた。石炭産業の縮小など、成長の速度が異なる部門の調整も必要になった。","ranked_words":[{"word":"公債","rank":8,"count":3764,"lift":3.431789,"source_candidates":[{"date":"1966-03-17","speaker":"渡辺佐平","count":72,"url":"https://kokkai.ndl.go.jp/txt/105115262X00119660317/3"},{"date":"1966-02-22","speaker":"佐藤進","count":53,"url":"https://kokkai.ndl.go.jp/txt/105105262X00219660222/27"},{"date":"1966-02-21","speaker":"大内兵衞","count":37,"url":"https://kokkai.ndl.go.jp/txt/105105262X00119660221/4"}]},{"word":"不況","rank":19,"count":3180,"lift":2.999952,"source_candidates":[{"date":"1966-02-21","speaker":"木下和夫","count":19,"url":"https://kokkai.ndl.go.jp/txt/105105262X00119660221/44"},{"date":"1966-01-31","speaker":"成田知巳","count":17,"url":"https://kokkai.ndl.go.jp/txt/105105254X01119660131/3"},{"date":"1966-02-22","speaker":"紅林茂夫","count":17,"url":"https://kokkai.ndl.go.jp/txt/105105262X00219660222/2"}]},{"word":"融資","rank":29,"count":6246,"lift":1.897426,"source_candidates":[{"date":"1966-11-17","speaker":"大和田啓気","count":40,"url":"https://kokkai.ndl.go.jp/txt/105214103X01019661117/9"},{"date":"1966-04-12","speaker":"森本修","count":27,"url":"https://kokkai.ndl.go.jp/txt/105115007X01619660412/7"},{"date":"1966-03-11","speaker":"藤田高敏","count":21,"url":"https://kokkai.ndl.go.jp/txt/105104629X02019660311/7"}]},{"word":"近代化資金","rank":34,"count":1230,"lift":5.414724,"source_candidates":[{"date":"1966-04-12","speaker":"森本修","count":27,"url":"https://kokkai.ndl.go.jp/txt/105115007X01619660412/7"},{"date":"1966-03-09","speaker":"森本修","count":16,"url":"https://kokkai.ndl.go.jp/txt/105105007X01219660309/2"},{"date":"1966-03-01","speaker":"野口忠夫","count":15,"url":"https://kokkai.ndl.go.jp/txt/105104629X01519660301/10"}]},{"word":"公債発行","rank":40,"count":874,"lift":8.122855,"source_candidates":[{"date":"1966-03-17","speaker":"渡辺佐平","count":48,"url":"https://kokkai.ndl.go.jp/txt/105115262X00119660317/3"},{"date":"1966-02-22","speaker":"佐藤進","count":18,"url":"https://kokkai.ndl.go.jp/txt/105105262X00219660222/27"},{"date":"1966-01-31","speaker":"成田知巳","count":12,"url":"https://kokkai.ndl.go.jp/txt/105105254X01119660131/3"}]},{"word":"産炭","rank":44,"count":1813,"lift":3.261457,"source_candidates":[{"date":"1966-04-21","speaker":"藤井儀作","count":51,"url":"https://kokkai.ndl.go.jp/txt/105104589X01519660421/8"},{"date":"1966-03-03","speaker":"三木武夫","count":25,"url":"https://kokkai.ndl.go.jp/txt/105105254X02119660303/19"},{"date":"1966-04-13","speaker":"三木武夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/105115254X02119660413/31"}]},{"word":"炭鉱","rank":48,"count":2652,"lift":2.448074,"source_candidates":[{"date":"1966-06-23","speaker":"小笠原亀五郎","count":39,"url":"https://kokkai.ndl.go.jp/txt/105114589X01719660623/4"},{"date":"1966-08-11","speaker":"山本忠義","count":30,"url":"https://kokkai.ndl.go.jp/txt/105204589X00419660811/295"},{"date":"1966-03-10","speaker":"剱木亨弘","count":26,"url":"https://kokkai.ndl.go.jp/txt/105114589X00519660310/18"}]},{"word":"赤字","rank":49,"count":5407,"lift":1.780571,"source_candidates":[{"date":"1966-02-17","speaker":"柴田護","count":18,"url":"https://kokkai.ndl.go.jp/txt/105104103X00419660217/13"},{"date":"1966-03-31","speaker":"八木一男","count":16,"url":"https://kokkai.ndl.go.jp/txt/105104410X01619660331/69"},{"date":"1966-04-27","speaker":"須藤五郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/105114629X02119660427/51"}]},{"word":"公営企業","rank":56,"count":1027,"lift":4.9195,"source_candidates":[{"date":"1966-05-12","speaker":"萩田保","count":14,"url":"https://kokkai.ndl.go.jp/txt/105104720X03219660512/6"},{"date":"1966-04-26","speaker":"安井吉典","count":13,"url":"https://kokkai.ndl.go.jp/txt/105105254X04519660426/27"},{"date":"1966-03-30","speaker":"柴田護","count":11,"url":"https://kokkai.ndl.go.jp/txt/105115270X00219660330/27"}]},{"word":"不況カルテル","rank":75,"count":713,"lift":6.037315,"source_candidates":[{"date":"1966-02-25","speaker":"竹中喜満太","count":9,"url":"https://kokkai.ndl.go.jp/txt/105115061X00419660225/6"},{"date":"1966-10-18","speaker":"板川正吾","count":9,"url":"https://kokkai.ndl.go.jp/txt/105204461X00419661018/149"},{"date":"1966-02-21","speaker":"三木武夫","count":8,"url":"https://kokkai.ndl.go.jp/txt/105115261X00619660221/77"}]},{"word":"産炭地","rank":85,"count":1051,"lift":3.634842,"source_candidates":[{"date":"1966-04-21","speaker":"藤井儀作","count":40,"url":"https://kokkai.ndl.go.jp/txt/105104589X01519660421/8"},{"date":"1966-03-17","speaker":"斎藤正","count":16,"url":"https://kokkai.ndl.go.jp/txt/105115077X00619660317/26"},{"date":"1966-02-28","speaker":"滝井義高","count":12,"url":"https://kokkai.ndl.go.jp/txt/105105266X00419660228/30"}]}],"sources":[{"label":"国会会議録・「公債」の代表発言候補（1966-03-17 渡辺佐平）","url":"https://kokkai.ndl.go.jp/txt/105115262X00119660317/3","kind":"related_record"},{"label":"国会会議録・「不況」の代表発言候補（1966-02-21 木下和夫）","url":"https://kokkai.ndl.go.jp/txt/105105262X00119660221/44","kind":"related_record"}]},{"title":"国立劇場と文化","body":"1966年、国立劇場が開場した。伝統芸能の保存・公開や人材育成は、経済発展とは別の側面から国の文化政策が問われた事例である。","ranked_words":[{"word":"劇場","rank":4,"count":1477,"lift":16.824341,"source_candidates":[{"date":"1966-04-06","speaker":"伊藤圀夫","count":43,"url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"},{"date":"1966-06-02","speaker":"菅原卓","count":40,"url":"https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"},{"date":"1966-05-26","speaker":"村山松雄","count":20,"url":"https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"}]},{"word":"芸能","rank":5,"count":1322,"lift":20.676623,"source_candidates":[{"date":"1966-04-06","speaker":"伊藤圀夫","count":44,"url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"},{"date":"1966-06-02","speaker":"松岡壽夫","count":29,"url":"https://kokkai.ndl.go.jp/txt/105115077X01819660602/10"},{"date":"1966-06-07","speaker":"村山松雄","count":20,"url":"https://kokkai.ndl.go.jp/txt/105115077X01919660607/31"}]},{"word":"国立劇場","rank":11,"count":1087,"lift":18.769754,"source_candidates":[{"date":"1966-06-02","speaker":"菅原卓","count":26,"url":"https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"},{"date":"1966-04-06","speaker":"伊藤圀夫","count":19,"url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"},{"date":"1966-05-26","speaker":"村山松雄","count":17,"url":"https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"}]},{"word":"歌舞伎","rank":30,"count":646,"lift":19.80165,"source_candidates":[{"date":"1966-06-02","speaker":"喜熨斗倭貞","count":27,"url":"https://kokkai.ndl.go.jp/txt/105115077X01819660602/20"},{"date":"1966-05-31","speaker":"小林武","count":14,"url":"https://kokkai.ndl.go.jp/txt/105115077X01719660531/58"},{"date":"1966-04-06","speaker":"伊藤熹朔","count":11,"url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/20"}]},{"word":"国立","rank":63,"count":2976,"lift":2.155101,"source_candidates":[{"date":"1966-06-02","speaker":"菅原卓","count":27,"url":"https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"},{"date":"1966-05-26","speaker":"村山松雄","count":22,"url":"https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"},{"date":"1966-04-06","speaker":"伊藤圀夫","count":21,"url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"}]},{"word":"養成","rank":66,"count":2446,"lift":2.323301,"source_candidates":[{"date":"1966-06-10","speaker":"山崎真秀","count":27,"url":"https://kokkai.ndl.go.jp/txt/105105077X02919660610/6"},{"date":"1966-03-16","speaker":"杉江清","count":18,"url":"https://kokkai.ndl.go.jp/txt/105105077X01019660316/3"},{"date":"1966-10-14","speaker":"若松栄一","count":16,"url":"https://kokkai.ndl.go.jp/txt/105214410X00219661014/16"}]},{"word":"青少年","rank":67,"count":1702,"lift":2.875921,"source_candidates":[{"date":"1966-02-18","speaker":"安井謙","count":21,"url":"https://kokkai.ndl.go.jp/txt/105104889X00619660218/2"},{"date":"1966-02-22","speaker":"安井謙","count":21,"url":"https://kokkai.ndl.go.jp/txt/105114889X00719660222/2"},{"date":"1966-02-11","speaker":"山中吾郎","count":18,"url":"https://kokkai.ndl.go.jp/txt/105105261X01119660211/65"}]}],"sources":[{"label":"国会会議録・「劇場」の代表発言候補（1966-04-06 伊藤圀夫）","url":"https://kokkai.ndl.go.jp/txt/105105077X01619660406/4","kind":"related_record"}]},{"title":"国際協力とアジア","body":"アジア開発銀行が発足した。ベトナム戦争の影響もあるなか、国際協力と地域開発の枠組みに日本がどう関わるかが課題だった。","ranked_words":[{"word":"ベトナム","rank":3,"count":3593,"lift":4.701726,"source_candidates":[{"date":"1966-07-13","speaker":"山本幸一","count":41,"url":"https://kokkai.ndl.go.jp/txt/105205254X00319660713/5"},{"date":"1966-04-28","speaker":"椿繁夫","count":31,"url":"https://kokkai.ndl.go.jp/txt/105115254X02519660428/4"},{"date":"1966-02-02","speaker":"林百郎","count":24,"url":"https://kokkai.ndl.go.jp/txt/105105254X01319660202/26"}]},{"word":"アジア","rank":14,"count":5594,"lift":2.304926,"source_candidates":[{"date":"1966-04-15","speaker":"西村関一","count":51,"url":"https://kokkai.ndl.go.jp/txt/105105254X04119660415/35"},{"date":"1966-05-31","speaker":"帆足計","count":31,"url":"https://kokkai.ndl.go.jp/txt/105105254X05719660531/6"},{"date":"1966-06-23","speaker":"小林進","count":30,"url":"https://kokkai.ndl.go.jp/txt/105105254X06719660623/32"}]},{"word":"佐藤","rank":22,"count":3114,"lift":3.020153,"source_candidates":[{"date":"1966-05-14","speaker":"赤松勇","count":60,"url":"https://kokkai.ndl.go.jp/txt/105105254X05119660514/10"},{"date":"1966-07-14","speaker":"玉置一徳","count":23,"url":"https://kokkai.ndl.go.jp/txt/105205254X00419660714/14"},{"date":"1966-02-02","speaker":"椿繁夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/105115254X00919660202/3"}]},{"word":"アジア開発銀行","rank":36,"count":746,"lift":11.673236,"source_candidates":[{"date":"1966-02-22","speaker":"藤井勝志","count":10,"url":"https://kokkai.ndl.go.jp/txt/105104629X01219660222/3"},{"date":"1966-04-15","speaker":"西村関一","count":10,"url":"https://kokkai.ndl.go.jp/txt/105105254X04119660415/35"},{"date":"1966-07-26","speaker":"有馬輝武","count":10,"url":"https://kokkai.ndl.go.jp/txt/105205254X00619660726/6"}]},{"word":"開銀","rank":37,"count":1310,"lift":4.952939,"source_candidates":[{"date":"1966-03-02","speaker":"藤田高敏","count":12,"url":"https://kokkai.ndl.go.jp/txt/105104629X01619660302/92"},{"date":"1966-03-08","speaker":"藤田高敏","count":11,"url":"https://kokkai.ndl.go.jp/txt/105104629X01819660308/91"},{"date":"1966-05-25","speaker":"川上貫一","count":11,"url":"https://kokkai.ndl.go.jp/txt/105103968X01719660525/199"}]},{"word":"東南アジア","rank":70,"count":1428,"lift":3.12164,"source_candidates":[{"date":"1966-06-27","speaker":"岩下龍一","count":12,"url":"https://kokkai.ndl.go.jp/txt/105114629X03019660627/115"},{"date":"1966-06-24","speaker":"田中寿美子","count":11,"url":"https://kokkai.ndl.go.jp/txt/105114629X02819660624/97"},{"date":"1966-11-18","speaker":"椎名悦三郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/105213968X00119661118/98"}]},{"word":"アジア開銀","rank":100,"count":534,"lift":7.158196,"source_candidates":[{"date":"1966-05-25","speaker":"川上貫一","count":9,"url":"https://kokkai.ndl.go.jp/txt/105103968X01719660525/199"},{"date":"1966-07-25","speaker":"永末英一","count":6,"url":"https://kokkai.ndl.go.jp/txt/105204629X00419660725/253"},{"date":"1966-03-11","speaker":"堀昌雄","count":5,"url":"https://kokkai.ndl.go.jp/txt/105105254X02619660311/23"}]}],"sources":[{"label":"国会会議録・「ベトナム」の代表発言候補（1966-07-13 山本幸一）","url":"https://kokkai.ndl.go.jp/txt/105205254X00319660713/5","kind":"related_record"},{"label":"国会会議録・「アジア」の代表発言候補（1966-04-15 西村関一）","url":"https://kokkai.ndl.go.jp/txt/105105254X04119660415/35","kind":"related_record"}]}],"remaining_review_words":[{"word":"近代化","rank":1,"count":5333,"lift":6.430522,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林","rank":6,"count":9514,"lift":2.02941,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土地","rank":7,"count":11629,"lift":1.872198,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共和","rank":13,"count":1329,"lift":11.015679,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林省","rank":16,"count":4955,"lift":2.391422,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"事業団","rank":17,"count":4295,"lift":2.580985,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"株主","rank":18,"count":2341,"lift":4.054764,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"航空","rank":20,"count":3823,"lift":2.655083,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"発行","rank":23,"count":4650,"lift":2.339748,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"株券","rank":24,"count":947,"lift":12.137487,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"工場","rank":25,"count":5243,"lift":2.158043,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"カルテル","rank":26,"count":1687,"lift":4.898124,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"執行吏","rank":28,"count":1170,"lift":7.196533,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地方公営企業","rank":31,"count":1000,"lift":7.918892,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"開発銀行","rank":32,"count":1525,"lift":4.526112,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"機械","rank":33,"count":3560,"lift":2.324161,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"林野","rank":35,"count":1628,"lift":3.982267,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"新株","rank":38,"count":886,"lift":8.111678,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"建て前","rank":39,"count":4202,"lift":2.094881,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態度","rank":41,"count":5631,"lift":1.816414,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"葡萄糖","rank":42,"count":887,"lift":7.146702,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水銀","rank":43,"count":1283,"lift":4.495366,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再保険","rank":46,"count":920,"lift":6.507076,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"経済計画","rank":47,"count":1082,"lift":5.182633,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"譲渡","rank":50,"count":1975,"lift":2.878199,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"収用","rank":51,"count":1496,"lift":3.518981,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"近郊","rank":52,"count":819,"lift":6.833917,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"製糖","rank":53,"count":692,"lift":8.827545,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"石炭","rank":54,"count":4397,"lift":1.894565,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"松代","rank":55,"count":579,"lift":11.75456,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"長期","rank":57,"count":4646,"lift":1.825332,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"各省","rank":58,"count":3381,"lift":2.050115,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":59,"count":6208,"lift":1.656412,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"減税","rank":60,"count":3909,"lift":1.930014,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地帯","rank":61,"count":2522,"lift":2.341611,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"造成","rank":62,"count":1700,"lift":2.973177,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"首都圏","rank":64,"count":1419,"lift":3.385629,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"共済組合","rank":65,"count":1412,"lift":3.330026,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"設備","rank":68,"count":5565,"lift":1.662548,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保険","rank":69,"count":5095,"lift":1.697679,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"家内","rank":71,"count":614,"lift":7.858576,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"通産","rank":72,"count":6100,"lift":1.610596,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"郵便物","rank":73,"count":948,"lift":4.463921,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国有","rank":74,"count":2177,"lift":2.365649,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農地管理事業団","rank":76,"count":615,"lift":7.382379,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"借り入れ","rank":77,"count":1464,"lift":2.969828,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"借地","rank":78,"count":799,"lift":5.117209,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公認会計士","rank":79,"count":957,"lift":4.164485,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"郵政","rank":80,"count":4574,"lift":1.715005,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"厚生","rank":81,"count":7331,"lift":1.511064,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"団地","rank":82,"count":1531,"lift":2.814967,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"看護婦","rank":84,"count":1851,"lift":2.481149,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"計算","rank":87,"count":5561,"lift":1.596227,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"工業","rank":88,"count":3091,"lift":1.920039,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵","rank":89,"count":5527,"lift":1.596416,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"取り引き価格","rank":90,"count":530,"lift":8.002438,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"運輸","rank":91,"count":5848,"lift":1.569092,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"合理化","rank":93,"count":3787,"lift":1.761971,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"長期計画","rank":94,"count":1112,"lift":3.279717,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"価額","rank":95,"count":830,"lift":4.24057,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"値上がり","rank":96,"count":1561,"lift":2.596317,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"踏切","rank":97,"count":1036,"lift":3.4585,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"兼業","rank":98,"count":974,"lift":3.631553,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農家","rank":99,"count":4765,"lift":1.633836,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":36,"remaining":64}}
+{
+  "year": 1966,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "物価と公共料金、文化・アジア協力",
+  "summary": "近代化・物価・ベトナム・劇場・芸能が上位。公共料金、建設国債、国立劇場、アジア協力、企業統治と公害・交通安全が課題となった。",
+  "period": {
+    "from": "1966-01-01",
+    "until": "1966-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "公共料金の値上げと家計への影響",
+      "body": "前年の景気後退から回復を図る一方、物価上昇が家計を圧迫していた。米などの食料品や野菜の価格は生活費に直結する。さらに公共サービスを担う企業体の経営を改善するため、国鉄の運賃や郵便料金などの公共料金が改定された。政府が物価上昇を抑えようとしながら自ら公共料金の値上げを決めることが、政治的な矛盾として問われた。\n\n2月23日の参議院本会議での予算委員会報告によれば、政府側は米価引上げが消費者物価に0.7％、国鉄運賃が0.3％の影響を及ぼすとの見通しを説明していた。郵政事業の経営にも物価・人件費の上昇が影響し、7月には通常の郵便の料金が改定された。サービスの維持に必要な費用を利用者の料金でどこまで負担してもらうか、税金などでどこまで補うかという公共企業の課題が、物価問題に反映された。\n\n水道・地域交通などを担う地方公営企業にも経営の健全化が求められた。7月に地方公営企業法が改正され、地方の公共サービスを継続して提供するための経営体制・財務の仕組みが見直された。",
+      "ranked_words": [
+        {
+          "word": "物価",
+          "rank": 2,
+          "count": 9188,
+          "lift": 2.596086,
+          "source_candidates": [
+            {
+              "date": "1966-06-01",
+              "speaker": "山本勝市",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01519660601/2"
+            },
+            {
+              "date": "1966-04-06",
+              "speaker": "渡辺佐平",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01019660406/6"
+            },
+            {
+              "date": "1966-03-17",
+              "speaker": "羽間乙彦",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105115262X00119660317/6"
+            }
+          ]
+        },
+        {
+          "word": "運賃",
+          "rank": 9,
+          "count": 4319,
+          "lift": 3.064133,
+          "source_candidates": [
+            {
+              "date": "1966-02-28",
+              "speaker": "山家和子",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/105113856X00119660228/8"
+            },
+            {
+              "date": "1966-02-10",
+              "speaker": "磯崎叡",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/105103830X00719660210/19"
+            },
+            {
+              "date": "1966-02-17",
+              "speaker": "堀井利勝",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105103830X01219660217/8"
+            }
+          ]
+        },
+        {
+          "word": "料金",
+          "rank": 10,
+          "count": 6458,
+          "lift": 2.357869,
+          "source_candidates": [
+            {
+              "date": "1966-04-19",
+              "speaker": "竹中龍雄",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/105104816X02419660419/371"
+            },
+            {
+              "date": "1966-04-21",
+              "speaker": "畑和",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04319660421/26"
+            },
+            {
+              "date": "1966-03-17",
+              "speaker": "栗原俊夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X02819660317/50"
+            }
+          ]
+        },
+        {
+          "word": "値上げ",
+          "rank": 12,
+          "count": 4980,
+          "lift": 2.596777,
+          "source_candidates": [
+            {
+              "date": "1966-02-17",
+              "speaker": "堀井利勝",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105103830X01219660217/8"
+            },
+            {
+              "date": "1966-06-02",
+              "speaker": "鈴木市藏",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105114816X02319660602/131"
+            },
+            {
+              "date": "1966-02-17",
+              "speaker": "竹谷源太郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01619660217/10"
+            }
+          ]
+        },
+        {
+          "word": "国鉄",
+          "rank": 15,
+          "count": 7604,
+          "lift": 1.96623,
+          "source_candidates": [
+            {
+              "date": "1966-02-28",
+              "speaker": "前田清",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/105113856X00119660228/5"
+            },
+            {
+              "date": "1966-02-17",
+              "speaker": "竹谷源太郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01619660217/10"
+            },
+            {
+              "date": "1966-03-03",
+              "speaker": "中村正雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/105113830X01219660303/13"
+            }
+          ]
+        },
+        {
+          "word": "郵便",
+          "rank": 21,
+          "count": 3761,
+          "lift": 2.675055,
+          "source_candidates": [
+            {
+              "date": "1966-04-15",
+              "speaker": "秋山龍",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105104816X02319660415/2"
+            },
+            {
+              "date": "1966-02-15",
+              "speaker": "郡祐一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105114816X00319660215/3"
+            },
+            {
+              "date": "1966-02-18",
+              "speaker": "郡祐一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105104816X00319660218/2"
+            }
+          ]
+        },
+        {
+          "word": "価格",
+          "rank": 27,
+          "count": 12156,
+          "lift": 1.57138,
+          "source_candidates": [
+            {
+              "date": "1966-04-19",
+              "speaker": "兒玉末男",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04219660419/22"
+            },
+            {
+              "date": "1966-06-01",
+              "speaker": "山本勝市",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01519660601/8"
+            },
+            {
+              "date": "1966-02-25",
+              "speaker": "竹中喜満太",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105115061X00419660225/6"
+            }
+          ]
+        },
+        {
+          "word": "地方公営企業",
+          "rank": 31,
+          "count": 1000,
+          "lift": 7.918892
+        },
+        {
+          "word": "野菜",
+          "rank": 45,
+          "count": 1562,
+          "lift": 3.650794,
+          "source_candidates": [
+            {
+              "date": "1966-06-23",
+              "speaker": "小林誠一",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/105115007X03319660623/4"
+            },
+            {
+              "date": "1966-05-24",
+              "speaker": "小林誠一",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/105105007X03819660524/2"
+            },
+            {
+              "date": "1966-04-19",
+              "speaker": "坂田英一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04219660419/20"
+            }
+          ]
+        },
+        {
+          "word": "公営企業",
+          "rank": 56,
+          "count": 1027,
+          "lift": 4.9195,
+          "source_candidates": [
+            {
+              "date": "1966-05-12",
+              "speaker": "萩田保",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105104720X03219660512/6"
+            },
+            {
+              "date": "1966-04-26",
+              "speaker": "安井吉典",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04519660426/27"
+            },
+            {
+              "date": "1966-03-30",
+              "speaker": "柴田護",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105115270X00219660330/27"
+            }
+          ]
+        },
+        {
+          "word": "郵政",
+          "rank": 80,
+          "count": 4574,
+          "lift": 1.715005
+        },
+        {
+          "word": "郵便料金",
+          "rank": 83,
+          "count": 764,
+          "lift": 5.196432,
+          "source_candidates": [
+            {
+              "date": "1966-04-19",
+              "speaker": "栗原俊夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105104816X02419660419/352"
+            },
+            {
+              "date": "1966-04-21",
+              "speaker": "畑和",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04319660421/26"
+            },
+            {
+              "date": "1966-04-13",
+              "speaker": "田代富士男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105115254X02119660413/25"
+            }
+          ]
+        },
+        {
+          "word": "物価問題",
+          "rank": 86,
+          "count": 984,
+          "lift": 3.818373,
+          "source_candidates": [
+            {
+              "date": "1966-03-17",
+              "speaker": "羽間乙彦",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105115262X00119660317/6"
+            },
+            {
+              "date": "1966-04-13",
+              "speaker": "中林貞男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01119660413/5"
+            },
+            {
+              "date": "1966-04-02",
+              "speaker": "藤山愛一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105115261X02319660402/7"
+            }
+          ]
+        },
+        {
+          "word": "消費者物価",
+          "rank": 92,
+          "count": 1128,
+          "lift": 3.335156,
+          "source_candidates": [
+            {
+              "date": "1966-06-01",
+              "speaker": "山本勝市",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01519660601/2"
+            },
+            {
+              "date": "1966-04-06",
+              "speaker": "渡辺佐平",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105105063X01019660406/6"
+            },
+            {
+              "date": "1966-01-28",
+              "speaker": "藤山愛一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01019660128/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・物価と公共料金に関する予算委員会報告（2月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105115254X01319660223",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立国会図書館・地方公営企業法の一部改正",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000057618",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「物価」の代表発言候補（1966-06-01 山本勝市）",
+          "url": "https://kokkai.ndl.go.jp/txt/105105063X01519660601/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「運賃」の代表発言候補（1966-02-28 山家和子）",
+          "url": "https://kokkai.ndl.go.jp/txt/105113856X00119660228/8",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "物価": "物価",
+        "野菜": "野菜",
+        "価格": "価格",
+        "国鉄": "国鉄",
+        "運賃": "運賃",
+        "郵便料金": "郵便料金",
+        "料金": "料金",
+        "値上げ": "値上げ",
+        "消費者物価": "消費者物価",
+        "郵政": "郵政",
+        "郵便": "郵便",
+        "物価問題": "物価問題",
+        "地方公営企業": "地方公営企業",
+        "公営企業": "公営企業"
+      }
+    },
+    {
+      "title": "公債による景気対策と産業の近代化",
+      "body": "1965年度の税収不足を補う赤字公債に続き、1966年度予算では財政法第4条の例外規定に基づく建設公債が発行された。公共事業費などの財源に国債を使い、不況からの回復を促す方針である。公債発行によって政府に資金が入る一方、元利払いによって将来の財政負担も生じる。国債を市場でどのように発行し、景気や物価との関係をどう調整するかが国会の議題となった。\n\n特徴語1位の近代化は、産業政策にも強く関係する。中小企業の設備更新や機械導入、工場の集団化を支える近代化資金制度や、政策金融による融資が利用された。また不況によって過剰な供給が生じた産業では、一定の条件で事業者間のカルテルを認める不況カルテルも論点になった。産業の合理化を進める中でも、雇用や地域経済への影響を考える必要がある。\n\n石炭から石油に燃料が移るなか、炭鉱では閉山・人員整理が続き、産炭地の新しい産業への転換が課題となった。1966年にも、産炭地域の経済基盤を再建する施策や石炭産業の合理化への支援が検討された。翌年には石炭対策特別会計が設けられる。",
+      "ranked_words": [
+        {
+          "word": "近代化",
+          "rank": 1,
+          "count": 5333,
+          "lift": 6.430522
+        },
+        {
+          "word": "公債",
+          "rank": 8,
+          "count": 3764,
+          "lift": 3.431789,
+          "source_candidates": [
+            {
+              "date": "1966-03-17",
+              "speaker": "渡辺佐平",
+              "count": 72,
+              "url": "https://kokkai.ndl.go.jp/txt/105115262X00119660317/3"
+            },
+            {
+              "date": "1966-02-22",
+              "speaker": "佐藤進",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/105105262X00219660222/27"
+            },
+            {
+              "date": "1966-02-21",
+              "speaker": "大内兵衞",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/105105262X00119660221/4"
+            }
+          ]
+        },
+        {
+          "word": "不況",
+          "rank": 19,
+          "count": 3180,
+          "lift": 2.999952,
+          "source_candidates": [
+            {
+              "date": "1966-02-21",
+              "speaker": "木下和夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/105105262X00119660221/44"
+            },
+            {
+              "date": "1966-01-31",
+              "speaker": "成田知巳",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01119660131/3"
+            },
+            {
+              "date": "1966-02-22",
+              "speaker": "紅林茂夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105105262X00219660222/2"
+            }
+          ]
+        },
+        {
+          "word": "発行",
+          "rank": 23,
+          "count": 4650,
+          "lift": 2.339748
+        },
+        {
+          "word": "工場",
+          "rank": 25,
+          "count": 5243,
+          "lift": 2.158043
+        },
+        {
+          "word": "カルテル",
+          "rank": 26,
+          "count": 1687,
+          "lift": 4.898124
+        },
+        {
+          "word": "融資",
+          "rank": 29,
+          "count": 6246,
+          "lift": 1.897426,
+          "source_candidates": [
+            {
+              "date": "1966-11-17",
+              "speaker": "大和田啓気",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/105214103X01019661117/9"
+            },
+            {
+              "date": "1966-04-12",
+              "speaker": "森本修",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105115007X01619660412/7"
+            },
+            {
+              "date": "1966-03-11",
+              "speaker": "藤田高敏",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105104629X02019660311/7"
+            }
+          ]
+        },
+        {
+          "word": "機械",
+          "rank": 33,
+          "count": 3560,
+          "lift": 2.324161
+        },
+        {
+          "word": "近代化資金",
+          "rank": 34,
+          "count": 1230,
+          "lift": 5.414724,
+          "source_candidates": [
+            {
+              "date": "1966-04-12",
+              "speaker": "森本修",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105115007X01619660412/7"
+            },
+            {
+              "date": "1966-03-09",
+              "speaker": "森本修",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105105007X01219660309/2"
+            },
+            {
+              "date": "1966-03-01",
+              "speaker": "野口忠夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105104629X01519660301/10"
+            }
+          ]
+        },
+        {
+          "word": "公債発行",
+          "rank": 40,
+          "count": 874,
+          "lift": 8.122855,
+          "source_candidates": [
+            {
+              "date": "1966-03-17",
+              "speaker": "渡辺佐平",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/105115262X00119660317/3"
+            },
+            {
+              "date": "1966-02-22",
+              "speaker": "佐藤進",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105105262X00219660222/27"
+            },
+            {
+              "date": "1966-01-31",
+              "speaker": "成田知巳",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01119660131/3"
+            }
+          ]
+        },
+        {
+          "word": "産炭",
+          "rank": 44,
+          "count": 1813,
+          "lift": 3.261457,
+          "source_candidates": [
+            {
+              "date": "1966-04-21",
+              "speaker": "藤井儀作",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/105104589X01519660421/8"
+            },
+            {
+              "date": "1966-03-03",
+              "speaker": "三木武夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X02119660303/19"
+            },
+            {
+              "date": "1966-04-13",
+              "speaker": "三木武夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105115254X02119660413/31"
+            }
+          ]
+        },
+        {
+          "word": "炭鉱",
+          "rank": 48,
+          "count": 2652,
+          "lift": 2.448074,
+          "source_candidates": [
+            {
+              "date": "1966-06-23",
+              "speaker": "小笠原亀五郎",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/105114589X01719660623/4"
+            },
+            {
+              "date": "1966-08-11",
+              "speaker": "山本忠義",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/105204589X00419660811/295"
+            },
+            {
+              "date": "1966-03-10",
+              "speaker": "剱木亨弘",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/105114589X00519660310/18"
+            }
+          ]
+        },
+        {
+          "word": "赤字",
+          "rank": 49,
+          "count": 5407,
+          "lift": 1.780571,
+          "source_candidates": [
+            {
+              "date": "1966-02-17",
+              "speaker": "柴田護",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105104103X00419660217/13"
+            },
+            {
+              "date": "1966-03-31",
+              "speaker": "八木一男",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105104410X01619660331/69"
+            },
+            {
+              "date": "1966-04-27",
+              "speaker": "須藤五郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105114629X02119660427/51"
+            }
+          ]
+        },
+        {
+          "word": "石炭",
+          "rank": 54,
+          "count": 4397,
+          "lift": 1.894565
+        },
+        {
+          "word": "設備",
+          "rank": 68,
+          "count": 5565,
+          "lift": 1.662548
+        },
+        {
+          "word": "不況カルテル",
+          "rank": 75,
+          "count": 713,
+          "lift": 6.037315,
+          "source_candidates": [
+            {
+              "date": "1966-02-25",
+              "speaker": "竹中喜満太",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105115061X00419660225/6"
+            },
+            {
+              "date": "1966-10-18",
+              "speaker": "板川正吾",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105204461X00419661018/149"
+            },
+            {
+              "date": "1966-02-21",
+              "speaker": "三木武夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105115261X00619660221/77"
+            }
+          ]
+        },
+        {
+          "word": "産炭地",
+          "rank": 85,
+          "count": 1051,
+          "lift": 3.634842,
+          "source_candidates": [
+            {
+              "date": "1966-04-21",
+              "speaker": "藤井儀作",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/105104589X01519660421/8"
+            },
+            {
+              "date": "1966-03-17",
+              "speaker": "斎藤正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X00619660317/26"
+            },
+            {
+              "date": "1966-02-28",
+              "speaker": "滝井義高",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105105266X00419660228/30"
+            }
+          ]
+        },
+        {
+          "word": "合理化",
+          "rank": 93,
+          "count": 3787,
+          "lift": 1.761971
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・国債発行と金融政策",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/s27-48/09_01.pdf#page=159",
+          "kind": "background"
+        },
+        {
+          "label": "経済産業省・石炭政策の推移（エネルギー白書）",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_3487899_po_3-3.pdf?__lang=en&alternativeNo=&contentNo=11&itemId=info%3Andljp%2Fpid%2F3487899#page=33",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「公債」の代表発言候補（1966-03-17 渡辺佐平）",
+          "url": "https://kokkai.ndl.go.jp/txt/105115262X00119660317/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「不況」の代表発言候補（1966-02-21 木下和夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/105105262X00119660221/44",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "赤字": "赤字",
+        "公債": "公債",
+        "不況": "不況",
+        "公債発行": "公債発行",
+        "発行": "発行",
+        "近代化": "近代化",
+        "設備": "設備",
+        "機械": "機械",
+        "工場": "工場",
+        "近代化資金": "近代化資金",
+        "融資": "融資",
+        "カルテル": "カルテル",
+        "不況カルテル": "不況カルテル",
+        "合理化": "合理化",
+        "石炭": "石炭",
+        "炭鉱": "炭鉱",
+        "産炭地": "産炭地",
+        "産炭": "産炭"
+      }
+    },
+    {
+      "title": "国立劇場の誕生、伝統芸能の継承",
+      "body": "特徴語4位の劇場、5位の芸能、11位の国立劇場は、この年の文化政策を特徴づける。戦後は映画・テレビなど新しい娯楽が発展する一方、伝統的な歌舞伎や文楽などを保存・振興し、技術を継承する人材をどう育てるかが課題となった。民間の興行は観客を集めて収益を得ることが必要であり、長期的な伝承・資料保存や教育といった仕事には公的な役割も求められた。\n\n4月6日の衆議院文教委員会で歌舞伎の関係者は、芸能の技術を次世代へ伝える養成は以前から自助努力で続けられていたが、その待遇には十分な支援がないことを説明した。同年に国立劇場法が制定され、11月に国立劇場が開場した。伝統芸能の公演、資料の収集・調査、伝承者の養成を国立の機関で支援する仕組みが始まった。芸能を保存するだけでなく、新しい観客や青少年に接する機会をつくることも、文化政策の意味を持っていた。",
+      "ranked_words": [
+        {
+          "word": "劇場",
+          "rank": 4,
+          "count": 1477,
+          "lift": 16.824341,
+          "source_candidates": [
+            {
+              "date": "1966-04-06",
+              "speaker": "伊藤圀夫",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"
+            },
+            {
+              "date": "1966-06-02",
+              "speaker": "菅原卓",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"
+            },
+            {
+              "date": "1966-05-26",
+              "speaker": "村山松雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"
+            }
+          ]
+        },
+        {
+          "word": "芸能",
+          "rank": 5,
+          "count": 1322,
+          "lift": 20.676623,
+          "source_candidates": [
+            {
+              "date": "1966-04-06",
+              "speaker": "伊藤圀夫",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"
+            },
+            {
+              "date": "1966-06-02",
+              "speaker": "松岡壽夫",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01819660602/10"
+            },
+            {
+              "date": "1966-06-07",
+              "speaker": "村山松雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01919660607/31"
+            }
+          ]
+        },
+        {
+          "word": "国立劇場",
+          "rank": 11,
+          "count": 1087,
+          "lift": 18.769754,
+          "source_candidates": [
+            {
+              "date": "1966-06-02",
+              "speaker": "菅原卓",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"
+            },
+            {
+              "date": "1966-04-06",
+              "speaker": "伊藤圀夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"
+            },
+            {
+              "date": "1966-05-26",
+              "speaker": "村山松雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"
+            }
+          ]
+        },
+        {
+          "word": "歌舞伎",
+          "rank": 30,
+          "count": 646,
+          "lift": 19.80165,
+          "source_candidates": [
+            {
+              "date": "1966-06-02",
+              "speaker": "喜熨斗倭貞",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01819660602/20"
+            },
+            {
+              "date": "1966-05-31",
+              "speaker": "小林武",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01719660531/58"
+            },
+            {
+              "date": "1966-04-06",
+              "speaker": "伊藤熹朔",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/20"
+            }
+          ]
+        },
+        {
+          "word": "国立",
+          "rank": 63,
+          "count": 2976,
+          "lift": 2.155101,
+          "source_candidates": [
+            {
+              "date": "1966-06-02",
+              "speaker": "菅原卓",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01819660602/8"
+            },
+            {
+              "date": "1966-05-26",
+              "speaker": "村山松雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105115077X01619660526/17"
+            },
+            {
+              "date": "1966-04-06",
+              "speaker": "伊藤圀夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/4"
+            }
+          ]
+        },
+        {
+          "word": "養成",
+          "rank": 66,
+          "count": 2446,
+          "lift": 2.323301,
+          "source_candidates": [
+            {
+              "date": "1966-06-10",
+              "speaker": "山崎真秀",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X02919660610/6"
+            },
+            {
+              "date": "1966-03-16",
+              "speaker": "杉江清",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105105077X01019660316/3"
+            },
+            {
+              "date": "1966-10-14",
+              "speaker": "若松栄一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105214410X00219661014/16"
+            }
+          ]
+        },
+        {
+          "word": "青少年",
+          "rank": 67,
+          "count": 1702,
+          "lift": 2.875921,
+          "source_candidates": [
+            {
+              "date": "1966-02-18",
+              "speaker": "安井謙",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105104889X00619660218/2"
+            },
+            {
+              "date": "1966-02-22",
+              "speaker": "安井謙",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105114889X00719660222/2"
+            },
+            {
+              "date": "1966-02-11",
+              "speaker": "山中吾郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105105261X01119660211/65"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院文教委員会・歌舞伎の伝承者養成（4月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105105077X01619660406&spkNum=21",
+          "kind": "related_record"
+        },
+        {
+          "label": "日本芸術文化振興会・国立劇場の沿革",
+          "url": "https://www.ntj.jac.go.jp/future/about/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「劇場」の代表発言候補（1966-04-06 伊藤圀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/105105077X01619660406/4",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "劇場": "劇場",
+        "芸能": "芸能",
+        "国立劇場": "国立劇場",
+        "歌舞伎": "歌舞伎",
+        "養成": "養成",
+        "国立": "国立",
+        "青少年": "青少年"
+      }
+    },
+    {
+      "title": "ベトナム戦争とアジア開発銀行",
+      "body": "米国の介入が続くベトナム戦争は、アジアの安定に大きな影響を及ぼした。佐藤政権は米国との安全保障関係を維持する一方、地域に対する経済協力を拡大し、対立する国・地域との外交関係をどう維持するかを考える必要があった。戦争による不安定化に対して、日本が軍事面と経済面で何を担うのかも国会で論じられた。\n\n同年にはアジア開発銀行が設立された。アジア各国の経済発展には道路、電力、農業などへの長期的な資金供給が必要であり、国際金融機関によって資金の不足を補うという構想である。7月19日の参議院大蔵委員会で佐藤首相は、国連関係の調査などを経て東南アジア諸国の発展に必要な機関として設立することになったと説明した。本店はフィリピンのマニラに決まり、日本は主要な出資国となった。アジア開銀（会議録では開銀という略称も登場）の設立は、日本が戦後援助を受ける側から周辺諸国の開発を支える側へ移行していたことを示している。",
+      "ranked_words": [
+        {
+          "word": "ベトナム",
+          "rank": 3,
+          "count": 3593,
+          "lift": 4.701726,
+          "source_candidates": [
+            {
+              "date": "1966-07-13",
+              "speaker": "山本幸一",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/105205254X00319660713/5"
+            },
+            {
+              "date": "1966-04-28",
+              "speaker": "椿繁夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/105115254X02519660428/4"
+            },
+            {
+              "date": "1966-02-02",
+              "speaker": "林百郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X01319660202/26"
+            }
+          ]
+        },
+        {
+          "word": "アジア",
+          "rank": 14,
+          "count": 5594,
+          "lift": 2.304926,
+          "source_candidates": [
+            {
+              "date": "1966-04-15",
+              "speaker": "西村関一",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04119660415/35"
+            },
+            {
+              "date": "1966-05-31",
+              "speaker": "帆足計",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X05719660531/6"
+            },
+            {
+              "date": "1966-06-23",
+              "speaker": "小林進",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X06719660623/32"
+            }
+          ]
+        },
+        {
+          "word": "佐藤",
+          "rank": 22,
+          "count": 3114,
+          "lift": 3.020153,
+          "source_candidates": [
+            {
+              "date": "1966-05-14",
+              "speaker": "赤松勇",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X05119660514/10"
+            },
+            {
+              "date": "1966-07-14",
+              "speaker": "玉置一徳",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105205254X00419660714/14"
+            },
+            {
+              "date": "1966-02-02",
+              "speaker": "椿繁夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105115254X00919660202/3"
+            }
+          ]
+        },
+        {
+          "word": "アジア開発銀行",
+          "rank": 36,
+          "count": 746,
+          "lift": 11.673236,
+          "source_candidates": [
+            {
+              "date": "1966-02-22",
+              "speaker": "藤井勝志",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/105104629X01219660222/3"
+            },
+            {
+              "date": "1966-04-15",
+              "speaker": "西村関一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X04119660415/35"
+            },
+            {
+              "date": "1966-07-26",
+              "speaker": "有馬輝武",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/105205254X00619660726/6"
+            }
+          ]
+        },
+        {
+          "word": "開銀",
+          "rank": 37,
+          "count": 1310,
+          "lift": 4.952939,
+          "source_candidates": [
+            {
+              "date": "1966-03-02",
+              "speaker": "藤田高敏",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105104629X01619660302/92"
+            },
+            {
+              "date": "1966-03-08",
+              "speaker": "藤田高敏",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105104629X01819660308/91"
+            },
+            {
+              "date": "1966-05-25",
+              "speaker": "川上貫一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105103968X01719660525/199"
+            }
+          ]
+        },
+        {
+          "word": "東南アジア",
+          "rank": 70,
+          "count": 1428,
+          "lift": 3.12164,
+          "source_candidates": [
+            {
+              "date": "1966-06-27",
+              "speaker": "岩下龍一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105114629X03019660627/115"
+            },
+            {
+              "date": "1966-06-24",
+              "speaker": "田中寿美子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105114629X02819660624/97"
+            },
+            {
+              "date": "1966-11-18",
+              "speaker": "椎名悦三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105213968X00119661118/98"
+            }
+          ]
+        },
+        {
+          "word": "アジア開銀",
+          "rank": 100,
+          "count": 534,
+          "lift": 7.158196,
+          "source_candidates": [
+            {
+              "date": "1966-05-25",
+              "speaker": "川上貫一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105103968X01719660525/199"
+            },
+            {
+              "date": "1966-07-25",
+              "speaker": "永末英一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/105204629X00419660725/253"
+            },
+            {
+              "date": "1966-03-11",
+              "speaker": "堀昌雄",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/105105254X02619660311/23"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院大蔵委員会・佐藤首相のアジア開発銀行説明（7月19日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105214629X00319660719",
+          "kind": "related_record"
+        },
+        {
+          "label": "財務省・アジア開発銀行（ADB）",
+          "url": "https://www.mof.go.jp/policy/international_policy/mdbs/adb/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ベトナム」の代表発言候補（1966-07-13 山本幸一）",
+          "url": "https://kokkai.ndl.go.jp/txt/105205254X00319660713/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「アジア」の代表発言候補（1966-04-15 西村関一）",
+          "url": "https://kokkai.ndl.go.jp/txt/105105254X04119660415/35",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "ベトナム": "ベトナム",
+        "佐藤": "佐藤",
+        "アジア開発銀行": "アジア開発銀行",
+        "アジア": "アジア",
+        "東南アジア": "東南アジア",
+        "アジア開銀": "アジア開銀",
+        "開銀": "開銀"
+      }
+    },
+    {
+      "title": "共和製糖問題と公的資産、会社の資金調達",
+      "body": "特徴語13位に現れる共和の背景には、共和製糖グループをめぐる資金調達と国有地の処分に関する問題があった。政府が保有する土地を民間の土地と交換する際、公共の資産の価値をどう評価するのか、交換後の土地が金融取引に使われる場合に行政はどこまで監督すべきかが争点となった。10月17日の衆議院決算委員会では、福田赳夫大蔵相が高槻の国有地交換と担保評価について、関係当局が調査を進めていると説明した。公的資産の管理と企業への金融の透明性が問われた事件だった。\n\n一方、企業の資金調達に関する一般的な制度も改められた。6月8日の参議院本会議では商法改正案の審議経過として、会社が株式の譲渡について取締役会の承認を必要とする旨を定款で定められる仕組みなどが報告された。株主が譲渡を希望する場合の救済手続や、株券の取引方法、新株発行時の既存株主の保護など、株式会社の運営と資金調達のルールを整える法律であった。",
+      "ranked_words": [
+        {
+          "word": "土地",
+          "rank": 7,
+          "count": 11629,
+          "lift": 1.872198
+        },
+        {
+          "word": "共和",
+          "rank": 13,
+          "count": 1329,
+          "lift": 11.015679
+        },
+        {
+          "word": "株主",
+          "rank": 18,
+          "count": 2341,
+          "lift": 4.054764
+        },
+        {
+          "word": "株券",
+          "rank": 24,
+          "count": 947,
+          "lift": 12.137487
+        },
+        {
+          "word": "新株",
+          "rank": 38,
+          "count": 886,
+          "lift": 8.111678
+        },
+        {
+          "word": "譲渡",
+          "rank": 50,
+          "count": 1975,
+          "lift": 2.878199
+        },
+        {
+          "word": "製糖",
+          "rank": 53,
+          "count": 692,
+          "lift": 8.827545
+        },
+        {
+          "word": "国有",
+          "rank": 74,
+          "count": 2177,
+          "lift": 2.365649
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会議員白書・福田赳夫（1966年10月17日決算委員会発言）",
+          "url": "https://kokkai.sugawarataku.net/giin/iir00743.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院本会議・商法改正案の審議報告（6月8日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105115254X03219660608",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立国会図書館・商法の一部改正",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000057511",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "共和": "共和",
+        "製糖": "製糖",
+        "国有": "国有",
+        "土地": "土地",
+        "譲渡": "譲渡",
+        "株主": "株主",
+        "株券": "株券",
+        "新株": "新株"
+      }
+    },
+    {
+      "title": "新潟水俣病と水銀、原因究明が進む",
+      "body": "1965年、阿賀野川流域で水俣病と同様の症状を呈する患者が確認された。原因を究明するため、新潟県や新潟大学、厚生省、科学技術庁などの研究者が調査を進めた。6月7日の参議院社会労働委員会で政府は、患者に症状を引き起こした物質がメチル水銀であるという結論に到達したことを説明した。\n\nしかし患者が摂取した魚に水銀が蓄積した経路と、その汚染源をどのように特定するかは当時なお調査中であり、各省の見解にも隔たりがあった。産業の発展とともに、工場排水が人体や環境に与える負担を行政がどう立証し、患者の救済に取り組むかという問題が切迫した。後に工場排水が原因として認定され、1967年の公害対策基本法にもつながる時代背景となった。",
+      "ranked_words": [
+        {
+          "word": "工場",
+          "rank": 25,
+          "count": 5243,
+          "lift": 2.158043
+        },
+        {
+          "word": "水銀",
+          "rank": 43,
+          "count": 1283,
+          "lift": 4.495366
+        },
+        {
+          "word": "各省",
+          "rank": 58,
+          "count": 3381,
+          "lift": 2.050115
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院社会労働委員会・新潟水俣病の原因調査（6月7日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105114410X01919660607",
+          "kind": "related_record"
+        },
+        {
+          "label": "新潟県・新潟水俣病のあらまし",
+          "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/412890.pdf#page=5",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "水銀": "水銀",
+        "各省": "各省",
+        "工場": "工場"
+      }
+    },
+    {
+      "title": "農地集約と住宅供給、土地をめぐる近代化",
+      "body": "農林行政を担う農林省が進めてきた農業基本法の政策では、農業者が十分な面積の農地を確保し、生産性を高められるようにすることが課題だった。4月6日の衆議院農林水産委員会での法案説明によれば、1964年には自作地の売買などによる有償移動が約7万5千ヘクタールあったが、それが必ずしも自立した農家の経営規模拡大につながっていなかった。政府は農地管理事業団に農地・未墾地の取得あっせんや融資を担わせる構想を再提出したが、事業団法案は成立には至らなかった。\n\n対照的に都市の首都圏では人口集中によって住宅不足が続き、近郊の宅地造成や団地の建設が必要とされた。1966年には住宅建設計画法が制定され、住宅供給に関する長期計画を策定する仕組みが設けられた。農村で農地をまとめて生産性を上げることと、都市で住宅を確保することは、土地の資源配分を変化する社会構造に合わせるという同じ課題に直面していた。",
+      "ranked_words": [
+        {
+          "word": "農林",
+          "rank": 6,
+          "count": 9514,
+          "lift": 2.02941
+        },
+        {
+          "word": "農林省",
+          "rank": 16,
+          "count": 4955,
+          "lift": 2.391422
+        },
+        {
+          "word": "近郊",
+          "rank": 52,
+          "count": 819,
+          "lift": 6.833917
+        },
+        {
+          "word": "造成",
+          "rank": 62,
+          "count": 1700,
+          "lift": 2.973177
+        },
+        {
+          "word": "首都圏",
+          "rank": 64,
+          "count": 1419,
+          "lift": 3.385629
+        },
+        {
+          "word": "農地管理事業団",
+          "rank": 76,
+          "count": 615,
+          "lift": 7.382379
+        },
+        {
+          "word": "団地",
+          "rank": 82,
+          "count": 1531,
+          "lift": 2.814967
+        },
+        {
+          "word": "長期計画",
+          "rank": 94,
+          "count": 1112,
+          "lift": 3.279717
+        },
+        {
+          "word": "農家",
+          "rank": 99,
+          "count": 4765,
+          "lift": 1.633836
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院農林水産委員会・農地管理事業団法案（4月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105105007X02319660406",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院・住宅建設計画法（制定時条文）",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05119660630100.htm",
+          "kind": "background"
+        },
+        {
+          "label": "参議院農林水産委員会・農地管理事業団法案の経過（1970年5月7日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106315007X01619700507",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "農林": "農林",
+        "農林省": "農林省",
+        "農家": "農家",
+        "農地管理事業団": "農地管理事業団",
+        "首都圏": "首都圏",
+        "近郊": "近郊",
+        "造成": "造成",
+        "団地": "団地",
+        "長期計画": "長期計画"
+      }
+    },
+    {
+      "title": "航空事故と松代群発地震、安全を支える制度",
+      "body": "国内航空の需要増加は、各地を短時間で結ぶ交通網を支える一方で、安全管理や事故調査の重要性を高めた。1966年には重大な航空事故が相次いだ。2月8日の衆議院本会議で中村寅太運輸相が東京湾での航空事故に関する政府の対応を報告し、航空輸送を安全に維持するための監督や調査が問われた。\n\n前年から長野県松代周辺では群発地震が続き、建物の被害、湧水、地滑りなど地域の生活に影響が及んだ。佐藤首相の視察や国会での検討を受け、地震観測資料の集積と研究体制の整備が進められ、翌年に松代地震センターが設立された。経済発展に伴う交通と居住の安全をどう守るかが、行政の重要な責任となっていた。",
+      "ranked_words": [
+        {
+          "word": "航空",
+          "rank": 20,
+          "count": 3823,
+          "lift": 2.655083
+        },
+        {
+          "word": "松代",
+          "rank": 55,
+          "count": 579,
+          "lift": 11.75456
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会議員白書・中村寅太（1966年2月8日本会議発言）",
+          "url": "https://kokkai.sugawarataku.net/giin/hhr00402.html",
+          "kind": "background"
+        },
+        {
+          "label": "気象庁・松代地震センター設立の経緯",
+          "url": "https://www.jma.go.jp/jma/kishou/know/jishin/matsushiro/center/center_keii.pdf#page=1",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "航空": "航空",
+        "松代": "松代"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "事業団",
+      "rank": 17,
+      "count": 4295,
+      "lift": 2.580985,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "執行吏",
+      "rank": 28,
+      "count": 1170,
+      "lift": 7.196533,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発銀行",
+      "rank": 32,
+      "count": 1525,
+      "lift": 4.526112,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "林野",
+      "rank": 35,
+      "count": 1628,
+      "lift": 3.982267,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 39,
+      "count": 4202,
+      "lift": 2.094881,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 41,
+      "count": 5631,
+      "lift": 1.816414,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "葡萄糖",
+      "rank": 42,
+      "count": 887,
+      "lift": 7.146702,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再保険",
+      "rank": 46,
+      "count": 920,
+      "lift": 6.507076,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経済計画",
+      "rank": 47,
+      "count": 1082,
+      "lift": 5.182633,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収用",
+      "rank": 51,
+      "count": 1496,
+      "lift": 3.518981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "長期",
+      "rank": 57,
+      "count": 4646,
+      "lift": 1.825332,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 59,
+      "count": 6208,
+      "lift": 1.656412,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "減税",
+      "rank": 60,
+      "count": 3909,
+      "lift": 1.930014,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地帯",
+      "rank": 61,
+      "count": 2522,
+      "lift": 2.341611,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共済組合",
+      "rank": 65,
+      "count": 1412,
+      "lift": 3.330026,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険",
+      "rank": 69,
+      "count": 5095,
+      "lift": 1.697679,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "家内",
+      "rank": 71,
+      "count": 614,
+      "lift": 7.858576,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 72,
+      "count": 6100,
+      "lift": 1.610596,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "郵便物",
+      "rank": 73,
+      "count": 948,
+      "lift": 4.463921,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "借り入れ",
+      "rank": 77,
+      "count": 1464,
+      "lift": 2.969828,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "借地",
+      "rank": 78,
+      "count": 799,
+      "lift": 5.117209,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公認会計士",
+      "rank": 79,
+      "count": 957,
+      "lift": 4.164485,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 81,
+      "count": 7331,
+      "lift": 1.511064,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "看護婦",
+      "rank": 84,
+      "count": 1851,
+      "lift": 2.481149,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "計算",
+      "rank": 87,
+      "count": 5561,
+      "lift": 1.596227,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工業",
+      "rank": 88,
+      "count": 3091,
+      "lift": 1.920039,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 89,
+      "count": 5527,
+      "lift": 1.596416,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "取り引き価格",
+      "rank": 90,
+      "count": 530,
+      "lift": 8.002438,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 91,
+      "count": 5848,
+      "lift": 1.569092,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "価額",
+      "rank": 95,
+      "count": 830,
+      "lift": 4.24057,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値上がり",
+      "rank": 96,
+      "count": 1561,
+      "lift": 2.596317,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "踏切",
+      "rank": 97,
+      "count": 1036,
+      "lift": 3.4585,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "兼業",
+      "rank": 98,
+      "count": 974,
+      "lift": 3.631553,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 67,
+    "remaining": 33
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}

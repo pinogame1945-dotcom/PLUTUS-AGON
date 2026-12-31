@@ -1,1 +1,1687 @@
-{"year":1959,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"伊勢湾台風と所得・安全保障への備え","summary":"災害・賠償・ベトナムが上位。災害対応、安保改定、労働立法が同時期に進んだ。","period":{"from":"1959-01-01","until":"1959-12-31"},"source_rank_count":100,"themes":[{"title":"伊勢湾台風","body":"9月の伊勢湾台風は高潮などによる大きな被害をもたらした。堤防や公共施設を復旧するだけでなく、災害に強い地域をどう構築するかが翌年以降の治水政策につながった。","ranked_words":[{"word":"災害","rank":1,"count":20574,"lift":3.614113,"source_candidates":[{"date":"1959-10-28","speaker":"下平正一","count":86,"url":"https://kokkai.ndl.go.jp/txt/103305254X00319591028/21"},{"date":"1959-12-08","speaker":"大橋正雄","count":55,"url":"https://kokkai.ndl.go.jp/txt/103304350X01419591208/10"},{"date":"1959-11-05","speaker":"桑原幹根","count":51,"url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"}]},{"word":"復旧","rank":6,"count":8414,"lift":4.535325,"source_candidates":[{"date":"1959-11-05","speaker":"桑原幹根","count":34,"url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"},{"date":"1959-09-10","speaker":"村上勇","count":33,"url":"https://kokkai.ndl.go.jp/txt/103214149X00419590910/5"},{"date":"1959-10-31","speaker":"福田赳夫","count":33,"url":"https://kokkai.ndl.go.jp/txt/103315056X00219591031/6"}]},{"word":"台風","rank":7,"count":4157,"lift":6.530052,"source_candidates":[{"date":"1959-11-05","speaker":"笠原吉三","count":28,"url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/19"},{"date":"1959-11-13","speaker":"中曽根康弘","count":25,"url":"https://kokkai.ndl.go.jp/txt/103303913X00219591113/14"},{"date":"1959-08-29","speaker":"斎藤誠","count":19,"url":"https://kokkai.ndl.go.jp/txt/103215007X00419590829/35"}]},{"word":"災害復旧","rank":10,"count":3119,"lift":5.841732,"source_candidates":[{"date":"1959-11-18","speaker":"曾田忠","count":26,"url":"https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"},{"date":"1959-09-10","speaker":"村上勇","count":22,"url":"https://kokkai.ndl.go.jp/txt/103214149X00419590910/5"},{"date":"1959-11-09","speaker":"村上勇","count":22,"url":"https://kokkai.ndl.go.jp/txt/103304350X00719591109/2"}]},{"word":"堤防","rank":11,"count":2301,"lift":7.613868,"source_candidates":[{"date":"1959-11-17","speaker":"中道峰夫","count":31,"url":"https://kokkai.ndl.go.jp/txt/103304351X00219591117/12"},{"date":"1959-11-05","speaker":"桑原幹根","count":27,"url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"},{"date":"1959-10-10","speaker":"山本三郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/103214149X00619591010/3"}]},{"word":"伊勢湾","rank":16,"count":1393,"lift":13.249009,"source_candidates":[{"date":"1959-11-18","speaker":"曾田忠","count":14,"url":"https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"},{"date":"1959-11-05","speaker":"田中覚","count":9,"url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/6"},{"date":"1959-11-09","speaker":"村上勇","count":9,"url":"https://kokkai.ndl.go.jp/txt/103304350X00719591109/2"}]},{"word":"激甚地","rank":17,"count":1206,"lift":17.861277,"source_candidates":[{"date":"1959-11-09","speaker":"角屋堅次郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/103304350X00719591109/30"},{"date":"1959-11-13","speaker":"大坪保雄","count":11,"url":"https://kokkai.ndl.go.jp/txt/103304350X00919591113/110"},{"date":"1959-11-12","speaker":"佐藤榮作","count":10,"url":"https://kokkai.ndl.go.jp/txt/103305261X00719591112/66"}]},{"word":"被害","rank":22,"count":8682,"lift":1.957866,"source_candidates":[{"date":"1959-10-10","speaker":"山本三郎","count":71,"url":"https://kokkai.ndl.go.jp/txt/103214149X00619591010/3"},{"date":"1959-10-21","speaker":"角屋堅次郎","count":68,"url":"https://kokkai.ndl.go.jp/txt/103205007X01619591021/2"},{"date":"1959-09-28","speaker":"清澤俊英","count":55,"url":"https://kokkai.ndl.go.jp/txt/103215007X00619590928/121"}]},{"word":"高潮","rank":28,"count":1037,"lift":13.728434,"source_candidates":[{"date":"1959-11-17","speaker":"中道峰夫","count":18,"url":"https://kokkai.ndl.go.jp/txt/103313830X00419591117/5"},{"date":"1959-11-18","speaker":"曾田忠","count":13,"url":"https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"},{"date":"1959-10-13","speaker":"和達清夫","count":11,"url":"https://kokkai.ndl.go.jp/txt/103204629X00619591013/130"}]},{"word":"湛水","rank":36,"count":861,"lift":17.587964,"source_candidates":[{"date":"1959-11-20","speaker":"岡本隆一","count":17,"url":"https://kokkai.ndl.go.jp/txt/103304350X01219591120/24"},{"date":"1959-11-17","speaker":"角屋堅次郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/103304354X00219591117/45"},{"date":"1959-11-25","speaker":"曽田忠","count":11,"url":"https://kokkai.ndl.go.jp/txt/103315056X01719591125/122"}]},{"word":"風水害","rank":43,"count":961,"lift":10.874543,"source_candidates":[{"date":"1959-11-30","speaker":"郡祐一","count":21,"url":"https://kokkai.ndl.go.jp/txt/103315056X02019591130/17"},{"date":"1959-11-20","speaker":"南條徳男","count":14,"url":"https://kokkai.ndl.go.jp/txt/103304350X01219591120/143"},{"date":"1959-11-20","speaker":"天野公義","count":13,"url":"https://kokkai.ndl.go.jp/txt/103305254X00819591120/2"}]},{"word":"愛知","rank":85,"count":1164,"lift":4.670715,"source_candidates":[{"date":"1959-07-09","speaker":"桑原幹根","count":20,"url":"https://kokkai.ndl.go.jp/txt/103205007X00519590709/4"},{"date":"1959-07-03","speaker":"丹羽兵助","count":16,"url":"https://kokkai.ndl.go.jp/txt/103205007X00219590703/119"},{"date":"1959-09-11","speaker":"足鹿覺","count":11,"url":"https://kokkai.ndl.go.jp/txt/103205007X01319590911/78"}]},{"word":"名古屋","rank":86,"count":1544,"lift":3.552925,"source_candidates":[{"date":"1959-10-09","speaker":"加藤桂一","count":16,"url":"https://kokkai.ndl.go.jp/txt/103214816X00419591009/14"},{"date":"1959-10-13","speaker":"加藤桂一","count":14,"url":"https://kokkai.ndl.go.jp/txt/103204816X00519591013/4"},{"date":"1959-11-16","speaker":"辻寛一","count":13,"url":"https://kokkai.ndl.go.jp/txt/103304353X00119591116/22"}]},{"word":"三重県","rank":91,"count":758,"lift":7.648344,"source_candidates":[{"date":"1959-10-21","speaker":"角屋堅次郎","count":7,"url":"https://kokkai.ndl.go.jp/txt/103205007X01619591021/53"},{"date":"1959-10-22","speaker":"角屋堅次郎","count":7,"url":"https://kokkai.ndl.go.jp/txt/103205007X01719591022/145"},{"date":"1959-12-09","speaker":"小林慧文","count":7,"url":"https://kokkai.ndl.go.jp/txt/103304350X01519591209/13"}]}],"sources":[{"label":"国土交通省・昭和34年伊勢湾台風","url":"https://www.ktr.mlit.go.jp/tonesui/tonesui00025.html","kind":"background"},{"label":"国会会議録・「災害」の代表発言候補（1959-10-28 下平正一）","url":"https://kokkai.ndl.go.jp/txt/103305254X00319591028/21","kind":"related_record"},{"label":"国会会議録・「復旧」の代表発言候補（1959-11-05 桑原幹根）","url":"https://kokkai.ndl.go.jp/txt/103304350X00419591105/2","kind":"related_record"}]},{"title":"外交と賠償","body":"ベトナム共和国との賠償協定が結ばれた。戦後処理と経済協力は、独立した日本がアジアとの関係を築くうえで重要だった。","ranked_words":[{"word":"賠償","rank":2,"count":6401,"lift":7.553379,"source_candidates":[{"date":"1959-11-27","speaker":"藤山愛一郎","count":64,"url":"https://kokkai.ndl.go.jp/txt/103313968X00719591127/11"},{"date":"1959-11-27","speaker":"塚本三郎","count":58,"url":"https://kokkai.ndl.go.jp/txt/103305254X01219591127/72"},{"date":"1959-12-01","speaker":"小田部謙一","count":51,"url":"https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"}]},{"word":"ベトナム","rank":3,"count":5813,"lift":8.797458,"source_candidates":[{"date":"1959-11-21","speaker":"横田喜三郎","count":62,"url":"https://kokkai.ndl.go.jp/txt/103303968X01319591121/15"},{"date":"1959-11-27","speaker":"塚本三郎","count":61,"url":"https://kokkai.ndl.go.jp/txt/103305254X01219591127/72"},{"date":"1959-03-16","speaker":"中川武保","count":57,"url":"https://kokkai.ndl.go.jp/txt/103103968X01319590316/65"}]},{"word":"条約","rank":8,"count":11735,"lift":2.218714,"source_candidates":[{"date":"1959-02-25","speaker":"松岡平市","count":51,"url":"https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"},{"date":"1959-02-09","speaker":"宮本一朗","count":47,"url":"https://kokkai.ndl.go.jp/txt/103114425X00119590209/19"},{"date":"1959-11-11","speaker":"藤山愛一郎","count":47,"url":"https://kokkai.ndl.go.jp/txt/103315254X00719591111/3"}]},{"word":"藤山","rank":21,"count":1366,"lift":10.698679,"source_candidates":[{"date":"1959-11-27","speaker":"田中織之進","count":32,"url":"https://kokkai.ndl.go.jp/txt/103305254X01219591127/7"},{"date":"1959-11-11","speaker":"中田吉雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/103315254X00719591111/5"},{"date":"1959-11-04","speaker":"三宅正一","count":11,"url":"https://kokkai.ndl.go.jp/txt/103305261X00219591104/116"}]},{"word":"批准","rank":34,"count":2466,"lift":3.779809,"source_candidates":[{"date":"1959-02-25","speaker":"松岡平市","count":47,"url":"https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"},{"date":"1959-04-08","speaker":"光村甚助","count":22,"url":"https://kokkai.ndl.go.jp/txt/103114410X02619590408/5"},{"date":"1959-02-09","speaker":"宮本一朗","count":18,"url":"https://kokkai.ndl.go.jp/txt/103114425X00119590209/19"}]},{"word":"協定","rank":35,"count":7888,"lift":1.900242,"source_candidates":[{"date":"1959-04-03","speaker":"久保等","count":61,"url":"https://kokkai.ndl.go.jp/txt/103115254X02319590403/21"},{"date":"1959-12-01","speaker":"小田部謙一","count":42,"url":"https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"},{"date":"1959-11-07","speaker":"小田部謙一","count":34,"url":"https://kokkai.ndl.go.jp/txt/103303968X00319591107/3"}]},{"word":"調印","rank":90,"count":1044,"lift":4.996979,"source_candidates":[{"date":"1959-03-13","speaker":"松本七郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/103103968X01219590313/176"},{"date":"1959-11-06","speaker":"岡田春夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/103305261X00419591106/208"},{"date":"1959-11-21","speaker":"平野義太郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/103303968X01319591121/20"}]},{"word":"ベトナム共和国","rank":94,"count":438,"lift":21.194442,"source_candidates":[{"date":"1959-12-01","speaker":"小田部謙一","count":18,"url":"https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"},{"date":"1959-12-23","speaker":"笹森順造","count":13,"url":"https://kokkai.ndl.go.jp/txt/103315254X01819591223/27"},{"date":"1959-11-07","speaker":"小田部謙一","count":9,"url":"https://kokkai.ndl.go.jp/txt/103303968X00319591107/3"}]},{"word":"賠償協定","rank":99,"count":692,"lift":7.785612,"source_candidates":[{"date":"1959-12-01","speaker":"小田部謙一","count":15,"url":"https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"},{"date":"1959-10-30","speaker":"藤山愛一郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/103305254X00519591030/9"},{"date":"1959-11-06","speaker":"藤山愛一郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/103315254X00619591106/29"}]}],"sources":[{"label":"国会会議録・「賠償」の代表発言候補（1959-11-27 藤山愛一郎）","url":"https://kokkai.ndl.go.jp/txt/103313968X00719591127/11","kind":"related_record"},{"label":"国会会議録・「ベトナム」の代表発言候補（1959-11-21 横田喜三郎）","url":"https://kokkai.ndl.go.jp/txt/103303968X01319591121/15","kind":"related_record"}]},{"title":"安保改定への準備","body":"1960年の安保改定に先立ち、日米条約と防衛の関係が論じられた。防衛装備をめぐる議論も並行し、外交政策と国内の防衛行政が国会で重なった。","ranked_words":[{"word":"岸","rank":4,"count":4030,"lift":14.6141,"source_candidates":[{"date":"1959-03-28","speaker":"伊藤卯四郎","count":68,"url":"https://kokkai.ndl.go.jp/txt/103105254X03219590328/4"},{"date":"1959-01-28","speaker":"佐多忠隆","count":53,"url":"https://kokkai.ndl.go.jp/txt/103115254X00919590128/13"},{"date":"1959-01-27","speaker":"鈴木茂三郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/103105254X00919590127/19"}]},{"word":"安保条約","rank":20,"count":2331,"lift":4.880782,"source_candidates":[{"date":"1959-06-25","speaker":"片山哲","count":20,"url":"https://kokkai.ndl.go.jp/txt/103205254X00319590625/7"},{"date":"1959-10-29","speaker":"西村榮一","count":14,"url":"https://kokkai.ndl.go.jp/txt/103305254X00419591029/11"},{"date":"1959-02-28","speaker":"大西正道","count":12,"url":"https://kokkai.ndl.go.jp/txt/103103968X00819590228/142"}]},{"word":"国防","rank":26,"count":2518,"lift":3.865298,"source_candidates":[{"date":"1959-11-14","speaker":"淡谷悠藏","count":32,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"},{"date":"1959-02-09","speaker":"淡谷悠藏","count":22,"url":"https://kokkai.ndl.go.jp/txt/103105261X00719590209/89"},{"date":"1959-11-19","speaker":"赤城宗徳","count":15,"url":"https://kokkai.ndl.go.jp/txt/103314889X00419591119/5"}]},{"word":"解釈","rank":32,"count":6812,"lift":2.037603,"source_candidates":[{"date":"1959-03-03","speaker":"山本敏夫","count":26,"url":"https://kokkai.ndl.go.jp/txt/103115085X00119590303/5"},{"date":"1959-02-12","speaker":"高柳賢三","count":23,"url":"https://kokkai.ndl.go.jp/txt/103114889X00619590212/187"},{"date":"1959-02-25","speaker":"木戸伝一郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/103114461X01219590225/7"}]},{"word":"内定","rank":39,"count":1011,"lift":11.790208,"source_candidates":[{"date":"1959-03-27","speaker":"田中彰治","count":14,"url":"https://kokkai.ndl.go.jp/txt/103104103X01519590327/46"},{"date":"1959-04-08","speaker":"鈴木強","count":13,"url":"https://kokkai.ndl.go.jp/txt/103115261X02119590408/94"},{"date":"1959-08-11","speaker":"小川豊明","count":11,"url":"https://kokkai.ndl.go.jp/txt/103204124X00219590811/4"}]},{"word":"国防会議","rank":40,"count":1970,"lift":4.35448,"source_candidates":[{"date":"1959-11-14","speaker":"淡谷悠藏","count":24,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"},{"date":"1959-02-09","speaker":"淡谷悠藏","count":18,"url":"https://kokkai.ndl.go.jp/txt/103105261X00719590209/89"},{"date":"1959-11-19","speaker":"赤城宗徳","count":15,"url":"https://kokkai.ndl.go.jp/txt/103314889X00419591119/5"}]},{"word":"防衛庁","rank":45,"count":4712,"lift":2.184695,"source_candidates":[{"date":"1959-09-10","speaker":"茜ケ久保重光","count":26,"url":"https://kokkai.ndl.go.jp/txt/103204889X00419590910/24"},{"date":"1959-11-14","speaker":"淡谷悠藏","count":19,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"},{"date":"1959-03-27","speaker":"田中彰治","count":18,"url":"https://kokkai.ndl.go.jp/txt/103104103X01519590327/46"}]},{"word":"安保","rank":49,"count":3075,"lift":2.739131,"source_candidates":[{"date":"1959-11-11","speaker":"中田吉雄","count":27,"url":"https://kokkai.ndl.go.jp/txt/103315254X00719591111/5"},{"date":"1959-06-25","speaker":"片山哲","count":21,"url":"https://kokkai.ndl.go.jp/txt/103205254X00319590625/7"},{"date":"1959-06-26","speaker":"曾禰益","count":18,"url":"https://kokkai.ndl.go.jp/txt/103215254X00419590626/3"}]},{"word":"ロッキード","rank":54,"count":1702,"lift":4.232929,"source_candidates":[{"date":"1959-11-18","speaker":"田中彰治","count":22,"url":"https://kokkai.ndl.go.jp/txt/103304103X00519591118/24"},{"date":"1959-11-13","speaker":"田中彰治","count":20,"url":"https://kokkai.ndl.go.jp/txt/103304103X00419591113/71"},{"date":"1959-11-14","speaker":"淡谷悠藏","count":17,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"}]},{"word":"防衛","rank":60,"count":8542,"lift":1.686144,"source_candidates":[{"date":"1959-05-01","speaker":"永岡光治","count":42,"url":"https://kokkai.ndl.go.jp/txt/103115254X02719590501/47"},{"date":"1959-11-14","speaker":"淡谷悠藏","count":29,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"},{"date":"1959-02-19","speaker":"曾禰益","count":27,"url":"https://kokkai.ndl.go.jp/txt/103113968X00419590219/45"}]}],"sources":[{"label":"国会会議録・「岸」の代表発言候補（1959-03-28 伊藤卯四郎）","url":"https://kokkai.ndl.go.jp/txt/103105254X03219590328/4","kind":"related_record"},{"label":"国会会議録・「安保条約」の代表発言候補（1959-06-25 片山哲）","url":"https://kokkai.ndl.go.jp/txt/103205254X00319590625/7","kind":"related_record"}]},{"title":"最低賃金と産業転換","body":"4月に最低賃金法が公布された。炭鉱などの産業の変化に伴う離職者の問題も目立つ。成長の恩恵を労働者にどう届けるかという論点だった。","ranked_words":[{"word":"工場","rank":12,"count":5880,"lift":2.681097,"source_candidates":[{"date":"1959-03-12","speaker":"渡部伍良","count":35,"url":"https://kokkai.ndl.go.jp/txt/103115007X01619590312/68"},{"date":"1959-03-05","speaker":"昌谷孝","count":26,"url":"https://kokkai.ndl.go.jp/txt/103115007X01319590305/60"},{"date":"1959-09-10","speaker":"野原正勝","count":26,"url":"https://kokkai.ndl.go.jp/txt/103205007X01219590910/2"}]},{"word":"最低賃金","rank":15,"count":2039,"lift":7.319053,"source_candidates":[{"date":"1959-04-03","speaker":"久保等","count":110,"url":"https://kokkai.ndl.go.jp/txt/103115254X02319590403/21"},{"date":"1959-03-10","speaker":"堀秀夫","count":56,"url":"https://kokkai.ndl.go.jp/txt/103114410X01419590310/10"},{"date":"1959-03-26","speaker":"藤田藤太郎","count":44,"url":"https://kokkai.ndl.go.jp/txt/103114410X02219590326/169"}]},{"word":"離職者","rank":23,"count":1873,"lift":5.87477,"source_candidates":[{"date":"1959-12-10","speaker":"加藤俊郎","count":47,"url":"https://kokkai.ndl.go.jp/txt/103314410X00819591210/20"},{"date":"1959-11-24","speaker":"百田正弘","count":36,"url":"https://kokkai.ndl.go.jp/txt/103314410X00419591124/3"},{"date":"1959-12-16","speaker":"加藤武徳","count":28,"url":"https://kokkai.ndl.go.jp/txt/103315254X01619591216/49"}]},{"word":"石炭","rank":24,"count":5116,"lift":2.443581,"source_candidates":[{"date":"1959-10-29","speaker":"多賀谷真稔","count":59,"url":"https://kokkai.ndl.go.jp/txt/103305254X00419591029/3"},{"date":"1959-07-09","speaker":"早立栄司","count":46,"url":"https://kokkai.ndl.go.jp/txt/103204461X00319590709/8"},{"date":"1959-12-10","speaker":"萩原吉太郎","count":44,"url":"https://kokkai.ndl.go.jp/txt/103314410X00819591210/3"}]},{"word":"国防","rank":26,"count":2518,"lift":3.865298,"source_candidates":[{"date":"1959-11-14","speaker":"淡谷悠藏","count":32,"url":"https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"},{"date":"1959-02-09","speaker":"淡谷悠藏","count":22,"url":"https://kokkai.ndl.go.jp/txt/103105261X00719590209/89"},{"date":"1959-11-19","speaker":"赤城宗徳","count":15,"url":"https://kokkai.ndl.go.jp/txt/103314889X00419591119/5"}]},{"word":"炭鉱","rank":29,"count":3119,"lift":3.198986,"source_candidates":[{"date":"1959-07-09","speaker":"早立栄司","count":61,"url":"https://kokkai.ndl.go.jp/txt/103204461X00319590709/8"},{"date":"1959-11-24","speaker":"百田正弘","count":48,"url":"https://kokkai.ndl.go.jp/txt/103314410X00419591124/3"},{"date":"1959-12-10","speaker":"加藤俊郎","count":42,"url":"https://kokkai.ndl.go.jp/txt/103314410X00819591210/20"}]},{"word":"組合","rank":46,"count":6318,"lift":1.919833,"source_candidates":[{"date":"1959-09-01","speaker":"岩間正男","count":19,"url":"https://kokkai.ndl.go.jp/txt/103215077X00319590901/179"},{"date":"1959-02-10","speaker":"武田誠三","count":17,"url":"https://kokkai.ndl.go.jp/txt/103115007X00619590210/3"},{"date":"1959-02-26","speaker":"長谷川保","count":17,"url":"https://kokkai.ndl.go.jp/txt/103105268X00219590226/232"}]},{"word":"専従","rank":52,"count":840,"lift":11.945892,"source_candidates":[{"date":"1959-10-19","speaker":"辻原弘市","count":15,"url":"https://kokkai.ndl.go.jp/txt/103205077X00519591019/39"},{"date":"1959-12-08","speaker":"内藤誉三郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/103315077X00819591208/5"},{"date":"1959-10-15","speaker":"本島寛","count":7,"url":"https://kokkai.ndl.go.jp/txt/103215077X00619591015/5"}]},{"word":"ILO","rank":68,"count":1515,"lift":4.151407,"source_candidates":[{"date":"1959-02-25","speaker":"松岡平市","count":23,"url":"https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"},{"date":"1959-04-08","speaker":"光村甚助","count":19,"url":"https://kokkai.ndl.go.jp/txt/103114410X02619590408/5"},{"date":"1959-03-14","speaker":"松浦清一","count":18,"url":"https://kokkai.ndl.go.jp/txt/103115261X01019590314/53"}]},{"word":"生産費","rank":71,"count":1622,"lift":3.824846,"source_candidates":[{"date":"1959-06-08","speaker":"大和田啓気","count":177,"url":"https://kokkai.ndl.go.jp/txt/103105007X03319590608/20"},{"date":"1959-04-30","speaker":"大和田啓気","count":83,"url":"https://kokkai.ndl.go.jp/txt/103105027X00119590430/2"},{"date":"1959-07-07","speaker":"渡部伍良","count":35,"url":"https://kokkai.ndl.go.jp/txt/103205007X00319590707/4"}]}],"sources":[{"label":"国立国会図書館 日本法令索引・最低賃金法","url":"https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000051255","kind":"background"},{"label":"国会会議録・「工場」の代表発言候補（1959-03-12 渡部伍良）","url":"https://kokkai.ndl.go.jp/txt/103115007X01619590312/68","kind":"related_record"},{"label":"国会会議録・「最低賃金」の代表発言候補（1959-04-03 久保等）","url":"https://kokkai.ndl.go.jp/txt/103115254X02319590403/21","kind":"related_record"}]}],"remaining_review_words":[{"word":"三十四","rank":5,"count":3122,"lift":27.099055,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林","rank":9,"count":9742,"lift":2.295194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"伊勢","rank":13,"count":1484,"lift":13.60446,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"社会教育","rank":14,"count":1846,"lift":8.619514,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"甜菜","rank":18,"count":1487,"lift":11.163213,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農林省","rank":19,"count":4944,"lift":2.633482,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"グラマン","rank":25,"count":1504,"lift":7.559817,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"激甚","rank":27,"count":1762,"lift":5.671779,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地帯","rank":30,"count":3105,"lift":3.20611,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改良","rank":31,"count":3895,"lift":2.736677,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"競輪","rank":33,"count":1366,"lift":7.761729,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"全逓","rank":37,"count":1261,"lift":8.004238,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大蔵省","rank":38,"count":6728,"lift":1.985232,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"火薬","rank":41,"count":1036,"lift":10.018899,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"源田","rank":42,"count":752,"lift":19.003951,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態度","rank":44,"count":5704,"lift":2.031525,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"海岸","rank":47,"count":1647,"lift":4.613648,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"建て前","rank":48,"count":4180,"lift":2.299772,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土木","rank":50,"count":1662,"lift":4.47408,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"損害","rank":51,"count":2631,"lift":3.003088,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"戦闘機","rank":53,"count":1184,"lift":6.506108,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"箇年計画","rank":55,"count":3285,"lift":2.539074,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"機種","rank":56,"count":1144,"lift":6.705811,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"臨海","rank":57,"count":960,"lift":8.775652,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"三十五","rank":58,"count":1189,"lift":6.211023,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"補助","rank":59,"count":5927,"lift":1.906579,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"工事","rank":61,"count":6220,"lift":1.868051,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公庫","rank":62,"count":3713,"lift":2.298614,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"塩業","rank":63,"count":943,"lift":8.14662,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"態勢","rank":64,"count":2021,"lift":3.353662,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"査定","rank":65,"count":2114,"lift":3.218111,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共土木","rank":66,"count":846,"lift":9.422135,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"業者","rank":67,"count":4015,"lift":2.168905,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"根本的","rank":69,"count":3399,"lift":2.324264,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改良復旧","rank":70,"count":711,"lift":11.875965,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"小売商","rank":72,"count":878,"lift":7.867325,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農民","rank":73,"count":3244,"lift":2.323754,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"処置","rank":74,"count":3718,"lift":2.166254,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"現地","rank":75,"count":4762,"lift":1.945188,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"援護","rank":76,"count":1625,"lift":3.638335,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"特許庁","rank":77,"count":910,"lift":6.894911,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"拠出","rank":78,"count":1421,"lift":4.061704,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"道路","rank":79,"count":7396,"lift":1.659081,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"締め切り","rank":80,"count":666,"lift":11.432468,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"生糸","rank":81,"count":1308,"lift":4.299213,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"フランス","rank":82,"count":2350,"lift":2.670654,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"格好","rank":83,"count":1676,"lift":3.366035,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"開拓","rank":84,"count":1697,"lift":3.327398,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"折衝","rank":87,"count":2763,"lift":2.386792,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"話し合い","rank":88,"count":4365,"lift":1.913301,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"三菱","rank":89,"count":970,"lift":5.494119,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"工業","rank":92,"count":3175,"lift":2.178417,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"愛知県","rank":93,"count":1002,"lift":5.213291,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"臨時措置法","rank":95,"count":1367,"lift":3.606696,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"起債","rank":96,"count":1619,"lift":3.121963,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"振興会","rank":97,"count":972,"lift":4.964294,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"治山","rank":98,"count":1134,"lift":4.206761,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"調査団","rank":100,"count":1194,"lift":3.968249,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":42,"remaining":58}}
+{
+  "year": 1959,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "伊勢湾台風と所得・安全保障への備え",
+  "summary": "災害・賠償・ベトナムが最上位。伊勢湾台風への対応、安保改定準備、最低賃金法、炭鉱離職者と社会教育が論点となった。",
+  "period": {
+    "from": "1959-01-01",
+    "until": "1959-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "伊勢湾台風、救援から災害復旧へ",
+      "body": "9月26日、伊勢湾沿岸を襲った台風によって、愛知・三重県を中心に甚大な被害が生じた。特に海抜の低い地域では高潮により堤防が決壊し、名古屋周辺の住宅地・工業地帯・農地が広く湛水した。水が引かない地域では、救援物資を運ぶことも、住宅や交通網の復旧を進めることも難しくなった。\n\n特徴語1位の災害、6位の復旧、7位の台風、10位の災害復旧は、この緊急事態を反映する。11月5日には国会で愛知県知事の桑原幹根が被災地の事情を説明している。国や自治体は、破壊された公共土木施設や農地の復旧費、仮設住宅、被災者の生活支援を組み合わせる必要があった。激甚地には特別な財政支援が必要だという議論が続き、伊勢湾台風を中心とする災害対策の特別立法が行われた。\n\n海岸堤防や河川を災害前の状態に戻すだけでは次の風水害を防げないため、将来の危険に備えた改良復旧や治山にも政策が及んだ。翌年の治山治水緊急措置法、1961年の災害対策基本法制定につながる大きな転機となった。",
+      "ranked_words": [
+        {
+          "word": "災害",
+          "rank": 1,
+          "count": 20574,
+          "lift": 3.614113,
+          "source_candidates": [
+            {
+              "date": "1959-10-28",
+              "speaker": "下平正一",
+              "count": 86,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00319591028/21"
+            },
+            {
+              "date": "1959-12-08",
+              "speaker": "大橋正雄",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X01419591208/10"
+            },
+            {
+              "date": "1959-11-05",
+              "speaker": "桑原幹根",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"
+            }
+          ]
+        },
+        {
+          "word": "復旧",
+          "rank": 6,
+          "count": 8414,
+          "lift": 4.535325,
+          "source_candidates": [
+            {
+              "date": "1959-11-05",
+              "speaker": "桑原幹根",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"
+            },
+            {
+              "date": "1959-09-10",
+              "speaker": "村上勇",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/103214149X00419590910/5"
+            },
+            {
+              "date": "1959-10-31",
+              "speaker": "福田赳夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X00219591031/6"
+            }
+          ]
+        },
+        {
+          "word": "台風",
+          "rank": 7,
+          "count": 4157,
+          "lift": 6.530052,
+          "source_candidates": [
+            {
+              "date": "1959-11-05",
+              "speaker": "笠原吉三",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/19"
+            },
+            {
+              "date": "1959-11-13",
+              "speaker": "中曽根康弘",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/103303913X00219591113/14"
+            },
+            {
+              "date": "1959-08-29",
+              "speaker": "斎藤誠",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/103215007X00419590829/35"
+            }
+          ]
+        },
+        {
+          "word": "災害復旧",
+          "rank": 10,
+          "count": 3119,
+          "lift": 5.841732,
+          "source_candidates": [
+            {
+              "date": "1959-11-18",
+              "speaker": "曾田忠",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"
+            },
+            {
+              "date": "1959-09-10",
+              "speaker": "村上勇",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/103214149X00419590910/5"
+            },
+            {
+              "date": "1959-11-09",
+              "speaker": "村上勇",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00719591109/2"
+            }
+          ]
+        },
+        {
+          "word": "堤防",
+          "rank": 11,
+          "count": 2301,
+          "lift": 7.613868,
+          "source_candidates": [
+            {
+              "date": "1959-11-17",
+              "speaker": "中道峰夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/103304351X00219591117/12"
+            },
+            {
+              "date": "1959-11-05",
+              "speaker": "桑原幹根",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/2"
+            },
+            {
+              "date": "1959-10-10",
+              "speaker": "山本三郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/103214149X00619591010/3"
+            }
+          ]
+        },
+        {
+          "word": "伊勢湾",
+          "rank": 16,
+          "count": 1393,
+          "lift": 13.249009,
+          "source_candidates": [
+            {
+              "date": "1959-11-18",
+              "speaker": "曾田忠",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"
+            },
+            {
+              "date": "1959-11-05",
+              "speaker": "田中覚",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/6"
+            },
+            {
+              "date": "1959-11-09",
+              "speaker": "村上勇",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00719591109/2"
+            }
+          ]
+        },
+        {
+          "word": "激甚地",
+          "rank": 17,
+          "count": 1206,
+          "lift": 17.861277,
+          "source_candidates": [
+            {
+              "date": "1959-11-09",
+              "speaker": "角屋堅次郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00719591109/30"
+            },
+            {
+              "date": "1959-11-13",
+              "speaker": "大坪保雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X00919591113/110"
+            },
+            {
+              "date": "1959-11-12",
+              "speaker": "佐藤榮作",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/103305261X00719591112/66"
+            }
+          ]
+        },
+        {
+          "word": "被害",
+          "rank": 22,
+          "count": 8682,
+          "lift": 1.957866,
+          "source_candidates": [
+            {
+              "date": "1959-10-10",
+              "speaker": "山本三郎",
+              "count": 71,
+              "url": "https://kokkai.ndl.go.jp/txt/103214149X00619591010/3"
+            },
+            {
+              "date": "1959-10-21",
+              "speaker": "角屋堅次郎",
+              "count": 68,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X01619591021/2"
+            },
+            {
+              "date": "1959-09-28",
+              "speaker": "清澤俊英",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/103215007X00619590928/121"
+            }
+          ]
+        },
+        {
+          "word": "高潮",
+          "rank": 28,
+          "count": 1037,
+          "lift": 13.728434,
+          "source_candidates": [
+            {
+              "date": "1959-11-17",
+              "speaker": "中道峰夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103313830X00419591117/5"
+            },
+            {
+              "date": "1959-11-18",
+              "speaker": "曾田忠",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X01319591118/7"
+            },
+            {
+              "date": "1959-10-13",
+              "speaker": "和達清夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103204629X00619591013/130"
+            }
+          ]
+        },
+        {
+          "word": "湛水",
+          "rank": 36,
+          "count": 861,
+          "lift": 17.587964,
+          "source_candidates": [
+            {
+              "date": "1959-11-20",
+              "speaker": "岡本隆一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X01219591120/24"
+            },
+            {
+              "date": "1959-11-17",
+              "speaker": "角屋堅次郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103304354X00219591117/45"
+            },
+            {
+              "date": "1959-11-25",
+              "speaker": "曽田忠",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X01719591125/122"
+            }
+          ]
+        },
+        {
+          "word": "風水害",
+          "rank": 43,
+          "count": 961,
+          "lift": 10.874543,
+          "source_candidates": [
+            {
+              "date": "1959-11-30",
+              "speaker": "郡祐一",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/103315056X02019591130/17"
+            },
+            {
+              "date": "1959-11-20",
+              "speaker": "南條徳男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X01219591120/143"
+            },
+            {
+              "date": "1959-11-20",
+              "speaker": "天野公義",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00819591120/2"
+            }
+          ]
+        },
+        {
+          "word": "海岸",
+          "rank": 47,
+          "count": 1647,
+          "lift": 4.613648
+        },
+        {
+          "word": "公共土木",
+          "rank": 66,
+          "count": 846,
+          "lift": 9.422135
+        },
+        {
+          "word": "改良復旧",
+          "rank": 70,
+          "count": 711,
+          "lift": 11.875965
+        },
+        {
+          "word": "愛知",
+          "rank": 85,
+          "count": 1164,
+          "lift": 4.670715,
+          "source_candidates": [
+            {
+              "date": "1959-07-09",
+              "speaker": "桑原幹根",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X00519590709/4"
+            },
+            {
+              "date": "1959-07-03",
+              "speaker": "丹羽兵助",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X00219590703/119"
+            },
+            {
+              "date": "1959-09-11",
+              "speaker": "足鹿覺",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X01319590911/78"
+            }
+          ]
+        },
+        {
+          "word": "名古屋",
+          "rank": 86,
+          "count": 1544,
+          "lift": 3.552925,
+          "source_candidates": [
+            {
+              "date": "1959-10-09",
+              "speaker": "加藤桂一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103214816X00419591009/14"
+            },
+            {
+              "date": "1959-10-13",
+              "speaker": "加藤桂一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103204816X00519591013/4"
+            },
+            {
+              "date": "1959-11-16",
+              "speaker": "辻寛一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103304353X00119591116/22"
+            }
+          ]
+        },
+        {
+          "word": "三重県",
+          "rank": 91,
+          "count": 758,
+          "lift": 7.648344,
+          "source_candidates": [
+            {
+              "date": "1959-10-21",
+              "speaker": "角屋堅次郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X01619591021/53"
+            },
+            {
+              "date": "1959-10-22",
+              "speaker": "角屋堅次郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X01719591022/145"
+            },
+            {
+              "date": "1959-12-09",
+              "speaker": "小林慧文",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/103304350X01519591209/13"
+            }
+          ]
+        },
+        {
+          "word": "愛知県",
+          "rank": 93,
+          "count": 1002,
+          "lift": 5.213291
+        },
+        {
+          "word": "治山",
+          "rank": 98,
+          "count": 1134,
+          "lift": 4.206761
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・昭和34年伊勢湾台風",
+          "url": "https://www.ktr.mlit.go.jp/tonesui/tonesui00025.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「災害」の代表発言候補（1959-10-28 下平正一）",
+          "url": "https://kokkai.ndl.go.jp/txt/103305254X00319591028/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「復旧」の代表発言候補（1959-11-05 桑原幹根）",
+          "url": "https://kokkai.ndl.go.jp/txt/103304350X00419591105/2",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "伊勢湾": "伊勢湾",
+        "台風": "台風",
+        "愛知": "愛知",
+        "三重県": "三重県",
+        "被害": "被害",
+        "高潮": "高潮",
+        "堤防": "堤防",
+        "名古屋": "名古屋",
+        "湛水": "湛水",
+        "復旧": "復旧",
+        "災害": "災害",
+        "災害復旧": "災害復旧",
+        "愛知県": "愛知県",
+        "公共土木": "公共土木",
+        "激甚地": "激甚地",
+        "海岸": "海岸",
+        "風水害": "風水害",
+        "改良復旧": "改良復旧",
+        "治山": "治山"
+      }
+    },
+    {
+      "title": "ベトナム共和国との賠償協定",
+      "body": "サンフランシスコ平和条約によって戦後の国交を回復した日本は、各国との賠償の具体的な内容を個別交渉で決める必要があった。1959年5月には南側のベトナム共和国との間で賠償協定に調印した。3位にベトナムが入る背景の一つが、この外交上の決着である。\n\n純賠償額は3,900万ドルで、ダニム水力発電所などの開発事業に日本の製品・役務を供与する形で進めることとされた。11月、藤山愛一郎外相が国会で協定について説明し、同年12月には国会の承認を経た。分断されていたベトナムのどの政府と協定を結ぶのか、賠償の受け手と日本企業の関係をどう考えるかも論点だった。批准・発効の手続を経て翌年から実施に移される。戦争に対する責任の処理が、アジアの開発と日本企業の海外経済活動にも関係する制度だった。",
+      "ranked_words": [
+        {
+          "word": "賠償",
+          "rank": 2,
+          "count": 6401,
+          "lift": 7.553379,
+          "source_candidates": [
+            {
+              "date": "1959-11-27",
+              "speaker": "藤山愛一郎",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/103313968X00719591127/11"
+            },
+            {
+              "date": "1959-11-27",
+              "speaker": "塚本三郎",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X01219591127/72"
+            },
+            {
+              "date": "1959-12-01",
+              "speaker": "小田部謙一",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"
+            }
+          ]
+        },
+        {
+          "word": "ベトナム",
+          "rank": 3,
+          "count": 5813,
+          "lift": 8.797458,
+          "source_candidates": [
+            {
+              "date": "1959-11-21",
+              "speaker": "横田喜三郎",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/103303968X01319591121/15"
+            },
+            {
+              "date": "1959-11-27",
+              "speaker": "塚本三郎",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X01219591127/72"
+            },
+            {
+              "date": "1959-03-16",
+              "speaker": "中川武保",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/103103968X01319590316/65"
+            }
+          ]
+        },
+        {
+          "word": "条約",
+          "rank": 8,
+          "count": 11735,
+          "lift": 2.218714,
+          "source_candidates": [
+            {
+              "date": "1959-02-25",
+              "speaker": "松岡平市",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"
+            },
+            {
+              "date": "1959-02-09",
+              "speaker": "宮本一朗",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/103114425X00119590209/19"
+            },
+            {
+              "date": "1959-11-11",
+              "speaker": "藤山愛一郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X00719591111/3"
+            }
+          ]
+        },
+        {
+          "word": "藤山",
+          "rank": 21,
+          "count": 1366,
+          "lift": 10.698679,
+          "source_candidates": [
+            {
+              "date": "1959-11-27",
+              "speaker": "田中織之進",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X01219591127/7"
+            },
+            {
+              "date": "1959-11-11",
+              "speaker": "中田吉雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X00719591111/5"
+            },
+            {
+              "date": "1959-11-04",
+              "speaker": "三宅正一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103305261X00219591104/116"
+            }
+          ]
+        },
+        {
+          "word": "批准",
+          "rank": 34,
+          "count": 2466,
+          "lift": 3.779809,
+          "source_candidates": [
+            {
+              "date": "1959-02-25",
+              "speaker": "松岡平市",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"
+            },
+            {
+              "date": "1959-04-08",
+              "speaker": "光村甚助",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X02619590408/5"
+            },
+            {
+              "date": "1959-02-09",
+              "speaker": "宮本一朗",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103114425X00119590209/19"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 35,
+          "count": 7888,
+          "lift": 1.900242,
+          "source_candidates": [
+            {
+              "date": "1959-04-03",
+              "speaker": "久保等",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X02319590403/21"
+            },
+            {
+              "date": "1959-12-01",
+              "speaker": "小田部謙一",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"
+            },
+            {
+              "date": "1959-11-07",
+              "speaker": "小田部謙一",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/103303968X00319591107/3"
+            }
+          ]
+        },
+        {
+          "word": "調印",
+          "rank": 90,
+          "count": 1044,
+          "lift": 4.996979,
+          "source_candidates": [
+            {
+              "date": "1959-03-13",
+              "speaker": "松本七郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103103968X01219590313/176"
+            },
+            {
+              "date": "1959-11-06",
+              "speaker": "岡田春夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103305261X00419591106/208"
+            },
+            {
+              "date": "1959-11-21",
+              "speaker": "平野義太郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103303968X01319591121/20"
+            }
+          ]
+        },
+        {
+          "word": "ベトナム共和国",
+          "rank": 94,
+          "count": 438,
+          "lift": 21.194442,
+          "source_candidates": [
+            {
+              "date": "1959-12-01",
+              "speaker": "小田部謙一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"
+            },
+            {
+              "date": "1959-12-23",
+              "speaker": "笹森順造",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X01819591223/27"
+            },
+            {
+              "date": "1959-11-07",
+              "speaker": "小田部謙一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103303968X00319591107/3"
+            }
+          ]
+        },
+        {
+          "word": "賠償協定",
+          "rank": 99,
+          "count": 692,
+          "lift": 7.785612,
+          "source_candidates": [
+            {
+              "date": "1959-12-01",
+              "speaker": "小田部謙一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/103313968X00919591201/8"
+            },
+            {
+              "date": "1959-10-30",
+              "speaker": "藤山愛一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00519591030/9"
+            },
+            {
+              "date": "1959-11-06",
+              "speaker": "藤山愛一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X00619591106/29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・個別賠償協定の成立",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/01_02.pdf#page=185",
+          "kind": "background"
+        },
+        {
+          "label": "参議院本会議・ベトナム賠償協定（12月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=103315254X01819591223",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「賠償」の代表発言候補（1959-11-27 藤山愛一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/103313968X00719591127/11",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ベトナム」の代表発言候補（1959-11-21 横田喜三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/103303968X01319591121/15",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "条約": "条約",
+        "賠償": "賠償",
+        "ベトナム共和国": "ベトナム共和国",
+        "賠償協定": "賠償協定",
+        "調印": "調印",
+        "ベトナム": "ベトナム",
+        "藤山": "藤山",
+        "協定": "協定",
+        "批准": "批准"
+      }
+    },
+    {
+      "title": "日米安保改定へ、駐留と防衛負担の論点",
+      "body": "1951年に署名された旧安保条約では、米軍が日本に駐留できる一方、日本の防衛に関する米国側の義務は対等な相互防衛条約ほど明確ではなかった。岸内閣は前年から米国との改定交渉を進め、1959年には新条約の内容をめぐる国会論議が本格化した。\n\n米軍の駐留をどの範囲で認めるのか、憲法の解釈と日本の国防をどう関係づけるかをめぐり、政府と野党の意見は分かれた。防衛庁が自衛隊の整備を進める中、次期装備の選定も議論になった。11月14日の衆議院本会議では、国防会議で行われた次期戦闘機の内定と決定に至る経過について政府の説明が求められた。防衛政策の費用、装備の選定手続、米国との関係は相互に結びついていた。\n\n安保改定が正式に調印されるのは翌1960年1月だが、その政治的・制度的な争点はすでにこの年の会議録に現れていた。",
+      "ranked_words": [
+        {
+          "word": "岸",
+          "rank": 4,
+          "count": 4030,
+          "lift": 14.6141,
+          "source_candidates": [
+            {
+              "date": "1959-03-28",
+              "speaker": "伊藤卯四郎",
+              "count": 68,
+              "url": "https://kokkai.ndl.go.jp/txt/103105254X03219590328/4"
+            },
+            {
+              "date": "1959-01-28",
+              "speaker": "佐多忠隆",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X00919590128/13"
+            },
+            {
+              "date": "1959-01-27",
+              "speaker": "鈴木茂三郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/103105254X00919590127/19"
+            }
+          ]
+        },
+        {
+          "word": "安保条約",
+          "rank": 20,
+          "count": 2331,
+          "lift": 4.880782,
+          "source_candidates": [
+            {
+              "date": "1959-06-25",
+              "speaker": "片山哲",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/103205254X00319590625/7"
+            },
+            {
+              "date": "1959-10-29",
+              "speaker": "西村榮一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00419591029/11"
+            },
+            {
+              "date": "1959-02-28",
+              "speaker": "大西正道",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103103968X00819590228/142"
+            }
+          ]
+        },
+        {
+          "word": "国防",
+          "rank": 26,
+          "count": 2518,
+          "lift": 3.865298,
+          "source_candidates": [
+            {
+              "date": "1959-11-14",
+              "speaker": "淡谷悠藏",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"
+            },
+            {
+              "date": "1959-02-09",
+              "speaker": "淡谷悠藏",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/103105261X00719590209/89"
+            },
+            {
+              "date": "1959-11-19",
+              "speaker": "赤城宗徳",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/103314889X00419591119/5"
+            }
+          ]
+        },
+        {
+          "word": "解釈",
+          "rank": 32,
+          "count": 6812,
+          "lift": 2.037603,
+          "source_candidates": [
+            {
+              "date": "1959-03-03",
+              "speaker": "山本敏夫",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103115085X00119590303/5"
+            },
+            {
+              "date": "1959-02-12",
+              "speaker": "高柳賢三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/103114889X00619590212/187"
+            },
+            {
+              "date": "1959-02-25",
+              "speaker": "木戸伝一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/103114461X01219590225/7"
+            }
+          ]
+        },
+        {
+          "word": "内定",
+          "rank": 39,
+          "count": 1011,
+          "lift": 11.790208,
+          "source_candidates": [
+            {
+              "date": "1959-03-27",
+              "speaker": "田中彰治",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103104103X01519590327/46"
+            },
+            {
+              "date": "1959-04-08",
+              "speaker": "鈴木強",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103115261X02119590408/94"
+            },
+            {
+              "date": "1959-08-11",
+              "speaker": "小川豊明",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103204124X00219590811/4"
+            }
+          ]
+        },
+        {
+          "word": "国防会議",
+          "rank": 40,
+          "count": 1970,
+          "lift": 4.35448,
+          "source_candidates": [
+            {
+              "date": "1959-11-14",
+              "speaker": "淡谷悠藏",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"
+            },
+            {
+              "date": "1959-02-09",
+              "speaker": "淡谷悠藏",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103105261X00719590209/89"
+            },
+            {
+              "date": "1959-11-19",
+              "speaker": "赤城宗徳",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/103314889X00419591119/5"
+            }
+          ]
+        },
+        {
+          "word": "防衛庁",
+          "rank": 45,
+          "count": 4712,
+          "lift": 2.184695,
+          "source_candidates": [
+            {
+              "date": "1959-09-10",
+              "speaker": "茜ケ久保重光",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103204889X00419590910/24"
+            },
+            {
+              "date": "1959-11-14",
+              "speaker": "淡谷悠藏",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"
+            },
+            {
+              "date": "1959-03-27",
+              "speaker": "田中彰治",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103104103X01519590327/46"
+            }
+          ]
+        },
+        {
+          "word": "安保",
+          "rank": 49,
+          "count": 3075,
+          "lift": 2.739131,
+          "source_candidates": [
+            {
+              "date": "1959-11-11",
+              "speaker": "中田吉雄",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X00719591111/5"
+            },
+            {
+              "date": "1959-06-25",
+              "speaker": "片山哲",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/103205254X00319590625/7"
+            },
+            {
+              "date": "1959-06-26",
+              "speaker": "曾禰益",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103215254X00419590626/3"
+            }
+          ]
+        },
+        {
+          "word": "戦闘機",
+          "rank": 53,
+          "count": 1184,
+          "lift": 6.506108
+        },
+        {
+          "word": "防衛",
+          "rank": 60,
+          "count": 8542,
+          "lift": 1.686144,
+          "source_candidates": [
+            {
+              "date": "1959-05-01",
+              "speaker": "永岡光治",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X02719590501/47"
+            },
+            {
+              "date": "1959-11-14",
+              "speaker": "淡谷悠藏",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"
+            },
+            {
+              "date": "1959-02-19",
+              "speaker": "曾禰益",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/103113968X00419590219/45"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院本会議・次期戦闘機の選定経緯（11月14日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=103305254X00719591114&spkNum=31",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「岸」の代表発言候補（1959-03-28 伊藤卯四郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/103105254X03219590328/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「安保条約」の代表発言候補（1959-06-25 片山哲）",
+          "url": "https://kokkai.ndl.go.jp/txt/103205254X00319590625/7",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "安保条約": "安保条約",
+        "岸": "岸",
+        "解釈": "解釈",
+        "国防": "国防",
+        "防衛庁": "防衛庁",
+        "国防会議": "国防会議",
+        "戦闘機": "戦闘機",
+        "内定": "内定",
+        "防衛": "防衛",
+        "安保": "安保"
+      }
+    },
+    {
+      "title": "最低賃金法と炭鉱離職者対策",
+      "body": "4月に最低賃金法が成立した。前年からの論争を受けて、業者間協定に基づく賃金の最低額の決定などを含む仕組みとなった。賃金を法律の仕組みで底上げする一方、企業の生産費や地域間の経済力の差をどう考慮するかが問われた。組合側にとって、企業の競争が低賃金によって成り立つことを防ぐという目的もあった。国際的にILOの労働基準への対応が問われるなか、国内の最低賃金決定方式が問題となった。\n\n産業面では、安価な石油の利用が広がり、石炭産業の経営合理化が進んでいた。炭鉱の閉山や人員整理による離職者の再就職は、地域全体の生活を左右する。1959年12月には炭鉱労働者等の雇用の安定等に関する臨時措置法が制定され、離職後の職業紹介や就業機会への対策が求められた。炭鉱で働いてきた人が別の工場・産業で働くためには、職業訓練や移転への支援も必要になる。",
+      "ranked_words": [
+        {
+          "word": "工場",
+          "rank": 12,
+          "count": 5880,
+          "lift": 2.681097,
+          "source_candidates": [
+            {
+              "date": "1959-03-12",
+              "speaker": "渡部伍良",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/103115007X01619590312/68"
+            },
+            {
+              "date": "1959-03-05",
+              "speaker": "昌谷孝",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103115007X01319590305/60"
+            },
+            {
+              "date": "1959-09-10",
+              "speaker": "野原正勝",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X01219590910/2"
+            }
+          ]
+        },
+        {
+          "word": "最低賃金",
+          "rank": 15,
+          "count": 2039,
+          "lift": 7.319053,
+          "source_candidates": [
+            {
+              "date": "1959-04-03",
+              "speaker": "久保等",
+              "count": 110,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X02319590403/21"
+            },
+            {
+              "date": "1959-03-10",
+              "speaker": "堀秀夫",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X01419590310/10"
+            },
+            {
+              "date": "1959-03-26",
+              "speaker": "藤田藤太郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X02219590326/169"
+            }
+          ]
+        },
+        {
+          "word": "離職者",
+          "rank": 23,
+          "count": 1873,
+          "lift": 5.87477,
+          "source_candidates": [
+            {
+              "date": "1959-12-10",
+              "speaker": "加藤俊郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/103314410X00819591210/20"
+            },
+            {
+              "date": "1959-11-24",
+              "speaker": "百田正弘",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/103314410X00419591124/3"
+            },
+            {
+              "date": "1959-12-16",
+              "speaker": "加藤武徳",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/103315254X01619591216/49"
+            }
+          ]
+        },
+        {
+          "word": "石炭",
+          "rank": 24,
+          "count": 5116,
+          "lift": 2.443581,
+          "source_candidates": [
+            {
+              "date": "1959-10-29",
+              "speaker": "多賀谷真稔",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00419591029/3"
+            },
+            {
+              "date": "1959-07-09",
+              "speaker": "早立栄司",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/103204461X00319590709/8"
+            },
+            {
+              "date": "1959-12-10",
+              "speaker": "萩原吉太郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/103314410X00819591210/3"
+            }
+          ]
+        },
+        {
+          "word": "炭鉱",
+          "rank": 29,
+          "count": 3119,
+          "lift": 3.198986,
+          "source_candidates": [
+            {
+              "date": "1959-07-09",
+              "speaker": "早立栄司",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/103204461X00319590709/8"
+            },
+            {
+              "date": "1959-11-24",
+              "speaker": "百田正弘",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/103314410X00419591124/3"
+            },
+            {
+              "date": "1959-12-10",
+              "speaker": "加藤俊郎",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/103314410X00819591210/20"
+            }
+          ]
+        },
+        {
+          "word": "組合",
+          "rank": 46,
+          "count": 6318,
+          "lift": 1.919833,
+          "source_candidates": [
+            {
+              "date": "1959-09-01",
+              "speaker": "岩間正男",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/103215077X00319590901/179"
+            },
+            {
+              "date": "1959-02-10",
+              "speaker": "武田誠三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/103115007X00619590210/3"
+            },
+            {
+              "date": "1959-02-26",
+              "speaker": "長谷川保",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/103105268X00219590226/232"
+            }
+          ]
+        },
+        {
+          "word": "ILO",
+          "rank": 68,
+          "count": 1515,
+          "lift": 4.151407,
+          "source_candidates": [
+            {
+              "date": "1959-02-25",
+              "speaker": "松岡平市",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X01319590225/29"
+            },
+            {
+              "date": "1959-04-08",
+              "speaker": "光村甚助",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X02619590408/5"
+            },
+            {
+              "date": "1959-03-14",
+              "speaker": "松浦清一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/103115261X01019590314/53"
+            }
+          ]
+        },
+        {
+          "word": "生産費",
+          "rank": 71,
+          "count": 1622,
+          "lift": 3.824846,
+          "source_candidates": [
+            {
+              "date": "1959-06-08",
+              "speaker": "大和田啓気",
+              "count": 177,
+              "url": "https://kokkai.ndl.go.jp/txt/103105007X03319590608/20"
+            },
+            {
+              "date": "1959-04-30",
+              "speaker": "大和田啓気",
+              "count": 83,
+              "url": "https://kokkai.ndl.go.jp/txt/103105027X00119590430/2"
+            },
+            {
+              "date": "1959-07-07",
+              "speaker": "渡部伍良",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/103205007X00319590707/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・炭鉱労働者等の雇用の安定等に関する臨時措置法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000051675",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館 日本法令索引・最低賃金法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000051255",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「工場」の代表発言候補（1959-03-12 渡部伍良）",
+          "url": "https://kokkai.ndl.go.jp/txt/103115007X01619590312/68",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「最低賃金」の代表発言候補（1959-04-03 久保等）",
+          "url": "https://kokkai.ndl.go.jp/txt/103115254X02319590403/21",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "最低賃金": "最低賃金",
+        "生産費": "生産費",
+        "組合": "組合",
+        "ILO": "ILO",
+        "石炭": "石炭",
+        "炭鉱": "炭鉱",
+        "離職者": "離職者",
+        "工場": "工場"
+      }
+    },
+    {
+      "title": "学校の外で学ぶ、社会教育の充実",
+      "body": "特徴語14位の社会教育は、学校教育だけでなく、成人や地域住民の学習活動をどのように振興するかという政策を指す。戦後、社会教育法の下で公民館などが設けられたが、地域によって職員や施設を確保する力には差があった。\n\n3月11日の参議院本会議では、社会教育主事の規定整備、社会教育関係団体への補助金支出禁止規定の削除、公民館の振興を柱とする改正が説明された。国や自治体の助成を受けながら、民間団体の自主性をどのように保つかという問題も生じる。災害や経済政策の大きな論点と並んで、地域住民の学習や文化活動を支える制度にも関心が向けられていた。",
+      "ranked_words": [
+        {
+          "word": "社会教育",
+          "rank": 14,
+          "count": 1846,
+          "lift": 8.619514
+        },
+        {
+          "word": "補助",
+          "rank": 59,
+          "count": 5927,
+          "lift": 1.906579
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・社会教育法改正案（3月11日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=103115254X01519590311&spkNum=46",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "社会教育": "社会教育",
+        "補助": "補助"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "三十四",
+      "rank": 5,
+      "count": 3122,
+      "lift": 27.099055,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林",
+      "rank": 9,
+      "count": 9742,
+      "lift": 2.295194,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "伊勢",
+      "rank": 13,
+      "count": 1484,
+      "lift": 13.60446,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "甜菜",
+      "rank": 18,
+      "count": 1487,
+      "lift": 11.163213,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 19,
+      "count": 4944,
+      "lift": 2.633482,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "グラマン",
+      "rank": 25,
+      "count": 1504,
+      "lift": 7.559817,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "激甚",
+      "rank": 27,
+      "count": 1762,
+      "lift": 5.671779,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地帯",
+      "rank": 30,
+      "count": 3105,
+      "lift": 3.20611,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改良",
+      "rank": 31,
+      "count": 3895,
+      "lift": 2.736677,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "競輪",
+      "rank": 33,
+      "count": 1366,
+      "lift": 7.761729,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "全逓",
+      "rank": 37,
+      "count": 1261,
+      "lift": 8.004238,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 38,
+      "count": 6728,
+      "lift": 1.985232,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "火薬",
+      "rank": 41,
+      "count": 1036,
+      "lift": 10.018899,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "源田",
+      "rank": 42,
+      "count": 752,
+      "lift": 19.003951,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 44,
+      "count": 5704,
+      "lift": 2.031525,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 48,
+      "count": 4180,
+      "lift": 2.299772,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土木",
+      "rank": 50,
+      "count": 1662,
+      "lift": 4.47408,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "損害",
+      "rank": 51,
+      "count": 2631,
+      "lift": 3.003088,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専従",
+      "rank": 52,
+      "count": 840,
+      "lift": 11.945892,
+      "source_candidates": [
+        {
+          "date": "1959-10-19",
+          "speaker": "辻原弘市",
+          "count": 15,
+          "url": "https://kokkai.ndl.go.jp/txt/103205077X00519591019/39"
+        },
+        {
+          "date": "1959-12-08",
+          "speaker": "内藤誉三郎",
+          "count": 10,
+          "url": "https://kokkai.ndl.go.jp/txt/103315077X00819591208/5"
+        },
+        {
+          "date": "1959-10-15",
+          "speaker": "本島寛",
+          "count": 7,
+          "url": "https://kokkai.ndl.go.jp/txt/103215077X00619591015/5"
+        }
+      ]
+    },
+    {
+      "word": "ロッキード",
+      "rank": 54,
+      "count": 1702,
+      "lift": 4.232929,
+      "source_candidates": [
+        {
+          "date": "1959-11-18",
+          "speaker": "田中彰治",
+          "count": 22,
+          "url": "https://kokkai.ndl.go.jp/txt/103304103X00519591118/24"
+        },
+        {
+          "date": "1959-11-13",
+          "speaker": "田中彰治",
+          "count": 20,
+          "url": "https://kokkai.ndl.go.jp/txt/103304103X00419591113/71"
+        },
+        {
+          "date": "1959-11-14",
+          "speaker": "淡谷悠藏",
+          "count": 17,
+          "url": "https://kokkai.ndl.go.jp/txt/103305254X00719591114/23"
+        }
+      ]
+    },
+    {
+      "word": "箇年計画",
+      "rank": 55,
+      "count": 3285,
+      "lift": 2.539074,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機種",
+      "rank": 56,
+      "count": 1144,
+      "lift": 6.705811,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "臨海",
+      "rank": 57,
+      "count": 960,
+      "lift": 8.775652,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "三十五",
+      "rank": 58,
+      "count": 1189,
+      "lift": 6.211023,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工事",
+      "rank": 61,
+      "count": 6220,
+      "lift": 1.868051,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公庫",
+      "rank": 62,
+      "count": 3713,
+      "lift": 2.298614,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "塩業",
+      "rank": 63,
+      "count": 943,
+      "lift": 8.14662,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態勢",
+      "rank": 64,
+      "count": 2021,
+      "lift": 3.353662,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "査定",
+      "rank": 65,
+      "count": 2114,
+      "lift": 3.218111,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "業者",
+      "rank": 67,
+      "count": 4015,
+      "lift": 2.168905,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本的",
+      "rank": 69,
+      "count": 3399,
+      "lift": 2.324264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小売商",
+      "rank": 72,
+      "count": 878,
+      "lift": 7.867325,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農民",
+      "rank": 73,
+      "count": 3244,
+      "lift": 2.323754,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 74,
+      "count": 3718,
+      "lift": 2.166254,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "現地",
+      "rank": 75,
+      "count": 4762,
+      "lift": 1.945188,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "援護",
+      "rank": 76,
+      "count": 1625,
+      "lift": 3.638335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特許庁",
+      "rank": 77,
+      "count": 910,
+      "lift": 6.894911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拠出",
+      "rank": 78,
+      "count": 1421,
+      "lift": 4.061704,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "道路",
+      "rank": 79,
+      "count": 7396,
+      "lift": 1.659081,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "締め切り",
+      "rank": 80,
+      "count": 666,
+      "lift": 11.432468,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生糸",
+      "rank": 81,
+      "count": 1308,
+      "lift": 4.299213,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "フランス",
+      "rank": 82,
+      "count": 2350,
+      "lift": 2.670654,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "格好",
+      "rank": 83,
+      "count": 1676,
+      "lift": 3.366035,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開拓",
+      "rank": 84,
+      "count": 1697,
+      "lift": 3.327398,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 87,
+      "count": 2763,
+      "lift": 2.386792,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 88,
+      "count": 4365,
+      "lift": 1.913301,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "三菱",
+      "rank": 89,
+      "count": 970,
+      "lift": 5.494119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工業",
+      "rank": 92,
+      "count": 3175,
+      "lift": 2.178417,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "臨時措置法",
+      "rank": 95,
+      "count": 1367,
+      "lift": 3.606696,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "起債",
+      "rank": 96,
+      "count": 1619,
+      "lift": 3.121963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "振興会",
+      "rank": 97,
+      "count": 972,
+      "lift": 4.964294,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調査団",
+      "rank": 100,
+      "count": 1194,
+      "lift": 3.968249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 48,
+    "remaining": 52
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}
