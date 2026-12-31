@@ -1,0 +1,1 @@
+Validate and snapshot all 80 annual explanations.
