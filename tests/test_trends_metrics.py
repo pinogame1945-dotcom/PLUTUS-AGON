@@ -30,7 +30,7 @@ class MetricsTests(unittest.TestCase):
     def test_identical_base_and_no_phrase_bridging_particle(self):
         old=core.SudachiTerms.__new__(core.SudachiTerms);old.engine=FakeEngine();old.mode=None
         new=m.MetricsTerms.__new__(m.MetricsTerms);new.engine=FakeEngine();new.mode=None
-        new.pending=[];new.phrase_words=set();new.nested=Counter();new.base=Counter()
+        new.pending=[];new.phrase_words=set();new.nested=Counter();new.base=Counter();new.person_terms=Counter();new.name_protected=set()
         new.lexical=Counter();new.lexical_nested=Counter();new.alias_hits=Counter();new.diagnostics=Counter()
         self.assertEqual(list(old("fixture")),list(new("fixture")))
         self.assertEqual(new.pending[0]["物価対策"],1)
@@ -81,4 +81,5 @@ class MetricsTests(unittest.TestCase):
         self.assertEqual(m.compound_candidate(["価格","転嫁"]),"価格転嫁")
 
 if __name__=="__main__":unittest.main()
+
 
