@@ -9,7 +9,7 @@ on:
         description: 'First year of a five-calendar-year block, starting with 1890'
         required: true
         type: number
-        default: 1890
+        default: 1895
       raw_run_id:
         description: 'Full raw archive run ID for non-pilot years'
         required: true
@@ -33,7 +33,7 @@ jobs:
       - name: Plan exactly one five-year block and resolve verified archive origins
         id: plan
         env:
-          FIRST: ${{ inputs.first_year || 1890 }}
+          FIRST: ${{ inputs.first_year || 1895 }}
           RAW_RUN: ${{ inputs.raw_run_id || '53004426248' }}
         run: |
           python - <<'PY'
