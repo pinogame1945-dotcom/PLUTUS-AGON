@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 
 from trends_stopwords import boundary_filler
 
-ANALYSIS_REVISION = 5
+ANALYSIS_REVISION = 6
 MAX_WIDTH = 6
 # Conservative one-to-one kyujitai equivalents, applied only to the analysis
 # text before morphology. No changes to original transcripts, names/metadata,
@@ -107,17 +107,19 @@ def lexical_topic_phrase(word, engine, fine_mode, eligible):
     label = word.replace("・", "")
     parts = list(engine.tokenize(label, fine_mode))
     nouns = 0
+    people = 0
     for item in parts:
         pos = item.part_of_speech()
-        if pos[0] == "名詞" and pos[1] != "数詞" and not(pos[1]=="固有名詞" and pos[2]=="人名"):
+        if pos[0] == "名詞" and pos[1] != "数詞":
             nouns += 1
+            if tuple(pos[1:3]) == ("固有名詞","人名"): people += 1
         elif pos[0] == "接頭辞" or (pos[0]=="接尾辞" and pos[1] in {"名詞的","形状詞的"}):
             continue
         else:
             return False
     if not parts or parts[-1].part_of_speech()[:2] == ("接尾辞","形状詞的"):
         return False
-    return bool(nouns and (len(parts)>=2 or named_ending))
+    return bool(nouns > people and (len(parts)>=2 or named_ending))
 
 
 def normalized_spans(run, eligible, *, component_eligible=None, alias_hits=None, diagnostics=None,
@@ -186,5 +188,6 @@ def normalized_spans(run, eligible, *, component_eligible=None, alias_hits=None,
             if is_lexical and lexical_nested is not None:
                 lexical_nested[(word,parent)]+=1
     return counts,nested
+
 
 
