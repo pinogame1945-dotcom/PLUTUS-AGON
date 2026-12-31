@@ -1,0 +1,109 @@
+name: AGON 80-year archive-only reanalysis v4
+on:
+  push:
+    branches: [benchmark/diet-trends-v4]
+    paths:
+      - '.github/workflows/trends-reanalysis-v4.yml'
+  workflow_dispatch:
+    inputs:
+      years:
+        description: Calendar years or inclusive ranges to reanalyze
+        required: true
+        default: '1947-2026'
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-trends-v4-archive-reanalysis
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.years.outputs.matrix }}
+      count: ${{ steps.years.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned morphology dependencies
+        run: python -m pip install -r requirements-trends.txt
+      - name: Run archival regression tests
+        run: python -m unittest discover -s tests -p 'test_trends*.py' -v
+      - name: Plan from the existing raw and v3 artifacts
+        id: years
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REQUESTED_YEARS: ${{ inputs.years || '1947-2026' }}
+          SOURCE_RUN: '52753397773'
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" --jq '.conclusion')" = "success"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/artifacts?per_page=100" \
+            --jq '.artifacts[] | {id, name, expired} | @json' > source-artifacts.jsonl
+          python scripts/trends_reanalysis.py plan --artifacts source-artifacts.jsonl
+  reanalyze:
+    name: V4 block ${{ matrix.block }} / ${{ matrix.year }}
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    uses: ./.github/workflows/trends-reanalyze-year.yml
+    with:
+      year: ${{ matrix.year }}
+      raw_name: ${{ matrix.raw_name }}
+      raw_id: ${{ matrix.raw_id }}
+      baseline_name: ${{ matrix.baseline_name }}
+      baseline_id: ${{ matrix.baseline_id }}
+  audit:
+    needs: [plan, reanalyze]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.missing.outputs.matrix }}
+      count: ${{ steps.missing.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit verified v4 artifacts
+        id: missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | .name' > artifacts.txt
+          python scripts/trends_reanalysis.py audit --names artifacts.txt
+  retry:
+    name: Retry V4 block ${{ matrix.block }} / ${{ matrix.year }}
+    needs: audit
+    if: needs.audit.outputs.count != '0' && needs.audit.outputs.count != ''
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.audit.outputs.matrix) }}
+    uses: ./.github/workflows/trends-reanalyze-year.yml
+    with:
+      year: ${{ matrix.year }}
+      raw_name: ${{ matrix.raw_name }}
+      raw_id: ${{ matrix.raw_id }}
+      baseline_name: ${{ matrix.baseline_name }}
+      baseline_id: ${{ matrix.baseline_id }}
+  final:
+    needs: [plan, audit, retry]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify final archive-only coverage
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | .name' > artifacts.txt
+          python scripts/trends_reanalysis.py audit --names artifacts.txt --final
