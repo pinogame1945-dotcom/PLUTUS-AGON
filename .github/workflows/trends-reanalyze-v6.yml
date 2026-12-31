@@ -1,0 +1,147 @@
+name: AGON v6 - 80 years archive-only (12 parallel)
+on:
+  push:
+    branches: [benchmark/diet-trends-v6]
+    paths: ['.github/triggers/trends-reanalysis-v6.txt']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-v6-archive-reanalysis
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/benchmark/diet-trends-v6'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Test pinned dictionary, reviewed exclusions, named compounds and archive-only workflow
+        run: |
+          python -m unittest discover -s tests -p 'test_trends_v6.py' -v
+          python -m unittest discover -s tests -p 'test_trends_metrics.py' -v
+          python -m unittest discover -s tests -p 'test_trends_normalize.py' -v
+      - name: Verify all 80 archived originals and existing v5 baselines
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/52753397773" --jq '.conclusion')" = success
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/52924030646" --jq '.conclusion')" = success
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/52924030646" --jq '.head_sha')" = e8b03eebd475c1e83a6ff78764be6339a6161e5d
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/52753397773/artifacts?per_page=100" --jq '.artifacts[] | {id,name,expired} | @json' > raw.jsonl
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/52924030646/artifacts?per_page=100" --jq '.artifacts[] | {id,name,expired} | @json' > v5.jsonl
+          python scripts/trends_reanalysis_v6.py plan --raw-list raw.jsonl --v5-list v5.jsonl
+          echo 'Verified source artifacts: 80 raw years and 80 v5 baselines. Maximum parallel annual jobs: 12. No live API.' >> "$GITHUB_STEP_SUMMARY"
+  first:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: V6 / ${{ matrix.year }}
+    uses: ./.github/workflows/trends-reanalyze-v6-year.yml
+    with:
+      year: ${{ matrix.year }}
+      raw_name: ${{ matrix.raw_name }}
+      raw_id: ${{ matrix.raw_id }}
+      baseline_name: ${{ matrix.baseline_name }}
+      baseline_id: ${{ matrix.baseline_id }}
+  audit:
+    if: always() && needs.plan.result == 'success'
+    needs: [plan,first]
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.missing.outputs.matrix }}
+      count: ${{ steps.missing.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Identify only failed/missing years
+        id: missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | .name' > completed.txt
+          python scripts/trends_reanalysis_v6.py missing --names completed.txt
+  retry:
+    if: needs.audit.outputs.count != '0'
+    needs: audit
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.audit.outputs.matrix) }}
+    name: V6 retry / ${{ matrix.year }}
+    uses: ./.github/workflows/trends-reanalyze-v6-year.yml
+    with:
+      year: ${{ matrix.year }}
+      raw_name: ${{ matrix.raw_name }}
+      raw_id: ${{ matrix.raw_id }}
+      baseline_name: ${{ matrix.baseline_name }}
+      baseline_id: ${{ matrix.baseline_id }}
+  final:
+    if: always() && needs.plan.result == 'success' && needs.audit.result == 'success'
+    needs: [plan,audit,retry]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify all annual output artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED_MATRIX: ${{ needs.plan.outputs.matrix }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | .name' > completed.txt
+          python scripts/trends_reanalysis_v6.py missing --names completed.txt --final
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: diet-trends-normalized-v6-*
+          path: v6
+          merge-multiple: false
+      - name: Final 80-year totals and focus term restoration checks
+        run: |
+          python - <<'PY'
+          import collections,json,os
+          from pathlib import Path
+          rows=[]
+          for y in range(1947,2027):
+              p=Path("v6")/f"diet-trends-normalized-v6-{y}"/"v6-audit.json"
+              r=json.loads(p.read_text())
+              assert r["year"]==y and r["api_requests"]==0
+              assert r["v6_baseline_tokens"]-r["person_baseline_tokens"]==r["v5_baseline_tokens"],y
+              rows.append(r)
+          assert sum(r["speech_records"] for r in rows)==11275047
+          focus={}
+          for word in rows[0]["focus"]:
+              focus[word]={"v5_observed":sum(r["focus"][word]["v5"] or 0 for r in rows),"v6_observed":sum(r["focus"][word]["v6"] or 0 for r in rows),"v6_years":sum(r["focus"][word]["v6"] is not None for r in rows)}
+          for word in ("森友学園","加計学園","袴田","安倍","高市"):
+              assert focus[word]["v6_observed"]>0,word
+          for word in ("森友学園","加計学園","袴田","安倍"):
+              assert focus[word]["v6_observed"]>focus[word]["v5_observed"],word
+          totals={k:sum(r[k] for r in rows) for k in ("meetings","speech_records","v5_retained","v6_retained","person_baseline_tokens","person_only_speeches","person_candidate_labels","reviewed_retained","api_requests")}
+          summary={"years":80,"totals":totals,"focus":focus,"annual":rows}
+          Path("v6-final-audit.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2)+"\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              print("## V6 verified all 80 calendar years",file=f)
+              for k,v in totals.items():print(f"- {k}: {v:,}",file=f)
+              for w in ("森友学園","加計学園","袴田","安倍","高市","むつ","母体行","人勧","伺い"):
+                  print(f"- {w}: {focus[w]['v5_observed']:,} → {focus[w]['v6_observed']:,} (retained counts)",file=f)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agon-v6-final-audit
+          path: v6-final-audit.json
+          retention-days: 30
+          if-no-files-found: error
