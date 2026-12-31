@@ -1,1 +1,1952 @@
-{"year":1992,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"PKO法、都市政策と政治・金融の信頼","summary":"PKO、都市、カンボジア、金丸が上位。国際貢献と国内の制度改革が並行する。","period":{"from":"1992-01-01","until":"1992-12-31"},"source_rank_count":100,"themes":[{"title":"PKO法とカンボジア","body":"国際平和協力法が成立し、カンボジアでの国連平和維持活動への参加が始まった。海外での活動に関する参加原則と国内法の関係が議論された。","ranked_words":[{"word":"PKO","rank":1,"count":4010,"lift":8.904032,"source_candidates":[{"date":"1992-05-26","speaker":"佐藤欣子","count":36,"url":"https://kokkai.ndl.go.jp/txt/112314307X00119920526/96"},{"date":"1992-05-29","speaker":"斎藤鎮男","count":28,"url":"https://kokkai.ndl.go.jp/txt/112314306X01319920529/334"},{"date":"1992-06-11","speaker":"遠藤乙彦","count":25,"url":"https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"}]},{"word":"カンボジア","rank":3,"count":2278,"lift":13.912141,"source_candidates":[{"date":"1992-05-12","speaker":"明石康","count":42,"url":"https://kokkai.ndl.go.jp/txt/112314306X00719920512/4"},{"date":"1992-03-11","speaker":"明石康","count":30,"url":"https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"},{"date":"1992-05-29","speaker":"三宅和助","count":18,"url":"https://kokkai.ndl.go.jp/txt/112314306X01319920529/264"}]},{"word":"国連","rank":8,"count":5291,"lift":3.268312,"source_candidates":[{"date":"1992-05-12","speaker":"明石康","count":38,"url":"https://kokkai.ndl.go.jp/txt/112314306X00719920512/4"},{"date":"1992-03-11","speaker":"明石康","count":23,"url":"https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"},{"date":"1992-05-26","speaker":"中島通子","count":16,"url":"https://kokkai.ndl.go.jp/txt/112314307X00119920526/57"}]},{"word":"貢献","rank":15,"count":3031,"lift":3.930654,"source_candidates":[{"date":"1992-01-28","speaker":"森喜朗","count":15,"url":"https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"},{"date":"1992-03-26","speaker":"猪口邦子","count":14,"url":"https://kokkai.ndl.go.jp/txt/112315262X00119920326/45"},{"date":"1992-02-27","speaker":"河野光雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/112305262X00219920227/2"}]},{"word":"国際","rank":34,"count":8604,"lift":1.705301,"source_candidates":[{"date":"1992-01-24","speaker":"渡辺美智雄","count":30,"url":"https://kokkai.ndl.go.jp/txt/112305254X00119920124/11"},{"date":"1992-01-24","speaker":"渡辺美智雄","count":30,"url":"https://kokkai.ndl.go.jp/txt/112315254X00119920124/18"},{"date":"1992-01-28","speaker":"森喜朗","count":30,"url":"https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"}]},{"word":"平和維持","rank":35,"count":852,"lift":11.453549,"source_candidates":[{"date":"1992-06-15","speaker":"宮澤喜一","count":13,"url":"https://kokkai.ndl.go.jp/txt/112305254X03319920615/8"},{"date":"1992-03-11","speaker":"明石康","count":11,"url":"https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"},{"date":"1992-06-08","speaker":"立木洋","count":11,"url":"https://kokkai.ndl.go.jp/txt/112315254X02219920608/17"}]},{"word":"国際貢献","rank":43,"count":1051,"lift":6.443796,"source_candidates":[{"date":"1992-03-26","speaker":"猪口邦子","count":9,"url":"https://kokkai.ndl.go.jp/txt/112315262X00119920326/45"},{"date":"1992-05-29","speaker":"谷畑孝","count":9,"url":"https://kokkai.ndl.go.jp/txt/112314306X01319920529/291"},{"date":"1992-01-28","speaker":"田邊誠","count":7,"url":"https://kokkai.ndl.go.jp/txt/112305254X00219920128/3"}]},{"word":"PKF","rank":46,"count":987,"lift":6.379534,"source_candidates":[{"date":"1992-05-21","speaker":"丹波實","count":8,"url":"https://kokkai.ndl.go.jp/txt/112303815X00319920521/40"},{"date":"1992-06-08","speaker":"寺崎昭久","count":8,"url":"https://kokkai.ndl.go.jp/txt/112315254X02219920608/23"},{"date":"1992-04-27","speaker":"井上哲夫","count":7,"url":"https://kokkai.ndl.go.jp/txt/112315254X01319920427/31"}]},{"word":"平和","rank":51,"count":4686,"lift":1.915633,"source_candidates":[{"date":"1992-06-11","speaker":"遠藤乙彦","count":25,"url":"https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"},{"date":"1992-06-15","speaker":"大島理森","count":25,"url":"https://kokkai.ndl.go.jp/txt/112305254X03319920615/15"},{"date":"1992-05-26","speaker":"佐藤欣子","count":24,"url":"https://kokkai.ndl.go.jp/txt/112314307X00119920526/96"}]},{"word":"PKO法案","rank":53,"count":740,"lift":8.985676,"source_candidates":[{"date":"1992-06-13","speaker":"山原健二郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/112305254X03119920613/177"},{"date":"1992-06-11","speaker":"遠藤乙彦","count":8,"url":"https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"},{"date":"1992-01-28","speaker":"石田幸四郎","count":6,"url":"https://kokkai.ndl.go.jp/txt/112305254X00219920128/9"}]},{"word":"参加","rank":57,"count":4056,"lift":1.996575,"source_candidates":[{"date":"1992-05-26","speaker":"波多野里望","count":21,"url":"https://kokkai.ndl.go.jp/txt/112314307X00119920526/8"},{"date":"1992-06-10","speaker":"東中光雄","count":17,"url":"https://kokkai.ndl.go.jp/txt/112304306X00419920610/234"},{"date":"1992-06-08","speaker":"木庭健太郎","count":15,"url":"https://kokkai.ndl.go.jp/txt/112315254X02219920608/19"}]},{"word":"派遣","rank":62,"count":3662,"lift":2.005526,"source_candidates":[{"date":"1992-05-29","speaker":"高池勝彦","count":20,"url":"https://kokkai.ndl.go.jp/txt/112314306X01319920529/345"},{"date":"1992-06-11","speaker":"丹波實","count":17,"url":"https://kokkai.ndl.go.jp/txt/112304306X00519920611/23"},{"date":"1992-12-08","speaker":"田村秀昭","count":13,"url":"https://kokkai.ndl.go.jp/txt/112514889X00119921208/277"}]}],"sources":[{"label":"内閣府・PKO法制定・施行20周年","url":"https://www.cao.go.jp/pko/pko_j/info/other/other_data04.html","kind":"background"},{"label":"国会会議録・「PKO」の代表発言候補（1992-05-26 佐藤欣子）","url":"https://kokkai.ndl.go.jp/txt/112314307X00119920526/96","kind":"related_record"},{"label":"国会会議録・「カンボジア」の代表発言候補（1992-05-12 明石康）","url":"https://kokkai.ndl.go.jp/txt/112314306X00719920512/4","kind":"related_record"}]},{"title":"政治資金と金融","body":"東京佐川急便事件をめぐる政治資金問題と、前年から続く証券・金融制度の見直しが国会に現れる。企業と政治、金融監督の透明性が問われた。","ranked_words":[{"word":"金丸","rank":4,"count":1806,"lift":16.759089,"source_candidates":[{"date":"1992-11-30","speaker":"濱邦久","count":33,"url":"https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"},{"date":"1992-12-09","speaker":"濱邦久","count":33,"url":"https://kokkai.ndl.go.jp/txt/112515261X00619921209/6"},{"date":"1992-11-05","speaker":"大内啓伍","count":17,"url":"https://kokkai.ndl.go.jp/txt/112505254X00319921105/13"}]},{"word":"証券","rank":6,"count":3149,"lift":5.706709,"source_candidates":[{"date":"1992-06-01","speaker":"渡辺省吾","count":27,"url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"},{"date":"1992-05-27","speaker":"山本實","count":25,"url":"https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"},{"date":"1992-05-20","speaker":"渡辺省吾","count":24,"url":"https://kokkai.ndl.go.jp/txt/112304629X01519920520/2"}]},{"word":"佐川急便","rank":13,"count":1413,"lift":13.803157,"source_candidates":[{"date":"1992-11-30","speaker":"濱邦久","count":15,"url":"https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"},{"date":"1992-12-09","speaker":"濱邦久","count":15,"url":"https://kokkai.ndl.go.jp/txt/112515261X00619921209/6"},{"date":"1992-02-26","speaker":"水田嘉憲","count":12,"url":"https://kokkai.ndl.go.jp/txt/112303830X00219920226/138"}]},{"word":"証券会社","rank":16,"count":1532,"lift":9.227186,"source_candidates":[{"date":"1992-05-27","speaker":"山本實","count":36,"url":"https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"},{"date":"1992-06-01","speaker":"渡辺省吾","count":18,"url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"},{"date":"1992-03-26","speaker":"松野允彦","count":14,"url":"https://kokkai.ndl.go.jp/txt/112314629X00319920326/53"}]},{"word":"佐川","rank":25,"count":1596,"lift":6.014423,"source_candidates":[{"date":"1992-11-05","speaker":"不破哲三","count":26,"url":"https://kokkai.ndl.go.jp/txt/112505254X00319921105/9"},{"date":"1992-02-26","speaker":"常松裕志","count":14,"url":"https://kokkai.ndl.go.jp/txt/112303830X00219920226/61"},{"date":"1992-02-24","speaker":"吉井英勝","count":13,"url":"https://kokkai.ndl.go.jp/txt/112305261X00719920224/304"}]},{"word":"竹下","rank":31,"count":1124,"lift":7.713535,"source_candidates":[{"date":"1992-11-30","speaker":"楢崎弥之助","count":27,"url":"https://kokkai.ndl.go.jp/txt/112505261X00619921130/105"},{"date":"1992-11-06","speaker":"市川正一","count":13,"url":"https://kokkai.ndl.go.jp/txt/112515254X00319921106/11"},{"date":"1992-12-01","speaker":"小岩井清","count":13,"url":"https://kokkai.ndl.go.jp/txt/112505261X00719921201/85"}]},{"word":"子会社","rank":37,"count":1173,"lift":5.864311,"source_candidates":[{"date":"1992-06-01","speaker":"渡辺省吾","count":14,"url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"},{"date":"1992-05-27","speaker":"山本實","count":9,"url":"https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"},{"date":"1992-06-02","speaker":"松野允彦","count":9,"url":"https://kokkai.ndl.go.jp/txt/112304629X02019920602/267"}]},{"word":"共和","rank":47,"count":832,"lift":8.009018,"source_candidates":[{"date":"1992-02-25","speaker":"濱邦久","count":17,"url":"https://kokkai.ndl.go.jp/txt/112305261X00819920225/4"},{"date":"1992-02-03","speaker":"山花貞夫","count":11,"url":"https://kokkai.ndl.go.jp/txt/112305261X00219920203/117"},{"date":"1992-01-29","speaker":"佐藤観樹","count":9,"url":"https://kokkai.ndl.go.jp/txt/112305254X00319920129/3"}]},{"word":"金融制度","rank":49,"count":800,"lift":8.194694,"source_candidates":[{"date":"1992-05-27","speaker":"大木令司","count":17,"url":"https://kokkai.ndl.go.jp/txt/112304629X01719920527/307"},{"date":"1992-06-01","speaker":"館龍一郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/2"},{"date":"1992-05-14","speaker":"羽田孜","count":8,"url":"https://kokkai.ndl.go.jp/txt/112305254X02319920514/24"}]},{"word":"投資家","rank":58,"count":1159,"lift":4.597275,"source_candidates":[{"date":"1992-06-01","speaker":"渡辺省吾","count":13,"url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/174"},{"date":"1992-06-02","speaker":"松野允彦","count":12,"url":"https://kokkai.ndl.go.jp/txt/112304629X02019920602/47"},{"date":"1992-05-22","speaker":"松野允彦","count":10,"url":"https://kokkai.ndl.go.jp/txt/112304629X01619920522/23"}]},{"word":"証券市場","rank":63,"count":716,"lift":7.571175,"source_candidates":[{"date":"1992-05-29","speaker":"松野允彦","count":11,"url":"https://kokkai.ndl.go.jp/txt/112304629X01819920529/182"},{"date":"1992-01-28","speaker":"森喜朗","count":10,"url":"https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"},{"date":"1992-05-14","speaker":"宮澤喜一","count":9,"url":"https://kokkai.ndl.go.jp/txt/112305254X02319920514/27"}]}],"sources":[{"label":"国会会議録・「金丸」の代表発言候補（1992-11-30 濱邦久）","url":"https://kokkai.ndl.go.jp/txt/112505261X00619921130/5","kind":"related_record"},{"label":"国会会議録・「証券」の代表発言候補（1992-06-01 渡辺省吾）","url":"https://kokkai.ndl.go.jp/txt/112304629X01919920601/95","kind":"related_record"}]},{"title":"都市集中と地域整備","body":"地方拠点都市地域に関する法律など、東京への集中と地域振興をめぐる制度整備が進んだ。用途地域などの都市計画制度も見直された。","ranked_words":[{"word":"都市","rank":2,"count":8433,"lift":3.165715,"source_candidates":[{"date":"1992-05-21","speaker":"伊藤滋","count":74,"url":"https://kokkai.ndl.go.jp/txt/112314149X00619920521/3"},{"date":"1992-06-01","speaker":"五十嵐敬喜","count":58,"url":"https://kokkai.ndl.go.jp/txt/112314149X00919920601/5"},{"date":"1992-05-12","speaker":"渋谷修","count":39,"url":"https://kokkai.ndl.go.jp/txt/112305254X02219920512/25"}]},{"word":"都市計画","rank":5,"count":3213,"lift":5.776137,"source_candidates":[{"date":"1992-06-01","speaker":"五十嵐敬喜","count":34,"url":"https://kokkai.ndl.go.jp/txt/112314149X00919920601/5"},{"date":"1992-05-12","speaker":"吉井光照","count":18,"url":"https://kokkai.ndl.go.jp/txt/112305254X02219920512/31"},{"date":"1992-05-19","speaker":"伊藤滋","count":17,"url":"https://kokkai.ndl.go.jp/txt/112304149X01119920519/2"}]},{"word":"拠点都市","rank":11,"count":1205,"lift":24.178133,"source_candidates":[{"date":"1992-04-02","speaker":"山崎拓","count":11,"url":"https://kokkai.ndl.go.jp/txt/112305254X01519920402/8"},{"date":"1992-04-27","speaker":"山崎拓","count":10,"url":"https://kokkai.ndl.go.jp/txt/112315254X01319920427/9"},{"date":"1992-04-03","speaker":"山崎拓","count":9,"url":"https://kokkai.ndl.go.jp/txt/112304149X00519920403/112"}]},{"word":"地価","rank":23,"count":2313,"lift":4.501627,"source_candidates":[{"date":"1992-04-08","speaker":"田中啓一","count":30,"url":"https://kokkai.ndl.go.jp/txt/112304854X00419920408/4"},{"date":"1992-02-14","speaker":"原隆之","count":26,"url":"https://kokkai.ndl.go.jp/txt/112314330X00119920214/68"},{"date":"1992-04-15","speaker":"鎌田要人","count":19,"url":"https://kokkai.ndl.go.jp/txt/112314330X00219920415/6"}]},{"word":"拠点","rank":24,"count":2149,"lift":4.502649,"source_candidates":[{"date":"1992-04-02","speaker":"山崎拓","count":13,"url":"https://kokkai.ndl.go.jp/txt/112305254X01519920402/8"},{"date":"1992-04-27","speaker":"山崎拓","count":12,"url":"https://kokkai.ndl.go.jp/txt/112315254X01319920427/9"},{"date":"1992-05-21","speaker":"千田謙蔵","count":12,"url":"https://kokkai.ndl.go.jp/txt/112314149X00619920521/5"}]},{"word":"東京","rank":26,"count":5797,"lift":2.118613,"source_candidates":[{"date":"1992-03-26","speaker":"滝井義高","count":61,"url":"https://kokkai.ndl.go.jp/txt/112315262X00119920326/47"},{"date":"1992-04-14","speaker":"岩國哲人","count":57,"url":"https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"},{"date":"1992-11-30","speaker":"濱邦久","count":37,"url":"https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"}]},{"word":"極集中","rank":27,"count":1432,"lift":6.434351,"source_candidates":[{"date":"1992-03-05","speaker":"小沢辰男","count":23,"url":"https://kokkai.ndl.go.jp/txt/112304298X00319920305/4"},{"date":"1992-04-14","speaker":"岩國哲人","count":20,"url":"https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"},{"date":"1992-05-21","speaker":"森瀧健一郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/112314149X00619920521/7"}]},{"word":"集中","rank":39,"count":2826,"lift":2.64234,"source_candidates":[{"date":"1992-03-05","speaker":"小沢辰男","count":57,"url":"https://kokkai.ndl.go.jp/txt/112304298X00319920305/4"},{"date":"1992-04-14","speaker":"岩國哲人","count":27,"url":"https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"},{"date":"1992-04-16","speaker":"櫻井規順","count":21,"url":"https://kokkai.ndl.go.jp/txt/112313830X00419920416/5"}]},{"word":"移転","rank":42,"count":2714,"lift":2.687249,"source_candidates":[{"date":"1992-04-28","speaker":"平岩外四","count":45,"url":"https://kokkai.ndl.go.jp/txt/112304298X00619920428/4"},{"date":"1992-03-10","speaker":"八十島義之助","count":43,"url":"https://kokkai.ndl.go.jp/txt/112304298X00419920310/4"},{"date":"1992-03-04","speaker":"八十島義之助","count":36,"url":"https://kokkai.ndl.go.jp/txt/112314298X00219920304/6"}]},{"word":"用途地域","rank":65,"count":540,"lift":12.428345,"source_candidates":[{"date":"1992-05-13","speaker":"市川一朗","count":9,"url":"https://kokkai.ndl.go.jp/txt/112304149X00919920513/10"},{"date":"1992-06-18","speaker":"上田耕一郎","count":7,"url":"https://kokkai.ndl.go.jp/txt/112314149X01119920618/5"},{"date":"1992-05-25","speaker":"山崎拓","count":6,"url":"https://kokkai.ndl.go.jp/txt/112315254X01719920525/17"}]},{"word":"都市計画法","rank":70,"count":759,"lift":6.29824,"source_candidates":[{"date":"1992-09-18","speaker":"土坂泰敏","count":8,"url":"https://kokkai.ndl.go.jp/txt/112414103X00419920918/11"},{"date":"1992-03-12","speaker":"新村勝雄","count":6,"url":"https://kokkai.ndl.go.jp/txt/112305273X00219920312/44"},{"date":"1992-12-07","speaker":"土坂泰敏","count":6,"url":"https://kokkai.ndl.go.jp/txt/112513830X00119921207/39"}]}],"sources":[{"label":"国会会議録・「都市」の代表発言候補（1992-05-21 伊藤滋）","url":"https://kokkai.ndl.go.jp/txt/112314149X00619920521/3","kind":"related_record"},{"label":"国会会議録・「都市計画」の代表発言候補（1992-06-01 五十嵐敬喜）","url":"https://kokkai.ndl.go.jp/txt/112314149X00919920601/5","kind":"related_record"}]},{"title":"人権、医療と労働","body":"外国人登録制度の指紋押捺の見直し、労働時間短縮、医療機能の分担に関する議論が並ぶ。人口や働き方の変化に制度が対応する時代だった。","ranked_words":[{"word":"指紋","rank":7,"count":2015,"lift":11.559809,"source_candidates":[{"date":"1992-04-07","speaker":"ロバート・リケット","count":51,"url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"},{"date":"1992-05-12","speaker":"新美隆","count":46,"url":"https://kokkai.ndl.go.jp/txt/112315206X00819920512/70"},{"date":"1992-04-10","speaker":"冬柴鐵三","count":23,"url":"https://kokkai.ndl.go.jp/txt/112305206X00619920410/234"}]},{"word":"看護婦","rank":12,"count":2650,"lift":5.18993,"source_candidates":[{"date":"1992-03-31","speaker":"乾晴美","count":28,"url":"https://kokkai.ndl.go.jp/txt/112315254X00819920331/30"},{"date":"1992-04-14","speaker":"山下徳夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/112314237X00519920414/3"},{"date":"1992-04-21","speaker":"有田幸子","count":23,"url":"https://kokkai.ndl.go.jp/txt/112314237X00719920421/5"}]},{"word":"外国人","rank":14,"count":3603,"lift":3.679606,"source_candidates":[{"date":"1992-04-07","speaker":"田中宏","count":61,"url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/6"},{"date":"1992-05-12","speaker":"床井茂","count":40,"url":"https://kokkai.ndl.go.jp/txt/112315206X00819920512/4"},{"date":"1992-03-03","speaker":"中村巖","count":38,"url":"https://kokkai.ndl.go.jp/txt/112305254X00719920303/9"}]},{"word":"看護","rank":18,"count":1874,"lift":6.380702,"source_candidates":[{"date":"1992-04-21","speaker":"有田幸子","count":30,"url":"https://kokkai.ndl.go.jp/txt/112314237X00719920421/5"},{"date":"1992-03-31","speaker":"針生雄吉","count":19,"url":"https://kokkai.ndl.go.jp/txt/112315254X00819920331/20"},{"date":"1992-03-10","speaker":"外口玉子","count":17,"url":"https://kokkai.ndl.go.jp/txt/112304237X00419920310/76"}]},{"word":"労働時間","rank":20,"count":2010,"lift":5.768507,"source_candidates":[{"date":"1992-03-26","speaker":"河口博行","count":12,"url":"https://kokkai.ndl.go.jp/txt/112315262X00119920326/83"},{"date":"1992-05-15","speaker":"下野一則","count":10,"url":"https://kokkai.ndl.go.jp/txt/112305290X00219920515/4"},{"date":"1992-04-24","speaker":"近藤鉄雄","count":8,"url":"https://kokkai.ndl.go.jp/txt/112305289X00519920424/278"}]},{"word":"外国人登録","rank":28,"count":1041,"lift":10.444992,"source_candidates":[{"date":"1992-04-07","speaker":"金敬得","count":28,"url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/70"},{"date":"1992-05-12","speaker":"床井茂","count":26,"url":"https://kokkai.ndl.go.jp/txt/112315206X00819920512/4"},{"date":"1992-03-03","speaker":"中村巖","count":17,"url":"https://kokkai.ndl.go.jp/txt/112305254X00719920303/9"}]},{"word":"時短","rank":29,"count":1063,"lift":8.997943,"source_candidates":[{"date":"1992-05-28","speaker":"庄司中","count":13,"url":"https://kokkai.ndl.go.jp/txt/112315289X00919920528/37"},{"date":"1992-02-27","speaker":"松本進","count":10,"url":"https://kokkai.ndl.go.jp/txt/112305262X00219920227/129"},{"date":"1992-04-22","speaker":"榎元宏明","count":10,"url":"https://kokkai.ndl.go.jp/txt/112304461X00819920422/110"}]},{"word":"押捺","rank":33,"count":1129,"lift":7.557525,"source_candidates":[{"date":"1992-04-07","speaker":"ロバート・リケット","count":19,"url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"},{"date":"1992-04-20","speaker":"三石久江","count":17,"url":"https://kokkai.ndl.go.jp/txt/112315254X01119920420/5"},{"date":"1992-04-10","speaker":"松原脩雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/112305206X00619920410/26"}]},{"word":"医療法","rank":40,"count":902,"lift":8.461241,"source_candidates":[{"date":"1992-04-22","speaker":"福島雅典","count":12,"url":"https://kokkai.ndl.go.jp/txt/112304237X00919920422/242"},{"date":"1992-06-02","speaker":"坪井栄孝","count":8,"url":"https://kokkai.ndl.go.jp/txt/112314237X01319920602/3"},{"date":"1992-05-20","speaker":"菅野壽","count":7,"url":"https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"}]},{"word":"指紋押捺","rank":44,"count":986,"lift":7.059968,"source_candidates":[{"date":"1992-04-20","speaker":"三石久江","count":17,"url":"https://kokkai.ndl.go.jp/txt/112315254X01119920420/5"},{"date":"1992-04-07","speaker":"ロバート・リケット","count":16,"url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"},{"date":"1992-04-10","speaker":"松原脩雄","count":13,"url":"https://kokkai.ndl.go.jp/txt/112305206X00619920410/26"}]},{"word":"特定機能病院","rank":48,"count":661,"lift":11.800946,"source_candidates":[{"date":"1992-04-09","speaker":"山下徳夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/112305254X01719920409/23"},{"date":"1992-05-20","speaker":"菅野壽","count":11,"url":"https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"},{"date":"1992-04-22","speaker":"福島雅典","count":6,"url":"https://kokkai.ndl.go.jp/txt/112304237X00919920422/242"}]},{"word":"労働時間短縮","rank":54,"count":741,"lift":8.80446,"source_candidates":[{"date":"1992-05-21","speaker":"川崎寛治","count":9,"url":"https://kokkai.ndl.go.jp/txt/112305254X02519920521/5"},{"date":"1992-06-18","speaker":"佐藤勝美","count":8,"url":"https://kokkai.ndl.go.jp/txt/112315289X01119920618/37"},{"date":"1992-02-04","speaker":"佐藤勝美","count":6,"url":"https://kokkai.ndl.go.jp/txt/112305261X00319920204/195"}]}],"sources":[{"label":"国会会議録・「指紋」の代表発言候補（1992-04-07 ロバート・リケット）","url":"https://kokkai.ndl.go.jp/txt/112305206X00519920407/68","kind":"related_record"},{"label":"国会会議録・「看護婦」の代表発言候補（1992-03-31 乾晴美）","url":"https://kokkai.ndl.go.jp/txt/112315254X00819920331/30","kind":"related_record"}]}],"remaining_review_words":[{"word":"宮澤","rank":9,"count":2060,"lift":10.26939,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大国","rank":10,"count":2120,"lift":7.925356,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地球","rank":17,"count":2650,"lift":4.376303,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"獣医師","rank":19,"count":1245,"lift":12.733652,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"業務","rank":21,"count":7157,"lift":2.104998,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"時間短縮","rank":22,"count":1183,"lift":12.209087,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"廃棄物","rank":30,"count":2550,"lift":3.231528,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"暴力団","rank":32,"count":1568,"lift":4.896825,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"病院","rank":36,"count":4545,"lift":2.085076,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"産業廃棄物","rank":38,"count":1038,"lift":6.875503,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"農協","rank":41,"count":2336,"lift":2.975689,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"登録","rank":45,"count":2996,"lift":2.497504,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"伝統","rank":50,"count":1181,"lift":4.789934,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"元年","rank":52,"count":1192,"lift":4.694725,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保全","rank":55,"count":2847,"lift":2.377194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"平成元年","rank":56,"count":1062,"lift":5.23357,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"短縮","rank":59,"count":1258,"lift":4.208064,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"芸能","rank":60,"count":603,"lift":11.527653,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"バーゼル","rank":61,"count":554,"lift":12.858897,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"リース","rank":64,"count":803,"lift":6.357373,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"EC","rank":66,"count":1224,"lift":3.91956,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"渡邉","rank":67,"count":560,"lift":11.089151,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医療","rank":68,"count":5961,"lift":1.663375,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"環境問題","rank":69,"count":1243,"lift":3.727428,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ラウンド","rank":71,"count":943,"lift":4.80856,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"渡辺","rank":72,"count":1026,"lift":4.25796,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"プルトニウム","rank":73,"count":858,"lift":5.153393,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"指定","rank":74,"count":5004,"lift":1.71808,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"障害者","rank":75,"count":2276,"lift":2.358911,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国土","rank":76,"count":2889,"lift":2.089669,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"バーゼル条約","rank":77,"count":504,"lift":11.051666,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地球環境","rank":78,"count":1073,"lift":3.896497,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"文民","rank":79,"count":573,"lift":8.262729,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"政治資金","rank":80,"count":1379,"lift":3.079141,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"停戦","rank":81,"count":675,"lift":6.205644,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世界","rank":82,"count":6230,"lift":1.57506,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際化","rank":83,"count":1027,"lift":3.844304,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土地","rank":84,"count":6742,"lift":1.538249,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"容積率","rank":85,"count":597,"lift":7.067673,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"生活大国","rank":86,"count":1286,"lift":3.129344,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"上申書","rank":87,"count":434,"lift":12.239908,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"作り","rank":88,"count":1888,"lift":2.444245,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"政治改革","rank":89,"count":1322,"lift":3.037949,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"診療報酬","rank":90,"count":1089,"lift":3.520544,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"冷戦","rank":91,"count":730,"lift":5.2409,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"案内","rank":92,"count":2321,"lift":2.16747,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"武器","rank":93,"count":1500,"lift":2.752564,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"労働省","rank":94,"count":2541,"lift":2.078166,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"用途","rank":95,"count":1071,"lift":3.439405,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"旧ソ連","rank":96,"count":467,"lift":9.457575,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"マスタープラン","rank":97,"count":486,"lift":8.734703,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自衛隊","rank":98,"count":3987,"lift":1.718809,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際的","rank":99,"count":3043,"lift":1.867532,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"証券取り引き","rank":100,"count":479,"lift":8.153578,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":46,"remaining":54}}
+{
+  "year": 1992,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "PKO法、政治資金と都市・社会制度の転換",
+  "summary": "PKO・都市・カンボジア・金丸が上位。国際平和協力の制度化と政治資金問題、証券監視、都市計画や外国人登録制度の見直しが進んだ。",
+  "period": {
+    "from": "1992-01-01",
+    "until": "1992-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "PKO法成立、カンボジアへ",
+      "body": "湾岸戦争での経験を踏まえ、宮澤内閣は国連平和維持活動に日本が参加するためのPKO法案の成立を目指した。憲法との関係をめぐって与野党は対立し、国連の活動であっても紛争への関与が拡大することを懸念する声があった。\n\n6月に国際平和協力法が成立した。派遣に当たっては停戦の合意、紛争当事者の同意、中立性などを基本原則とし、平和維持軍（PKF）の本体業務の一部は凍結された。同年、カンボジアへの自衛隊や文民警察官らの派遣が始まる。資金を拠出する国から、人を送り出す国へと国際貢献の制度が変わった。",
+      "ranked_words": [
+        {
+          "word": "PKO",
+          "rank": 1,
+          "count": 4010,
+          "lift": 8.904032,
+          "source_candidates": [
+            {
+              "date": "1992-05-26",
+              "speaker": "佐藤欣子",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96"
+            },
+            {
+              "date": "1992-05-29",
+              "speaker": "斎藤鎮男",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X01319920529/334"
+            },
+            {
+              "date": "1992-06-11",
+              "speaker": "遠藤乙彦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"
+            }
+          ]
+        },
+        {
+          "word": "カンボジア",
+          "rank": 3,
+          "count": 2278,
+          "lift": 13.912141,
+          "source_candidates": [
+            {
+              "date": "1992-05-12",
+              "speaker": "明石康",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X00719920512/4"
+            },
+            {
+              "date": "1992-03-11",
+              "speaker": "明石康",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"
+            },
+            {
+              "date": "1992-05-29",
+              "speaker": "三宅和助",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X01319920529/264"
+            }
+          ]
+        },
+        {
+          "word": "国連",
+          "rank": 8,
+          "count": 5291,
+          "lift": 3.268312,
+          "source_candidates": [
+            {
+              "date": "1992-05-12",
+              "speaker": "明石康",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X00719920512/4"
+            },
+            {
+              "date": "1992-03-11",
+              "speaker": "明石康",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"
+            },
+            {
+              "date": "1992-05-26",
+              "speaker": "中島通子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/57"
+            }
+          ]
+        },
+        {
+          "word": "宮澤",
+          "rank": 9,
+          "count": 2060,
+          "lift": 10.26939,
+          "source_candidates": [
+            {
+              "date": "1992-01-29",
+              "speaker": "対馬孝且",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X00219920129/2"
+            },
+            {
+              "date": "1992-01-29",
+              "speaker": "大内啓伍",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00319920129/9"
+            },
+            {
+              "date": "1992-06-06",
+              "speaker": "久保亘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X02019920606/19"
+            }
+          ]
+        },
+        {
+          "word": "貢献",
+          "rank": 15,
+          "count": 3031,
+          "lift": 3.930654,
+          "source_candidates": [
+            {
+              "date": "1992-01-28",
+              "speaker": "森喜朗",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"
+            },
+            {
+              "date": "1992-03-26",
+              "speaker": "猪口邦子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112315262X00119920326/45"
+            },
+            {
+              "date": "1992-02-27",
+              "speaker": "河野光雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112305262X00219920227/2"
+            }
+          ]
+        },
+        {
+          "word": "国際",
+          "rank": 34,
+          "count": 8604,
+          "lift": 1.705301,
+          "source_candidates": [
+            {
+              "date": "1992-01-24",
+              "speaker": "渡辺美智雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00119920124/11"
+            },
+            {
+              "date": "1992-01-24",
+              "speaker": "渡辺美智雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X00119920124/18"
+            },
+            {
+              "date": "1992-01-28",
+              "speaker": "森喜朗",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"
+            }
+          ]
+        },
+        {
+          "word": "平和維持",
+          "rank": 35,
+          "count": 852,
+          "lift": 11.453549,
+          "source_candidates": [
+            {
+              "date": "1992-06-15",
+              "speaker": "宮澤喜一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X03319920615/8"
+            },
+            {
+              "date": "1992-03-11",
+              "speaker": "明石康",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00219920311/4"
+            },
+            {
+              "date": "1992-06-08",
+              "speaker": "立木洋",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X02219920608/17"
+            }
+          ]
+        },
+        {
+          "word": "国際貢献",
+          "rank": 43,
+          "count": 1051,
+          "lift": 6.443796,
+          "source_candidates": [
+            {
+              "date": "1992-03-26",
+              "speaker": "猪口邦子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112315262X00119920326/45"
+            },
+            {
+              "date": "1992-05-29",
+              "speaker": "谷畑孝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X01319920529/291"
+            },
+            {
+              "date": "1992-01-28",
+              "speaker": "田邊誠",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/3"
+            }
+          ]
+        },
+        {
+          "word": "PKF",
+          "rank": 46,
+          "count": 987,
+          "lift": 6.379534,
+          "source_candidates": [
+            {
+              "date": "1992-05-21",
+              "speaker": "丹波實",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112303815X00319920521/40"
+            },
+            {
+              "date": "1992-06-08",
+              "speaker": "寺崎昭久",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X02219920608/23"
+            },
+            {
+              "date": "1992-04-27",
+              "speaker": "井上哲夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01319920427/31"
+            }
+          ]
+        },
+        {
+          "word": "平和",
+          "rank": 51,
+          "count": 4686,
+          "lift": 1.915633,
+          "source_candidates": [
+            {
+              "date": "1992-06-11",
+              "speaker": "遠藤乙彦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"
+            },
+            {
+              "date": "1992-06-15",
+              "speaker": "大島理森",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X03319920615/15"
+            },
+            {
+              "date": "1992-05-26",
+              "speaker": "佐藤欣子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96"
+            }
+          ]
+        },
+        {
+          "word": "PKO法案",
+          "rank": 53,
+          "count": 740,
+          "lift": 8.985676,
+          "source_candidates": [
+            {
+              "date": "1992-06-13",
+              "speaker": "山原健二郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X03119920613/177"
+            },
+            {
+              "date": "1992-06-11",
+              "speaker": "遠藤乙彦",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112304306X00519920611/221"
+            },
+            {
+              "date": "1992-01-28",
+              "speaker": "石田幸四郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/9"
+            }
+          ]
+        },
+        {
+          "word": "文民",
+          "rank": 79,
+          "count": 573,
+          "lift": 8.262729,
+          "source_candidates": [
+            {
+              "date": "1992-05-12",
+              "speaker": "井上哲夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X00719920512/43"
+            },
+            {
+              "date": "1992-05-26",
+              "speaker": "佐藤欣子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/103"
+            },
+            {
+              "date": "1992-05-13",
+              "speaker": "井上哲夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X00819920513/187"
+            }
+          ]
+        },
+        {
+          "word": "停戦",
+          "rank": 81,
+          "count": 675,
+          "lift": 6.205644,
+          "source_candidates": [
+            {
+              "date": "1992-09-03",
+              "speaker": "柳井俊二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112414889X00119920903/134"
+            },
+            {
+              "date": "1992-06-18",
+              "speaker": "井上哲夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112314103X00319920618/98"
+            },
+            {
+              "date": "1992-12-08",
+              "speaker": "柳井俊二",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112504889X00219921208/25"
+            }
+          ]
+        },
+        {
+          "word": "自衛隊",
+          "rank": 98,
+          "count": 3987,
+          "lift": 1.718809,
+          "source_candidates": [
+            {
+              "date": "1992-05-29",
+              "speaker": "高池勝彦",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/112314306X01319920529/345"
+            },
+            {
+              "date": "1992-05-26",
+              "speaker": "佐藤欣子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96"
+            },
+            {
+              "date": "1992-06-08",
+              "speaker": "立木洋",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X02219920608/17"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・PKO政策Q&A",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/pko/q_a.html",
+          "kind": "background"
+        },
+        {
+          "label": "内閣府・カンボジア国際平和協力業務",
+          "url": "https://www.cao.go.jp/pko/pko_j/result/cambo/cambo02.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「PKO」の代表発言候補（1992-05-26 佐藤欣子）",
+          "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「カンボジア」の代表発言候補（1992-05-12 明石康）",
+          "url": "https://kokkai.ndl.go.jp/txt/112314306X00719920512/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "佐川急便事件、政治資金の透明性を問う",
+      "body": "東京佐川急便の巨額の資金提供問題が明るみに出て、金丸信・自民党副総裁への5億円の政治献金が政治問題となった。企業の経営と政界の関係、政治家が受け取る資金がどこから来て何に使われるのかが争点となった。\n\n金丸は副総裁を辞任し、その後議員も辞職した。リクルート事件後も続いた企業と政治家の資金をめぐる疑惑は、個々の人物の政治資金収支だけでなく、選挙制度や資金規制を含む政治改革へとつながった。ランキング4位の金丸は、翌年の政権交代を招く政治不信を考える上で重要な語である。",
+      "ranked_words": [
+        {
+          "word": "金丸",
+          "rank": 4,
+          "count": 1806,
+          "lift": 16.759089,
+          "source_candidates": [
+            {
+              "date": "1992-11-30",
+              "speaker": "濱邦久",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"
+            },
+            {
+              "date": "1992-12-09",
+              "speaker": "濱邦久",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/112515261X00619921209/6"
+            },
+            {
+              "date": "1992-11-05",
+              "speaker": "大内啓伍",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112505254X00319921105/13"
+            }
+          ]
+        },
+        {
+          "word": "佐川急便",
+          "rank": 13,
+          "count": 1413,
+          "lift": 13.803157,
+          "source_candidates": [
+            {
+              "date": "1992-11-30",
+              "speaker": "濱邦久",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"
+            },
+            {
+              "date": "1992-12-09",
+              "speaker": "濱邦久",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112515261X00619921209/6"
+            },
+            {
+              "date": "1992-02-26",
+              "speaker": "水田嘉憲",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112303830X00219920226/138"
+            }
+          ]
+        },
+        {
+          "word": "佐川",
+          "rank": 25,
+          "count": 1596,
+          "lift": 6.014423,
+          "source_candidates": [
+            {
+              "date": "1992-11-05",
+              "speaker": "不破哲三",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112505254X00319921105/9"
+            },
+            {
+              "date": "1992-02-26",
+              "speaker": "常松裕志",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112303830X00219920226/61"
+            },
+            {
+              "date": "1992-02-24",
+              "speaker": "吉井英勝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112305261X00719920224/304"
+            }
+          ]
+        },
+        {
+          "word": "東京",
+          "rank": 26,
+          "count": 5797,
+          "lift": 2.118613,
+          "source_candidates": [
+            {
+              "date": "1992-03-26",
+              "speaker": "滝井義高",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/112315262X00119920326/47"
+            },
+            {
+              "date": "1992-04-14",
+              "speaker": "岩國哲人",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"
+            },
+            {
+              "date": "1992-11-30",
+              "speaker": "濱邦久",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"
+            }
+          ]
+        },
+        {
+          "word": "政治資金",
+          "rank": 80,
+          "count": 1379,
+          "lift": 3.079141,
+          "source_candidates": [
+            {
+              "date": "1992-12-03",
+              "speaker": "松永光",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112505254X00619921203/8"
+            },
+            {
+              "date": "1992-11-30",
+              "speaker": "松永光",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112504219X00219921130/101"
+            },
+            {
+              "date": "1992-12-08",
+              "speaker": "松永光",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112514596X00219921208/3"
+            }
+          ]
+        },
+        {
+          "word": "政治改革",
+          "rank": 89,
+          "count": 1322,
+          "lift": 3.037949,
+          "source_candidates": [
+            {
+              "date": "1992-11-04",
+              "speaker": "石田幸四郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112505254X00219921104/20"
+            },
+            {
+              "date": "1992-01-28",
+              "speaker": "森喜朗",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"
+            },
+            {
+              "date": "1992-11-06",
+              "speaker": "笹野貞子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112515254X00319921106/16"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "法政大学大原社会問題研究所・東京佐川急便事件",
+          "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9003844",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「金丸」の代表発言候補（1992-11-30 濱邦久）",
+          "url": "https://kokkai.ndl.go.jp/txt/112505261X00619921130/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「佐川急便」の代表発言候補（1992-12-09 濱邦久）",
+          "url": "https://kokkai.ndl.go.jp/txt/112515261X00619921209/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "証券不祥事の後、市場を誰が監視するか",
+      "body": "前年の損失補填問題によって、証券会社の自主的な秩序維持や監督官庁の対応が問われていた。7月、大蔵省に証券取引等監視委員会が設置された。証券市場の取引を監視し、違反行為を調べる仕組みを、行政の監督部門とは分けて整備する改革である。\n\n同時に、銀行や証券、信託などの事業の垣根や子会社方式による相互参入も論点になった。金融制度改革は競争を促す一方、投資家が市場を信用できる規制・監視を必要とした。資産価格下落という局面で、金融を支えるルールそのものが問われていた。",
+      "ranked_words": [
+        {
+          "word": "証券",
+          "rank": 6,
+          "count": 3149,
+          "lift": 5.706709,
+          "source_candidates": [
+            {
+              "date": "1992-06-01",
+              "speaker": "渡辺省吾",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"
+            },
+            {
+              "date": "1992-05-27",
+              "speaker": "山本實",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"
+            },
+            {
+              "date": "1992-05-20",
+              "speaker": "渡辺省吾",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01519920520/2"
+            }
+          ]
+        },
+        {
+          "word": "証券会社",
+          "rank": 16,
+          "count": 1532,
+          "lift": 9.227186,
+          "source_candidates": [
+            {
+              "date": "1992-05-27",
+              "speaker": "山本實",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"
+            },
+            {
+              "date": "1992-06-01",
+              "speaker": "渡辺省吾",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"
+            },
+            {
+              "date": "1992-03-26",
+              "speaker": "松野允彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112314629X00319920326/53"
+            }
+          ]
+        },
+        {
+          "word": "子会社",
+          "rank": 37,
+          "count": 1173,
+          "lift": 5.864311,
+          "source_candidates": [
+            {
+              "date": "1992-06-01",
+              "speaker": "渡辺省吾",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/95"
+            },
+            {
+              "date": "1992-05-27",
+              "speaker": "山本實",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01719920527/420"
+            },
+            {
+              "date": "1992-06-02",
+              "speaker": "松野允彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X02019920602/267"
+            }
+          ]
+        },
+        {
+          "word": "金融制度",
+          "rank": 49,
+          "count": 800,
+          "lift": 8.194694,
+          "source_candidates": [
+            {
+              "date": "1992-05-27",
+              "speaker": "大木令司",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01719920527/307"
+            },
+            {
+              "date": "1992-06-01",
+              "speaker": "館龍一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/2"
+            },
+            {
+              "date": "1992-05-14",
+              "speaker": "羽田孜",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X02319920514/24"
+            }
+          ]
+        },
+        {
+          "word": "投資家",
+          "rank": 58,
+          "count": 1159,
+          "lift": 4.597275,
+          "source_candidates": [
+            {
+              "date": "1992-06-01",
+              "speaker": "渡辺省吾",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/174"
+            },
+            {
+              "date": "1992-06-02",
+              "speaker": "松野允彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X02019920602/47"
+            },
+            {
+              "date": "1992-05-22",
+              "speaker": "松野允彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01619920522/23"
+            }
+          ]
+        },
+        {
+          "word": "証券市場",
+          "rank": 63,
+          "count": 716,
+          "lift": 7.571175,
+          "source_candidates": [
+            {
+              "date": "1992-05-29",
+              "speaker": "松野允彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112304629X01819920529/182"
+            },
+            {
+              "date": "1992-01-28",
+              "speaker": "森喜朗",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00219920128/6"
+            },
+            {
+              "date": "1992-05-14",
+              "speaker": "宮澤喜一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X02319920514/27"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本取引所グループ・証券取引等監視委員会",
+          "url": "https://www.jpx.co.jp/glossary/sa/207.html",
+          "kind": "background"
+        },
+        {
+          "label": "金融庁・証券取引等監視委員会の歩み",
+          "url": "https://www.fsa.go.jp/sesc/kouen/kouenkai/20120510-1.pdf#page=11",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「証券」の代表発言候補（1992-06-01 渡辺省吾）",
+          "url": "https://kokkai.ndl.go.jp/txt/112304629X01919920601/95",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「証券会社」の代表発言候補（1992-05-27 山本實）",
+          "url": "https://kokkai.ndl.go.jp/txt/112304629X01719920527/420",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "一極集中を見直す都市計画",
+      "body": "東京への経済活動や人口の一極集中は、地方との格差や通勤・住宅問題につながっていた。地域の拠点都市を育成する政策とともに、6月の都市計画法改正では、住居と商業、工業などを区分する用途地域が8種類から12種類に細分化された。\n\nまた市町村の都市計画の基本方針、いわゆるマスタープランの制度が設けられた。住民の暮らす場所に工場や大型施設ができれば、騒音や交通など生活環境に影響が生じる。都市全体の土地利用を考える主体として、市町村の計画がより重視されるようになった。",
+      "ranked_words": [
+        {
+          "word": "都市",
+          "rank": 2,
+          "count": 8433,
+          "lift": 3.165715,
+          "source_candidates": [
+            {
+              "date": "1992-05-21",
+              "speaker": "伊藤滋",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00619920521/3"
+            },
+            {
+              "date": "1992-06-01",
+              "speaker": "五十嵐敬喜",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00919920601/5"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "渋谷修",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X02219920512/25"
+            }
+          ]
+        },
+        {
+          "word": "都市計画",
+          "rank": 5,
+          "count": 3213,
+          "lift": 5.776137,
+          "source_candidates": [
+            {
+              "date": "1992-06-01",
+              "speaker": "五十嵐敬喜",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00919920601/5"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "吉井光照",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X02219920512/31"
+            },
+            {
+              "date": "1992-05-19",
+              "speaker": "伊藤滋",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112304149X01119920519/2"
+            }
+          ]
+        },
+        {
+          "word": "拠点都市",
+          "rank": 11,
+          "count": 1205,
+          "lift": 24.178133,
+          "source_candidates": [
+            {
+              "date": "1992-04-02",
+              "speaker": "山崎拓",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X01519920402/8"
+            },
+            {
+              "date": "1992-04-27",
+              "speaker": "山崎拓",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01319920427/9"
+            },
+            {
+              "date": "1992-04-03",
+              "speaker": "山崎拓",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112304149X00519920403/112"
+            }
+          ]
+        },
+        {
+          "word": "拠点",
+          "rank": 24,
+          "count": 2149,
+          "lift": 4.502649,
+          "source_candidates": [
+            {
+              "date": "1992-04-02",
+              "speaker": "山崎拓",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X01519920402/8"
+            },
+            {
+              "date": "1992-04-27",
+              "speaker": "山崎拓",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01319920427/9"
+            },
+            {
+              "date": "1992-05-21",
+              "speaker": "千田謙蔵",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00619920521/5"
+            }
+          ]
+        },
+        {
+          "word": "東京",
+          "rank": 26,
+          "count": 5797,
+          "lift": 2.118613,
+          "source_candidates": [
+            {
+              "date": "1992-03-26",
+              "speaker": "滝井義高",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/112315262X00119920326/47"
+            },
+            {
+              "date": "1992-04-14",
+              "speaker": "岩國哲人",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"
+            },
+            {
+              "date": "1992-11-30",
+              "speaker": "濱邦久",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112505261X00619921130/5"
+            }
+          ]
+        },
+        {
+          "word": "極集中",
+          "rank": 27,
+          "count": 1432,
+          "lift": 6.434351,
+          "source_candidates": [
+            {
+              "date": "1992-03-05",
+              "speaker": "小沢辰男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00319920305/4"
+            },
+            {
+              "date": "1992-04-14",
+              "speaker": "岩國哲人",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"
+            },
+            {
+              "date": "1992-05-21",
+              "speaker": "森瀧健一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00619920521/7"
+            }
+          ]
+        },
+        {
+          "word": "集中",
+          "rank": 39,
+          "count": 2826,
+          "lift": 2.64234,
+          "source_candidates": [
+            {
+              "date": "1992-03-05",
+              "speaker": "小沢辰男",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00319920305/4"
+            },
+            {
+              "date": "1992-04-14",
+              "speaker": "岩國哲人",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112304298X00519920414/4"
+            },
+            {
+              "date": "1992-04-16",
+              "speaker": "櫻井規順",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112313830X00419920416/5"
+            }
+          ]
+        },
+        {
+          "word": "用途地域",
+          "rank": 65,
+          "count": 540,
+          "lift": 12.428345,
+          "source_candidates": [
+            {
+              "date": "1992-05-13",
+              "speaker": "市川一朗",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112304149X00919920513/10"
+            },
+            {
+              "date": "1992-06-18",
+              "speaker": "上田耕一郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X01119920618/5"
+            },
+            {
+              "date": "1992-05-25",
+              "speaker": "山崎拓",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01719920525/17"
+            }
+          ]
+        },
+        {
+          "word": "都市計画法",
+          "rank": 70,
+          "count": 759,
+          "lift": 6.29824,
+          "source_candidates": [
+            {
+              "date": "1992-09-18",
+              "speaker": "土坂泰敏",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112414103X00419920918/11"
+            },
+            {
+              "date": "1992-03-12",
+              "speaker": "新村勝雄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112305273X00219920312/44"
+            },
+            {
+              "date": "1992-12-07",
+              "speaker": "土坂泰敏",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112513830X00119921207/39"
+            }
+          ]
+        },
+        {
+          "word": "用途",
+          "rank": 95,
+          "count": 1071,
+          "lift": 3.439405,
+          "source_candidates": [
+            {
+              "date": "1992-03-12",
+              "speaker": "大渕絹子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112315007X00219920312/69"
+            },
+            {
+              "date": "1992-05-13",
+              "speaker": "市川一朗",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112304149X00919920513/10"
+            },
+            {
+              "date": "1992-05-25",
+              "speaker": "山崎拓",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01719920525/17"
+            }
+          ]
+        },
+        {
+          "word": "マスタープラン",
+          "rank": 97,
+          "count": 486,
+          "lift": 8.734703,
+          "source_candidates": [
+            {
+              "date": "1992-06-01",
+              "speaker": "片方信也",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112314149X00919920601/9"
+            },
+            {
+              "date": "1992-05-13",
+              "speaker": "米沢隆",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112304149X00919920513/232"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "吉井光照",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X02219920512/31"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "静岡県・都市計画法改正の概要",
+          "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/932/04sakuteihousinn01.pdf#page=85",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「都市」の代表発言候補（1992-05-21 伊藤滋）",
+          "url": "https://kokkai.ndl.go.jp/txt/112314149X00619920521/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「都市計画」の代表発言候補（1992-06-01 五十嵐敬喜）",
+          "url": "https://kokkai.ndl.go.jp/txt/112314149X00919920601/5",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "在日外国人と医療制度、暮らしを支える仕組み",
+      "body": "在日外国人が長年求めてきた指紋押捺制度の見直しが進み、1992年の外国人登録法改正によって、翌年から永住資格を持つ人々への押捺義務が廃止されることになった。行政の本人確認をどう行い、長く日本に暮らす人の尊厳をどのように守るかという問題だった。\n\n医療分野では医療法が改正され、高度の医療や研究・研修を担う特定機能病院の制度が設けられた。看護婦の確保や労働環境の改善も国会で議論された。高度な治療を提供するには設備だけでなく、専門的な人材と地域の医療機関との役割分担が必要である。",
+      "ranked_words": [
+        {
+          "word": "指紋",
+          "rank": 7,
+          "count": 2015,
+          "lift": 11.559809,
+          "source_candidates": [
+            {
+              "date": "1992-04-07",
+              "speaker": "ロバート・リケット",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "新美隆",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/112315206X00819920512/70"
+            },
+            {
+              "date": "1992-04-10",
+              "speaker": "冬柴鐵三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00619920410/234"
+            }
+          ]
+        },
+        {
+          "word": "看護婦",
+          "rank": 12,
+          "count": 2650,
+          "lift": 5.18993,
+          "source_candidates": [
+            {
+              "date": "1992-03-31",
+              "speaker": "乾晴美",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X00819920331/30"
+            },
+            {
+              "date": "1992-04-14",
+              "speaker": "山下徳夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00519920414/3"
+            },
+            {
+              "date": "1992-04-21",
+              "speaker": "有田幸子",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00719920421/5"
+            }
+          ]
+        },
+        {
+          "word": "外国人",
+          "rank": 14,
+          "count": 3603,
+          "lift": 3.679606,
+          "source_candidates": [
+            {
+              "date": "1992-04-07",
+              "speaker": "田中宏",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/6"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "床井茂",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/112315206X00819920512/4"
+            },
+            {
+              "date": "1992-03-03",
+              "speaker": "中村巖",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00719920303/9"
+            }
+          ]
+        },
+        {
+          "word": "看護",
+          "rank": 18,
+          "count": 1874,
+          "lift": 6.380702,
+          "source_candidates": [
+            {
+              "date": "1992-04-21",
+              "speaker": "有田幸子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00719920421/5"
+            },
+            {
+              "date": "1992-03-31",
+              "speaker": "針生雄吉",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X00819920331/20"
+            },
+            {
+              "date": "1992-03-10",
+              "speaker": "外口玉子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112304237X00419920310/76"
+            }
+          ]
+        },
+        {
+          "word": "外国人登録",
+          "rank": 28,
+          "count": 1041,
+          "lift": 10.444992,
+          "source_candidates": [
+            {
+              "date": "1992-04-07",
+              "speaker": "金敬得",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/70"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "床井茂",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112315206X00819920512/4"
+            },
+            {
+              "date": "1992-03-03",
+              "speaker": "中村巖",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X00719920303/9"
+            }
+          ]
+        },
+        {
+          "word": "押捺",
+          "rank": 33,
+          "count": 1129,
+          "lift": 7.557525,
+          "source_candidates": [
+            {
+              "date": "1992-04-07",
+              "speaker": "ロバート・リケット",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"
+            },
+            {
+              "date": "1992-04-20",
+              "speaker": "三石久江",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01119920420/5"
+            },
+            {
+              "date": "1992-04-10",
+              "speaker": "松原脩雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00619920410/26"
+            }
+          ]
+        },
+        {
+          "word": "病院",
+          "rank": 36,
+          "count": 4545,
+          "lift": 2.085076,
+          "source_candidates": [
+            {
+              "date": "1992-06-02",
+              "speaker": "村口至",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X01319920602/11"
+            },
+            {
+              "date": "1992-05-20",
+              "speaker": "菅野壽",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"
+            },
+            {
+              "date": "1992-03-12",
+              "speaker": "田中健次",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112305270X00219920312/131"
+            }
+          ]
+        },
+        {
+          "word": "医療法",
+          "rank": 40,
+          "count": 902,
+          "lift": 8.461241,
+          "source_candidates": [
+            {
+              "date": "1992-04-22",
+              "speaker": "福島雅典",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112304237X00919920422/242"
+            },
+            {
+              "date": "1992-06-02",
+              "speaker": "坪井栄孝",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X01319920602/3"
+            },
+            {
+              "date": "1992-05-20",
+              "speaker": "菅野壽",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"
+            }
+          ]
+        },
+        {
+          "word": "指紋押捺",
+          "rank": 44,
+          "count": 986,
+          "lift": 7.059968,
+          "source_candidates": [
+            {
+              "date": "1992-04-20",
+              "speaker": "三石久江",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01119920420/5"
+            },
+            {
+              "date": "1992-04-07",
+              "speaker": "ロバート・リケット",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/68"
+            },
+            {
+              "date": "1992-04-10",
+              "speaker": "松原脩雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00619920410/26"
+            }
+          ]
+        },
+        {
+          "word": "登録",
+          "rank": 45,
+          "count": 2996,
+          "lift": 2.497504,
+          "source_candidates": [
+            {
+              "date": "1992-04-07",
+              "speaker": "金敬得",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/70"
+            },
+            {
+              "date": "1992-05-12",
+              "speaker": "床井茂",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/112315206X00819920512/4"
+            },
+            {
+              "date": "1992-04-20",
+              "speaker": "三石久江",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01119920420/5"
+            }
+          ]
+        },
+        {
+          "word": "特定機能病院",
+          "rank": 48,
+          "count": 661,
+          "lift": 11.800946,
+          "source_candidates": [
+            {
+              "date": "1992-04-09",
+              "speaker": "山下徳夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112305254X01719920409/23"
+            },
+            {
+              "date": "1992-05-20",
+              "speaker": "菅野壽",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"
+            },
+            {
+              "date": "1992-04-22",
+              "speaker": "福島雅典",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112304237X00919920422/242"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 68,
+          "count": 5961,
+          "lift": 1.663375,
+          "source_candidates": [
+            {
+              "date": "1992-04-22",
+              "speaker": "山本勝",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/112304237X00919920422/244"
+            },
+            {
+              "date": "1992-02-26",
+              "speaker": "坂上正道",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/112305262X00119920226/6"
+            },
+            {
+              "date": "1992-05-20",
+              "speaker": "菅野壽",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112315254X01619920520/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "指紋押捺制度の沿革",
+          "url": "https://kotobank.jp/word/%E6%8C%87%E7%B4%8B%E6%8A%BC%E6%8D%BA-286296",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・特定機能病院制度",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137801.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「指紋」の代表発言候補（1992-04-07 ロバート・リケット）",
+          "url": "https://kokkai.ndl.go.jp/txt/112305206X00519920407/68",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「看護婦」の代表発言候補（1992-03-31 乾晴美）",
+          "url": "https://kokkai.ndl.go.jp/txt/112315254X00819920331/30",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "地球サミットと廃棄物の国境",
+      "body": "6月のリオデジャネイロでの地球サミットでは、地球環境の保全と持続可能な開発を国際的に進める枠組みが合意された。大気や海洋の汚染、気候変動などは一国の規制だけで解決できない問題だった。\n\nこの年には有害な廃棄物の越境移動を規制するバーゼル条約が発効し、日本でも国内実施法が制定された。産業廃棄物の処分先を海外に移した場合、受入国側で環境被害が起きる可能性がある。自国で生じた廃棄物への責任を国際的な取引の段階から考える時代に入った。",
+      "ranked_words": [
+        {
+          "word": "地球",
+          "rank": 17,
+          "count": 2650,
+          "lift": 4.376303,
+          "source_candidates": [
+            {
+              "date": "1992-02-12",
+              "speaker": "針生雄吉",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/112314379X00219920212/21"
+            },
+            {
+              "date": "1992-04-27",
+              "speaker": "大城眞順",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112313939X00419920427/2"
+            },
+            {
+              "date": "1992-02-04",
+              "speaker": "近藤次郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112313939X00219920204/4"
+            }
+          ]
+        },
+        {
+          "word": "廃棄物",
+          "rank": 30,
+          "count": 2550,
+          "lift": 3.231528,
+          "source_candidates": [
+            {
+              "date": "1992-11-27",
+              "speaker": "山下徳夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112504237X00119921127/6"
+            },
+            {
+              "date": "1992-12-07",
+              "speaker": "山下徳夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112514237X00119921207/11"
+            },
+            {
+              "date": "1992-12-08",
+              "speaker": "糸久八重子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112514237X00219921208/26"
+            }
+          ]
+        },
+        {
+          "word": "産業廃棄物",
+          "rank": 38,
+          "count": 1038,
+          "lift": 6.875503,
+          "source_candidates": [
+            {
+              "date": "1992-03-11",
+              "speaker": "山下徳夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112304237X00519920311/112"
+            },
+            {
+              "date": "1992-04-21",
+              "speaker": "山下徳夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00719920421/295"
+            },
+            {
+              "date": "1992-05-14",
+              "speaker": "小林康彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00819920514/151"
+            }
+          ]
+        },
+        {
+          "word": "保全",
+          "rank": 55,
+          "count": 2847,
+          "lift": 2.377194,
+          "source_candidates": [
+            {
+              "date": "1992-02-26",
+              "speaker": "森仁美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112304006X00119920226/6"
+            },
+            {
+              "date": "1992-03-04",
+              "speaker": "森仁美",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112314009X00219920304/5"
+            },
+            {
+              "date": "1992-03-12",
+              "speaker": "柳沢伯夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112305267X00219920312/4"
+            }
+          ]
+        },
+        {
+          "word": "バーゼル",
+          "rank": 61,
+          "count": 554,
+          "lift": 12.858897,
+          "source_candidates": [
+            {
+              "date": "1992-11-27",
+              "speaker": "土肥隆一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112504237X00119921127/31"
+            },
+            {
+              "date": "1992-11-30",
+              "speaker": "伊佐敷真一",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/112504492X00119921130/67"
+            },
+            {
+              "date": "1992-12-08",
+              "speaker": "横尾和伸",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/112514237X00219921208/53"
+            }
+          ]
+        },
+        {
+          "word": "バーゼル条約",
+          "rank": 77,
+          "count": 504,
+          "lift": 11.051666,
+          "source_candidates": [
+            {
+              "date": "1992-11-27",
+              "speaker": "土肥隆一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112504237X00119921127/31"
+            },
+            {
+              "date": "1992-11-30",
+              "speaker": "伊佐敷真一",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/112504492X00119921130/67"
+            },
+            {
+              "date": "1992-03-26",
+              "speaker": "粟森喬",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/112314237X00219920326/213"
+            }
+          ]
+        },
+        {
+          "word": "地球環境",
+          "rank": 78,
+          "count": 1073,
+          "lift": 3.896497,
+          "source_candidates": [
+            {
+              "date": "1992-04-27",
+              "speaker": "大城眞順",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112313939X00419920427/2"
+            },
+            {
+              "date": "1992-02-26",
+              "speaker": "中村正三郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112304006X00119920226/4"
+            },
+            {
+              "date": "1992-03-04",
+              "speaker": "中村正三郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112314009X00219920304/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・平成5年版環境白書",
+          "url": "https://www.env.go.jp/policy/hakusyo/h05/9368.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・バーゼル法",
+          "url": "https://www.env.go.jp/recycle/mat01_1-1.pdf#page=198",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「地球」の代表発言候補（1992-02-12 針生雄吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/112314379X00219920212/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「廃棄物」の代表発言候補（1992-11-27 山下徳夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/112504237X00119921127/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "大国",
+      "rank": 10,
+      "count": 2120,
+      "lift": 7.925356,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "獣医師",
+      "rank": 19,
+      "count": 1245,
+      "lift": 12.733652,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働時間",
+      "rank": 20,
+      "count": 2010,
+      "lift": 5.768507,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "業務",
+      "rank": 21,
+      "count": 7157,
+      "lift": 2.104998,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "時間短縮",
+      "rank": 22,
+      "count": 1183,
+      "lift": 12.209087,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地価",
+      "rank": 23,
+      "count": 2313,
+      "lift": 4.501627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "時短",
+      "rank": 29,
+      "count": 1063,
+      "lift": 8.997943,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "竹下",
+      "rank": 31,
+      "count": 1124,
+      "lift": 7.713535,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暴力団",
+      "rank": 32,
+      "count": 1568,
+      "lift": 4.896825,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農協",
+      "rank": 41,
+      "count": 2336,
+      "lift": 2.975689,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "移転",
+      "rank": 42,
+      "count": 2714,
+      "lift": 2.687249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共和",
+      "rank": 47,
+      "count": 832,
+      "lift": 8.009018,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "伝統",
+      "rank": 50,
+      "count": 1181,
+      "lift": 4.789934,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "元年",
+      "rank": 52,
+      "count": 1192,
+      "lift": 4.694725,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働時間短縮",
+      "rank": 54,
+      "count": 741,
+      "lift": 8.80446,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平成元年",
+      "rank": 56,
+      "count": 1062,
+      "lift": 5.23357,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "参加",
+      "rank": 57,
+      "count": 4056,
+      "lift": 1.996575,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "短縮",
+      "rank": 59,
+      "count": 1258,
+      "lift": 4.208064,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "芸能",
+      "rank": 60,
+      "count": 603,
+      "lift": 11.527653,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "派遣",
+      "rank": 62,
+      "count": 3662,
+      "lift": 2.005526,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リース",
+      "rank": 64,
+      "count": 803,
+      "lift": 6.357373,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "EC",
+      "rank": 66,
+      "count": 1224,
+      "lift": 3.91956,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "渡邉",
+      "rank": 67,
+      "count": 560,
+      "lift": 11.089151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境問題",
+      "rank": 69,
+      "count": 1243,
+      "lift": 3.727428,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ラウンド",
+      "rank": 71,
+      "count": 943,
+      "lift": 4.80856,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "渡辺",
+      "rank": 72,
+      "count": 1026,
+      "lift": 4.25796,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "プルトニウム",
+      "rank": 73,
+      "count": 858,
+      "lift": 5.153393,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指定",
+      "rank": 74,
+      "count": 5004,
+      "lift": 1.71808,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "障害者",
+      "rank": 75,
+      "count": 2276,
+      "lift": 2.358911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国土",
+      "rank": 76,
+      "count": 2889,
+      "lift": 2.089669,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界",
+      "rank": 82,
+      "count": 6230,
+      "lift": 1.57506,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際化",
+      "rank": 83,
+      "count": 1027,
+      "lift": 3.844304,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土地",
+      "rank": 84,
+      "count": 6742,
+      "lift": 1.538249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "容積率",
+      "rank": 85,
+      "count": 597,
+      "lift": 7.067673,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生活大国",
+      "rank": 86,
+      "count": 1286,
+      "lift": 3.129344,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "上申書",
+      "rank": 87,
+      "count": 434,
+      "lift": 12.239908,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "作り",
+      "rank": 88,
+      "count": 1888,
+      "lift": 2.444245,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "診療報酬",
+      "rank": 90,
+      "count": 1089,
+      "lift": 3.520544,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "冷戦",
+      "rank": 91,
+      "count": 730,
+      "lift": 5.2409,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "案内",
+      "rank": 92,
+      "count": 2321,
+      "lift": 2.16747,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "武器",
+      "rank": 93,
+      "count": 1500,
+      "lift": 2.752564,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働省",
+      "rank": 94,
+      "count": 2541,
+      "lift": 2.078166,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "旧ソ連",
+      "rank": 96,
+      "count": 467,
+      "lift": 9.457575,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際的",
+      "rank": 99,
+      "count": 3043,
+      "lift": 1.867532,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "証券取り引き",
+      "rank": 100,
+      "count": 479,
+      "lift": 8.153578,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 55,
+    "remaining": 45
+  }
+}

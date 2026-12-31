@@ -1,1 +1,1775 @@
-{"year":1987,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"売上税構想、地価高騰と労働時間","summary":"売り上げ税・内需・丸優が上位。税制の抜本改革と地価上昇が議論された。","period":{"from":"1987-01-01","until":"1987-12-31"},"source_rank_count":100,"themes":[{"title":"売上税をめぐる論争","body":"中曽根内閣が提出した売上税法案は成立しなかった。直間比率の見直しや貯蓄の非課税制度など、税負担の変更をめぐる対立が大きかった。","ranked_words":[{"word":"売り上げ税","rank":1,"count":3626,"lift":50.162313,"source_candidates":[{"date":"1987-02-04","speaker":"黒柳明","count":62,"url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"},{"date":"1987-03-19","speaker":"牛嶋正","count":38,"url":"https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"},{"date":"1987-03-20","speaker":"三浦正義","count":38,"url":"https://kokkai.ndl.go.jp/txt/110805262X00219870320/90"}]},{"word":"売り上げ","rank":3,"count":4061,"lift":15.997705,"source_candidates":[{"date":"1987-02-04","speaker":"黒柳明","count":64,"url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"},{"date":"1987-03-20","speaker":"三浦正義","count":41,"url":"https://kokkai.ndl.go.jp/txt/110805262X00219870320/90"},{"date":"1987-03-19","speaker":"牛嶋正","count":38,"url":"https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"}]},{"word":"丸優","rank":4,"count":2573,"lift":31.655567,"source_candidates":[{"date":"1987-09-03","speaker":"上田卓三","count":21,"url":"https://kokkai.ndl.go.jp/txt/110905254X01519870903/9"},{"date":"1987-09-04","speaker":"赤桐操","count":19,"url":"https://kokkai.ndl.go.jp/txt/110915254X01019870904/7"},{"date":"1987-09-02","speaker":"上田卓三","count":18,"url":"https://kokkai.ndl.go.jp/txt/110904629X01019870902/253"}]},{"word":"税制","rank":11,"count":5664,"lift":3.854928,"source_candidates":[{"date":"1987-03-19","speaker":"牛嶋正","count":30,"url":"https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"},{"date":"1987-03-20","speaker":"佐藤誠三郎","count":28,"url":"https://kokkai.ndl.go.jp/txt/110805262X00219870320/2"},{"date":"1987-09-04","speaker":"赤桐操","count":25,"url":"https://kokkai.ndl.go.jp/txt/110915254X01019870904/7"}]},{"word":"税制改革","rank":13,"count":2053,"lift":12.292478,"source_candidates":[{"date":"1987-08-27","speaker":"井上定彦","count":13,"url":"https://kokkai.ndl.go.jp/txt/110904629X00719870827/4"},{"date":"1987-03-20","speaker":"水野正一","count":11,"url":"https://kokkai.ndl.go.jp/txt/110805262X00219870320/6"},{"date":"1987-08-18","speaker":"西村章三","count":11,"url":"https://kokkai.ndl.go.jp/txt/110905254X00919870818/36"}]},{"word":"減税","rank":14,"count":4639,"lift":3.88777,"source_candidates":[{"date":"1987-07-28","speaker":"山田英介","count":20,"url":"https://kokkai.ndl.go.jp/txt/110905254X00719870728/13"},{"date":"1987-09-04","speaker":"片上公人","count":20,"url":"https://kokkai.ndl.go.jp/txt/110915254X01019870904/17"},{"date":"1987-08-18","speaker":"宮地正介","count":18,"url":"https://kokkai.ndl.go.jp/txt/110905254X00919870818/24"}]},{"word":"非課税","rank":17,"count":1693,"lift":6.509728,"source_candidates":[{"date":"1987-02-04","speaker":"黒柳明","count":12,"url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"},{"date":"1987-03-30","speaker":"木下敬之助","count":12,"url":"https://kokkai.ndl.go.jp/txt/110805261X01119870330/222"},{"date":"1987-03-13","speaker":"大久保直彦","count":11,"url":"https://kokkai.ndl.go.jp/txt/110805261X01019870313/62"}]},{"word":"貯蓄","rank":23,"count":1603,"lift":5.493963,"source_candidates":[{"date":"1987-08-25","speaker":"正森成二","count":27,"url":"https://kokkai.ndl.go.jp/txt/110904629X00619870825/91"},{"date":"1987-08-27","speaker":"井上隆司","count":16,"url":"https://kokkai.ndl.go.jp/txt/110904629X00719870827/98"},{"date":"1987-09-17","speaker":"近藤忠孝","count":13,"url":"https://kokkai.ndl.go.jp/txt/110914629X00719870917/176"}]},{"word":"課税","rank":24,"count":3990,"lift":2.443031,"source_candidates":[{"date":"1987-02-03","speaker":"中曽根康弘","count":18,"url":"https://kokkai.ndl.go.jp/txt/110805254X00519870203/4"},{"date":"1987-02-04","speaker":"黒柳明","count":18,"url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"},{"date":"1987-06-05","speaker":"飯田久一郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/110804177X00219870605/6"}]},{"word":"間接税","rank":32,"count":1290,"lift":5.377118,"source_candidates":[{"date":"1987-03-24","speaker":"玉置一弥","count":14,"url":"https://kokkai.ndl.go.jp/txt/110804629X00419870324/289"},{"date":"1987-02-03","speaker":"不破哲三","count":13,"url":"https://kokkai.ndl.go.jp/txt/110805254X00519870203/13"},{"date":"1987-03-26","speaker":"栗林卓司","count":13,"url":"https://kokkai.ndl.go.jp/txt/110814629X00319870326/255"}]},{"word":"公約","rank":44,"count":1162,"lift":4.416345,"source_candidates":[{"date":"1987-02-03","speaker":"不破哲三","count":15,"url":"https://kokkai.ndl.go.jp/txt/110805254X00519870203/13"},{"date":"1987-02-04","speaker":"内藤功","count":12,"url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/12"},{"date":"1987-04-14","speaker":"金子満広","count":10,"url":"https://kokkai.ndl.go.jp/txt/110805261X01219870414/192"}]},{"word":"利子課税","rank":51,"count":477,"lift":15.700226,"source_candidates":[{"date":"1987-08-25","speaker":"正森成二","count":6,"url":"https://kokkai.ndl.go.jp/txt/110904629X00619870825/115"},{"date":"1987-08-18","speaker":"宮澤喜一","count":5,"url":"https://kokkai.ndl.go.jp/txt/110905254X00919870818/11"},{"date":"1987-08-27","speaker":"金子宏","count":5,"url":"https://kokkai.ndl.go.jp/txt/110904629X00719870827/2"}]},{"word":"所得税","rank":65,"count":1886,"lift":2.618783,"source_candidates":[{"date":"1987-03-19","speaker":"牛嶋正","count":18,"url":"https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"},{"date":"1987-08-25","speaker":"津田正","count":11,"url":"https://kokkai.ndl.go.jp/txt/110904720X00419870825/34"},{"date":"1987-03-03","speaker":"中曽根康弘","count":9,"url":"https://kokkai.ndl.go.jp/txt/110805261X00319870303/3"}]}],"sources":[{"label":"国会会議録・「売り上げ税」の代表発言候補（1987-02-04 黒柳明）","url":"https://kokkai.ndl.go.jp/txt/110815254X00519870204/4","kind":"related_record"}]},{"title":"土地と内需","body":"円高後の経済政策と土地価格の高騰が重なった。都市への集中や土地利用の問題が国会の上位語に残る。","ranked_words":[{"word":"内需","rank":2,"count":4470,"lift":19.249736,"source_candidates":[{"date":"1987-03-04","speaker":"岸本重陳","count":43,"url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"},{"date":"1987-06-18","speaker":"坂野重信","count":31,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870618/79"},{"date":"1987-05-22","speaker":"薮仲義彦","count":19,"url":"https://kokkai.ndl.go.jp/txt/110804461X00519870522/87"}]},{"word":"内需拡大","rank":6,"count":2733,"lift":16.381672,"source_candidates":[{"date":"1987-03-04","speaker":"岸本重陳","count":25,"url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"},{"date":"1987-06-18","speaker":"坂野重信","count":24,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870618/79"},{"date":"1987-05-22","speaker":"薮仲義彦","count":15,"url":"https://kokkai.ndl.go.jp/txt/110804461X00519870522/87"}]},{"word":"円高","rank":7,"count":3947,"lift":7.954932,"source_candidates":[{"date":"1987-02-26","speaker":"工藤晃","count":22,"url":"https://kokkai.ndl.go.jp/txt/110805254X00819870226/30"},{"date":"1987-02-03","speaker":"佐藤敬治","count":20,"url":"https://kokkai.ndl.go.jp/txt/110805254X00519870203/7"},{"date":"1987-02-27","speaker":"赤桐操","count":18,"url":"https://kokkai.ndl.go.jp/txt/110815254X00719870227/8"}]},{"word":"地価","rank":8,"count":3556,"lift":8.361212,"source_candidates":[{"date":"1987-06-05","speaker":"横田政次","count":33,"url":"https://kokkai.ndl.go.jp/txt/110804177X00219870605/2"},{"date":"1987-05-20","speaker":"片桐久雄","count":29,"url":"https://kokkai.ndl.go.jp/txt/110804177X00119870520/4"},{"date":"1987-03-13","speaker":"田村嘉朗","count":21,"url":"https://kokkai.ndl.go.jp/txt/110814330X00319870313/43"}]},{"word":"土地","rank":10,"count":9634,"lift":2.607877,"source_candidates":[{"date":"1987-06-05","speaker":"飯田久一郎","count":48,"url":"https://kokkai.ndl.go.jp/txt/110804177X00219870605/6"},{"date":"1987-11-19","speaker":"大塚雄司","count":39,"url":"https://kokkai.ndl.go.jp/txt/111004854X00219871119/8"},{"date":"1987-06-11","speaker":"三治重信","count":38,"url":"https://kokkai.ndl.go.jp/txt/110814330X00219870611/144"}]},{"word":"国土","rank":18,"count":3545,"lift":3.036718,"source_candidates":[{"date":"1987-05-14","speaker":"綿貫民輔","count":18,"url":"https://kokkai.ndl.go.jp/txt/110804149X00219870514/4"},{"date":"1987-05-22","speaker":"綿貫民輔","count":18,"url":"https://kokkai.ndl.go.jp/txt/110814149X00419870522/6"},{"date":"1987-08-27","speaker":"野田哲","count":18,"url":"https://kokkai.ndl.go.jp/txt/110914889X00219870827/38"}]},{"word":"全総","rank":35,"count":1128,"lift":5.990319,"source_candidates":[{"date":"1987-03-04","speaker":"伊藤善市","count":14,"url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/7"},{"date":"1987-08-25","speaker":"加藤万吉","count":14,"url":"https://kokkai.ndl.go.jp/txt/110904720X00419870825/2"},{"date":"1987-08-25","speaker":"上田耕一郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/110914149X00319870825/143"}]},{"word":"高騰","rank":41,"count":1425,"lift":3.78064,"source_candidates":[{"date":"1987-06-05","speaker":"横田政次","count":16,"url":"https://kokkai.ndl.go.jp/txt/110804177X00219870605/2"},{"date":"1987-12-04","speaker":"小野信一","count":9,"url":"https://kokkai.ndl.go.jp/txt/111104854X00219871204/36"},{"date":"1987-12-01","speaker":"坂野重信","count":8,"url":"https://kokkai.ndl.go.jp/txt/111115254X00219871201/11"}]},{"word":"公共事業","rank":63,"count":2078,"lift":2.487473,"source_candidates":[{"date":"1987-08-19","speaker":"安倍基雄","count":34,"url":"https://kokkai.ndl.go.jp/txt/110904629X00419870819/155"},{"date":"1987-06-10","speaker":"角谷正彦","count":18,"url":"https://kokkai.ndl.go.jp/txt/110814330X00119870610/40"},{"date":"1987-06-11","speaker":"高橋進","count":12,"url":"https://kokkai.ndl.go.jp/txt/110814330X00219870611/75"}]},{"word":"東京","rank":64,"count":4229,"lift":1.811916,"source_candidates":[{"date":"1987-05-14","speaker":"坂井弘一","count":28,"url":"https://kokkai.ndl.go.jp/txt/110804149X00219870514/111"},{"date":"1987-03-25","speaker":"本吉庸浩","count":22,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870325/2"},{"date":"1987-03-04","speaker":"伊藤善市","count":21,"url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/7"}]},{"word":"社会資本","rank":67,"count":1094,"lift":3.915159,"source_candidates":[{"date":"1987-07-15","speaker":"下河辺淳","count":22,"url":"https://kokkai.ndl.go.jp/txt/110914330X00119870715/71"},{"date":"1987-06-18","speaker":"山本正和","count":12,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870618/80"},{"date":"1987-07-28","speaker":"宮澤喜一","count":9,"url":"https://kokkai.ndl.go.jp/txt/110905254X00719870728/5"}]},{"word":"国土利用","rank":69,"count":542,"lift":9.748424,"source_candidates":[{"date":"1987-08-27","speaker":"野田哲","count":8,"url":"https://kokkai.ndl.go.jp/txt/110914889X00219870827/38"},{"date":"1987-08-19","speaker":"坂井弘一","count":7,"url":"https://kokkai.ndl.go.jp/txt/110904149X00219870819/119"},{"date":"1987-10-13","speaker":"新野博","count":7,"url":"https://kokkai.ndl.go.jp/txt/110905063X00419871013/68"}]}],"sources":[{"label":"国会会議録・「内需」の代表発言候補（1987-03-04 岸本重陳）","url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/5","kind":"related_record"}]},{"title":"労働・教育と技術","body":"労働基準法の改正で労働時間の短縮へ向けた制度が整備された。大学改革や超電導の研究など、国際競争に対応する人材・科学技術も話題になった。","ranked_words":[{"word":"労働時間","rank":19,"count":1690,"lift":5.667135,"source_candidates":[{"date":"1987-08-21","speaker":"田中慶秋","count":29,"url":"https://kokkai.ndl.go.jp/txt/110905254X01119870821/16"},{"date":"1987-08-31","speaker":"郷良太郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/110904410X00819870831/4"},{"date":"1987-09-11","speaker":"小川泰一","count":18,"url":"https://kokkai.ndl.go.jp/txt/110914410X00619870911/52"}]},{"word":"超電導","rank":20,"count":759,"lift":25.580901,"source_candidates":[{"date":"1987-05-26","speaker":"田中昭二","count":81,"url":"https://kokkai.ndl.go.jp/txt/110803911X00219870526/2"},{"date":"1987-08-26","speaker":"中川龍一","count":73,"url":"https://kokkai.ndl.go.jp/txt/110913928X00219870826/5"},{"date":"1987-09-02","speaker":"川崎雅弘","count":13,"url":"https://kokkai.ndl.go.jp/txt/110913928X00319870902/182"}]},{"word":"大学","rank":26,"count":5560,"lift":2.045141,"source_candidates":[{"date":"1987-09-01","speaker":"飯島宗一","count":86,"url":"https://kokkai.ndl.go.jp/txt/110915077X00419870901/8"},{"date":"1987-09-04","speaker":"久保亘","count":38,"url":"https://kokkai.ndl.go.jp/txt/110915254X01019870904/38"},{"date":"1987-08-27","speaker":"山本正和","count":30,"url":"https://kokkai.ndl.go.jp/txt/110915077X00319870827/26"}]},{"word":"雇用","rank":34,"count":4710,"lift":2.031479,"source_candidates":[{"date":"1987-06-18","speaker":"白井晋太郎","count":29,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870618/7"},{"date":"1987-03-25","speaker":"平井卓志","count":24,"url":"https://kokkai.ndl.go.jp/txt/110804410X00119870325/4"},{"date":"1987-03-27","speaker":"平井卓志","count":24,"url":"https://kokkai.ndl.go.jp/txt/110814410X00119870327/5"}]},{"word":"大学審議会","rank":42,"count":668,"lift":9.968555,"source_candidates":[{"date":"1987-09-01","speaker":"飯島宗一","count":16,"url":"https://kokkai.ndl.go.jp/txt/110915077X00419870901/8"},{"date":"1987-12-08","speaker":"関嘉彦","count":8,"url":"https://kokkai.ndl.go.jp/txt/111114103X00119871208/180"},{"date":"1987-07-29","speaker":"阿部充夫","count":7,"url":"https://kokkai.ndl.go.jp/txt/110905077X00119870729/217"}]},{"word":"産業構造","rank":45,"count":985,"lift":5.186141,"source_candidates":[{"date":"1987-03-25","speaker":"薮仲義彦","count":14,"url":"https://kokkai.ndl.go.jp/txt/110804461X00219870325/125"},{"date":"1987-06-10","speaker":"蜂巣賢一","count":11,"url":"https://kokkai.ndl.go.jp/txt/110814330X00119870610/4"},{"date":"1987-08-19","speaker":"及川一夫","count":10,"url":"https://kokkai.ndl.go.jp/txt/110914379X00219870819/11"}]},{"word":"留学生","rank":47,"count":886,"lift":5.735732,"source_candidates":[{"date":"1987-02-27","speaker":"顔尚強","count":51,"url":"https://kokkai.ndl.go.jp/txt/110814330X00219870227/3"},{"date":"1987-05-25","speaker":"植木浩","count":28,"url":"https://kokkai.ndl.go.jp/txt/110803968X00419870525/68"},{"date":"1987-05-21","speaker":"植木浩","count":21,"url":"https://kokkai.ndl.go.jp/txt/110815077X00319870521/115"}]},{"word":"国際化","rank":66,"count":986,"lift":4.344413,"source_candidates":[{"date":"1987-05-08","speaker":"吉川博","count":16,"url":"https://kokkai.ndl.go.jp/txt/110814330X00519870508/3"},{"date":"1987-03-25","speaker":"本吉庸浩","count":13,"url":"https://kokkai.ndl.go.jp/txt/110814330X00419870325/2"},{"date":"1987-05-20","speaker":"吉川春子","count":11,"url":"https://kokkai.ndl.go.jp/txt/110814330X00619870520/2"}]}],"sources":[{"label":"国会会議録・「労働時間」の代表発言候補（1987-08-21 田中慶秋）","url":"https://kokkai.ndl.go.jp/txt/110905254X01119870821/16","kind":"related_record"},{"label":"国会会議録・「超電導」の代表発言候補（1987-05-26 田中昭二）","url":"https://kokkai.ndl.go.jp/txt/110803911X00219870526/2","kind":"related_record"}]},{"title":"外交・人権と環境","body":"東西冷戦下の輸出規制や貿易問題、国際軍縮・環境・人権に関わる議論が並ぶ。国内の経済政策だけでは説明できない国際的な議題も多かった。","ranked_words":[{"word":"COCOM","rank":5,"count":2179,"lift":33.326297,"source_candidates":[{"date":"1987-08-20","speaker":"東中光雄","count":48,"url":"https://kokkai.ndl.go.jp/txt/110905254X01019870820/49"},{"date":"1987-08-28","speaker":"菅野久光","count":18,"url":"https://kokkai.ndl.go.jp/txt/110915254X00819870828/8"},{"date":"1987-07-28","speaker":"二見伸明","count":17,"url":"https://kokkai.ndl.go.jp/txt/110904461X00119870728/70"}]},{"word":"指紋","rank":12,"count":2035,"lift":13.792393,"source_candidates":[{"date":"1987-09-01","speaker":"田中宏","count":42,"url":"https://kokkai.ndl.go.jp/txt/110905206X00919870901/215"},{"date":"1987-09-16","speaker":"飯田浩史","count":38,"url":"https://kokkai.ndl.go.jp/txt/110915206X00619870916/3"},{"date":"1987-08-28","speaker":"小澤克介","count":16,"url":"https://kokkai.ndl.go.jp/txt/110905206X00819870828/42"}]},{"word":"アメリカ","rank":15,"count":12659,"lift":1.960677,"source_candidates":[{"date":"1987-08-27","speaker":"猪瀬博","count":43,"url":"https://kokkai.ndl.go.jp/txt/110903911X00319870827/2"},{"date":"1987-07-31","speaker":"西原正","count":32,"url":"https://kokkai.ndl.go.jp/txt/110913939X00219870731/2"},{"date":"1987-05-21","speaker":"松前達郎","count":31,"url":"https://kokkai.ndl.go.jp/txt/110813968X00319870521/54"}]},{"word":"大気汚染","rank":22,"count":1343,"lift":6.985319,"source_candidates":[{"date":"1987-08-22","speaker":"館正知","count":20,"url":"https://kokkai.ndl.go.jp/txt/110904006X00419870822/2"},{"date":"1987-09-04","speaker":"峯田勝次","count":16,"url":"https://kokkai.ndl.go.jp/txt/110914009X00419870904/8"},{"date":"1987-08-18","speaker":"目黒克己","count":13,"url":"https://kokkai.ndl.go.jp/txt/110904006X00219870818/20"}]},{"word":"貿易","rank":25,"count":3866,"lift":2.47689,"source_candidates":[{"date":"1987-05-15","speaker":"田中均","count":22,"url":"https://kokkai.ndl.go.jp/txt/110813942X00119870515/3"},{"date":"1987-03-25","speaker":"薮仲義彦","count":17,"url":"https://kokkai.ndl.go.jp/txt/110804461X00219870325/133"},{"date":"1987-03-04","speaker":"岸本重陳","count":16,"url":"https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"}]},{"word":"捕鯨","rank":31,"count":787,"lift":12.646728,"source_candidates":[{"date":"1987-07-28","speaker":"土井一清","count":28,"url":"https://kokkai.ndl.go.jp/txt/110905007X00119870728/13"},{"date":"1987-07-16","speaker":"水谷弘","count":16,"url":"https://kokkai.ndl.go.jp/txt/110905261X00519870716/26"},{"date":"1987-12-04","speaker":"吉浦忠治","count":16,"url":"https://kokkai.ndl.go.jp/txt/111103968X00119871204/194"}]},{"word":"押捺","rank":38,"count":912,"lift":6.831316,"source_candidates":[{"date":"1987-09-16","speaker":"横田耕一","count":24,"url":"https://kokkai.ndl.go.jp/txt/110915206X00619870916/9"},{"date":"1987-09-04","speaker":"安藤巖","count":18,"url":"https://kokkai.ndl.go.jp/txt/110905206X01019870904/152"},{"date":"1987-09-01","speaker":"中市二一","count":15,"url":"https://kokkai.ndl.go.jp/txt/110905206X00919870901/209"}]},{"word":"ペルシャ湾","rank":49,"count":609,"lift":10.090555,"source_candidates":[{"date":"1987-12-01","speaker":"塚本三郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/111105254X00319871201/3"},{"date":"1987-08-24","speaker":"倉成正","count":7,"url":"https://kokkai.ndl.go.jp/txt/110903818X00219870824/317"},{"date":"1987-09-22","speaker":"橋本龍太郎","count":7,"url":"https://kokkai.ndl.go.jp/txt/110914103X00219870922/215"}]},{"word":"INF","rank":62,"count":759,"lift":6.006491,"source_candidates":[{"date":"1987-12-15","speaker":"遠藤實","count":54,"url":"https://kokkai.ndl.go.jp/txt/111113939X00119871215/4"},{"date":"1987-07-31","speaker":"前田寿","count":27,"url":"https://kokkai.ndl.go.jp/txt/110913939X00219870731/4"},{"date":"1987-03-13","speaker":"和田教美","count":8,"url":"https://kokkai.ndl.go.jp/txt/110813939X00219870313/6"}]},{"word":"米ソ","rank":68,"count":818,"lift":5.31899,"source_candidates":[{"date":"1987-12-15","speaker":"遠藤實","count":22,"url":"https://kokkai.ndl.go.jp/txt/111113939X00119871215/4"},{"date":"1987-07-31","speaker":"高榎堯","count":18,"url":"https://kokkai.ndl.go.jp/txt/110913939X00219870731/8"},{"date":"1987-03-13","speaker":"和田教美","count":16,"url":"https://kokkai.ndl.go.jp/txt/110813939X00219870313/6"}]}],"sources":[{"label":"国会会議録・「COCOM」の代表発言候補（1987-08-20 東中光雄）","url":"https://kokkai.ndl.go.jp/txt/110905254X01019870820/49","kind":"related_record"},{"label":"国会会議録・「指紋」の代表発言候補（1987-09-01 田中宏）","url":"https://kokkai.ndl.go.jp/txt/110905206X00919870901/215","kind":"related_record"}]}],"remaining_review_words":[{"word":"中曽根","rank":9,"count":2792,"lift":11.016807,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"養子","rank":16,"count":1269,"lift":21.941626,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大気","rank":21,"count":1629,"lift":5.571979,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国立病院","rank":27,"count":1196,"lift":6.962725,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"NTT","rank":28,"count":1794,"lift":4.251148,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国立","rank":29,"count":2524,"lift":3.072969,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"簡易裁判所","rank":30,"count":996,"lift":8.433379,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防空","rank":33,"count":823,"lift":10.115882,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"日本航空","rank":36,"count":937,"lift":7.420506,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"摩擦","rank":37,"count":1089,"lift":5.609241,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛","rank":39,"count":5910,"lift":1.773477,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛力","rank":40,"count":1398,"lift":3.953912,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"簡裁","rank":43,"count":634,"lift":10.950155,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"民活","rank":46,"count":862,"lift":5.981205,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"外為法","rank":48,"count":661,"lift":8.785193,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"改革協議会","rank":50,"count":499,"lift":14.440255,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"病院","rank":52,"count":3661,"lift":1.972157,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"サラリーマン","rank":53,"count":890,"lift":5.330216,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"品目","rank":54,"count":1604,"lift":3.059727,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"宮澤","rank":55,"count":912,"lift":5.047022,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ソ連","rank":56,"count":2404,"lift":2.353744,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国債","rank":57,"count":2541,"lift":2.286838,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"集落","rank":58,"count":962,"lift":4.734923,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"黒字","rank":59,"count":1345,"lift":3.414201,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"毒物","rank":60,"count":578,"lift":9.529845,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"洋上","rank":61,"count":708,"lift":6.788246,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"利子","rank":70,"count":1449,"lift":3.085045,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"転換","rank":71,"count":2269,"lift":2.329953,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土地問題","rank":72,"count":680,"lift":6.63156,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"売却","rank":73,"count":1216,"lift":3.485185,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"汚染","rank":74,"count":2060,"lift":2.426713,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ドル","rank":75,"count":3125,"lift":1.977894,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際","rank":76,"count":6671,"lift":1.552885,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"東芝","rank":77,"count":483,"lift":10.726025,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"丸優制度","rank":78,"count":407,"lift":15.224691,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"変形","rank":79,"count":425,"lift":13.249546,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際的","rank":80,"count":2803,"lift":2.025008,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"指定地域","rank":81,"count":538,"lift":8.227511,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"GNP","rank":82,"count":991,"lift":3.873255,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"統廃合","rank":83,"count":638,"lift":6.358843,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中期","rank":84,"count":1113,"lift":3.491145,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"時間短縮","rank":85,"count":605,"lift":6.799975,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大豆","rank":86,"count":933,"lift":4.027986,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"臨教審","rank":87,"count":1008,"lift":3.749108,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"緊急経済対策","rank":88,"count":706,"lift":5.41823,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"外国人","rank":89,"count":1982,"lift":2.348478,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"経済対策","rank":90,"count":1204,"lift":3.216747,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"廃案","rank":91,"count":581,"lift":6.81921,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"日航","rank":92,"count":684,"lift":5.482891,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"リゾート","rank":93,"count":591,"lift":6.637128,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"西側","rank":94,"count":555,"lift":7.220141,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ガット","rank":95,"count":801,"lift":4.516626,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大型","rank":96,"count":1477,"lift":2.706702,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"閉山","rank":97,"count":860,"lift":4.12895,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防衛力整備","rank":98,"count":564,"lift":6.677225,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"中公審","rank":99,"count":645,"lift":5.565766,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地価高騰","rank":100,"count":597,"lift":6.061215,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":43,"remaining":57}}
+{
+  "year": 1987,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "売上税の挫折、円高と土地の時代",
+  "summary": "売り上げ税が特徴語1位、内需が2位。税制改革は挫折し、円高対策と地価高騰、貿易摩擦や働き方の見直しが同時に進んだ。",
+  "period": {
+    "from": "1987-01-01",
+    "until": "1987-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "売上税はなぜ廃案になったのか",
+      "body": "所得に直接かかる税の比重を下げ、消費に広く負担を求めようとした中曽根内閣は、税率5％の売り上げ税を提案した。所得税の減税と組み合わせた税制改革だったが、前年の選挙で大型間接税を否定していたことが公約違反として批判され、複雑な非課税品目や事業者の事務負担にも反発が広がった。8月18日の本会議で笹川堯も、拙速さと制度の分かりにくさを挫折の理由に挙げた。\n\n5月に法案は廃案となった。一方、小口の貯蓄に対する利子の非課税、いわゆる丸優制度の原則廃止はこの年に決まった。利子課税は家計の蓄えにも影響する改革であり、税をどこから取るかという争いは続いた。",
+      "ranked_words": [
+        {
+          "word": "売り上げ税",
+          "rank": 1,
+          "count": 3626,
+          "lift": 50.162313,
+          "source_candidates": [
+            {
+              "date": "1987-02-04",
+              "speaker": "黒柳明",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"
+            },
+            {
+              "date": "1987-03-19",
+              "speaker": "牛嶋正",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"
+            },
+            {
+              "date": "1987-03-20",
+              "speaker": "三浦正義",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/90"
+            }
+          ]
+        },
+        {
+          "word": "売り上げ",
+          "rank": 3,
+          "count": 4061,
+          "lift": 15.997705,
+          "source_candidates": [
+            {
+              "date": "1987-02-04",
+              "speaker": "黒柳明",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"
+            },
+            {
+              "date": "1987-03-20",
+              "speaker": "三浦正義",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/90"
+            },
+            {
+              "date": "1987-03-19",
+              "speaker": "牛嶋正",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"
+            }
+          ]
+        },
+        {
+          "word": "丸優",
+          "rank": 4,
+          "count": 2573,
+          "lift": 31.655567,
+          "source_candidates": [
+            {
+              "date": "1987-09-03",
+              "speaker": "上田卓三",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01519870903/9"
+            },
+            {
+              "date": "1987-09-04",
+              "speaker": "赤桐操",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X01019870904/7"
+            },
+            {
+              "date": "1987-09-02",
+              "speaker": "上田卓三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X01019870902/253"
+            }
+          ]
+        },
+        {
+          "word": "中曽根",
+          "rank": 9,
+          "count": 2792,
+          "lift": 11.016807,
+          "source_candidates": [
+            {
+              "date": "1987-07-08",
+              "speaker": "岡田利春",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00219870708/3"
+            },
+            {
+              "date": "1987-07-09",
+              "speaker": "小林恒人",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00319870709/6"
+            },
+            {
+              "date": "1987-07-09",
+              "speaker": "青木薪次",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00219870709/2"
+            }
+          ]
+        },
+        {
+          "word": "税制",
+          "rank": 11,
+          "count": 5664,
+          "lift": 3.854928,
+          "source_candidates": [
+            {
+              "date": "1987-03-19",
+              "speaker": "牛嶋正",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00119870319/4"
+            },
+            {
+              "date": "1987-03-20",
+              "speaker": "佐藤誠三郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/2"
+            },
+            {
+              "date": "1987-09-04",
+              "speaker": "赤桐操",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X01019870904/7"
+            }
+          ]
+        },
+        {
+          "word": "税制改革",
+          "rank": 13,
+          "count": 2053,
+          "lift": 12.292478,
+          "source_candidates": [
+            {
+              "date": "1987-08-27",
+              "speaker": "井上定彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00719870827/4"
+            },
+            {
+              "date": "1987-03-20",
+              "speaker": "水野正一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/6"
+            },
+            {
+              "date": "1987-08-18",
+              "speaker": "西村章三",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00919870818/36"
+            }
+          ]
+        },
+        {
+          "word": "減税",
+          "rank": 14,
+          "count": 4639,
+          "lift": 3.88777,
+          "source_candidates": [
+            {
+              "date": "1987-07-28",
+              "speaker": "山田英介",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00719870728/13"
+            },
+            {
+              "date": "1987-09-04",
+              "speaker": "片上公人",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X01019870904/17"
+            },
+            {
+              "date": "1987-08-18",
+              "speaker": "宮地正介",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00919870818/24"
+            }
+          ]
+        },
+        {
+          "word": "非課税",
+          "rank": 17,
+          "count": 1693,
+          "lift": 6.509728,
+          "source_candidates": [
+            {
+              "date": "1987-02-04",
+              "speaker": "黒柳明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"
+            },
+            {
+              "date": "1987-03-30",
+              "speaker": "木下敬之助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110805261X01119870330/222"
+            },
+            {
+              "date": "1987-03-13",
+              "speaker": "大久保直彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110805261X01019870313/62"
+            }
+          ]
+        },
+        {
+          "word": "貯蓄",
+          "rank": 23,
+          "count": 1603,
+          "lift": 5.493963,
+          "source_candidates": [
+            {
+              "date": "1987-08-25",
+              "speaker": "正森成二",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00619870825/91"
+            },
+            {
+              "date": "1987-08-27",
+              "speaker": "井上隆司",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00719870827/98"
+            },
+            {
+              "date": "1987-09-17",
+              "speaker": "近藤忠孝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110914629X00719870917/176"
+            }
+          ]
+        },
+        {
+          "word": "課税",
+          "rank": 24,
+          "count": 3990,
+          "lift": 2.443031,
+          "source_candidates": [
+            {
+              "date": "1987-02-03",
+              "speaker": "中曽根康弘",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00519870203/4"
+            },
+            {
+              "date": "1987-02-04",
+              "speaker": "黒柳明",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/4"
+            },
+            {
+              "date": "1987-06-05",
+              "speaker": "飯田久一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00219870605/6"
+            }
+          ]
+        },
+        {
+          "word": "間接税",
+          "rank": 32,
+          "count": 1290,
+          "lift": 5.377118,
+          "source_candidates": [
+            {
+              "date": "1987-03-24",
+              "speaker": "玉置一弥",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110804629X00419870324/289"
+            },
+            {
+              "date": "1987-02-03",
+              "speaker": "不破哲三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00519870203/13"
+            },
+            {
+              "date": "1987-03-26",
+              "speaker": "栗林卓司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110814629X00319870326/255"
+            }
+          ]
+        },
+        {
+          "word": "公約",
+          "rank": 44,
+          "count": 1162,
+          "lift": 4.416345,
+          "source_candidates": [
+            {
+              "date": "1987-02-03",
+              "speaker": "不破哲三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00519870203/13"
+            },
+            {
+              "date": "1987-02-04",
+              "speaker": "内藤功",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/12"
+            },
+            {
+              "date": "1987-04-14",
+              "speaker": "金子満広",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110805261X01219870414/192"
+            }
+          ]
+        },
+        {
+          "word": "利子課税",
+          "rank": 51,
+          "count": 477,
+          "lift": 15.700226,
+          "source_candidates": [
+            {
+              "date": "1987-08-25",
+              "speaker": "正森成二",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00619870825/115"
+            },
+            {
+              "date": "1987-08-18",
+              "speaker": "宮澤喜一",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00919870818/11"
+            },
+            {
+              "date": "1987-08-27",
+              "speaker": "金子宏",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00719870827/2"
+            }
+          ]
+        },
+        {
+          "word": "品目",
+          "rank": 54,
+          "count": 1604,
+          "lift": 3.059727,
+          "source_candidates": [
+            {
+              "date": "1987-03-20",
+              "speaker": "飯塚毅",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/92"
+            },
+            {
+              "date": "1987-12-09",
+              "speaker": "三治重信",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111115007X00119871209/214"
+            },
+            {
+              "date": "1987-05-25",
+              "speaker": "古賀章介",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110814009X00319870525/14"
+            }
+          ]
+        },
+        {
+          "word": "利子",
+          "rank": 70,
+          "count": 1449,
+          "lift": 3.085045,
+          "source_candidates": [
+            {
+              "date": "1987-09-02",
+              "speaker": "渡海紀三朗",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110904720X00619870902/2"
+            },
+            {
+              "date": "1987-09-08",
+              "speaker": "渡海紀三朗",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110914720X00319870908/4"
+            },
+            {
+              "date": "1987-08-18",
+              "speaker": "中曽根康弘",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00919870818/25"
+            }
+          ]
+        },
+        {
+          "word": "丸優制度",
+          "rank": 78,
+          "count": 407,
+          "lift": 15.224691,
+          "source_candidates": [
+            {
+              "date": "1987-08-18",
+              "speaker": "西村章三",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X00919870818/36"
+            },
+            {
+              "date": "1987-09-02",
+              "speaker": "経塚幸夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110904720X00619870902/13"
+            },
+            {
+              "date": "1987-05-14",
+              "speaker": "阿部未喜男",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110804816X00219870514/8"
+            }
+          ]
+        },
+        {
+          "word": "廃案",
+          "rank": 91,
+          "count": 581,
+          "lift": 6.81921,
+          "source_candidates": [
+            {
+              "date": "1987-05-21",
+              "speaker": "岡田正勝",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110804720X00419870521/73"
+            },
+            {
+              "date": "1987-07-09",
+              "speaker": "青木薪次",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00219870709/2"
+            },
+            {
+              "date": "1987-07-10",
+              "speaker": "和田教美",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00319870710/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "全国知事会・地方財政の歩み",
+          "url": "https://www.nga.gr.jp/item/material/files/group/2/1_honkai_50nen.pdf#page=60",
+          "kind": "background"
+        },
+        {
+          "label": "笹川堯の本会議発言（1987年8月18日）",
+          "url": "https://seiji-db.jp/statements/3634728/",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院本会議（1987年8月18日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110905254X00919870818&spkNum=1",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「売り上げ税」の代表発言候補（1987-02-04 黒柳明）",
+          "url": "https://kokkai.ndl.go.jp/txt/110815254X00519870204/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「売り上げ」の代表発言候補（1987-03-20 三浦正義）",
+          "url": "https://kokkai.ndl.go.jp/txt/110805262X00219870320/90",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "円高対策と、手の届かなくなる土地",
+      "body": "プラザ合意後の円高で輸出産業が圧迫され、日本は輸出に依存する産業構造から内需拡大への転換を求められた。5月の緊急経済対策は、約6兆円の事業・減税を柱とし、公共事業で国内の需要を支える方針だった。\n\nその一方、金融緩和の下で資金は不動産にも向かい、東京を中心に地価高騰が問題となる。会社の資産価値が膨らむ傍ら、勤労者は住宅取得に必要な資金が増えていく。第四次全国総合開発計画（四全総）やリゾート開発を含む国土開発も議論された。景気を刺激することと、土地問題を抑えることの難しさが表れた年である。",
+      "ranked_words": [
+        {
+          "word": "内需",
+          "rank": 2,
+          "count": 4470,
+          "lift": 19.249736,
+          "source_candidates": [
+            {
+              "date": "1987-03-04",
+              "speaker": "岸本重陳",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"
+            },
+            {
+              "date": "1987-06-18",
+              "speaker": "坂野重信",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870618/79"
+            },
+            {
+              "date": "1987-05-22",
+              "speaker": "薮仲義彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110804461X00519870522/87"
+            }
+          ]
+        },
+        {
+          "word": "内需拡大",
+          "rank": 6,
+          "count": 2733,
+          "lift": 16.381672,
+          "source_candidates": [
+            {
+              "date": "1987-03-04",
+              "speaker": "岸本重陳",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"
+            },
+            {
+              "date": "1987-06-18",
+              "speaker": "坂野重信",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870618/79"
+            },
+            {
+              "date": "1987-05-22",
+              "speaker": "薮仲義彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110804461X00519870522/87"
+            }
+          ]
+        },
+        {
+          "word": "円高",
+          "rank": 7,
+          "count": 3947,
+          "lift": 7.954932,
+          "source_candidates": [
+            {
+              "date": "1987-02-26",
+              "speaker": "工藤晃",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00819870226/30"
+            },
+            {
+              "date": "1987-02-03",
+              "speaker": "佐藤敬治",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00519870203/7"
+            },
+            {
+              "date": "1987-02-27",
+              "speaker": "赤桐操",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110815254X00719870227/8"
+            }
+          ]
+        },
+        {
+          "word": "地価",
+          "rank": 8,
+          "count": 3556,
+          "lift": 8.361212,
+          "source_candidates": [
+            {
+              "date": "1987-06-05",
+              "speaker": "横田政次",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00219870605/2"
+            },
+            {
+              "date": "1987-05-20",
+              "speaker": "片桐久雄",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00119870520/4"
+            },
+            {
+              "date": "1987-03-13",
+              "speaker": "田村嘉朗",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00319870313/43"
+            }
+          ]
+        },
+        {
+          "word": "土地",
+          "rank": 10,
+          "count": 9634,
+          "lift": 2.607877,
+          "source_candidates": [
+            {
+              "date": "1987-06-05",
+              "speaker": "飯田久一郎",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00219870605/6"
+            },
+            {
+              "date": "1987-11-19",
+              "speaker": "大塚雄司",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/111004854X00219871119/8"
+            },
+            {
+              "date": "1987-06-11",
+              "speaker": "三治重信",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00219870611/144"
+            }
+          ]
+        },
+        {
+          "word": "全総",
+          "rank": 35,
+          "count": 1128,
+          "lift": 5.990319,
+          "source_candidates": [
+            {
+              "date": "1987-03-04",
+              "speaker": "伊藤善市",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/7"
+            },
+            {
+              "date": "1987-08-25",
+              "speaker": "加藤万吉",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110904720X00419870825/2"
+            },
+            {
+              "date": "1987-08-25",
+              "speaker": "上田耕一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110914149X00319870825/143"
+            }
+          ]
+        },
+        {
+          "word": "高騰",
+          "rank": 41,
+          "count": 1425,
+          "lift": 3.78064,
+          "source_candidates": [
+            {
+              "date": "1987-06-05",
+              "speaker": "横田政次",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00219870605/2"
+            },
+            {
+              "date": "1987-12-04",
+              "speaker": "小野信一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111104854X00219871204/36"
+            },
+            {
+              "date": "1987-12-01",
+              "speaker": "坂野重信",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111115254X00219871201/11"
+            }
+          ]
+        },
+        {
+          "word": "産業構造",
+          "rank": 45,
+          "count": 985,
+          "lift": 5.186141,
+          "source_candidates": [
+            {
+              "date": "1987-03-25",
+              "speaker": "薮仲義彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110804461X00219870325/125"
+            },
+            {
+              "date": "1987-06-10",
+              "speaker": "蜂巣賢一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00119870610/4"
+            },
+            {
+              "date": "1987-08-19",
+              "speaker": "及川一夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110914379X00219870819/11"
+            }
+          ]
+        },
+        {
+          "word": "公共事業",
+          "rank": 63,
+          "count": 2078,
+          "lift": 2.487473,
+          "source_candidates": [
+            {
+              "date": "1987-08-19",
+              "speaker": "安倍基雄",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/110904629X00419870819/155"
+            },
+            {
+              "date": "1987-06-10",
+              "speaker": "角谷正彦",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00119870610/40"
+            },
+            {
+              "date": "1987-06-11",
+              "speaker": "高橋進",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00219870611/75"
+            }
+          ]
+        },
+        {
+          "word": "東京",
+          "rank": 64,
+          "count": 4229,
+          "lift": 1.811916,
+          "source_candidates": [
+            {
+              "date": "1987-05-14",
+              "speaker": "坂井弘一",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110804149X00219870514/111"
+            },
+            {
+              "date": "1987-03-25",
+              "speaker": "本吉庸浩",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870325/2"
+            },
+            {
+              "date": "1987-03-04",
+              "speaker": "伊藤善市",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/7"
+            }
+          ]
+        },
+        {
+          "word": "土地問題",
+          "rank": 72,
+          "count": 680,
+          "lift": 6.63156,
+          "source_candidates": [
+            {
+              "date": "1987-11-19",
+              "speaker": "中村茂",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111004854X00219871119/18"
+            },
+            {
+              "date": "1987-12-01",
+              "speaker": "坂野重信",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111115254X00219871201/11"
+            },
+            {
+              "date": "1987-03-30",
+              "speaker": "中曽根康弘",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110805261X01119870330/131"
+            }
+          ]
+        },
+        {
+          "word": "緊急経済対策",
+          "rank": 88,
+          "count": 706,
+          "lift": 5.41823,
+          "source_candidates": [
+            {
+              "date": "1987-07-10",
+              "speaker": "栗林卓司",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00319870710/21"
+            },
+            {
+              "date": "1987-07-09",
+              "speaker": "青木薪次",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00219870709/2"
+            },
+            {
+              "date": "1987-06-10",
+              "speaker": "矢野浩一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00119870610/46"
+            }
+          ]
+        },
+        {
+          "word": "経済対策",
+          "rank": 90,
+          "count": 1204,
+          "lift": 3.216747,
+          "source_candidates": [
+            {
+              "date": "1987-06-10",
+              "speaker": "矢野浩一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00119870610/46"
+            },
+            {
+              "date": "1987-07-10",
+              "speaker": "栗林卓司",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00319870710/21"
+            },
+            {
+              "date": "1987-02-26",
+              "speaker": "米沢隆",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110805254X00819870226/24"
+            }
+          ]
+        },
+        {
+          "word": "リゾート",
+          "rank": 93,
+          "count": 591,
+          "lift": 6.637128,
+          "source_candidates": [
+            {
+              "date": "1987-11-10",
+              "speaker": "水谷力",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111014330X00119871110/3"
+            },
+            {
+              "date": "1987-06-11",
+              "speaker": "澤田秀男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00219870611/84"
+            },
+            {
+              "date": "1987-05-22",
+              "speaker": "坂井弘一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110804149X00519870522/56"
+            }
+          ]
+        },
+        {
+          "word": "地価高騰",
+          "rank": 100,
+          "count": 597,
+          "lift": 6.061215,
+          "source_candidates": [
+            {
+              "date": "1987-06-05",
+              "speaker": "横田政次",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110804177X00219870605/2"
+            },
+            {
+              "date": "1987-05-26",
+              "speaker": "上田耕一郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110814149X00519870526/189"
+            },
+            {
+              "date": "1987-12-01",
+              "speaker": "坂野重信",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111115254X00219871201/11"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "緊急経済対策の経緯（国立国会図書館所蔵資料）",
+          "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F4002012#page=22",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・土地政策の変遷",
+          "url": "https://www.mlit.go.jp/common/001131337.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・全国総合開発計画の変遷",
+          "url": "https://www.mlit.go.jp/common/001287962.pdf#page=40",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「内需」の代表発言候補（1987-03-04 岸本重陳）",
+          "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「内需拡大」の代表発言候補（1987-06-18 坂野重信）",
+          "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870618/79",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "技術立国が直面した輸出管理",
+      "body": "日本の対米貿易黒字が外交問題となる中、東芝機械による対ソ連輸出をめぐるCOCOM（対共産圏輸出統制委員会）違反問題が起きた。西側諸国の安全保障上の輸出管理を、民間企業がどう守るかが問われ、アメリカとの摩擦は経済問題から防衛にも及んだ。\n\n技術力は輸出競争力の源泉であると同時に、移転先によっては安全保障に関わる。外為法の輸出管理の強化も進められた。貿易自由化と技術移転の管理をどう両立するかは、この時点ですでに国会の大きな論点だった。",
+      "ranked_words": [
+        {
+          "word": "COCOM",
+          "rank": 5,
+          "count": 2179,
+          "lift": 33.326297,
+          "source_candidates": [
+            {
+              "date": "1987-08-20",
+              "speaker": "東中光雄",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01019870820/49"
+            },
+            {
+              "date": "1987-08-28",
+              "speaker": "菅野久光",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00819870828/8"
+            },
+            {
+              "date": "1987-07-28",
+              "speaker": "二見伸明",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110904461X00119870728/70"
+            }
+          ]
+        },
+        {
+          "word": "アメリカ",
+          "rank": 15,
+          "count": 12659,
+          "lift": 1.960677,
+          "source_candidates": [
+            {
+              "date": "1987-08-27",
+              "speaker": "猪瀬博",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/110903911X00319870827/2"
+            },
+            {
+              "date": "1987-07-31",
+              "speaker": "西原正",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/110913939X00219870731/2"
+            },
+            {
+              "date": "1987-05-21",
+              "speaker": "松前達郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110813968X00319870521/54"
+            }
+          ]
+        },
+        {
+          "word": "貿易",
+          "rank": 25,
+          "count": 3866,
+          "lift": 2.47689,
+          "source_candidates": [
+            {
+              "date": "1987-05-15",
+              "speaker": "田中均",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/110813942X00119870515/3"
+            },
+            {
+              "date": "1987-03-25",
+              "speaker": "薮仲義彦",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110804461X00219870325/133"
+            },
+            {
+              "date": "1987-03-04",
+              "speaker": "岸本重陳",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"
+            }
+          ]
+        },
+        {
+          "word": "摩擦",
+          "rank": 37,
+          "count": 1089,
+          "lift": 5.609241,
+          "source_candidates": [
+            {
+              "date": "1987-03-04",
+              "speaker": "岸本重陳",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110814379X00219870304/5"
+            },
+            {
+              "date": "1987-08-27",
+              "speaker": "堤佳辰",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110903911X00319870827/6"
+            },
+            {
+              "date": "1987-05-26",
+              "speaker": "米沢隆",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110803818X00219870526/184"
+            }
+          ]
+        },
+        {
+          "word": "外為法",
+          "rank": 48,
+          "count": 661,
+          "lift": 8.785193,
+          "source_candidates": [
+            {
+              "date": "1987-08-28",
+              "speaker": "菅野久光",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110915254X00819870828/8"
+            },
+            {
+              "date": "1987-08-20",
+              "speaker": "緒方克陽",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01019870820/35"
+            },
+            {
+              "date": "1987-08-21",
+              "speaker": "畠山襄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110904461X00319870821/64"
+            }
+          ]
+        },
+        {
+          "word": "ソ連",
+          "rank": 56,
+          "count": 2404,
+          "lift": 2.353744,
+          "source_candidates": [
+            {
+              "date": "1987-07-31",
+              "speaker": "西原正",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/110913939X00219870731/2"
+            },
+            {
+              "date": "1987-12-15",
+              "speaker": "遠藤實",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/111113939X00119871215/4"
+            },
+            {
+              "date": "1987-03-13",
+              "speaker": "堀江正夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/110813939X00219870313/3"
+            }
+          ]
+        },
+        {
+          "word": "黒字",
+          "rank": 59,
+          "count": 1345,
+          "lift": 3.414201,
+          "source_candidates": [
+            {
+              "date": "1987-03-19",
+              "speaker": "高橋毅夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110805262X00119870319/96"
+            },
+            {
+              "date": "1987-07-15",
+              "speaker": "金森久雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110914330X00119870715/69"
+            },
+            {
+              "date": "1987-03-25",
+              "speaker": "薮仲義彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110804461X00219870325/133"
+            }
+          ]
+        },
+        {
+          "word": "東芝",
+          "rank": 77,
+          "count": 483,
+          "lift": 10.726025,
+          "source_candidates": [
+            {
+              "date": "1987-08-20",
+              "speaker": "神田厚",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01019870820/44"
+            },
+            {
+              "date": "1987-09-01",
+              "speaker": "佐藤栄佐久",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110914461X00319870901/73"
+            },
+            {
+              "date": "1987-08-25",
+              "speaker": "児玉幸治",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110904461X00419870825/319"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "経済同友会・70年史（東芝機械COCOM違反問題）",
+          "url": "https://www.doyukai.or.jp/about/history/pdf/years70/years70_07.pdf#page=52",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「COCOM」の代表発言候補（1987-08-20 東中光雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/110905254X01019870820/49",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「アメリカ」の代表発言候補（1987-08-27 猪瀬博）",
+          "url": "https://kokkai.ndl.go.jp/txt/110903911X00319870827/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "週休二日へ、働き過ぎと生活の時間",
+      "body": "長い労働時間は国際的な経済摩擦の論点でもあった。生産性を高めても、余暇や家族と過ごす時間が増えなければ生活の豊かさは実感しにくい。労働基準法改正により、週48時間だった法定労働時間は週40時間を目標とする枠組みに改められ、段階的な時間短縮が進められることになった。\n\n一方、業種によって繁忙期と閑散期があるため、変形労働時間制も見直された。短縮が雇用や中小企業の経営に及ぼす影響も考慮する必要があった。働く時間を減らし、生活の側に豊かさを移すことが内需拡大とも結びついた。",
+      "ranked_words": [
+        {
+          "word": "労働時間",
+          "rank": 19,
+          "count": 1690,
+          "lift": 5.667135,
+          "source_candidates": [
+            {
+              "date": "1987-08-21",
+              "speaker": "田中慶秋",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01119870821/16"
+            },
+            {
+              "date": "1987-08-31",
+              "speaker": "郷良太郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110904410X00819870831/4"
+            },
+            {
+              "date": "1987-09-11",
+              "speaker": "小川泰一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110914410X00619870911/52"
+            }
+          ]
+        },
+        {
+          "word": "雇用",
+          "rank": 34,
+          "count": 4710,
+          "lift": 2.031479,
+          "source_candidates": [
+            {
+              "date": "1987-06-18",
+              "speaker": "白井晋太郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870618/7"
+            },
+            {
+              "date": "1987-03-25",
+              "speaker": "平井卓志",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110804410X00119870325/4"
+            },
+            {
+              "date": "1987-03-27",
+              "speaker": "平井卓志",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110814410X00119870327/5"
+            }
+          ]
+        },
+        {
+          "word": "変形",
+          "rank": 79,
+          "count": 425,
+          "lift": 13.249546,
+          "source_candidates": [
+            {
+              "date": "1987-09-11",
+              "speaker": "塩本順子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110914410X00619870911/60"
+            },
+            {
+              "date": "1987-08-31",
+              "speaker": "中島通子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110904410X00819870831/67"
+            },
+            {
+              "date": "1987-08-25",
+              "speaker": "伊藤忠治",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110904410X00519870825/115"
+            }
+          ]
+        },
+        {
+          "word": "時間短縮",
+          "rank": 85,
+          "count": 605,
+          "lift": 6.799975,
+          "source_candidates": [
+            {
+              "date": "1987-05-14",
+              "speaker": "小林謙一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110815262X00119870514/9"
+            },
+            {
+              "date": "1987-08-21",
+              "speaker": "田中慶秋",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110905254X01119870821/16"
+            },
+            {
+              "date": "1987-09-11",
+              "speaker": "小川泰一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110914410X00619870911/52"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・労働時間法制の改正経緯",
+          "url": "https://www.mhlw.go.jp/content/11201250/000944727.pdf#page=30",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「労働時間」の代表発言候補（1987-08-21 田中慶秋）",
+          "url": "https://kokkai.ndl.go.jp/txt/110905254X01119870821/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「雇用」の代表発言候補（1987-06-18 白井晋太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/110814330X00419870618/7",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "家族と外国人登録、人の身分をめぐる制度",
+      "body": "9月に民法改正法が公布され、実親との法律上の親子関係を終了させ、新しい家族との関係を形成する特別養子制度が創設された。子どもの利益を優先する立場から、従来の養子縁組とは異なる仕組みが必要とされた。\n\nまた在日外国人への指紋押捺も争点だった。9月10日の参議院法務委員会で遠藤要法相は、登録の正確性に果たす制度の役割に言及して改正案を説明した。改正によって翌年から押捺は原則一回となったが、登録制度と人権との緊張は残った。国際化は経済だけでなく、日本で暮らす人の法的な扱いにも及んでいた。",
+      "ranked_words": [
+        {
+          "word": "指紋",
+          "rank": 12,
+          "count": 2035,
+          "lift": 13.792393,
+          "source_candidates": [
+            {
+              "date": "1987-09-01",
+              "speaker": "田中宏",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00919870901/215"
+            },
+            {
+              "date": "1987-09-16",
+              "speaker": "飯田浩史",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/110915206X00619870916/3"
+            },
+            {
+              "date": "1987-08-28",
+              "speaker": "小澤克介",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00819870828/42"
+            }
+          ]
+        },
+        {
+          "word": "養子",
+          "rank": 16,
+          "count": 1269,
+          "lift": 21.941626,
+          "source_candidates": [
+            {
+              "date": "1987-08-25",
+              "speaker": "千種秀夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00619870825/147"
+            },
+            {
+              "date": "1987-09-03",
+              "speaker": "千種秀夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110915206X00419870903/256"
+            },
+            {
+              "date": "1987-07-28",
+              "speaker": "遠藤要",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00119870728/9"
+            }
+          ]
+        },
+        {
+          "word": "押捺",
+          "rank": 38,
+          "count": 912,
+          "lift": 6.831316,
+          "source_candidates": [
+            {
+              "date": "1987-09-16",
+              "speaker": "横田耕一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110915206X00619870916/9"
+            },
+            {
+              "date": "1987-09-04",
+              "speaker": "安藤巖",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X01019870904/152"
+            },
+            {
+              "date": "1987-09-01",
+              "speaker": "中市二一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00919870901/209"
+            }
+          ]
+        },
+        {
+          "word": "外国人",
+          "rank": 89,
+          "count": 1982,
+          "lift": 2.348478,
+          "source_candidates": [
+            {
+              "date": "1987-09-01",
+              "speaker": "河昌玉",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/110905206X00919870901/211"
+            },
+            {
+              "date": "1987-09-16",
+              "speaker": "横田耕一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/110915206X00619870916/9"
+            },
+            {
+              "date": "1987-02-27",
+              "speaker": "竹蓋幸生",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/110814330X00219870227/51"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・特別養子制度",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta9061&dataType=1&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "参議院法務委員会（1987年9月10日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110915206X00519870910",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「指紋」の代表発言候補（1987-09-01 田中宏）",
+          "url": "https://kokkai.ndl.go.jp/txt/110905206X00919870901/215",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「養子」の代表発言候補（1987-08-25 千種秀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/110905206X00619870825/147",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "国土",
+      "rank": 18,
+      "count": 3545,
+      "lift": 3.036718,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "超電導",
+      "rank": 20,
+      "count": 759,
+      "lift": 25.580901,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大気",
+      "rank": 21,
+      "count": 1629,
+      "lift": 5.571979,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大気汚染",
+      "rank": 22,
+      "count": 1343,
+      "lift": 6.985319,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大学",
+      "rank": 26,
+      "count": 5560,
+      "lift": 2.045141,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国立病院",
+      "rank": 27,
+      "count": 1196,
+      "lift": 6.962725,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NTT",
+      "rank": 28,
+      "count": 1794,
+      "lift": 4.251148,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国立",
+      "rank": 29,
+      "count": 2524,
+      "lift": 3.072969,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "簡易裁判所",
+      "rank": 30,
+      "count": 996,
+      "lift": 8.433379,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "捕鯨",
+      "rank": 31,
+      "count": 787,
+      "lift": 12.646728,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防空",
+      "rank": 33,
+      "count": 823,
+      "lift": 10.115882,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本航空",
+      "rank": 36,
+      "count": 937,
+      "lift": 7.420506,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛",
+      "rank": 39,
+      "count": 5910,
+      "lift": 1.773477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛力",
+      "rank": 40,
+      "count": 1398,
+      "lift": 3.953912,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大学審議会",
+      "rank": 42,
+      "count": 668,
+      "lift": 9.968555,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "簡裁",
+      "rank": 43,
+      "count": 634,
+      "lift": 10.950155,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民活",
+      "rank": 46,
+      "count": 862,
+      "lift": 5.981205,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "留学生",
+      "rank": 47,
+      "count": 886,
+      "lift": 5.735732,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ペルシャ湾",
+      "rank": 49,
+      "count": 609,
+      "lift": 10.090555,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改革協議会",
+      "rank": 50,
+      "count": 499,
+      "lift": 14.440255,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "病院",
+      "rank": 52,
+      "count": 3661,
+      "lift": 1.972157,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サラリーマン",
+      "rank": 53,
+      "count": 890,
+      "lift": 5.330216,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宮澤",
+      "rank": 55,
+      "count": 912,
+      "lift": 5.047022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国債",
+      "rank": 57,
+      "count": 2541,
+      "lift": 2.286838,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "集落",
+      "rank": 58,
+      "count": 962,
+      "lift": 4.734923,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "毒物",
+      "rank": 60,
+      "count": 578,
+      "lift": 9.529845,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "洋上",
+      "rank": 61,
+      "count": 708,
+      "lift": 6.788246,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "INF",
+      "rank": 62,
+      "count": 759,
+      "lift": 6.006491,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "所得税",
+      "rank": 65,
+      "count": 1886,
+      "lift": 2.618783,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際化",
+      "rank": 66,
+      "count": 986,
+      "lift": 4.344413,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会資本",
+      "rank": 67,
+      "count": 1094,
+      "lift": 3.915159,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "米ソ",
+      "rank": 68,
+      "count": 818,
+      "lift": 5.31899,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国土利用",
+      "rank": 69,
+      "count": 542,
+      "lift": 9.748424,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "転換",
+      "rank": 71,
+      "count": 2269,
+      "lift": 2.329953,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売却",
+      "rank": 73,
+      "count": 1216,
+      "lift": 3.485185,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "汚染",
+      "rank": 74,
+      "count": 2060,
+      "lift": 2.426713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ドル",
+      "rank": 75,
+      "count": 3125,
+      "lift": 1.977894,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際",
+      "rank": 76,
+      "count": 6671,
+      "lift": 1.552885,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際的",
+      "rank": 80,
+      "count": 2803,
+      "lift": 2.025008,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指定地域",
+      "rank": 81,
+      "count": 538,
+      "lift": 8.227511,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "GNP",
+      "rank": 82,
+      "count": 991,
+      "lift": 3.873255,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "統廃合",
+      "rank": 83,
+      "count": 638,
+      "lift": 6.358843,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中期",
+      "rank": 84,
+      "count": 1113,
+      "lift": 3.491145,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大豆",
+      "rank": 86,
+      "count": 933,
+      "lift": 4.027986,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "臨教審",
+      "rank": 87,
+      "count": 1008,
+      "lift": 3.749108,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日航",
+      "rank": 92,
+      "count": 684,
+      "lift": 5.482891,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "西側",
+      "rank": 94,
+      "count": 555,
+      "lift": 7.220141,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ガット",
+      "rank": 95,
+      "count": 801,
+      "lift": 4.516626,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大型",
+      "rank": 96,
+      "count": 1477,
+      "lift": 2.706702,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "閉山",
+      "rank": 97,
+      "count": 860,
+      "lift": 4.12895,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛力整備",
+      "rank": 98,
+      "count": 564,
+      "lift": 6.677225,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中公審",
+      "rank": 99,
+      "count": 645,
+      "lift": 5.565766,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 48,
+    "remaining": 52
+  }
+}

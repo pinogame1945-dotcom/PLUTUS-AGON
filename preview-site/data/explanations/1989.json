@@ -1,1 +1,1710 @@
-{"year":1989,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"平成元年、消費税と政治改革","summary":"消費税が特徴語1位。税制転換、リクルート事件、地価高騰、脳死・臓器移植など、平成の出発点が見える。","period":{"from":"1989-01-01","until":"1989-12-31"},"source_rank_count":100,"themes":[{"title":"消費税の導入","body":"4月に税率3％の消費税が導入された。従来の物品税の廃止を含む税制改革であり、負担の配分や価格への転嫁、逆進性、生活への影響が議論された。導入・廃止の両方の語が上位に現れており、新税制への対立も表れている。","ranked_words":[{"word":"消費税","rank":1,"count":12831,"lift":15.803027,"source_candidates":[{"date":"1989-11-08","speaker":"及川一夫","count":59,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/16"},{"date":"1989-12-12","speaker":"久保亘","count":45,"url":"https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"},{"date":"1989-12-12","speaker":"峯山昭範","count":44,"url":"https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"}]},{"word":"税制","rank":2,"count":7527,"lift":6.01123,"source_candidates":[{"date":"1989-11-08","speaker":"大鷹淑子","count":40,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/9"},{"date":"1989-12-12","speaker":"久保亘","count":38,"url":"https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"},{"date":"1989-12-12","speaker":"峯山昭範","count":37,"url":"https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"}]},{"word":"税制改革","rank":5,"count":2567,"lift":18.386727,"source_candidates":[{"date":"1989-12-06","speaker":"土井隆史","count":16,"url":"https://kokkai.ndl.go.jp/txt/111614587X01419891206/80"},{"date":"1989-10-13","speaker":"村山達雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"},{"date":"1989-10-12","speaker":"米沢隆","count":14,"url":"https://kokkai.ndl.go.jp/txt/111605261X00219891012/52"}]},{"word":"課税","rank":9,"count":4938,"lift":3.527626,"source_candidates":[{"date":"1989-12-05","speaker":"粕谷晴江","count":35,"url":"https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"},{"date":"1989-12-06","speaker":"古岡勝","count":32,"url":"https://kokkai.ndl.go.jp/txt/111614587X01419891206/6"},{"date":"1989-10-13","speaker":"村山達雄","count":28,"url":"https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"}]},{"word":"転嫁","rank":12,"count":2175,"lift":8.522682,"source_candidates":[{"date":"1989-03-01","speaker":"井上隆司","count":13,"url":"https://kokkai.ndl.go.jp/txt/111405262X00119890301/61"},{"date":"1989-03-02","speaker":"富岡幸雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/111405262X00219890302/40"},{"date":"1989-02-15","speaker":"尾崎護","count":11,"url":"https://kokkai.ndl.go.jp/txt/111404629X00219890215/42"}]},{"word":"間接税","rank":17,"count":1622,"lift":7.963917,"source_candidates":[{"date":"1989-11-08","speaker":"峯山昭範","count":21,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/30"},{"date":"1989-12-06","speaker":"古岡勝","count":19,"url":"https://kokkai.ndl.go.jp/txt/111614587X01419891206/6"},{"date":"1989-10-13","speaker":"村山達雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"}]},{"word":"物品税","rank":19,"count":1402,"lift":8.072918,"source_candidates":[{"date":"1989-12-05","speaker":"粕谷晴江","count":22,"url":"https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"},{"date":"1989-12-06","speaker":"古岡勝","count":18,"url":"https://kokkai.ndl.go.jp/txt/111614587X01419891206/6"},{"date":"1989-11-15","speaker":"安恒良一","count":12,"url":"https://kokkai.ndl.go.jp/txt/111614587X00419891115/47"}]},{"word":"廃止","rank":20,"count":3863,"lift":2.790739,"source_candidates":[{"date":"1989-12-12","speaker":"久保亘","count":35,"url":"https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"},{"date":"1989-12-12","speaker":"峯山昭範","count":33,"url":"https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"},{"date":"1989-11-08","speaker":"久保亘","count":31,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/7"}]},{"word":"消費税導入","rank":32,"count":612,"lift":15.66893,"source_candidates":[{"date":"1989-03-03","speaker":"柴田睦夫","count":6,"url":"https://kokkai.ndl.go.jp/txt/111405254X00619890303/63"},{"date":"1989-03-07","speaker":"山本正和","count":6,"url":"https://kokkai.ndl.go.jp/txt/111415254X00619890307/20"},{"date":"1989-03-24","speaker":"中村正男","count":4,"url":"https://kokkai.ndl.go.jp/txt/111405254X00719890324/30"}]},{"word":"非課税","rank":34,"count":1180,"lift":5.184436,"source_candidates":[{"date":"1989-12-06","speaker":"大島隆夫","count":16,"url":"https://kokkai.ndl.go.jp/txt/111614587X01419891206/89"},{"date":"1989-12-05","speaker":"富岡幸雄","count":14,"url":"https://kokkai.ndl.go.jp/txt/111614588X00119891205/57"},{"date":"1989-12-11","speaker":"井上吉夫","count":10,"url":"https://kokkai.ndl.go.jp/txt/111614587X01719891211/18"}]},{"word":"代替財源","rank":37,"count":605,"lift":13.823434,"source_candidates":[{"date":"1989-12-12","speaker":"野中広務","count":10,"url":"https://kokkai.ndl.go.jp/txt/111605254X01319891212/15"},{"date":"1989-10-05","speaker":"大島友治","count":9,"url":"https://kokkai.ndl.go.jp/txt/111615254X00319891005/7"},{"date":"1989-11-15","speaker":"安恒良一","count":8,"url":"https://kokkai.ndl.go.jp/txt/111614587X00419891115/36"}]},{"word":"消費税廃止","rank":62,"count":709,"lift":5.978963,"source_candidates":[{"date":"1989-12-11","speaker":"高井和伸","count":21,"url":"https://kokkai.ndl.go.jp/txt/111615254X01119891211/12"},{"date":"1989-11-08","speaker":"近藤忠孝","count":14,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/29"},{"date":"1989-12-12","speaker":"松本善明","count":12,"url":"https://kokkai.ndl.go.jp/txt/111605254X01319891212/41"}]},{"word":"逆進","rank":64,"count":521,"lift":8.967694,"source_candidates":[{"date":"1989-03-29","speaker":"本岡昭次","count":13,"url":"https://kokkai.ndl.go.jp/txt/111414629X00519890329/134"},{"date":"1989-12-05","speaker":"粕谷晴江","count":11,"url":"https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"},{"date":"1989-05-10","speaker":"村山達雄","count":9,"url":"https://kokkai.ndl.go.jp/txt/111415261X00619890510/134"}]},{"word":"便乗値上げ","rank":78,"count":505,"lift":7.323025,"source_candidates":[{"date":"1989-04-05","speaker":"勝村坦郎","count":8,"url":"https://kokkai.ndl.go.jp/txt/111414629X00619890405/256"},{"date":"1989-02-27","speaker":"青山丘","count":5,"url":"https://kokkai.ndl.go.jp/txt/111405261X00619890227/261"},{"date":"1989-03-03","speaker":"愛野興一郎","count":5,"url":"https://kokkai.ndl.go.jp/txt/111405254X00619890303/51"}]},{"word":"税率","rank":82,"count":1765,"lift":2.30273,"source_candidates":[{"date":"1989-10-13","speaker":"村山達雄","count":27,"url":"https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"},{"date":"1989-11-08","speaker":"久保亘","count":21,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/7"},{"date":"1989-11-10","speaker":"久保亘","count":21,"url":"https://kokkai.ndl.go.jp/txt/111614587X00219891110/2"}]}],"sources":[{"label":"財務省・税制の変遷","url":"https://www.mof.go.jp/tax_policy/publication/brochure/zeisei0606_pdf/all.pdf#page=7"}]},{"title":"リクルート事件と政治不信","body":"未公開株の譲渡をめぐるリクルート事件が政治問題となった。2月の国会では政治家への株の譲渡をめぐって質疑が行われた。竹下内閣の後、宇野、海部へと首相が交代した年でもある。政治資金や政治改革の語が並ぶ背景には、政治への信頼を回復する課題があった。","ranked_words":[{"word":"リクルート","rank":3,"count":2916,"lift":21.248185,"source_candidates":[{"date":"1989-02-14","speaker":"小山一平","count":25,"url":"https://kokkai.ndl.go.jp/txt/111415254X00419890214/2"},{"date":"1989-02-14","speaker":"小川国彦","count":23,"url":"https://kokkai.ndl.go.jp/txt/111405254X00519890214/6"},{"date":"1989-06-08","speaker":"永末英一","count":21,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/3"}]},{"word":"竹下","rank":11,"count":1629,"lift":15.905761,"source_candidates":[{"date":"1989-02-14","speaker":"小川国彦","count":35,"url":"https://kokkai.ndl.go.jp/txt/111405254X00519890214/6"},{"date":"1989-02-13","speaker":"渡辺美智雄","count":15,"url":"https://kokkai.ndl.go.jp/txt/111405254X00419890213/6"},{"date":"1989-02-14","speaker":"小山一平","count":13,"url":"https://kokkai.ndl.go.jp/txt/111415254X00419890214/2"}]},{"word":"政治資金","rank":22,"count":1615,"lift":4.961814,"source_candidates":[{"date":"1989-12-08","speaker":"山花貞夫","count":28,"url":"https://kokkai.ndl.go.jp/txt/111604219X00719891208/4"},{"date":"1989-12-05","speaker":"小林與三次","count":22,"url":"https://kokkai.ndl.go.jp/txt/111604219X00619891205/2"},{"date":"1989-06-21","speaker":"塩崎潤","count":21,"url":"https://kokkai.ndl.go.jp/txt/111404219X00419890621/6"}]},{"word":"中曽根","rank":23,"count":1362,"lift":5.963853,"source_candidates":[{"date":"1989-02-17","speaker":"楢崎弥之助","count":16,"url":"https://kokkai.ndl.go.jp/txt/111405261X00319890217/310"},{"date":"1989-06-08","speaker":"野田哲","count":15,"url":"https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"},{"date":"1989-03-03","speaker":"佐藤敬治","count":12,"url":"https://kokkai.ndl.go.jp/txt/111405261X00819890303/18"}]},{"word":"自民党","rank":24,"count":3529,"lift":2.552111,"source_candidates":[{"date":"1989-10-13","speaker":"森清","count":24,"url":"https://kokkai.ndl.go.jp/txt/111605261X00319891013/37"},{"date":"1989-06-08","speaker":"野田哲","count":23,"url":"https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"},{"date":"1989-06-07","speaker":"土井たか子","count":20,"url":"https://kokkai.ndl.go.jp/txt/111405254X01819890607/3"}]},{"word":"宇野","rank":35,"count":597,"lift":15.3151,"source_candidates":[{"date":"1989-06-08","speaker":"野田哲","count":21,"url":"https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"},{"date":"1989-06-21","speaker":"山口鶴男","count":17,"url":"https://kokkai.ndl.go.jp/txt/111405254X02319890621/42"},{"date":"1989-06-08","speaker":"馬場昇","count":16,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"}]},{"word":"政治改革","rank":38,"count":1327,"lift":4.193745,"source_candidates":[{"date":"1989-05-18","speaker":"坂本春生","count":14,"url":"https://kokkai.ndl.go.jp/txt/111415262X00119890518/76"},{"date":"1989-06-08","speaker":"馬場昇","count":14,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"},{"date":"1989-06-07","speaker":"石田幸四郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/111405254X01819890607/9"}]},{"word":"リクルート事件","rank":41,"count":586,"lift":12.750392,"source_candidates":[{"date":"1989-06-07","speaker":"石田幸四郎","count":9,"url":"https://kokkai.ndl.go.jp/txt/111405254X01819890607/9"},{"date":"1989-06-08","speaker":"永末英一","count":9,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/3"},{"date":"1989-06-08","speaker":"野田哲","count":8,"url":"https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"}]},{"word":"参議院選挙","rank":52,"count":673,"lift":7.866966,"source_candidates":[{"date":"1989-11-08","speaker":"矢原秀男","count":8,"url":"https://kokkai.ndl.go.jp/txt/111615254X00619891108/23"},{"date":"1989-10-11","speaker":"伊藤茂","count":7,"url":"https://kokkai.ndl.go.jp/txt/111605261X00119891011/111"},{"date":"1989-12-11","speaker":"矢原秀男","count":7,"url":"https://kokkai.ndl.go.jp/txt/111615254X01119891211/8"}]},{"word":"けじめ","rank":67,"count":520,"lift":8.454241,"source_candidates":[{"date":"1989-06-08","speaker":"永末英一","count":11,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/3"},{"date":"1989-06-08","speaker":"野田哲","count":10,"url":"https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"},{"date":"1989-06-07","speaker":"土井たか子","count":9,"url":"https://kokkai.ndl.go.jp/txt/111405254X01819890607/3"}]},{"word":"政治資金規正法","rank":68,"count":713,"lift":5.301091,"source_candidates":[{"date":"1989-10-11","speaker":"市川雄一","count":6,"url":"https://kokkai.ndl.go.jp/txt/111605261X00119891011/364"},{"date":"1989-12-08","speaker":"伏木和雄","count":6,"url":"https://kokkai.ndl.go.jp/txt/111604219X00719891208/71"},{"date":"1989-06-12","speaker":"市川雄一","count":5,"url":"https://kokkai.ndl.go.jp/txt/111405261X01719890612/186"}]},{"word":"海部","rank":74,"count":658,"lift":5.53706,"source_candidates":[{"date":"1989-10-05","speaker":"安恒良一","count":13,"url":"https://kokkai.ndl.go.jp/txt/111615254X00319891005/4"},{"date":"1989-10-05","speaker":"金子満広","count":10,"url":"https://kokkai.ndl.go.jp/txt/111605254X00419891005/11"},{"date":"1989-10-06","speaker":"小笠原貞子","count":7,"url":"https://kokkai.ndl.go.jp/txt/111615254X00419891006/8"}]},{"word":"政治不信","rank":76,"count":463,"lift":8.822926,"source_candidates":[{"date":"1989-06-07","speaker":"村田敬次郎","count":7,"url":"https://kokkai.ndl.go.jp/txt/111405254X01819890607/6"},{"date":"1989-03-03","speaker":"佐藤敬治","count":5,"url":"https://kokkai.ndl.go.jp/txt/111405261X00819890303/40"},{"date":"1989-06-08","speaker":"馬場昇","count":5,"url":"https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"}]}],"sources":[{"label":"1989年2月18日の国会会議録","url":"https://kokkai.ndl.go.jp/simple/detail?minId=111405261X00419890218&spkNum=8"},{"label":"1989年2月15日の国会会議録","url":"https://kokkai.ndl.go.jp/simple/detail?minId=111415254X00519890215"}]},{"title":"土地と異常な地価上昇","body":"地価高騰を背景に土地基本法が制定された。土地取引や利用をどう適正化するかが政策課題となり、土地の公共性を踏まえた基本理念が示された。土地と地価の突出は、当時の資産価格上昇と政策対応を知る入口になる。","ranked_words":[{"word":"土地","rank":4,"count":9681,"lift":3.043299,"source_candidates":[{"date":"1989-11-22","speaker":"村沢牧","count":54,"url":"https://kokkai.ndl.go.jp/txt/111615254X00819891122/6"},{"date":"1989-11-15","speaker":"成田頼明","count":52,"url":"https://kokkai.ndl.go.jp/txt/111604855X00119891115/2"},{"date":"1989-12-07","speaker":"柿沼靖紀","count":44,"url":"https://kokkai.ndl.go.jp/txt/111614854X00719891207/11"}]},{"word":"地価","rank":15,"count":2240,"lift":5.959595,"source_candidates":[{"date":"1989-11-15","speaker":"田中啓一","count":28,"url":"https://kokkai.ndl.go.jp/txt/111604855X00119891115/6"},{"date":"1989-11-22","speaker":"村沢牧","count":27,"url":"https://kokkai.ndl.go.jp/txt/111615254X00819891122/6"},{"date":"1989-12-07","speaker":"池田恒男","count":23,"url":"https://kokkai.ndl.go.jp/txt/111614854X00719891207/44"}]},{"word":"土地基本法","rank":29,"count":933,"lift":9.046015,"source_candidates":[{"date":"1989-12-07","speaker":"横須賀博","count":10,"url":"https://kokkai.ndl.go.jp/txt/111614854X00719891207/7"},{"date":"1989-11-17","speaker":"中村茂","count":9,"url":"https://kokkai.ndl.go.jp/txt/111604854X00719891117/64"},{"date":"1989-06-15","speaker":"小谷輝二","count":8,"url":"https://kokkai.ndl.go.jp/txt/111405254X02119890615/30"}]},{"word":"宅地","rank":42,"count":1522,"lift":3.479042,"source_candidates":[{"date":"1989-12-07","speaker":"石原舜介","count":17,"url":"https://kokkai.ndl.go.jp/txt/111614854X00719891207/3"},{"date":"1989-11-16","speaker":"薮仲義彦","count":14,"url":"https://kokkai.ndl.go.jp/txt/111604854X00619891116/220"},{"date":"1989-12-05","speaker":"湯浅利夫","count":12,"url":"https://kokkai.ndl.go.jp/txt/111614720X00119891205/25"}]},{"word":"国土","rank":46,"count":2475,"lift":2.443443,"source_candidates":[{"date":"1989-06-16","speaker":"野中英二","count":16,"url":"https://kokkai.ndl.go.jp/txt/111414149X00319890616/7"},{"date":"1989-05-19","speaker":"内海英男","count":15,"url":"https://kokkai.ndl.go.jp/txt/111404149X00319890519/4"},{"date":"1989-11-02","speaker":"中村靖","count":13,"url":"https://kokkai.ndl.go.jp/txt/111604103X00219891102/4"}]},{"word":"投機的","rank":77,"count":448,"lift":9.310509,"source_candidates":[{"date":"1989-11-16","speaker":"薮仲義彦","count":5,"url":"https://kokkai.ndl.go.jp/txt/111604854X00619891116/224"},{"date":"1989-11-22","speaker":"土田正顕","count":5,"url":"https://kokkai.ndl.go.jp/txt/111604629X00419891122/34"},{"date":"1989-11-29","speaker":"藤原良一","count":5,"url":"https://kokkai.ndl.go.jp/txt/111614854X00419891129/88"}]}],"sources":[{"label":"国土交通省・土地基本法","url":"https://www.mlit.go.jp/common/001131337.pdf#page=1"}]},{"title":"生命の境界と医療","body":"脳死を人の死とするか、臓器移植をどのような条件で行うかについても、国会で制度的な検討が進んだ。12月には脳死・臓器移植調査会の設置に関する法案が審議された。経済や政治とは別に、生命倫理が新たな立法課題として浮上していた。","ranked_words":[{"word":"移植","rank":25,"count":1191,"lift":7.040952,"source_candidates":[{"date":"1989-11-28","speaker":"藤田茂","count":39,"url":"https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"},{"date":"1989-11-16","speaker":"西河内靖泰","count":35,"url":"https://kokkai.ndl.go.jp/txt/111604889X00219891116/4"},{"date":"1989-06-15","speaker":"中山太郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"}]},{"word":"脳死","rank":33,"count":1277,"lift":4.752965,"source_candidates":[{"date":"1989-11-16","speaker":"鎌田直司","count":42,"url":"https://kokkai.ndl.go.jp/txt/111604889X00219891116/6"},{"date":"1989-11-28","speaker":"高木健太郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/111614889X00319891128/120"},{"date":"1989-06-15","speaker":"中山太郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"}]},{"word":"臓器","rank":48,"count":854,"lift":5.991879,"source_candidates":[{"date":"1989-11-28","speaker":"藤田茂","count":27,"url":"https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"},{"date":"1989-06-15","speaker":"中山太郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"},{"date":"1989-11-21","speaker":"竹内黎一","count":21,"url":"https://kokkai.ndl.go.jp/txt/111614889X00219891121/3"}]},{"word":"臓器移植","rank":61,"count":617,"lift":7.286686,"source_candidates":[{"date":"1989-11-28","speaker":"藤田茂","count":24,"url":"https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"},{"date":"1989-06-15","speaker":"中山太郎","count":16,"url":"https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"},{"date":"1989-11-21","speaker":"竹内黎一","count":16,"url":"https://kokkai.ndl.go.jp/txt/111614889X00219891121/3"}]}],"sources":[{"label":"1989年12月1日の国会会議録","url":"https://kokkai.ndl.go.jp/simple/detail?minId=111615254X00919891201&spkNum=2"}]}],"remaining_review_words":[{"word":"平","rank":6,"count":2142,"lift":22.36142},{"word":"成元","rank":7,"count":2144,"lift":12.279324},{"word":"平成元","rank":8,"count":2140,"lift":10.704859},{"word":"仮処分","rank":10,"count":1336,"lift":27.348396},{"word":"年金","rank":13,"count":5138,"lift":2.793364},{"word":"改革","rank":14,"count":7375,"lift":2.253653},{"word":"社会科","rank":16,"count":990,"lift":29.616434},{"word":"運送","rank":18,"count":1957,"lift":5.620646},{"word":"NTT","rank":21,"count":1800,"lift":4.959918},{"word":"高齢化社会","rank":26,"count":1309,"lift":5.863361},{"word":"森林","rank":27,"count":2192,"lift":3.430036},{"word":"高齢化","rank":28,"count":2019,"lift":3.628573},{"word":"宇宙","rank":30,"count":1535,"lift":4.510576},{"word":"古里","rank":31,"count":903,"lift":8.19549},{"word":"パチンコ","rank":36,"count":624,"lift":13.590015},{"word":"難民","rank":39,"count":1262,"lift":4.306481},{"word":"基本法","rank":40,"count":2062,"lift":2.831362},{"word":"審訊","rank":43,"count":454,"lift":22.267449},{"word":"余暇","rank":44,"count":556,"lift":13.621928},{"word":"厚生年金","rank":45,"count":1309,"lift":3.935136},{"word":"保全","rank":47,"count":2257,"lift":2.567414},{"word":"公民","rank":49,"count":450,"lift":18.966429},{"word":"口頭弁論","rank":50,"count":418,"lift":21.112367},{"word":"不信","rank":51,"count":925,"lift":5.101547},{"word":"定着","rank":53,"count":1215,"lift":3.811874},{"word":"スーパーコンピューター","rank":54,"count":469,"lift":13.843791},{"word":"宇宙基地","rank":55,"count":472,"lift":13.602558},{"word":"衛星","rank":56,"count":1214,"lift":3.623533},{"word":"サラリーマン","rank":57,"count":801,"lift":5.544539},{"word":"プリペイドカード","rank":58,"count":447,"lift":13.747246},{"word":"支給開始年齢","rank":59,"count":552,"lift":8.811589},{"word":"野党","rank":60,"count":1562,"lift":2.85397},{"word":"古里創生","rank":63,"count":534,"lift":8.787869},{"word":"不公平","rank":65,"count":969,"lift":3.982083},{"word":"東欧","rank":66,"count":443,"lift":11.539558},{"word":"国際化","rank":69,"count":852,"lift":4.33203},{"word":"放送","rank":70,"count":2892,"lift":1.964397},{"word":"公約","rank":71,"count":917,"lift":4.016182},{"word":"一元化","rank":72,"count":957,"lift":3.818041},{"word":"年寄り","rank":73,"count":765,"lift":4.658929},{"word":"JR","rank":75,"count":1147,"lift":3.208704},{"word":"運送事業者","rank":79,"count":384,"lift":11.763987},{"word":"ソ連","rank":80,"count":1951,"lift":2.21004},{"word":"鉄道共済","rank":81,"count":409,"lift":9.914433},{"word":"カード","rank":83,"count":741,"lift":4.288496},{"word":"平成元年","rank":84,"count":699,"lift":4.547242},{"word":"便乗","rank":85,"count":539,"lift":6.148978},{"word":"荷主","rank":86,"count":549,"lift":5.987212},{"word":"合意","rank":87,"count":2626,"lift":1.917105},{"word":"公平","rank":88,"count":1559,"lift":2.421362},{"word":"地球","rank":89,"count":1249,"lift":2.760659},{"word":"元年","rank":90,"count":766,"lift":4.034327},{"word":"地理","rank":91,"count":344,"lift":12.351982},{"word":"売り上げ","rank":92,"count":862,"lift":3.567511},{"word":"トラック","rank":93,"count":969,"lift":3.211243},{"word":"稲作","rank":94,"count":520,"lift":6.017494},{"word":"構造","rank":95,"count":3105,"lift":1.772301},{"word":"劇場","rank":96,"count":421,"lift":8.022455},{"word":"衛星放送","rank":97,"count":466,"lift":6.856675},{"word":"福祉","rank":98,"count":3201,"lift":1.74383},{"word":"補助率","rank":99,"count":802,"lift":3.621999},{"word":"自由化","rank":100,"count":1621,"lift":2.275571}],"method_note":"特徴語上位100語を確認し、歴史的背景を確認できる語群をテーマに整理した。順位・回数はv6集計値。関連語の回数は重複し得る。発言の賛否や因果関係を示すものではない。未使用語はランキングに残る。代表発言は検索・確認の入口であり、全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":38,"remaining":62}}
+{
+  "year": 1989,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "平成元年、消費税と政治不信、土地神話",
+  "summary": "消費税が特徴語1位。新しい年号の下で税制への反発と政権の動揺が続き、土地、年金、脳死と臓器移植の制度が問われた。",
+  "period": {
+    "from": "1989-01-01",
+    "until": "1989-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "消費税3％の開始と廃止法案",
+      "body": "平成元年4月1日、前年の税制改革で成立した消費税が施行された。従来の物品税などが廃止・再編され、広い商品・サービスの消費に3％の税がかかる制度となった。価格への転嫁、非課税取引の区分、便乗値上げなど、立法段階の議論が具体的な家計や商店の問題へ変わった。\n\n野党は税負担の逆進性などを批判し、7月の参議院選挙で自民党が過半数を失った後、9月に消費税廃止法案を提出した。参議院で可決されたものの、12月に衆議院では審議未了となった。導入した新税を維持するのか、代替財源を確保して廃止するのかという争点は、翌年に持ち越された。",
+      "ranked_words": [
+        {
+          "word": "消費税",
+          "rank": 1,
+          "count": 12831,
+          "lift": 15.803027,
+          "source_candidates": [
+            {
+              "date": "1989-11-08",
+              "speaker": "及川一夫",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/16"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "久保亘",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "峯山昭範",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"
+            }
+          ]
+        },
+        {
+          "word": "税制",
+          "rank": 2,
+          "count": 7527,
+          "lift": 6.01123,
+          "source_candidates": [
+            {
+              "date": "1989-11-08",
+              "speaker": "大鷹淑子",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/9"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "久保亘",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "峯山昭範",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"
+            }
+          ]
+        },
+        {
+          "word": "税制改革",
+          "rank": 5,
+          "count": 2567,
+          "lift": 18.386727,
+          "source_candidates": [
+            {
+              "date": "1989-12-06",
+              "speaker": "土井隆史",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01419891206/80"
+            },
+            {
+              "date": "1989-10-13",
+              "speaker": "村山達雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"
+            },
+            {
+              "date": "1989-10-12",
+              "speaker": "米沢隆",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00219891012/52"
+            }
+          ]
+        },
+        {
+          "word": "平成元",
+          "rank": 8,
+          "count": 2140,
+          "lift": 10.704859,
+          "source_candidates": [
+            {
+              "date": "1989-05-25",
+              "speaker": "三谷浩",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111404199X00319890525/18"
+            },
+            {
+              "date": "1989-02-10",
+              "speaker": "村山達雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00319890210/8"
+            },
+            {
+              "date": "1989-02-10",
+              "speaker": "村山達雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X00319890210/22"
+            }
+          ]
+        },
+        {
+          "word": "課税",
+          "rank": 9,
+          "count": 4938,
+          "lift": 3.527626,
+          "source_candidates": [
+            {
+              "date": "1989-12-05",
+              "speaker": "粕谷晴江",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"
+            },
+            {
+              "date": "1989-12-06",
+              "speaker": "古岡勝",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01419891206/6"
+            },
+            {
+              "date": "1989-10-13",
+              "speaker": "村山達雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00319891013/2"
+            }
+          ]
+        },
+        {
+          "word": "転嫁",
+          "rank": 12,
+          "count": 2175,
+          "lift": 8.522682,
+          "source_candidates": [
+            {
+              "date": "1989-03-01",
+              "speaker": "井上隆司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111405262X00119890301/61"
+            },
+            {
+              "date": "1989-03-02",
+              "speaker": "富岡幸雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111405262X00219890302/40"
+            },
+            {
+              "date": "1989-02-15",
+              "speaker": "尾崎護",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111404629X00219890215/42"
+            }
+          ]
+        },
+        {
+          "word": "改革",
+          "rank": 14,
+          "count": 7375,
+          "lift": 2.253653,
+          "source_candidates": [
+            {
+              "date": "1989-11-08",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/7"
+            },
+            {
+              "date": "1989-11-10",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X00219891110/2"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"
+            }
+          ]
+        },
+        {
+          "word": "物品税",
+          "rank": 19,
+          "count": 1402,
+          "lift": 8.072918,
+          "source_candidates": [
+            {
+              "date": "1989-12-05",
+              "speaker": "粕谷晴江",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"
+            },
+            {
+              "date": "1989-12-06",
+              "speaker": "古岡勝",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01419891206/6"
+            },
+            {
+              "date": "1989-11-15",
+              "speaker": "安恒良一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X00419891115/47"
+            }
+          ]
+        },
+        {
+          "word": "廃止",
+          "rank": 20,
+          "count": 3863,
+          "lift": 2.790739,
+          "source_candidates": [
+            {
+              "date": "1989-12-12",
+              "speaker": "久保亘",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "峯山昭範",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111604585X00219891212/2"
+            },
+            {
+              "date": "1989-11-08",
+              "speaker": "久保亘",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/7"
+            }
+          ]
+        },
+        {
+          "word": "非課税",
+          "rank": 34,
+          "count": 1180,
+          "lift": 5.184436,
+          "source_candidates": [
+            {
+              "date": "1989-12-06",
+              "speaker": "大島隆夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01419891206/89"
+            },
+            {
+              "date": "1989-12-05",
+              "speaker": "富岡幸雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111614588X00119891205/57"
+            },
+            {
+              "date": "1989-12-11",
+              "speaker": "井上吉夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01719891211/18"
+            }
+          ]
+        },
+        {
+          "word": "代替財源",
+          "rank": 37,
+          "count": 605,
+          "lift": 13.823434,
+          "source_candidates": [
+            {
+              "date": "1989-12-12",
+              "speaker": "野中広務",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/15"
+            },
+            {
+              "date": "1989-10-05",
+              "speaker": "大島友治",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00319891005/7"
+            },
+            {
+              "date": "1989-11-15",
+              "speaker": "安恒良一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X00419891115/36"
+            }
+          ]
+        },
+        {
+          "word": "参議院選挙",
+          "rank": 52,
+          "count": 673,
+          "lift": 7.866966,
+          "source_candidates": [
+            {
+              "date": "1989-11-08",
+              "speaker": "矢原秀男",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/23"
+            },
+            {
+              "date": "1989-10-11",
+              "speaker": "伊藤茂",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00119891011/111"
+            },
+            {
+              "date": "1989-12-11",
+              "speaker": "矢原秀男",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X01119891211/8"
+            }
+          ]
+        },
+        {
+          "word": "消費税廃止",
+          "rank": 62,
+          "count": 709,
+          "lift": 5.978963,
+          "source_candidates": [
+            {
+              "date": "1989-12-11",
+              "speaker": "高井和伸",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X01119891211/12"
+            },
+            {
+              "date": "1989-11-08",
+              "speaker": "近藤忠孝",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/29"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "松本善明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/41"
+            }
+          ]
+        },
+        {
+          "word": "逆進",
+          "rank": 64,
+          "count": 521,
+          "lift": 8.967694,
+          "source_candidates": [
+            {
+              "date": "1989-03-29",
+              "speaker": "本岡昭次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111414629X00519890329/134"
+            },
+            {
+              "date": "1989-12-05",
+              "speaker": "粕谷晴江",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111614588X00119891205/61"
+            },
+            {
+              "date": "1989-05-10",
+              "speaker": "村山達雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111415261X00619890510/134"
+            }
+          ]
+        },
+        {
+          "word": "便乗値上げ",
+          "rank": 78,
+          "count": 505,
+          "lift": 7.323025,
+          "source_candidates": [
+            {
+              "date": "1989-04-05",
+              "speaker": "勝村坦郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111414629X00619890405/256"
+            },
+            {
+              "date": "1989-02-27",
+              "speaker": "青山丘",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405261X00619890227/261"
+            },
+            {
+              "date": "1989-03-03",
+              "speaker": "愛野興一郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00619890303/51"
+            }
+          ]
+        },
+        {
+          "word": "平成元年",
+          "rank": 84,
+          "count": 699,
+          "lift": 4.547242,
+          "source_candidates": [
+            {
+              "date": "1989-06-16",
+              "speaker": "小泉純一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111414410X00319890616/196"
+            },
+            {
+              "date": "1989-05-25",
+              "speaker": "小泉純一郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111404410X00519890525/2"
+            },
+            {
+              "date": "1989-07-01",
+              "speaker": "串原義直",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111405007X01119890701/261"
+            }
+          ]
+        },
+        {
+          "word": "便乗",
+          "rank": 85,
+          "count": 539,
+          "lift": 6.148978,
+          "source_candidates": [
+            {
+              "date": "1989-04-05",
+              "speaker": "勝村坦郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111414629X00619890405/256"
+            },
+            {
+              "date": "1989-05-17",
+              "speaker": "勝村坦郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111415261X01119890517/315"
+            },
+            {
+              "date": "1989-02-27",
+              "speaker": "青山丘",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405261X00619890227/261"
+            }
+          ]
+        },
+        {
+          "word": "元年",
+          "rank": 90,
+          "count": 766,
+          "lift": 4.034327,
+          "source_candidates": [
+            {
+              "date": "1989-06-16",
+              "speaker": "小泉純一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111414410X00319890616/196"
+            },
+            {
+              "date": "1989-05-25",
+              "speaker": "小泉純一郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111404410X00519890525/2"
+            },
+            {
+              "date": "1989-07-01",
+              "speaker": "串原義直",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111405007X01119890701/261"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・平成元年度から平成12年度の税制改正",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/h1-12/4_1_4.pdf#page=4",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「消費税」の代表発言候補（1989-11-08 及川一夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「税制」の代表発言候補（1989-11-08 大鷹淑子）",
+          "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/9",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "三人の首相と、政治改革への道",
+      "body": "前年から続くリクルート事件で政権への政治不信が強まり、竹下登首相は退陣した。2月15日の参議院本会議では、竹下は未公開株の譲渡一般を経済行為としたうえで、個々の取引の意図について答えることは困難だと述べた。政治家の説明と国民が知りたいことの隔たりが浮かび上がる。\n\n6月に宇野宗佑内閣が発足したが、参院選での自民党の敗北を受けて退陣。8月には海部俊樹が首相となった。政治資金規正法の見直しや政治改革を求める声が強まった。特徴語に三人の首相の姓がそろって現れるのは、昭和から平成へと改元された年の政治の不安定さを物語っている。",
+      "ranked_words": [
+        {
+          "word": "リクルート",
+          "rank": 3,
+          "count": 2916,
+          "lift": 21.248185,
+          "source_candidates": [
+            {
+              "date": "1989-02-14",
+              "speaker": "小山一平",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X00419890214/2"
+            },
+            {
+              "date": "1989-02-14",
+              "speaker": "小川国彦",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00519890214/6"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "永末英一",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01919890608/3"
+            }
+          ]
+        },
+        {
+          "word": "竹下",
+          "rank": 11,
+          "count": 1629,
+          "lift": 15.905761,
+          "source_candidates": [
+            {
+              "date": "1989-02-14",
+              "speaker": "小川国彦",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00519890214/6"
+            },
+            {
+              "date": "1989-02-13",
+              "speaker": "渡辺美智雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00419890213/6"
+            },
+            {
+              "date": "1989-02-14",
+              "speaker": "小山一平",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X00419890214/2"
+            }
+          ]
+        },
+        {
+          "word": "改革",
+          "rank": 14,
+          "count": 7375,
+          "lift": 2.253653,
+          "source_candidates": [
+            {
+              "date": "1989-11-08",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/7"
+            },
+            {
+              "date": "1989-11-10",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X00219891110/2"
+            },
+            {
+              "date": "1989-12-12",
+              "speaker": "久保亘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/8"
+            }
+          ]
+        },
+        {
+          "word": "政治資金",
+          "rank": 22,
+          "count": 1615,
+          "lift": 4.961814,
+          "source_candidates": [
+            {
+              "date": "1989-12-08",
+              "speaker": "山花貞夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/111604219X00719891208/4"
+            },
+            {
+              "date": "1989-12-05",
+              "speaker": "小林與三次",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111604219X00619891205/2"
+            },
+            {
+              "date": "1989-06-21",
+              "speaker": "塩崎潤",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111404219X00419890621/6"
+            }
+          ]
+        },
+        {
+          "word": "自民党",
+          "rank": 24,
+          "count": 3529,
+          "lift": 2.552111,
+          "source_candidates": [
+            {
+              "date": "1989-10-13",
+              "speaker": "森清",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00319891013/37"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "野田哲",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"
+            },
+            {
+              "date": "1989-06-07",
+              "speaker": "土井たか子",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01819890607/3"
+            }
+          ]
+        },
+        {
+          "word": "宇野",
+          "rank": 35,
+          "count": 597,
+          "lift": 15.3151,
+          "source_candidates": [
+            {
+              "date": "1989-06-08",
+              "speaker": "野田哲",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"
+            },
+            {
+              "date": "1989-06-21",
+              "speaker": "山口鶴男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X02319890621/42"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "馬場昇",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"
+            }
+          ]
+        },
+        {
+          "word": "政治改革",
+          "rank": 38,
+          "count": 1327,
+          "lift": 4.193745,
+          "source_candidates": [
+            {
+              "date": "1989-05-18",
+              "speaker": "坂本春生",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111415262X00119890518/76"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "馬場昇",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"
+            },
+            {
+              "date": "1989-06-07",
+              "speaker": "石田幸四郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01819890607/9"
+            }
+          ]
+        },
+        {
+          "word": "リクルート事件",
+          "rank": 41,
+          "count": 586,
+          "lift": 12.750392,
+          "source_candidates": [
+            {
+              "date": "1989-06-07",
+              "speaker": "石田幸四郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01819890607/9"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "永末英一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01919890608/3"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "野田哲",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111415254X01319890608/9"
+            }
+          ]
+        },
+        {
+          "word": "不信",
+          "rank": 51,
+          "count": 925,
+          "lift": 5.101547,
+          "source_candidates": [
+            {
+              "date": "1989-10-06",
+              "speaker": "山本正和",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00419891006/28"
+            },
+            {
+              "date": "1989-06-07",
+              "speaker": "村田敬次郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01819890607/6"
+            },
+            {
+              "date": "1989-10-05",
+              "speaker": "大島友治",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00319891005/7"
+            }
+          ]
+        },
+        {
+          "word": "政治資金規正法",
+          "rank": 68,
+          "count": 713,
+          "lift": 5.301091,
+          "source_candidates": [
+            {
+              "date": "1989-10-11",
+              "speaker": "市川雄一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00119891011/364"
+            },
+            {
+              "date": "1989-12-08",
+              "speaker": "伏木和雄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111604219X00719891208/71"
+            },
+            {
+              "date": "1989-06-12",
+              "speaker": "市川雄一",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405261X01719890612/186"
+            }
+          ]
+        },
+        {
+          "word": "海部",
+          "rank": 74,
+          "count": 658,
+          "lift": 5.53706,
+          "source_candidates": [
+            {
+              "date": "1989-10-05",
+              "speaker": "安恒良一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00319891005/4"
+            },
+            {
+              "date": "1989-10-05",
+              "speaker": "金子満広",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X00419891005/11"
+            },
+            {
+              "date": "1989-10-06",
+              "speaker": "小笠原貞子",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00419891006/8"
+            }
+          ]
+        },
+        {
+          "word": "政治不信",
+          "rank": 76,
+          "count": 463,
+          "lift": 8.822926,
+          "source_candidates": [
+            {
+              "date": "1989-06-07",
+              "speaker": "村田敬次郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01819890607/6"
+            },
+            {
+              "date": "1989-03-03",
+              "speaker": "佐藤敬治",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405261X00819890303/40"
+            },
+            {
+              "date": "1989-06-08",
+              "speaker": "馬場昇",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X01919890608/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "竹下登答弁・参議院本会議（1989年2月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=111415254X00519890215",
+          "kind": "related_record"
+        },
+        {
+          "label": "首相官邸・歴代内閣",
+          "url": "https://www.kantei.go.jp/jp/rekidainaikaku/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「リクルート」の代表発言候補（1989-02-14 小山一平）",
+          "url": "https://kokkai.ndl.go.jp/txt/111415254X00419890214/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「竹下」の代表発言候補（1989-02-14 小川国彦）",
+          "url": "https://kokkai.ndl.go.jp/txt/111405254X00519890214/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "土地基本法、土地は誰のためのものか",
+      "body": "大都市の地価上昇が続き、住宅取得が困難になる一方、土地を保有していれば値上がり益を得られるという期待が投機的な取引を促していた。土地は個人の財産であると同時に、誰もが生活し、事業を営む基盤でもある。\n\n12月に土地基本法が成立し、公共の福祉に配慮した土地の利用、投機的取引の抑制、適正な負担などの基本理念が定められた。宅地の供給、都市機能の分散、国土利用など個別政策をまとめる土台である。土地関連語が税や事件と並ぶ上位に現れるのは、好景気の裏側で資産格差と住まいの問題が深刻化していたからだ。",
+      "ranked_words": [
+        {
+          "word": "土地",
+          "rank": 4,
+          "count": 9681,
+          "lift": 3.043299,
+          "source_candidates": [
+            {
+              "date": "1989-11-22",
+              "speaker": "村沢牧",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00819891122/6"
+            },
+            {
+              "date": "1989-11-15",
+              "speaker": "成田頼明",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/111604855X00119891115/2"
+            },
+            {
+              "date": "1989-12-07",
+              "speaker": "柿沼靖紀",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00719891207/11"
+            }
+          ]
+        },
+        {
+          "word": "地価",
+          "rank": 15,
+          "count": 2240,
+          "lift": 5.959595,
+          "source_candidates": [
+            {
+              "date": "1989-11-15",
+              "speaker": "田中啓一",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/111604855X00119891115/6"
+            },
+            {
+              "date": "1989-11-22",
+              "speaker": "村沢牧",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00819891122/6"
+            },
+            {
+              "date": "1989-12-07",
+              "speaker": "池田恒男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00719891207/44"
+            }
+          ]
+        },
+        {
+          "word": "土地基本法",
+          "rank": 29,
+          "count": 933,
+          "lift": 9.046015,
+          "source_candidates": [
+            {
+              "date": "1989-12-07",
+              "speaker": "横須賀博",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00719891207/7"
+            },
+            {
+              "date": "1989-11-17",
+              "speaker": "中村茂",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111604854X00719891117/64"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "小谷輝二",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X02119890615/30"
+            }
+          ]
+        },
+        {
+          "word": "基本法",
+          "rank": 40,
+          "count": 2062,
+          "lift": 2.831362,
+          "source_candidates": [
+            {
+              "date": "1989-11-15",
+              "speaker": "成田頼明",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111604855X00119891115/2"
+            },
+            {
+              "date": "1989-12-07",
+              "speaker": "柿沼靖紀",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00719891207/11"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "小野信一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X02119890615/26"
+            }
+          ]
+        },
+        {
+          "word": "宅地",
+          "rank": 42,
+          "count": 1522,
+          "lift": 3.479042,
+          "source_candidates": [
+            {
+              "date": "1989-12-07",
+              "speaker": "石原舜介",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00719891207/3"
+            },
+            {
+              "date": "1989-11-16",
+              "speaker": "薮仲義彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111604854X00619891116/220"
+            },
+            {
+              "date": "1989-12-05",
+              "speaker": "湯浅利夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111614720X00119891205/25"
+            }
+          ]
+        },
+        {
+          "word": "投機的",
+          "rank": 77,
+          "count": 448,
+          "lift": 9.310509,
+          "source_candidates": [
+            {
+              "date": "1989-11-16",
+              "speaker": "薮仲義彦",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111604854X00619891116/224"
+            },
+            {
+              "date": "1989-11-22",
+              "speaker": "土田正顕",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111604629X00419891122/34"
+            },
+            {
+              "date": "1989-11-29",
+              "speaker": "藤原良一",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111614854X00419891129/88"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・土地政策の変遷と役割",
+          "url": "https://www.mlit.go.jp/common/001131337.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「土地」の代表発言候補（1989-11-22 村沢牧）",
+          "url": "https://kokkai.ndl.go.jp/txt/111615254X00819891122/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「地価」の代表発言候補（1989-11-15 田中啓一）",
+          "url": "https://kokkai.ndl.go.jp/txt/111604855X00119891115/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "年金の支給年齢と高齢社会",
+      "body": "平均寿命の伸びと高齢化が進み、現役世代の保険料で高齢世代の生活を支える年金制度の持続性が問題となった。政府は厚生年金の特別支給部分の支給開始年齢を60歳から65歳へ段階的に引き上げようとしたが、国会審議でこの規定は削除された。定年後の生活を何で支えるかが、なお議論されることになった。\n\n一方、物価変動を年金額に反映する仕組みの改善、学生の国民年金への強制加入、自営業者向け国民年金基金の創設などが決まった。高齢者の生活保障と働く世代の負担の両方をどう設計するかが、福祉をめぐる大きな課題だった。",
+      "ranked_words": [
+        {
+          "word": "年金",
+          "rank": 13,
+          "count": 5138,
+          "lift": 2.793364,
+          "source_candidates": [
+            {
+              "date": "1989-11-27",
+              "speaker": "庭田範秋",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/111604423X00119891127/4"
+            },
+            {
+              "date": "1989-11-09",
+              "speaker": "吉井光照",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X00819891109/23"
+            },
+            {
+              "date": "1989-12-08",
+              "speaker": "今岡秀蔵",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/111614410X00719891208/5"
+            }
+          ]
+        },
+        {
+          "word": "高齢化",
+          "rank": 28,
+          "count": 2019,
+          "lift": 3.628573,
+          "source_candidates": [
+            {
+              "date": "1989-12-12",
+              "speaker": "坂口力",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/29"
+            },
+            {
+              "date": "1989-12-07",
+              "speaker": "小野清子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/111614587X01519891207/46"
+            },
+            {
+              "date": "1989-03-01",
+              "speaker": "吉田忠雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111405262X00119890301/65"
+            }
+          ]
+        },
+        {
+          "word": "厚生年金",
+          "rank": 45,
+          "count": 1309,
+          "lift": 3.935136,
+          "source_candidates": [
+            {
+              "date": "1989-12-05",
+              "speaker": "松本省藏",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00419891205/108"
+            },
+            {
+              "date": "1989-11-27",
+              "speaker": "橋本司郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111604423X00119891127/60"
+            },
+            {
+              "date": "1989-10-19",
+              "speaker": "野呂昭彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111605261X00719891019/54"
+            }
+          ]
+        },
+        {
+          "word": "支給開始年齢",
+          "rank": 59,
+          "count": 552,
+          "lift": 8.811589,
+          "source_candidates": [
+            {
+              "date": "1989-11-29",
+              "speaker": "塩飽二郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111605007X00419891129/84"
+            },
+            {
+              "date": "1989-12-08",
+              "speaker": "庭田範秋",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111614410X00719891208/3"
+            },
+            {
+              "date": "1989-11-27",
+              "speaker": "山崎泰彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111604423X00119891127/58"
+            }
+          ]
+        },
+        {
+          "word": "福祉",
+          "rank": 98,
+          "count": 3201,
+          "lift": 1.74383,
+          "source_candidates": [
+            {
+              "date": "1989-11-15",
+              "speaker": "岩田規久男",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111604855X00119891115/78"
+            },
+            {
+              "date": "1989-02-13",
+              "speaker": "竹下登",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111405254X00419890213/10"
+            },
+            {
+              "date": "1989-03-02",
+              "speaker": "橋本司郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111405262X00219890302/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・公的年金制度の歴史",
+          "url": "https://www.mhlw.go.jp/content/12500000/000955291.pdf#page=9",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「年金」の代表発言候補（1989-11-27 庭田範秋）",
+          "url": "https://kokkai.ndl.go.jp/txt/111604423X00119891127/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「高齢化」の代表発言候補（1989-12-12 坂口力）",
+          "url": "https://kokkai.ndl.go.jp/txt/111605254X01319891212/29",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "脳死と臓器移植、生命の終わりをどう決めるか",
+      "body": "医療の進歩により、脳の機能が失われても人工呼吸器などで心臓の動きを維持できる状況が生まれた。脳死を人の死として認めるかは、臓器移植を待つ患者にとっても、家族や医療者にとっても重大な問題だった。\n\n11月28日の参議院内閣委員会では医師、弁護士、患者会代表らの意見を聴取し、12月1日に臨時脳死及び臓器移植調査会設置法が成立した。移植の可能性を広げる医学的な期待と、人の死の判定や本人・家族の意思を守る倫理的問題が交差した。法律による整理には、さらに年月が必要だった。",
+      "ranked_words": [
+        {
+          "word": "移植",
+          "rank": 25,
+          "count": 1191,
+          "lift": 7.040952,
+          "source_candidates": [
+            {
+              "date": "1989-11-28",
+              "speaker": "藤田茂",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"
+            },
+            {
+              "date": "1989-11-16",
+              "speaker": "西河内靖泰",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/111604889X00219891116/4"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "中山太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"
+            }
+          ]
+        },
+        {
+          "word": "脳死",
+          "rank": 33,
+          "count": 1277,
+          "lift": 4.752965,
+          "source_candidates": [
+            {
+              "date": "1989-11-16",
+              "speaker": "鎌田直司",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/111604889X00219891116/6"
+            },
+            {
+              "date": "1989-11-28",
+              "speaker": "高木健太郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00319891128/120"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "中山太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"
+            }
+          ]
+        },
+        {
+          "word": "臓器",
+          "rank": 48,
+          "count": 854,
+          "lift": 5.991879,
+          "source_candidates": [
+            {
+              "date": "1989-11-28",
+              "speaker": "藤田茂",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "中山太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"
+            },
+            {
+              "date": "1989-11-21",
+              "speaker": "竹内黎一",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00219891121/3"
+            }
+          ]
+        },
+        {
+          "word": "臓器移植",
+          "rank": 61,
+          "count": 617,
+          "lift": 7.286686,
+          "source_candidates": [
+            {
+              "date": "1989-11-28",
+              "speaker": "藤田茂",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00319891128/10"
+            },
+            {
+              "date": "1989-06-15",
+              "speaker": "中山太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111404889X00719890615/2"
+            },
+            {
+              "date": "1989-11-21",
+              "speaker": "竹内黎一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111614889X00219891121/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院内閣委員会（1989年11月28日）",
+          "url": "https://songenshi-kyokai.or.jp/honbu/wp-content/uploads/2021/08/116_1989.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・参議院内閣委員会（1989年11月28日）",
+          "url": "https://kokkai.ndl.go.jp/simple/dispPDF?minId=111614889X00319891128#page=2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「移植」の代表発言候補（1989-11-28 藤田茂）",
+          "url": "https://kokkai.ndl.go.jp/txt/111614889X00319891128/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「脳死」の代表発言候補（1989-11-16 鎌田直司）",
+          "url": "https://kokkai.ndl.go.jp/txt/111604889X00219891116/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "平",
+      "rank": 6,
+      "count": 2142,
+      "lift": 22.36142,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成元",
+      "rank": 7,
+      "count": 2144,
+      "lift": 12.279324,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "仮処分",
+      "rank": 10,
+      "count": 1336,
+      "lift": 27.348396,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会科",
+      "rank": 16,
+      "count": 990,
+      "lift": 29.616434,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "間接税",
+      "rank": 17,
+      "count": 1622,
+      "lift": 7.963917,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運送",
+      "rank": 18,
+      "count": 1957,
+      "lift": 5.620646,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NTT",
+      "rank": 21,
+      "count": 1800,
+      "lift": 4.959918,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中曽根",
+      "rank": 23,
+      "count": 1362,
+      "lift": 5.963853,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高齢化社会",
+      "rank": 26,
+      "count": 1309,
+      "lift": 5.863361,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "森林",
+      "rank": 27,
+      "count": 2192,
+      "lift": 3.430036,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宇宙",
+      "rank": 30,
+      "count": 1535,
+      "lift": 4.510576,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "古里",
+      "rank": 31,
+      "count": 903,
+      "lift": 8.19549,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費税導入",
+      "rank": 32,
+      "count": 612,
+      "lift": 15.66893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "パチンコ",
+      "rank": 36,
+      "count": 624,
+      "lift": 13.590015,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "難民",
+      "rank": 39,
+      "count": 1262,
+      "lift": 4.306481,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "審訊",
+      "rank": 43,
+      "count": 454,
+      "lift": 22.267449,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "余暇",
+      "rank": 44,
+      "count": 556,
+      "lift": 13.621928,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国土",
+      "rank": 46,
+      "count": 2475,
+      "lift": 2.443443,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保全",
+      "rank": 47,
+      "count": 2257,
+      "lift": 2.567414,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公民",
+      "rank": 49,
+      "count": 450,
+      "lift": 18.966429,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "口頭弁論",
+      "rank": 50,
+      "count": 418,
+      "lift": 21.112367,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定着",
+      "rank": 53,
+      "count": 1215,
+      "lift": 3.811874,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スーパーコンピューター",
+      "rank": 54,
+      "count": 469,
+      "lift": 13.843791,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宇宙基地",
+      "rank": 55,
+      "count": 472,
+      "lift": 13.602558,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "衛星",
+      "rank": 56,
+      "count": 1214,
+      "lift": 3.623533,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サラリーマン",
+      "rank": 57,
+      "count": 801,
+      "lift": 5.544539,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "プリペイドカード",
+      "rank": 58,
+      "count": 447,
+      "lift": 13.747246,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "野党",
+      "rank": 60,
+      "count": 1562,
+      "lift": 2.85397,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "古里創生",
+      "rank": 63,
+      "count": 534,
+      "lift": 8.787869,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "不公平",
+      "rank": 65,
+      "count": 969,
+      "lift": 3.982083,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "東欧",
+      "rank": 66,
+      "count": 443,
+      "lift": 11.539558,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "けじめ",
+      "rank": 67,
+      "count": 520,
+      "lift": 8.454241,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際化",
+      "rank": 69,
+      "count": 852,
+      "lift": 4.33203,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放送",
+      "rank": 70,
+      "count": 2892,
+      "lift": 1.964397,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公約",
+      "rank": 71,
+      "count": 917,
+      "lift": 4.016182,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "一元化",
+      "rank": 72,
+      "count": 957,
+      "lift": 3.818041,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年寄り",
+      "rank": 73,
+      "count": 765,
+      "lift": 4.658929,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "JR",
+      "rank": 75,
+      "count": 1147,
+      "lift": 3.208704,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運送事業者",
+      "rank": 79,
+      "count": 384,
+      "lift": 11.763987,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 80,
+      "count": 1951,
+      "lift": 2.21004,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄道共済",
+      "rank": 81,
+      "count": 409,
+      "lift": 9.914433,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税率",
+      "rank": 82,
+      "count": 1765,
+      "lift": 2.30273,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "カード",
+      "rank": 83,
+      "count": 741,
+      "lift": 4.288496,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "荷主",
+      "rank": 86,
+      "count": 549,
+      "lift": 5.987212,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合意",
+      "rank": 87,
+      "count": 2626,
+      "lift": 1.917105,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公平",
+      "rank": 88,
+      "count": 1559,
+      "lift": 2.421362,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球",
+      "rank": 89,
+      "count": 1249,
+      "lift": 2.760659,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地理",
+      "rank": 91,
+      "count": 344,
+      "lift": 12.351982,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売り上げ",
+      "rank": 92,
+      "count": 862,
+      "lift": 3.567511,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トラック",
+      "rank": 93,
+      "count": 969,
+      "lift": 3.211243,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "稲作",
+      "rank": 94,
+      "count": 520,
+      "lift": 6.017494,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "構造",
+      "rank": 95,
+      "count": 3105,
+      "lift": 1.772301,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "劇場",
+      "rank": 96,
+      "count": 421,
+      "lift": 8.022455,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "衛星放送",
+      "rank": 97,
+      "count": 466,
+      "lift": 6.856675,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補助率",
+      "rank": 99,
+      "count": 802,
+      "lift": 3.621999,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自由化",
+      "rank": 100,
+      "count": 1621,
+      "lift": 2.275571,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 44,
+    "remaining": 56
+  }
+}

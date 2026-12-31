@@ -1,1 +1,1852 @@
-{"year":1988,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"消費税法成立とリクルート事件","summary":"リクルート・税制・竹下・税制改革が上位。平成の直前に政治と制度の転換が進んだ。","period":{"from":"1988-01-01","until":"1988-12-31"},"source_rank_count":100,"themes":[{"title":"税制改革と消費税","body":"消費税法が成立し、翌1989年4月から税率3％で施行されることになった。負担の公平性や価格転嫁などが重要な論点だった。","ranked_words":[{"word":"税制","rank":2,"count":9775,"lift":5.145115,"source_candidates":[{"date":"1988-11-21","speaker":"福間知之","count":57,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"},{"date":"1988-09-14","speaker":"中村正三郎","count":38,"url":"https://kokkai.ndl.go.jp/txt/111304585X00219880914/79"},{"date":"1988-11-08","speaker":"本間正明","count":33,"url":"https://kokkai.ndl.go.jp/txt/111304586X00119881108/68"}]},{"word":"税制改革","rank":4,"count":3101,"lift":14.910172,"source_candidates":[{"date":"1988-11-21","speaker":"福間知之","count":23,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"},{"date":"1988-11-08","speaker":"本間正明","count":15,"url":"https://kokkai.ndl.go.jp/txt/111304586X00119881108/68"},{"date":"1988-08-01","speaker":"竹下登","count":13,"url":"https://kokkai.ndl.go.jp/txt/111305254X00419880801/17"}]},{"word":"間接税","rank":5,"count":3323,"lift":11.437245,"source_candidates":[{"date":"1988-11-08","speaker":"古岡勝","count":31,"url":"https://kokkai.ndl.go.jp/txt/111304586X00119881108/6"},{"date":"1988-03-10","speaker":"竹下登","count":23,"url":"https://kokkai.ndl.go.jp/txt/111205261X02319880310/30"},{"date":"1988-02-18","speaker":"森田景一","count":22,"url":"https://kokkai.ndl.go.jp/txt/111205254X00619880218/37"}]},{"word":"課税","rank":10,"count":6207,"lift":2.903966,"source_candidates":[{"date":"1988-11-08","speaker":"古岡勝","count":41,"url":"https://kokkai.ndl.go.jp/txt/111304586X00119881108/6"},{"date":"1988-11-10","speaker":"高橋志朗","count":37,"url":"https://kokkai.ndl.go.jp/txt/111304585X02119881110/200"},{"date":"1988-11-21","speaker":"宮澤喜一","count":32,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/12"}]},{"word":"消費税","rank":12,"count":4614,"lift":3.450579,"source_candidates":[{"date":"1988-11-21","speaker":"福間知之","count":33,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"},{"date":"1988-08-02","speaker":"不破哲三","count":28,"url":"https://kokkai.ndl.go.jp/txt/111305254X00519880802/13"},{"date":"1988-12-23","speaker":"土井たか子","count":22,"url":"https://kokkai.ndl.go.jp/txt/111305254X02319881223/6"}]},{"word":"不公平","rank":13,"count":2431,"lift":6.789348,"source_candidates":[{"date":"1988-03-25","speaker":"名井博明","count":16,"url":"https://kokkai.ndl.go.jp/txt/111214629X00619880325/6"},{"date":"1988-08-02","speaker":"永末英一","count":16,"url":"https://kokkai.ndl.go.jp/txt/111305254X00519880802/3"},{"date":"1988-11-21","speaker":"福間知之","count":14,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"}]},{"word":"税調","rank":23,"count":1571,"lift":6.11114,"source_candidates":[{"date":"1988-02-27","speaker":"佐藤敬治","count":9,"url":"https://kokkai.ndl.go.jp/txt/111205261X01419880227/36"},{"date":"1988-03-01","speaker":"川崎寛治","count":8,"url":"https://kokkai.ndl.go.jp/txt/111205261X01619880301/10"},{"date":"1988-03-16","speaker":"宮澤喜一","count":8,"url":"https://kokkai.ndl.go.jp/txt/111215261X00819880316/235"}]},{"word":"不公平感","rank":31,"count":881,"lift":12.980427,"source_candidates":[{"date":"1988-11-10","speaker":"矢鳴浩一","count":11,"url":"https://kokkai.ndl.go.jp/txt/111304585X02119881110/42"},{"date":"1988-02-22","speaker":"竹下登","count":9,"url":"https://kokkai.ndl.go.jp/txt/111205261X01019880222/126"},{"date":"1988-04-06","speaker":"竹下登","count":9,"url":"https://kokkai.ndl.go.jp/txt/111215261X01819880406/157"}]},{"word":"転嫁","rank":53,"count":1490,"lift":3.726935,"source_candidates":[{"date":"1988-11-05","speaker":"米沢隆","count":11,"url":"https://kokkai.ndl.go.jp/txt/111304585X01919881105/36"},{"date":"1988-11-08","speaker":"古岡勝","count":10,"url":"https://kokkai.ndl.go.jp/txt/111304586X00119881108/6"},{"date":"1988-12-20","speaker":"竹下登","count":10,"url":"https://kokkai.ndl.go.jp/txt/111314585X01519881220/374"}]},{"word":"相続税","rank":62,"count":981,"lift":5.287237,"source_candidates":[{"date":"1988-03-01","speaker":"水野勝","count":9,"url":"https://kokkai.ndl.go.jp/txt/111204629X00319880301/152"},{"date":"1988-11-05","speaker":"米沢隆","count":9,"url":"https://kokkai.ndl.go.jp/txt/111304585X01919881105/30"},{"date":"1988-11-10","speaker":"袋田正明","count":9,"url":"https://kokkai.ndl.go.jp/txt/111304585X02119881110/38"}]},{"word":"政府税調","rank":65,"count":767,"lift":7.058494,"source_candidates":[{"date":"1988-01-29","speaker":"日笠勝之","count":5,"url":"https://kokkai.ndl.go.jp/txt/111204629X00119880129/70"},{"date":"1988-02-15","speaker":"川崎寛治","count":5,"url":"https://kokkai.ndl.go.jp/txt/111205262X00119880215/33"},{"date":"1988-02-17","speaker":"川崎寛治","count":5,"url":"https://kokkai.ndl.go.jp/txt/111205261X00819880217/25"}]},{"word":"不公平税制","rank":69,"count":954,"lift":4.848785,"source_candidates":[{"date":"1988-02-23","speaker":"米沢隆","count":12,"url":"https://kokkai.ndl.go.jp/txt/111205261X01119880223/132"},{"date":"1988-11-21","speaker":"福間知之","count":9,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"},{"date":"1988-02-18","speaker":"川端達夫","count":7,"url":"https://kokkai.ndl.go.jp/txt/111205254X00619880218/41"}]}],"sources":[{"label":"経済産業省・日本の消費税の歴史","url":"https://www.meti.go.jp/policy/external_economy/toshi/kokusaisozei/itaxseminar2021/05_kansetsuzeikiso.pdf#page=8","kind":"background"},{"label":"国会会議録・「税制」の代表発言候補（1988-11-21 福間知之）","url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21","kind":"related_record"}]},{"title":"リクルート事件","body":"リクルートコスモスの未公開株譲渡をめぐる疑惑が政治問題化した。翌年にかけて国会の追及が続き、政治資金と政治改革の議論につながった。","ranked_words":[{"word":"リクルート","rank":1,"count":4529,"lift":26.762021,"source_candidates":[{"date":"1988-08-01","speaker":"土井たか子","count":23,"url":"https://kokkai.ndl.go.jp/txt/111305254X00419880801/9"},{"date":"1988-12-24","speaker":"菅野久光","count":18,"url":"https://kokkai.ndl.go.jp/txt/111315254X01619881224/23"},{"date":"1988-11-21","speaker":"福間知之","count":17,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"}]},{"word":"竹下","rank":3,"count":2969,"lift":21.03753,"source_candidates":[{"date":"1988-12-23","speaker":"土井たか子","count":33,"url":"https://kokkai.ndl.go.jp/txt/111305254X02319881223/6"},{"date":"1988-01-27","speaker":"渡辺美智雄","count":23,"url":"https://kokkai.ndl.go.jp/txt/111205254X00319880127/13"},{"date":"1988-12-23","speaker":"上田耕一郎","count":17,"url":"https://kokkai.ndl.go.jp/txt/111315254X01519881223/94"}]},{"word":"コスモス","rank":19,"count":1230,"lift":14.91559,"source_candidates":[{"date":"1988-08-04","speaker":"角谷正彦","count":7,"url":"https://kokkai.ndl.go.jp/txt/111305261X00119880804/45"},{"date":"1988-08-05","speaker":"楢崎弥之助","count":7,"url":"https://kokkai.ndl.go.jp/txt/111305261X00219880805/80"},{"date":"1988-08-06","speaker":"角谷正彦","count":6,"url":"https://kokkai.ndl.go.jp/txt/111305261X00319880806/11"}]},{"word":"リクルートコスモス","rank":25,"count":997,"lift":12.503322,"source_candidates":[{"date":"1988-08-04","speaker":"角谷正彦","count":7,"url":"https://kokkai.ndl.go.jp/txt/111305261X00119880804/45"},{"date":"1988-08-05","speaker":"角谷正彦","count":6,"url":"https://kokkai.ndl.go.jp/txt/111305261X00219880805/104"},{"date":"1988-08-06","speaker":"角谷正彦","count":6,"url":"https://kokkai.ndl.go.jp/txt/111305261X00319880806/11"}]},{"word":"江副","rank":27,"count":1401,"lift":6.636064,"source_candidates":[{"date":"1988-10-14","speaker":"坂井弘一","count":9,"url":"https://kokkai.ndl.go.jp/txt/111304585X00819881014/156"},{"date":"1988-10-20","speaker":"坂井弘一","count":9,"url":"https://kokkai.ndl.go.jp/txt/111304585X01119881020/222"},{"date":"1988-08-05","speaker":"松本善明","count":8,"url":"https://kokkai.ndl.go.jp/txt/111305261X00219880805/164"}]},{"word":"宮澤","rank":32,"count":1393,"lift":5.969097,"source_candidates":[{"date":"1988-10-20","speaker":"坂口力","count":12,"url":"https://kokkai.ndl.go.jp/txt/111304585X01119881020/240"},{"date":"1988-11-02","speaker":"東中光雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/111304585X01719881102/201"},{"date":"1988-10-14","speaker":"坂上富男","count":10,"url":"https://kokkai.ndl.go.jp/txt/111304585X00819881014/50"}]},{"word":"譲渡","rank":34,"count":2065,"lift":3.847238,"source_candidates":[{"date":"1988-11-21","speaker":"宮澤喜一","count":14,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/12"},{"date":"1988-03-25","speaker":"江戸英雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/111214629X00619880325/4"},{"date":"1988-03-30","speaker":"渡辺功","count":12,"url":"https://kokkai.ndl.go.jp/txt/111214720X00519880330/7"}]},{"word":"中曽根","rank":44,"count":1462,"lift":4.178571,"source_candidates":[{"date":"1988-08-05","speaker":"松本善明","count":13,"url":"https://kokkai.ndl.go.jp/txt/111305261X00219880805/125"},{"date":"1988-12-16","speaker":"楢崎弥之助","count":11,"url":"https://kokkai.ndl.go.jp/txt/111303813X00319881216/333"},{"date":"1988-01-28","speaker":"小山一平","count":9,"url":"https://kokkai.ndl.go.jp/txt/111215254X00319880128/4"}]},{"word":"売却","rank":56,"count":1586,"lift":3.465152,"source_candidates":[{"date":"1988-08-31","speaker":"角谷正彦","count":21,"url":"https://kokkai.ndl.go.jp/txt/111315261X00519880831/283"},{"date":"1988-08-25","speaker":"松野允彦","count":13,"url":"https://kokkai.ndl.go.jp/txt/111304103X00119880825/55"},{"date":"1988-03-10","speaker":"宮澤喜一","count":9,"url":"https://kokkai.ndl.go.jp/txt/111205261X02319880310/113"}]},{"word":"取り引き","rank":67,"count":4055,"lift":1.912152,"source_candidates":[{"date":"1988-04-15","speaker":"兵藤俊一","count":19,"url":"https://kokkai.ndl.go.jp/txt/111204461X00819880415/8"},{"date":"1988-05-17","speaker":"原司郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/111214629X01419880517/104"},{"date":"1988-05-12","speaker":"堀昌雄","count":16,"url":"https://kokkai.ndl.go.jp/txt/111204629X01619880512/23"}]}],"sources":[{"label":"国会会議録・「リクルート」の代表発言候補（1988-08-01 土井たか子）","url":"https://kokkai.ndl.go.jp/txt/111305254X00419880801/9","kind":"related_record"},{"label":"国会会議録・「竹下」の代表発言候補（1988-12-23 土井たか子）","url":"https://kokkai.ndl.go.jp/txt/111305254X02319881223/6","kind":"related_record"}]},{"title":"農産物市場と金融・地価","body":"牛肉・オレンジなどの輸入自由化をめぐる交渉が進んだ。円高や地価の上昇もあり、国内外の市場変化への対応が課題だった。","ranked_words":[{"word":"牛肉","rank":7,"count":2913,"lift":8.310487,"source_candidates":[{"date":"1988-10-25","speaker":"並木正吉","count":22,"url":"https://kokkai.ndl.go.jp/txt/111305007X00319881025/8"},{"date":"1988-11-21","speaker":"及川順郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/58"},{"date":"1988-02-15","speaker":"並木正吉","count":20,"url":"https://kokkai.ndl.go.jp/txt/111205262X00119880215/87"}]},{"word":"土地","rank":16,"count":9879,"lift":2.021674,"source_candidates":[{"date":"1988-05-11","speaker":"藤田正明","count":74,"url":"https://kokkai.ndl.go.jp/txt/111215254X01619880511/64"},{"date":"1988-02-15","speaker":"岩田規久男","count":48,"url":"https://kokkai.ndl.go.jp/txt/111205262X00119880215/85"},{"date":"1988-05-16","speaker":"三治重信","count":41,"url":"https://kokkai.ndl.go.jp/txt/111214854X00419880516/51"}]},{"word":"地価","rank":21,"count":2463,"lift":4.282027,"source_candidates":[{"date":"1988-12-06","speaker":"野口悠紀雄","count":27,"url":"https://kokkai.ndl.go.jp/txt/111305063X00419881206/6"},{"date":"1988-03-25","speaker":"田中啓一","count":19,"url":"https://kokkai.ndl.go.jp/txt/111214629X00619880325/8"},{"date":"1988-02-24","speaker":"井上普方","count":16,"url":"https://kokkai.ndl.go.jp/txt/111205261X01219880224/13"}]},{"word":"円高","rank":28,"count":2402,"lift":3.524568,"source_candidates":[{"date":"1988-03-09","speaker":"橋本孝一郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/111214379X00219880309/13"},{"date":"1988-04-13","speaker":"沢田一精","count":13,"url":"https://kokkai.ndl.go.jp/txt/111214379X00319880413/2"},{"date":"1988-03-24","speaker":"井上計","count":12,"url":"https://kokkai.ndl.go.jp/txt/111214461X00319880324/133"}]},{"word":"ガット","rank":30,"count":1385,"lift":6.079299,"source_candidates":[{"date":"1988-03-31","speaker":"内田勝久","count":12,"url":"https://kokkai.ndl.go.jp/txt/111213968X00219880331/36"},{"date":"1988-04-19","speaker":"角屋堅次郎","count":11,"url":"https://kokkai.ndl.go.jp/txt/111204889X00619880419/243"},{"date":"1988-05-18","speaker":"塩飽二郎","count":10,"url":"https://kokkai.ndl.go.jp/txt/111205007X01219880518/112"}]},{"word":"自由化","rank":33,"count":3055,"lift":2.834802,"source_candidates":[{"date":"1988-10-13","speaker":"田中恒利","count":18,"url":"https://kokkai.ndl.go.jp/txt/111305254X01219881013/12"},{"date":"1988-11-21","speaker":"村沢牧","count":17,"url":"https://kokkai.ndl.go.jp/txt/111315254X01019881121/52"},{"date":"1988-10-06","speaker":"藤田スミ","count":14,"url":"https://kokkai.ndl.go.jp/txt/111305254X01019881006/27"}]},{"word":"キャピタルゲイン","rank":36,"count":826,"lift":13.434112,"source_candidates":[{"date":"1988-12-16","speaker":"金子宏","count":10,"url":"https://kokkai.ndl.go.jp/txt/111314586X00119881216/2"},{"date":"1988-03-22","speaker":"多田省吾","count":7,"url":"https://kokkai.ndl.go.jp/txt/111214629X00419880322/123"},{"date":"1988-05-12","speaker":"田渕節也","count":7,"url":"https://kokkai.ndl.go.jp/txt/111204629X01619880512/41"}]},{"word":"子牛","rank":37,"count":787,"lift":11.499245,"source_candidates":[{"date":"1988-10-25","speaker":"朝倉輝夫","count":23,"url":"https://kokkai.ndl.go.jp/txt/111305007X00319881025/6"},{"date":"1988-12-06","speaker":"高橋節郎","count":19,"url":"https://kokkai.ndl.go.jp/txt/111315007X00519881206/6"},{"date":"1988-10-13","speaker":"佐藤隆","count":14,"url":"https://kokkai.ndl.go.jp/txt/111305254X01219881013/10"}]},{"word":"宅地","rank":49,"count":2028,"lift":3.041345,"source_candidates":[{"date":"1988-05-17","speaker":"木内啓介","count":13,"url":"https://kokkai.ndl.go.jp/txt/111214149X01419880517/117"},{"date":"1988-04-27","speaker":"越智伊平","count":12,"url":"https://kokkai.ndl.go.jp/txt/111204149X01119880427/194"},{"date":"1988-04-28","speaker":"小川仁一","count":12,"url":"https://kokkai.ndl.go.jp/txt/111214149X01219880428/146"}]},{"word":"先物","rank":50,"count":735,"lift":9.778132,"source_candidates":[{"date":"1988-05-17","speaker":"伊夫伎一雄","count":35,"url":"https://kokkai.ndl.go.jp/txt/111214629X01419880517/100"},{"date":"1988-05-12","speaker":"伊夫伎一雄","count":31,"url":"https://kokkai.ndl.go.jp/txt/111204629X01619880512/6"},{"date":"1988-01-29","speaker":"堀昌雄","count":22,"url":"https://kokkai.ndl.go.jp/txt/111204629X00119880129/64"}]},{"word":"家賃","rank":54,"count":1632,"lift":3.428073,"source_candidates":[{"date":"1988-04-21","speaker":"佐長勉","count":47,"url":"https://kokkai.ndl.go.jp/txt/111214149X01019880421/11"},{"date":"1988-04-15","speaker":"多和田栄治","count":36,"url":"https://kokkai.ndl.go.jp/txt/111204149X00819880415/8"},{"date":"1988-03-22","speaker":"上田耕一郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/111214149X00319880322/198"}]}],"sources":[{"label":"国会会議録・「牛肉」の代表発言候補（1988-10-25 並木正吉）","url":"https://kokkai.ndl.go.jp/txt/111305007X00319881025/8","kind":"related_record"},{"label":"国会会議録・「土地」の代表発言候補（1988-05-11 藤田正明）","url":"https://kokkai.ndl.go.jp/txt/111215254X01619880511/64","kind":"related_record"}]},{"title":"教育・医療・社会","body":"新任教員の研修制度や教育人材の育成と並んで、HIV感染症や血友病患者に関わる問題が議題に現れる。社会制度と医療行政が問われた。","ranked_words":[{"word":"初任","rank":6,"count":1776,"lift":40.989227,"source_candidates":[{"date":"1988-05-20","speaker":"楡木定治","count":26,"url":"https://kokkai.ndl.go.jp/txt/111215077X01219880520/6"},{"date":"1988-04-19","speaker":"中島源太郎","count":23,"url":"https://kokkai.ndl.go.jp/txt/111205254X01719880419/10"},{"date":"1988-04-20","speaker":"中島源太郎","count":22,"url":"https://kokkai.ndl.go.jp/txt/111205077X00719880420/74"}]},{"word":"エイズ","rank":8,"count":2565,"lift":9.071808,"source_candidates":[{"date":"1988-08-09","speaker":"保田行雄","count":46,"url":"https://kokkai.ndl.go.jp/txt/111304410X00219880809/54"},{"date":"1988-09-08","speaker":"水野肇","count":29,"url":"https://kokkai.ndl.go.jp/txt/111304410X00419880908/8"},{"date":"1988-12-06","speaker":"北村千之進","count":24,"url":"https://kokkai.ndl.go.jp/txt/111314410X00419881206/55"}]},{"word":"研修","rank":9,"count":4390,"lift":3.9172,"source_candidates":[{"date":"1988-05-20","speaker":"三輪定宣","count":47,"url":"https://kokkai.ndl.go.jp/txt/111215077X01219880520/8"},{"date":"1988-04-19","speaker":"青山丘","count":38,"url":"https://kokkai.ndl.go.jp/txt/111205254X01719880419/20"},{"date":"1988-05-25","speaker":"粕谷照美","count":31,"url":"https://kokkai.ndl.go.jp/txt/111215254X02019880525/45"}]},{"word":"教員","rank":11,"count":4518,"lift":3.596376,"source_candidates":[{"date":"1988-05-20","speaker":"河野重男","count":54,"url":"https://kokkai.ndl.go.jp/txt/111215077X01219880520/2"},{"date":"1988-05-11","speaker":"安永英雄","count":36,"url":"https://kokkai.ndl.go.jp/txt/111215254X01619880511/19"},{"date":"1988-04-19","speaker":"青山丘","count":34,"url":"https://kokkai.ndl.go.jp/txt/111205254X01719880419/20"}]},{"word":"免許状","rank":15,"count":1586,"lift":12.219867,"source_candidates":[{"date":"1988-11-09","speaker":"中島源太郎","count":36,"url":"https://kokkai.ndl.go.jp/txt/111315254X00919881109/7"},{"date":"1988-12-08","speaker":"浪本勝年","count":32,"url":"https://kokkai.ndl.go.jp/txt/111315077X01019881208/9"},{"date":"1988-10-20","speaker":"中島源太郎","count":25,"url":"https://kokkai.ndl.go.jp/txt/111305254X01319881020/20"}]},{"word":"国保","rank":20,"count":1778,"lift":6.562785,"source_candidates":[{"date":"1988-04-05","speaker":"菅原雅","count":26,"url":"https://kokkai.ndl.go.jp/txt/111204410X00619880405/6"},{"date":"1988-02-27","speaker":"佐藤敬治","count":24,"url":"https://kokkai.ndl.go.jp/txt/111205261X01419880227/46"},{"date":"1988-05-09","speaker":"石古勲","count":24,"url":"https://kokkai.ndl.go.jp/txt/111214410X01319880509/3"}]},{"word":"留学生","rank":24,"count":1403,"lift":7.062531,"source_candidates":[{"date":"1988-10-19","speaker":"川村恒明","count":17,"url":"https://kokkai.ndl.go.jp/txt/111305077X00319881019/274"},{"date":"1988-03-09","speaker":"植木浩","count":16,"url":"https://kokkai.ndl.go.jp/txt/111205268X00119880309/426"},{"date":"1988-01-29","speaker":"菅野久光","count":13,"url":"https://kokkai.ndl.go.jp/txt/111215254X00419880129/21"}]},{"word":"文部省","rank":39,"count":4457,"lift":2.090217,"source_candidates":[{"date":"1988-12-15","speaker":"安永英雄","count":18,"url":"https://kokkai.ndl.go.jp/txt/111315077X01119881215/98"},{"date":"1988-09-14","speaker":"川崎寛治","count":13,"url":"https://kokkai.ndl.go.jp/txt/111304585X00219880914/27"},{"date":"1988-08-25","speaker":"野中英二","count":12,"url":"https://kokkai.ndl.go.jp/txt/111304103X00119880825/8"}]},{"word":"血友病","rank":42,"count":872,"lift":8.499383,"source_candidates":[{"date":"1988-08-09","speaker":"保田行雄","count":23,"url":"https://kokkai.ndl.go.jp/txt/111304410X00219880809/54"},{"date":"1988-12-06","speaker":"保田行雄","count":20,"url":"https://kokkai.ndl.go.jp/txt/111314410X00419881206/57"},{"date":"1988-12-20","speaker":"沓脱タケ子","count":13,"url":"https://kokkai.ndl.go.jp/txt/111314410X00519881220/194"}]}],"sources":[{"label":"国会会議録・「初任」の代表発言候補（1988-05-20 楡木定治）","url":"https://kokkai.ndl.go.jp/txt/111215077X01219880520/6","kind":"related_record"},{"label":"国会会議録・「エイズ」の代表発言候補（1988-08-09 保田行雄）","url":"https://kokkai.ndl.go.jp/txt/111304410X00219880809/54","kind":"related_record"}]}],"remaining_review_words":[{"word":"核物質","rank":14,"count":1333,"lift":18.423895,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"NTT","rank":17,"count":2652,"lift":4.903119,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"登記","rank":18,"count":2471,"lift":4.927832,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"プルトニウム","rank":22,"count":1471,"lift":8.195262,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"来援","rank":26,"count":758,"lift":22.932672,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"防護","rank":29,"count":1293,"lift":6.815854,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"服部","rank":35,"count":843,"lift":13.458993,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"サラリーマン","rank":38,"count":1220,"lift":5.618648,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"内需","rank":40,"count":1491,"lift":4.38167,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国土","rank":41,"count":3562,"lift":2.305765,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"再開発","rank":43,"count":1295,"lift":4.857554,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"余暇","rank":45,"count":704,"lift":11.682698,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"指導","rank":46,"count":9797,"lift":1.555944,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国際化","rank":47,"count":1323,"lift":4.475137,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"東京","rank":48,"count":5610,"lift":1.824994,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"土曜","rank":51,"count":616,"lift":13.102289,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"閉庁","rank":52,"count":779,"lift":8.335011,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"多極","rank":55,"count":892,"lift":6.503911,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ファイル","rank":57,"count":846,"lift":6.822281,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"有事","rank":58,"count":1483,"lift":3.62754,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"タイプ","rank":59,"count":919,"lift":5.925906,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高石","rank":60,"count":644,"lift":10.308385,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公団","rank":61,"count":4126,"lift":1.9534,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"フロン","rank":63,"count":1027,"lift":4.974614,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"老人","rank":64,"count":1876,"lift":2.869155,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"奥野","rank":66,"count":655,"lift":8.921633,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"専修","rank":68,"count":518,"lift":12.817556,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大型","rank":70,"count":1904,"lift":2.653445,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"試行","rank":71,"count":791,"lift":5.819768,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"核物質防護","rank":72,"count":538,"lift":10.433737,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"所得","rank":73,"count":4977,"lift":1.724101,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"放送","rank":74,"count":4118,"lift":1.830911,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"分散","rank":75,"count":1108,"lift":3.900497,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高齢化社会","rank":76,"count":1226,"lift":3.546672,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"税制調査会","rank":77,"count":1141,"lift":3.765547,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"竹下内閣","rank":78,"count":704,"lift":6.410533,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"訪問販売","rank":79,"count":549,"lift":9.140879,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"医療費","rank":80,"count":1922,"lift":2.532229,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"プライバシー","rank":81,"count":1137,"lift":3.678098,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"大学院","rank":82,"count":1032,"lift":3.97143,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"製剤","rank":83,"count":634,"lift":7.068135,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"減税","rank":84,"count":3137,"lift":1.96608,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"河合","rank":85,"count":476,"lift":11.020452,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"税率","rank":86,"count":2510,"lift":2.14562,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"血液","rank":87,"count":708,"lift":5.687428,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"株式","rank":88,"count":1822,"lift":2.510396,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"売り上げ","rank":89,"count":1199,"lift":3.261465,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"有価証券","rank":90,"count":826,"lift":4.553834,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"全総","rank":91,"count":975,"lift":3.854902,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"休日","rank":92,"count":737,"lift":5.130186,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高齢化","rank":93,"count":1998,"lift":2.332148,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"所得税","rank":94,"count":2139,"lift":2.250636,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"報道","rank":95,"count":4352,"lift":1.698238,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"売買","rank":96,"count":1311,"lift":2.961998,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"教職","rank":97,"count":524,"lift":7.849804,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"税体系","rank":98,"count":509,"lift":8.222754,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"柑橘","rank":99,"count":487,"lift":8.793549,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公平","rank":100,"count":2159,"lift":2.196458,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":42,"remaining":58}}
+{
+  "year": 1988,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "消費税法の成立とリクルート事件",
+  "summary": "リクルートが特徴語1位、税制が2位。税負担の再編、未公開株の問題、農産物自由化と教育・医療の制度改革が昭和末期の国会を揺らした。",
+  "period": {
+    "from": "1988-01-01",
+    "until": "1988-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "未公開株と政治の信頼",
+      "body": "リクルート事件の発端は、同社の不動産子会社リクルートコスモスの未公開株が政官界などの関係者に譲渡されていたことだった。上場後に株式を売却すれば利益を得ることができたため、一般の投資家には得られない利益の機会を誰が、どんな関係で受けていたのかが問題になった。\n\n江副浩正会長らの証言が国会で求められ、11月21日の特別委員会では松本善明が株の取引と利益の実態を追及した。竹下内閣が税負担の公平を訴える中、政治家の側が特別な利益を得ていたという疑惑が広がる。特徴語1位に浮かぶこの事件と、税制改革をめぐる不公平感は、翌年の政治危機へとつながった。",
+      "ranked_words": [
+        {
+          "word": "リクルート",
+          "rank": 1,
+          "count": 4529,
+          "lift": 26.762021,
+          "source_candidates": [
+            {
+              "date": "1988-08-01",
+              "speaker": "土井たか子",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00419880801/9"
+            },
+            {
+              "date": "1988-12-24",
+              "speaker": "菅野久光",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01619881224/23"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            }
+          ]
+        },
+        {
+          "word": "竹下",
+          "rank": 3,
+          "count": 2969,
+          "lift": 21.03753,
+          "source_candidates": [
+            {
+              "date": "1988-12-23",
+              "speaker": "土井たか子",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X02319881223/6"
+            },
+            {
+              "date": "1988-01-27",
+              "speaker": "渡辺美智雄",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X00319880127/13"
+            },
+            {
+              "date": "1988-12-23",
+              "speaker": "上田耕一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01519881223/94"
+            }
+          ]
+        },
+        {
+          "word": "不公平",
+          "rank": 13,
+          "count": 2431,
+          "lift": 6.789348,
+          "source_candidates": [
+            {
+              "date": "1988-03-25",
+              "speaker": "名井博明",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/6"
+            },
+            {
+              "date": "1988-08-02",
+              "speaker": "永末英一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00519880802/3"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            }
+          ]
+        },
+        {
+          "word": "コスモス",
+          "rank": 19,
+          "count": 1230,
+          "lift": 14.91559,
+          "source_candidates": [
+            {
+              "date": "1988-08-04",
+              "speaker": "角谷正彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00119880804/45"
+            },
+            {
+              "date": "1988-08-05",
+              "speaker": "楢崎弥之助",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00219880805/80"
+            },
+            {
+              "date": "1988-08-06",
+              "speaker": "角谷正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00319880806/11"
+            }
+          ]
+        },
+        {
+          "word": "リクルートコスモス",
+          "rank": 25,
+          "count": 997,
+          "lift": 12.503322,
+          "source_candidates": [
+            {
+              "date": "1988-08-04",
+              "speaker": "角谷正彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00119880804/45"
+            },
+            {
+              "date": "1988-08-05",
+              "speaker": "角谷正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00219880805/104"
+            },
+            {
+              "date": "1988-08-06",
+              "speaker": "角谷正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00319880806/11"
+            }
+          ]
+        },
+        {
+          "word": "江副",
+          "rank": 27,
+          "count": 1401,
+          "lift": 6.636064,
+          "source_candidates": [
+            {
+              "date": "1988-10-14",
+              "speaker": "坂井弘一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X00819881014/156"
+            },
+            {
+              "date": "1988-10-20",
+              "speaker": "坂井弘一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X01119881020/222"
+            },
+            {
+              "date": "1988-08-05",
+              "speaker": "松本善明",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00219880805/164"
+            }
+          ]
+        },
+        {
+          "word": "不公平感",
+          "rank": 31,
+          "count": 881,
+          "lift": 12.980427,
+          "source_candidates": [
+            {
+              "date": "1988-11-10",
+              "speaker": "矢鳴浩一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X02119881110/42"
+            },
+            {
+              "date": "1988-02-22",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111205261X01019880222/126"
+            },
+            {
+              "date": "1988-04-06",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111215261X01819880406/157"
+            }
+          ]
+        },
+        {
+          "word": "譲渡",
+          "rank": 34,
+          "count": 2065,
+          "lift": 3.847238,
+          "source_candidates": [
+            {
+              "date": "1988-11-21",
+              "speaker": "宮澤喜一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/12"
+            },
+            {
+              "date": "1988-03-25",
+              "speaker": "江戸英雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/4"
+            },
+            {
+              "date": "1988-03-30",
+              "speaker": "渡辺功",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214720X00519880330/7"
+            }
+          ]
+        },
+        {
+          "word": "竹下内閣",
+          "rank": 78,
+          "count": 704,
+          "lift": 6.410533,
+          "source_candidates": [
+            {
+              "date": "1988-12-23",
+              "speaker": "村上弘",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X02319881223/20"
+            },
+            {
+              "date": "1988-02-18",
+              "speaker": "矢島恒夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X00619880218/45"
+            },
+            {
+              "date": "1988-12-24",
+              "speaker": "上野雄文",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01619881224/9"
+            }
+          ]
+        },
+        {
+          "word": "株式",
+          "rank": 88,
+          "count": 1822,
+          "lift": 2.510396,
+          "source_candidates": [
+            {
+              "date": "1988-05-17",
+              "speaker": "相良兼助",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111214816X01219880517/49"
+            },
+            {
+              "date": "1988-02-18",
+              "speaker": "石橋大吉",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X00619880218/33"
+            },
+            {
+              "date": "1988-04-22",
+              "speaker": "堀昌雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111204629X01319880422/122"
+            }
+          ]
+        },
+        {
+          "word": "公平",
+          "rank": 100,
+          "count": 2159,
+          "lift": 2.196458,
+          "source_candidates": [
+            {
+              "date": "1988-05-10",
+              "speaker": "和田教美",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X01119880510/169"
+            },
+            {
+              "date": "1988-07-29",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00319880729/5"
+            },
+            {
+              "date": "1988-07-29",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X00219880729/16"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "山川出版社・リクルート事件",
+          "url": "https://www.historist.jp/word_j_ri/entry/038515/",
+          "kind": "background"
+        },
+        {
+          "label": "松本善明発言記録（1988年11月21日）",
+          "url": "https://kokkai.sugawarataku.net/giin/r38/khr3801279.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院本会議（1988年11月21日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=111315254X01019881121&spkNum=7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「リクルート」の代表発言候補（1988-08-01 土井たか子）",
+          "url": "https://kokkai.ndl.go.jp/txt/111305254X00419880801/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「竹下」の代表発言候補（1988-12-23 土井たか子）",
+          "url": "https://kokkai.ndl.go.jp/txt/111305254X02319881223/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "売上税の挫折から消費税法へ",
+      "body": "前年に売上税が挫折したものの、税制改革の構想は残った。所得税の負担が勤労者に偏っているという不公平税制への批判や、将来の高齢化社会を見据え、所得・消費・資産の各段階で税を負担する考え方が示された。\n\n竹下政権は間接税として消費税を導入する法案を提出した。事業者が納める税を商品価格に転嫁できるか、低所得層の負担が重くならないか、中小事業者の事務をどうするかが争点になった。12月、税率3％の消費税法を含む関連法が成立。翌年4月の施行が決まった。1年前に実現しなかった新税が、形を変えて家計に届くことになった。",
+      "ranked_words": [
+        {
+          "word": "税制",
+          "rank": 2,
+          "count": 9775,
+          "lift": 5.145115,
+          "source_candidates": [
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            },
+            {
+              "date": "1988-09-14",
+              "speaker": "中村正三郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X00219880914/79"
+            },
+            {
+              "date": "1988-11-08",
+              "speaker": "本間正明",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/68"
+            }
+          ]
+        },
+        {
+          "word": "税制改革",
+          "rank": 4,
+          "count": 3101,
+          "lift": 14.910172,
+          "source_candidates": [
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            },
+            {
+              "date": "1988-11-08",
+              "speaker": "本間正明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/68"
+            },
+            {
+              "date": "1988-08-01",
+              "speaker": "竹下登",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00419880801/17"
+            }
+          ]
+        },
+        {
+          "word": "間接税",
+          "rank": 5,
+          "count": 3323,
+          "lift": 11.437245,
+          "source_candidates": [
+            {
+              "date": "1988-11-08",
+              "speaker": "古岡勝",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/6"
+            },
+            {
+              "date": "1988-03-10",
+              "speaker": "竹下登",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111205261X02319880310/30"
+            },
+            {
+              "date": "1988-02-18",
+              "speaker": "森田景一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X00619880218/37"
+            }
+          ]
+        },
+        {
+          "word": "消費税",
+          "rank": 12,
+          "count": 4614,
+          "lift": 3.450579,
+          "source_candidates": [
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            },
+            {
+              "date": "1988-08-02",
+              "speaker": "不破哲三",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00519880802/13"
+            },
+            {
+              "date": "1988-12-23",
+              "speaker": "土井たか子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X02319881223/6"
+            }
+          ]
+        },
+        {
+          "word": "不公平",
+          "rank": 13,
+          "count": 2431,
+          "lift": 6.789348,
+          "source_candidates": [
+            {
+              "date": "1988-03-25",
+              "speaker": "名井博明",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/6"
+            },
+            {
+              "date": "1988-08-02",
+              "speaker": "永末英一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00519880802/3"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            }
+          ]
+        },
+        {
+          "word": "転嫁",
+          "rank": 53,
+          "count": 1490,
+          "lift": 3.726935,
+          "source_candidates": [
+            {
+              "date": "1988-11-05",
+              "speaker": "米沢隆",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X01919881105/36"
+            },
+            {
+              "date": "1988-11-08",
+              "speaker": "古岡勝",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/6"
+            },
+            {
+              "date": "1988-12-20",
+              "speaker": "竹下登",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111314585X01519881220/374"
+            }
+          ]
+        },
+        {
+          "word": "不公平税制",
+          "rank": 69,
+          "count": 954,
+          "lift": 4.848785,
+          "source_candidates": [
+            {
+              "date": "1988-02-23",
+              "speaker": "米沢隆",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111205261X01119880223/132"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "福間知之",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21"
+            },
+            {
+              "date": "1988-02-18",
+              "speaker": "川端達夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X00619880218/41"
+            }
+          ]
+        },
+        {
+          "word": "所得",
+          "rank": 73,
+          "count": 4977,
+          "lift": 1.724101,
+          "source_candidates": [
+            {
+              "date": "1988-03-22",
+              "speaker": "富岡幸雄",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/111215262X00119880322/51"
+            },
+            {
+              "date": "1988-03-25",
+              "speaker": "名井博明",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/6"
+            },
+            {
+              "date": "1988-04-06",
+              "speaker": "竹下登",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111215261X01819880406/223"
+            }
+          ]
+        },
+        {
+          "word": "高齢化社会",
+          "rank": 76,
+          "count": 1226,
+          "lift": 3.546672,
+          "source_candidates": [
+            {
+              "date": "1988-09-22",
+              "speaker": "坂口力",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00819880922/11"
+            },
+            {
+              "date": "1988-05-17",
+              "speaker": "及川一夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111214816X01219880517/18"
+            },
+            {
+              "date": "1988-10-13",
+              "speaker": "橋本文彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X00719881013/108"
+            }
+          ]
+        },
+        {
+          "word": "高齢化",
+          "rank": 93,
+          "count": 1998,
+          "lift": 2.332148,
+          "source_candidates": [
+            {
+              "date": "1988-02-19",
+              "speaker": "吉田忠雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/111214330X00219880219/54"
+            },
+            {
+              "date": "1988-09-22",
+              "speaker": "坂口力",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00819880922/11"
+            },
+            {
+              "date": "1988-05-17",
+              "speaker": "及川一夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111214816X01219880517/18"
+            }
+          ]
+        },
+        {
+          "word": "所得税",
+          "rank": 94,
+          "count": 2139,
+          "lift": 2.250636,
+          "source_candidates": [
+            {
+              "date": "1988-11-10",
+              "speaker": "高橋志朗",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X02119881110/200"
+            },
+            {
+              "date": "1988-11-08",
+              "speaker": "牛嶋正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/8"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "富岡幸雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111215262X00119880322/40"
+            }
+          ]
+        },
+        {
+          "word": "公平",
+          "rank": 100,
+          "count": 2159,
+          "lift": 2.196458,
+          "source_candidates": [
+            {
+              "date": "1988-05-10",
+              "speaker": "和田教美",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X01119880510/169"
+            },
+            {
+              "date": "1988-07-29",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X00319880729/5"
+            },
+            {
+              "date": "1988-07-29",
+              "speaker": "竹下登",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X00219880729/16"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "政府税制調査会・税制の沿革",
+          "url": "https://www.cao.go.jp/zei-cho/history/1996-2009/etc/2000/zeicho.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「税制」の代表発言候補（1988-11-21 福間知之）",
+          "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「税制改革」の代表発言候補（1988-11-08 本間正明）",
+          "url": "https://kokkai.ndl.go.jp/txt/111304586X00119881108/68",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "牛肉とオレンジ、貿易交渉の先にいる農家",
+      "body": "日本の工業製品が海外市場で売れる一方、国内の農産物市場には輸入制限が設けられていた。アメリカなどからの市場開放要求が強まる中、6月に牛肉とオレンジの輸入自由化で日米が合意した。輸入割当制度を廃止し、関税による仕組みへ移行する方針である。\n\n消費者には安価な商品が手に入る可能性があるが、生産者には価格競争に耐える経営への転換が求められる。子牛を育てる畜産農家や柑橘農家への影響も議論された。ガット交渉の進展は貿易の数字だけでなく、地方の生計を左右する問題だった。",
+      "ranked_words": [
+        {
+          "word": "牛肉",
+          "rank": 7,
+          "count": 2913,
+          "lift": 8.310487,
+          "source_candidates": [
+            {
+              "date": "1988-10-25",
+              "speaker": "並木正吉",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111305007X00319881025/8"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "及川順郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/58"
+            },
+            {
+              "date": "1988-02-15",
+              "speaker": "並木正吉",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111205262X00119880215/87"
+            }
+          ]
+        },
+        {
+          "word": "ガット",
+          "rank": 30,
+          "count": 1385,
+          "lift": 6.079299,
+          "source_candidates": [
+            {
+              "date": "1988-03-31",
+              "speaker": "内田勝久",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111213968X00219880331/36"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "角屋堅次郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111204889X00619880419/243"
+            },
+            {
+              "date": "1988-05-18",
+              "speaker": "塩飽二郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111205007X01219880518/112"
+            }
+          ]
+        },
+        {
+          "word": "自由化",
+          "rank": 33,
+          "count": 3055,
+          "lift": 2.834802,
+          "source_candidates": [
+            {
+              "date": "1988-10-13",
+              "speaker": "田中恒利",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X01219881013/12"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "村沢牧",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/52"
+            },
+            {
+              "date": "1988-10-06",
+              "speaker": "藤田スミ",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X01019881006/27"
+            }
+          ]
+        },
+        {
+          "word": "子牛",
+          "rank": 37,
+          "count": 787,
+          "lift": 11.499245,
+          "source_candidates": [
+            {
+              "date": "1988-10-25",
+              "speaker": "朝倉輝夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111305007X00319881025/6"
+            },
+            {
+              "date": "1988-12-06",
+              "speaker": "高橋節郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111315007X00519881206/6"
+            },
+            {
+              "date": "1988-10-13",
+              "speaker": "佐藤隆",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X01219881013/10"
+            }
+          ]
+        },
+        {
+          "word": "柑橘",
+          "rank": 99,
+          "count": 487,
+          "lift": 8.793549,
+          "source_candidates": [
+            {
+              "date": "1988-05-18",
+              "speaker": "塩飽二郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111205007X01219880518/112"
+            },
+            {
+              "date": "1988-11-21",
+              "speaker": "村沢牧",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/52"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "佐藤隆",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/111215007X00219880322/147"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・日米通商交渉の歴史",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/tpp/pdfs/j_us_rekishi.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「牛肉」の代表発言候補（1988-10-25 並木正吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/111305007X00319881025/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ガット」の代表発言候補（1988-03-31 内田勝久）",
+          "url": "https://kokkai.ndl.go.jp/txt/111213968X00219880331/36",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "値上がりする土地と都市への集中",
+      "body": "円高対策と金融緩和が進む中、地価は大都市を中心に上昇した。東京への業務機能集中が土地需要を押し上げ、住宅を必要とする人々は宅地価格や家賃の上昇に直面した。土地の売買や譲渡による資産の利益が膨らむほど、普通の給与で住宅を買うことは難しくなる。\n\n国土の多極分散や都市再開発、住宅供給が議論される一方、資産への課税も税制改革と重なった。相続税などで土地の資産価値をどう扱うかという問題もある。経済の成長が土地の値段に集中したことが、翌年の土地基本法につながっていく。",
+      "ranked_words": [
+        {
+          "word": "地価",
+          "rank": 21,
+          "count": 2463,
+          "lift": 4.282027,
+          "source_candidates": [
+            {
+              "date": "1988-12-06",
+              "speaker": "野口悠紀雄",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/111305063X00419881206/6"
+            },
+            {
+              "date": "1988-03-25",
+              "speaker": "田中啓一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/8"
+            },
+            {
+              "date": "1988-02-24",
+              "speaker": "井上普方",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/111205261X01219880224/13"
+            }
+          ]
+        },
+        {
+          "word": "円高",
+          "rank": 28,
+          "count": 2402,
+          "lift": 3.524568,
+          "source_candidates": [
+            {
+              "date": "1988-03-09",
+              "speaker": "橋本孝一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111214379X00219880309/13"
+            },
+            {
+              "date": "1988-04-13",
+              "speaker": "沢田一精",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111214379X00319880413/2"
+            },
+            {
+              "date": "1988-03-24",
+              "speaker": "井上計",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214461X00319880324/133"
+            }
+          ]
+        },
+        {
+          "word": "譲渡",
+          "rank": 34,
+          "count": 2065,
+          "lift": 3.847238,
+          "source_candidates": [
+            {
+              "date": "1988-11-21",
+              "speaker": "宮澤喜一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/12"
+            },
+            {
+              "date": "1988-03-25",
+              "speaker": "江戸英雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214629X00619880325/4"
+            },
+            {
+              "date": "1988-03-30",
+              "speaker": "渡辺功",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214720X00519880330/7"
+            }
+          ]
+        },
+        {
+          "word": "国土",
+          "rank": 41,
+          "count": 3562,
+          "lift": 2.305765,
+          "source_candidates": [
+            {
+              "date": "1988-03-01",
+              "speaker": "奥野誠亮",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111204149X00119880301/8"
+            },
+            {
+              "date": "1988-03-01",
+              "speaker": "奥野誠亮",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X00219880301/9"
+            },
+            {
+              "date": "1988-03-02",
+              "speaker": "武村正義",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111204149X00219880302/33"
+            }
+          ]
+        },
+        {
+          "word": "再開発",
+          "rank": 43,
+          "count": 1295,
+          "lift": 4.857554,
+          "source_candidates": [
+            {
+              "date": "1988-05-12",
+              "speaker": "小川仁一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X01319880512/184"
+            },
+            {
+              "date": "1988-04-22",
+              "speaker": "越智伊平",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111204149X01019880422/257"
+            },
+            {
+              "date": "1988-04-28",
+              "speaker": "越智伊平",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X01219880428/153"
+            }
+          ]
+        },
+        {
+          "word": "東京",
+          "rank": 48,
+          "count": 5610,
+          "lift": 1.824994,
+          "source_candidates": [
+            {
+              "date": "1988-05-13",
+              "speaker": "伊藤善市",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/111214854X00319880513/8"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "梶山静六",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/111204720X00319880322/3"
+            },
+            {
+              "date": "1988-12-09",
+              "speaker": "田辺哲夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111314379X00519881209/19"
+            }
+          ]
+        },
+        {
+          "word": "宅地",
+          "rank": 49,
+          "count": 2028,
+          "lift": 3.041345,
+          "source_candidates": [
+            {
+              "date": "1988-05-17",
+              "speaker": "木内啓介",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X01419880517/117"
+            },
+            {
+              "date": "1988-04-27",
+              "speaker": "越智伊平",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111204149X01119880427/194"
+            },
+            {
+              "date": "1988-04-28",
+              "speaker": "小川仁一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X01219880428/146"
+            }
+          ]
+        },
+        {
+          "word": "家賃",
+          "rank": 54,
+          "count": 1632,
+          "lift": 3.428073,
+          "source_candidates": [
+            {
+              "date": "1988-04-21",
+              "speaker": "佐長勉",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X01019880421/11"
+            },
+            {
+              "date": "1988-04-15",
+              "speaker": "多和田栄治",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/111204149X00819880415/8"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "上田耕一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/111214149X00319880322/198"
+            }
+          ]
+        },
+        {
+          "word": "相続税",
+          "rank": 62,
+          "count": 981,
+          "lift": 5.287237,
+          "source_candidates": [
+            {
+              "date": "1988-03-01",
+              "speaker": "水野勝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111204629X00319880301/152"
+            },
+            {
+              "date": "1988-11-05",
+              "speaker": "米沢隆",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X01919881105/30"
+            },
+            {
+              "date": "1988-11-10",
+              "speaker": "袋田正明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X02119881110/38"
+            }
+          ]
+        },
+        {
+          "word": "売買",
+          "rank": 96,
+          "count": 1311,
+          "lift": 2.961998,
+          "source_candidates": [
+            {
+              "date": "1988-08-04",
+              "speaker": "矢野絢也",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111305261X00119880804/153"
+            },
+            {
+              "date": "1988-09-14",
+              "speaker": "中村正三郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/111304585X00219880914/99"
+            },
+            {
+              "date": "1988-05-11",
+              "speaker": "正森成二",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/111204629X01519880511/106"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・土地政策の変遷",
+          "url": "https://www.mlit.go.jp/common/001131337.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「地価」の代表発言候補（1988-12-06 野口悠紀雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/111305063X00419881206/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「円高」の代表発言候補（1988-03-09 橋本孝一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/111214379X00219880309/13",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "新任教員の一年と、広がるエイズへの不安",
+      "body": "初任者研修関連語が上位に入った。1988年の法改正で、公立学校の新任教員に対する初任者研修が制度化され、採用後に授業や学級運営などの指導を受ける仕組みが整えられた。教員の免許状を取得した後も、現場で実践的な力を育てるという発想である。\n\nまたエイズが8位に現れた。感染への社会的不安や偏見が広がる中、血友病患者が使用する血液製剤の安全性が問題になっていた。血液事業の安全確保は、患者に必要な治療と感染防止をどう両立するかという課題だった。後の薬害エイズ訴訟へと続く論点が、すでに昭和末の国会に現れている。",
+      "ranked_words": [
+        {
+          "word": "初任",
+          "rank": 6,
+          "count": 1776,
+          "lift": 40.989227,
+          "source_candidates": [
+            {
+              "date": "1988-05-20",
+              "speaker": "楡木定治",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/111215077X01219880520/6"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "中島源太郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X01719880419/10"
+            },
+            {
+              "date": "1988-04-20",
+              "speaker": "中島源太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111205077X00719880420/74"
+            }
+          ]
+        },
+        {
+          "word": "エイズ",
+          "rank": 8,
+          "count": 2565,
+          "lift": 9.071808,
+          "source_candidates": [
+            {
+              "date": "1988-08-09",
+              "speaker": "保田行雄",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/111304410X00219880809/54"
+            },
+            {
+              "date": "1988-09-08",
+              "speaker": "水野肇",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/111304410X00419880908/8"
+            },
+            {
+              "date": "1988-12-06",
+              "speaker": "北村千之進",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/111314410X00419881206/55"
+            }
+          ]
+        },
+        {
+          "word": "研修",
+          "rank": 9,
+          "count": 4390,
+          "lift": 3.9172,
+          "source_candidates": [
+            {
+              "date": "1988-05-20",
+              "speaker": "三輪定宣",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/111215077X01219880520/8"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "青山丘",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X01719880419/20"
+            },
+            {
+              "date": "1988-05-25",
+              "speaker": "粕谷照美",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/111215254X02019880525/45"
+            }
+          ]
+        },
+        {
+          "word": "教員",
+          "rank": 11,
+          "count": 4518,
+          "lift": 3.596376,
+          "source_candidates": [
+            {
+              "date": "1988-05-20",
+              "speaker": "河野重男",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/111215077X01219880520/2"
+            },
+            {
+              "date": "1988-05-11",
+              "speaker": "安永英雄",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/111215254X01619880511/19"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "青山丘",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X01719880419/20"
+            }
+          ]
+        },
+        {
+          "word": "免許状",
+          "rank": 15,
+          "count": 1586,
+          "lift": 12.219867,
+          "source_candidates": [
+            {
+              "date": "1988-11-09",
+              "speaker": "中島源太郎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X00919881109/7"
+            },
+            {
+              "date": "1988-12-08",
+              "speaker": "浪本勝年",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/111315077X01019881208/9"
+            },
+            {
+              "date": "1988-10-20",
+              "speaker": "中島源太郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/111305254X01319881020/20"
+            }
+          ]
+        },
+        {
+          "word": "血友病",
+          "rank": 42,
+          "count": 872,
+          "lift": 8.499383,
+          "source_candidates": [
+            {
+              "date": "1988-08-09",
+              "speaker": "保田行雄",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/111304410X00219880809/54"
+            },
+            {
+              "date": "1988-12-06",
+              "speaker": "保田行雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/111314410X00419881206/57"
+            },
+            {
+              "date": "1988-12-20",
+              "speaker": "沓脱タケ子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/111314410X00519881220/194"
+            }
+          ]
+        },
+        {
+          "word": "指導",
+          "rank": 46,
+          "count": 9797,
+          "lift": 1.555944,
+          "source_candidates": [
+            {
+              "date": "1988-09-06",
+              "speaker": "野中英二",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/111304103X00419880906/2"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "青山丘",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/111205254X01719880419/20"
+            },
+            {
+              "date": "1988-04-22",
+              "speaker": "加戸守行",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111205077X00819880422/165"
+            }
+          ]
+        },
+        {
+          "word": "製剤",
+          "rank": 83,
+          "count": 634,
+          "lift": 7.068135,
+          "source_candidates": [
+            {
+              "date": "1988-12-06",
+              "speaker": "鈴木利廣",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/111314410X00419881206/8"
+            },
+            {
+              "date": "1988-02-23",
+              "speaker": "坂本龍彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111205261X01119880223/347"
+            },
+            {
+              "date": "1988-08-25",
+              "speaker": "北郷勲夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/111304410X00319880825/123"
+            }
+          ]
+        },
+        {
+          "word": "血液",
+          "rank": 87,
+          "count": 708,
+          "lift": 5.687428,
+          "source_candidates": [
+            {
+              "date": "1988-03-16",
+              "speaker": "坂本龍彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111215261X00819880316/367"
+            },
+            {
+              "date": "1988-08-25",
+              "speaker": "坂元弘直",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/111304103X00119880825/151"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "山本正和",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111214410X00319880322/30"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "文部科学省・初任者研修",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kenshu/1244828.htm",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・血液事業のあゆみ",
+          "url": "https://www.mhlw.go.jp/content/11120000/001228193.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "岡山県・教育史年表",
+          "url": "https://www.pref.okayama.lg.jp/page/detail-81106.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「初任」の代表発言候補（1988-05-20 楡木定治）",
+          "url": "https://kokkai.ndl.go.jp/txt/111215077X01219880520/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「エイズ」の代表発言候補（1988-08-09 保田行雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/111304410X00219880809/54",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "核物質の防護と国際協力",
+      "body": "原子力発電の拡大に伴い、燃料に使われる核物質の輸送や管理は一国だけでは完結しないものとなっていた。日本は10月に核物質防護条約を締結し、11月に日本について発効した。国際輸送中の核物質の不法取得や使用を防ぐため、各国が防護措置を整え、関連行為を犯罪として扱う国際的な枠組みである。\n\n経済活動の国際化に合わせて、原子力の利用に伴う責任も国境を越えた共通のルールになっていった。",
+      "ranked_words": [
+        {
+          "word": "核物質",
+          "rank": 14,
+          "count": 1333,
+          "lift": 18.423895,
+          "source_candidates": [
+            {
+              "date": "1988-05-25",
+              "speaker": "藤田正明",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/111215254X02019880525/9"
+            },
+            {
+              "date": "1988-04-19",
+              "speaker": "中島篤之助",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/111203911X00619880419/8"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "伊藤宗一郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/111203911X00219880322/227"
+            }
+          ]
+        },
+        {
+          "word": "防護",
+          "rank": 29,
+          "count": 1293,
+          "lift": 6.815854,
+          "source_candidates": [
+            {
+              "date": "1988-04-19",
+              "speaker": "石橋忠雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/111203911X00619880419/4"
+            },
+            {
+              "date": "1988-05-18",
+              "speaker": "石橋忠雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/111213928X00819880518/5"
+            },
+            {
+              "date": "1988-03-22",
+              "speaker": "伊藤宗一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/111203911X00219880322/227"
+            }
+          ]
+        },
+        {
+          "word": "核物質防護",
+          "rank": 72,
+          "count": 538,
+          "lift": 10.433737,
+          "source_candidates": [
+            {
+              "date": "1988-04-19",
+              "speaker": "石橋忠雄",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/111203911X00619880419/4"
+            },
+            {
+              "date": "1988-05-18",
+              "speaker": "石橋忠雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/111213928X00819880518/5"
+            },
+            {
+              "date": "1988-05-11",
+              "speaker": "石塚貢",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/111213928X00619880511/87"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・核物質防護条約の概要",
+          "url": "https://www.mofa.go.jp/mofaj/files/000029756.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「核物質」の代表発言候補（1988-05-25 藤田正明）",
+          "url": "https://kokkai.ndl.go.jp/txt/111215254X02019880525/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「防護」の代表発言候補（1988-04-19 石橋忠雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/111203911X00619880419/4",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "課税",
+      "rank": 10,
+      "count": 6207,
+      "lift": 2.903966,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土地",
+      "rank": 16,
+      "count": 9879,
+      "lift": 2.021674,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NTT",
+      "rank": 17,
+      "count": 2652,
+      "lift": 4.903119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "登記",
+      "rank": 18,
+      "count": 2471,
+      "lift": 4.927832,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国保",
+      "rank": 20,
+      "count": 1778,
+      "lift": 6.562785,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "プルトニウム",
+      "rank": 22,
+      "count": 1471,
+      "lift": 8.195262,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税調",
+      "rank": 23,
+      "count": 1571,
+      "lift": 6.11114,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "留学生",
+      "rank": 24,
+      "count": 1403,
+      "lift": 7.062531,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "来援",
+      "rank": 26,
+      "count": 758,
+      "lift": 22.932672,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宮澤",
+      "rank": 32,
+      "count": 1393,
+      "lift": 5.969097,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "服部",
+      "rank": 35,
+      "count": 843,
+      "lift": 13.458993,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "キャピタルゲイン",
+      "rank": 36,
+      "count": 826,
+      "lift": 13.434112,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サラリーマン",
+      "rank": 38,
+      "count": 1220,
+      "lift": 5.618648,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "文部省",
+      "rank": 39,
+      "count": 4457,
+      "lift": 2.090217,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "内需",
+      "rank": 40,
+      "count": 1491,
+      "lift": 4.38167,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中曽根",
+      "rank": 44,
+      "count": 1462,
+      "lift": 4.178571,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "余暇",
+      "rank": 45,
+      "count": 704,
+      "lift": 11.682698,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際化",
+      "rank": 47,
+      "count": 1323,
+      "lift": 4.475137,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "先物",
+      "rank": 50,
+      "count": 735,
+      "lift": 9.778132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土曜",
+      "rank": 51,
+      "count": 616,
+      "lift": 13.102289,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "閉庁",
+      "rank": 52,
+      "count": 779,
+      "lift": 8.335011,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "多極",
+      "rank": 55,
+      "count": 892,
+      "lift": 6.503911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売却",
+      "rank": 56,
+      "count": 1586,
+      "lift": 3.465152,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ファイル",
+      "rank": 57,
+      "count": 846,
+      "lift": 6.822281,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有事",
+      "rank": 58,
+      "count": 1483,
+      "lift": 3.62754,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タイプ",
+      "rank": 59,
+      "count": 919,
+      "lift": 5.925906,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高石",
+      "rank": 60,
+      "count": 644,
+      "lift": 10.308385,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公団",
+      "rank": 61,
+      "count": 4126,
+      "lift": 1.9534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "フロン",
+      "rank": 63,
+      "count": 1027,
+      "lift": 4.974614,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "老人",
+      "rank": 64,
+      "count": 1876,
+      "lift": 2.869155,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政府税調",
+      "rank": 65,
+      "count": 767,
+      "lift": 7.058494,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "奥野",
+      "rank": 66,
+      "count": 655,
+      "lift": 8.921633,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "取り引き",
+      "rank": 67,
+      "count": 4055,
+      "lift": 1.912152,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専修",
+      "rank": 68,
+      "count": 518,
+      "lift": 12.817556,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大型",
+      "rank": 70,
+      "count": 1904,
+      "lift": 2.653445,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "試行",
+      "rank": 71,
+      "count": 791,
+      "lift": 5.819768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放送",
+      "rank": 74,
+      "count": 4118,
+      "lift": 1.830911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "分散",
+      "rank": 75,
+      "count": 1108,
+      "lift": 3.900497,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税制調査会",
+      "rank": 77,
+      "count": 1141,
+      "lift": 3.765547,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "訪問販売",
+      "rank": 79,
+      "count": 549,
+      "lift": 9.140879,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医療費",
+      "rank": 80,
+      "count": 1922,
+      "lift": 2.532229,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "プライバシー",
+      "rank": 81,
+      "count": 1137,
+      "lift": 3.678098,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大学院",
+      "rank": 82,
+      "count": 1032,
+      "lift": 3.97143,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "減税",
+      "rank": 84,
+      "count": 3137,
+      "lift": 1.96608,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "河合",
+      "rank": 85,
+      "count": 476,
+      "lift": 11.020452,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税率",
+      "rank": 86,
+      "count": 2510,
+      "lift": 2.14562,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売り上げ",
+      "rank": 89,
+      "count": 1199,
+      "lift": 3.261465,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有価証券",
+      "rank": 90,
+      "count": 826,
+      "lift": 4.553834,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "全総",
+      "rank": 91,
+      "count": 975,
+      "lift": 3.854902,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "休日",
+      "rank": 92,
+      "count": 737,
+      "lift": 5.130186,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "報道",
+      "rank": 95,
+      "count": 4352,
+      "lift": 1.698238,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教職",
+      "rank": 97,
+      "count": 524,
+      "lift": 7.849804,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税体系",
+      "rank": 98,
+      "count": 509,
+      "lift": 8.222754,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 47,
+    "remaining": 53
+  }
+}

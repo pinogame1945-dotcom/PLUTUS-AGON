@@ -1,1 +1,2011 @@
-{"year":1994,"analysis_revision":6,"source_run":52944594964,"status":"editorial_draft","title":"政治改革関連法、WTOと社会保障","summary":"細川・政党・改革・選挙区が上位。選挙制度と貿易秩序が変化し、福祉も大きな課題となった。","period":{"from":"1994-01-01","until":"1994-12-31"},"source_rank_count":100,"themes":[{"title":"選挙制度と連立政権","body":"1月に政治改革関連法が成立。衆議院選挙の制度変更と政治資金の見直しが決まった。細川・羽田・村山と首相が交代した年でもある。","ranked_words":[{"word":"細川","rank":1,"count":2673,"lift":26.260524,"source_candidates":[{"date":"1994-03-07","speaker":"柿澤弘治","count":38,"url":"https://kokkai.ndl.go.jp/txt/112905254X00819940307/13"},{"date":"1994-02-16","speaker":"橋本龍太郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/112905254X00419940216/7"},{"date":"1994-03-24","speaker":"久野統一郎","count":21,"url":"https://kokkai.ndl.go.jp/txt/112905254X01119940324/7"}]},{"word":"政党","rank":2,"count":5550,"lift":5.875459,"source_candidates":[{"date":"1994-11-02","speaker":"松永光","count":41,"url":"https://kokkai.ndl.go.jp/txt/113105254X01019941102/38"},{"date":"1994-11-02","speaker":"松永光","count":39,"url":"https://kokkai.ndl.go.jp/txt/113104573X00619941102/2"},{"date":"1994-03-01","speaker":"石井一","count":37,"url":"https://kokkai.ndl.go.jp/txt/112905254X00619940301/6"}]},{"word":"選挙区","rank":4,"count":3881,"lift":8.399286,"source_candidates":[{"date":"1994-09-06","speaker":"石川忠雄","count":35,"url":"https://kokkai.ndl.go.jp/txt/113014575X00119940906/5"},{"date":"1994-09-02","speaker":"石川忠雄","count":34,"url":"https://kokkai.ndl.go.jp/txt/113004573X00319940902/2"},{"date":"1994-01-11","speaker":"志田なや子","count":33,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/87"}]},{"word":"選挙","rank":5,"count":7556,"lift":3.44718,"source_candidates":[{"date":"1994-11-02","speaker":"松永光","count":55,"url":"https://kokkai.ndl.go.jp/txt/113105254X01019941102/38"},{"date":"1994-11-09","speaker":"大島理森","count":44,"url":"https://kokkai.ndl.go.jp/txt/113114575X00219941109/7"},{"date":"1994-10-13","speaker":"三塚博","count":40,"url":"https://kokkai.ndl.go.jp/txt/113105254X00519941013/11"}]},{"word":"政治改革","rank":7,"count":3082,"lift":10.122338,"source_candidates":[{"date":"1994-01-17","speaker":"亀井正夫","count":26,"url":"https://kokkai.ndl.go.jp/txt/112814576X00119940117/73"},{"date":"1994-01-19","speaker":"帆苅謙治","count":18,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/466"},{"date":"1994-02-18","speaker":"深谷隆司","count":13,"url":"https://kokkai.ndl.go.jp/txt/112905261X00119940218/235"}]},{"word":"羽田","rank":14,"count":1683,"lift":12.098973,"source_candidates":[{"date":"1994-05-13","speaker":"平井卓志","count":36,"url":"https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"},{"date":"1994-05-16","speaker":"浜本万三","count":25,"url":"https://kokkai.ndl.go.jp/txt/112915254X01719940516/6"},{"date":"1994-05-12","speaker":"河野洋平","count":16,"url":"https://kokkai.ndl.go.jp/txt/112905254X01819940512/3"}]},{"word":"村山","rank":16,"count":1388,"lift":14.537815,"source_candidates":[{"date":"1994-10-05","speaker":"近江巳記夫","count":29,"url":"https://kokkai.ndl.go.jp/txt/113105254X00319941005/14"},{"date":"1994-10-07","speaker":"及川順郎","count":18,"url":"https://kokkai.ndl.go.jp/txt/113115254X00419941007/16"},{"date":"1994-07-21","speaker":"米沢隆","count":16,"url":"https://kokkai.ndl.go.jp/txt/113005254X00319940721/3"}]},{"word":"比例","rank":24,"count":1517,"lift":7.402311,"source_candidates":[{"date":"1994-01-19","speaker":"芳賀一太","count":16,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/371"},{"date":"1994-01-05","speaker":"猪熊重二","count":15,"url":"https://kokkai.ndl.go.jp/txt/112814575X00619940105/63"},{"date":"1994-01-11","speaker":"芦田甚之助","count":12,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/6"}]},{"word":"選挙制度","rank":27,"count":1537,"lift":6.791423,"source_candidates":[{"date":"1994-01-11","speaker":"田中善一郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/2"},{"date":"1994-01-19","speaker":"加藤秀治郎","count":12,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/539"},{"date":"1994-01-14","speaker":"吉岡吉典","count":10,"url":"https://kokkai.ndl.go.jp/txt/112814575X01319940114/153"}]},{"word":"連立政権","rank":32,"count":1004,"lift":11.477816,"source_candidates":[{"date":"1994-05-13","speaker":"平井卓志","count":13,"url":"https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"},{"date":"1994-12-02","speaker":"小林正人","count":11,"url":"https://kokkai.ndl.go.jp/txt/113115254X01019941202/12"},{"date":"1994-05-12","speaker":"村山富市","count":10,"url":"https://kokkai.ndl.go.jp/txt/112905254X01819940512/6"}]},{"word":"区割り","rank":39,"count":975,"lift":10.098445,"source_candidates":[{"date":"1994-06-22","speaker":"石川忠雄","count":32,"url":"https://kokkai.ndl.go.jp/txt/112914575X00519940622/4"},{"date":"1994-06-20","speaker":"石川忠雄","count":31,"url":"https://kokkai.ndl.go.jp/txt/112904573X00419940620/7"},{"date":"1994-09-06","speaker":"石川忠雄","count":28,"url":"https://kokkai.ndl.go.jp/txt/113014575X00119940906/5"}]},{"word":"選挙区制","rank":41,"count":990,"lift":8.647345,"source_candidates":[{"date":"1994-01-11","speaker":"志田なや子","count":20,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/87"},{"date":"1994-11-01","speaker":"小林武","count":18,"url":"https://kokkai.ndl.go.jp/txt/113104573X00519941101/6"},{"date":"1994-01-19","speaker":"成見幸子","count":16,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/689"}]},{"word":"比例代表","rank":48,"count":806,"lift":9.183219,"source_candidates":[{"date":"1994-01-19","speaker":"芳賀一太","count":15,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/371"},{"date":"1994-01-11","speaker":"芦田甚之助","count":12,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/6"},{"date":"1994-01-05","speaker":"猪熊重二","count":11,"url":"https://kokkai.ndl.go.jp/txt/112814575X00619940105/63"}]},{"word":"並立","rank":65,"count":519,"lift":11.466318,"source_candidates":[{"date":"1994-01-11","speaker":"志田なや子","count":12,"url":"https://kokkai.ndl.go.jp/txt/112814575X01019940111/87"},{"date":"1994-01-14","speaker":"久世公堯","count":10,"url":"https://kokkai.ndl.go.jp/txt/112814575X01319940114/103"},{"date":"1994-01-19","speaker":"金子一夫","count":6,"url":"https://kokkai.ndl.go.jp/txt/112814575X01419940119/468"}]}],"sources":[{"label":"国会会議録・「細川」の代表発言候補（1994-03-07 柿澤弘治）","url":"https://kokkai.ndl.go.jp/txt/112905254X00819940307/13","kind":"related_record"},{"label":"国会会議録・「政党」の代表発言候補（1994-11-02 松永光）","url":"https://kokkai.ndl.go.jp/txt/113105254X01019941102/38","kind":"related_record"}]},{"title":"税制と景気対策","body":"所得税減税と消費税の制度変更をめぐり、景気や税負担の関係が議論された。税率引上げと地方消費税の導入は後年の施行に向かう。","ranked_words":[{"word":"税制改革","rank":6,"count":2503,"lift":16.622205,"source_candidates":[{"date":"1994-11-22","speaker":"牛嶋正","count":21,"url":"https://kokkai.ndl.go.jp/txt/113114629X00419941122/89"},{"date":"1994-11-11","speaker":"牛嶋正","count":20,"url":"https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"},{"date":"1994-10-05","speaker":"村山富市","count":15,"url":"https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"}]},{"word":"消費税","rank":8,"count":4833,"lift":5.178794,"source_candidates":[{"date":"1994-11-21","speaker":"関本秀治","count":39,"url":"https://kokkai.ndl.go.jp/txt/113114724X00119941121/81"},{"date":"1994-11-07","speaker":"斉藤朝興","count":28,"url":"https://kokkai.ndl.go.jp/txt/113104583X00719941107/213"},{"date":"1994-10-18","speaker":"村井仁","count":21,"url":"https://kokkai.ndl.go.jp/txt/113105254X00619941018/15"}]},{"word":"税制","rank":9,"count":5264,"lift":3.863154,"source_candidates":[{"date":"1994-11-11","speaker":"牛嶋正","count":29,"url":"https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"},{"date":"1994-11-22","speaker":"牛嶋正","count":29,"url":"https://kokkai.ndl.go.jp/txt/113114629X00419941122/89"},{"date":"1994-11-21","speaker":"神野直彦","count":22,"url":"https://kokkai.ndl.go.jp/txt/113114724X00119941121/6"}]},{"word":"減税","rank":25,"count":3410,"lift":3.06248,"source_candidates":[{"date":"1994-03-24","speaker":"久野統一郎","count":20,"url":"https://kokkai.ndl.go.jp/txt/112905254X01119940324/7"},{"date":"1994-03-08","speaker":"不破哲三","count":18,"url":"https://kokkai.ndl.go.jp/txt/112905254X00919940308/8"},{"date":"1994-03-08","speaker":"山本富雄","count":17,"url":"https://kokkai.ndl.go.jp/txt/112915254X00719940308/2"}]},{"word":"地方消費税","rank":33,"count":875,"lift":14.838414,"source_candidates":[{"date":"1994-06-03","speaker":"滝実","count":12,"url":"https://kokkai.ndl.go.jp/txt/112914720X00419940603/67"},{"date":"1994-10-20","speaker":"野中広務","count":9,"url":"https://kokkai.ndl.go.jp/txt/113104583X00219941020/4"},{"date":"1994-11-15","speaker":"野中広務","count":9,"url":"https://kokkai.ndl.go.jp/txt/113114720X00419941115/3"}]},{"word":"景気","rank":40,"count":3092,"lift":2.666599,"source_candidates":[{"date":"1994-06-20","speaker":"一河秀洋","count":30,"url":"https://kokkai.ndl.go.jp/txt/112915262X00119940620/120"},{"date":"1994-06-03","speaker":"紺谷典子","count":23,"url":"https://kokkai.ndl.go.jp/txt/112905262X00119940603/54"},{"date":"1994-07-21","speaker":"宮澤弘","count":17,"url":"https://kokkai.ndl.go.jp/txt/113015254X00219940721/11"}]},{"word":"雇用","rank":57,"count":4201,"lift":1.954632,"source_candidates":[{"date":"1994-05-26","speaker":"前田武志","count":30,"url":"https://kokkai.ndl.go.jp/txt/112904121X00119940526/8"},{"date":"1994-02-09","speaker":"花見忠","count":26,"url":"https://kokkai.ndl.go.jp/txt/112914379X00119940209/9"},{"date":"1994-05-31","speaker":"長勢甚遠","count":24,"url":"https://kokkai.ndl.go.jp/txt/112905254X02119940531/9"}]},{"word":"所得税","rank":58,"count":1944,"lift":2.919077,"source_candidates":[{"date":"1994-03-28","speaker":"藤井裕久","count":13,"url":"https://kokkai.ndl.go.jp/txt/112915254X00919940328/4"},{"date":"1994-03-24","speaker":"藤井裕久","count":11,"url":"https://kokkai.ndl.go.jp/txt/112904629X00219940324/89"},{"date":"1994-03-24","speaker":"藤井裕久","count":11,"url":"https://kokkai.ndl.go.jp/txt/112905254X01119940324/5"}]},{"word":"空洞化","rank":66,"count":702,"lift":6.575936,"source_candidates":[{"date":"1994-11-09","speaker":"富田俊基","count":8,"url":"https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"},{"date":"1994-10-21","speaker":"河合正智","count":7,"url":"https://kokkai.ndl.go.jp/txt/113104461X00219941021/116"},{"date":"1994-11-30","speaker":"立木洋","count":7,"url":"https://kokkai.ndl.go.jp/txt/113114379X00419941130/7"}]},{"word":"税率","rank":69,"count":2037,"lift":2.479631,"source_candidates":[{"date":"1994-06-07","speaker":"滝実","count":13,"url":"https://kokkai.ndl.go.jp/txt/112904720X00519940607/31"},{"date":"1994-03-28","speaker":"小川是","count":12,"url":"https://kokkai.ndl.go.jp/txt/112914629X00219940328/28"},{"date":"1994-11-18","speaker":"小川是","count":12,"url":"https://kokkai.ndl.go.jp/txt/113114629X00319941118/43"}]}],"sources":[{"label":"国会会議録・「税制改革」の代表発言候補（1994-11-22 牛嶋正）","url":"https://kokkai.ndl.go.jp/txt/113114629X00419941122/89","kind":"related_record"},{"label":"国会会議録・「消費税」の代表発言候補（1994-11-21 関本秀治）","url":"https://kokkai.ndl.go.jp/txt/113114724X00119941121/81","kind":"related_record"}]},{"title":"ウルグアイ・ラウンドとWTO","body":"世界貿易機関（WTO）を設立する協定が締結され、日本も国会で承認した。農産物市場や国内産業の競争条件が変化することが論点となった。","ranked_words":[{"word":"ラウンド","rank":10,"count":2079,"lift":14.366782,"source_candidates":[{"date":"1994-11-30","speaker":"渡邊頼純","count":16,"url":"https://kokkai.ndl.go.jp/txt/113114571X00319941130/8"},{"date":"1994-06-03","speaker":"羽田孜","count":12,"url":"https://kokkai.ndl.go.jp/txt/112905254X02319940603/12"},{"date":"1994-06-06","speaker":"羽田孜","count":11,"url":"https://kokkai.ndl.go.jp/txt/112915254X01919940606/4"}]},{"word":"ウルグアイ","rank":13,"count":1827,"lift":11.721613,"source_candidates":[{"date":"1994-11-30","speaker":"渡邊頼純","count":16,"url":"https://kokkai.ndl.go.jp/txt/113114571X00319941130/8"},{"date":"1994-06-03","speaker":"羽田孜","count":12,"url":"https://kokkai.ndl.go.jp/txt/112905254X02319940603/12"},{"date":"1994-06-06","speaker":"羽田孜","count":11,"url":"https://kokkai.ndl.go.jp/txt/112915254X01919940606/4"}]},{"word":"合意","rank":20,"count":4099,"lift":2.806422,"source_candidates":[{"date":"1994-05-12","speaker":"村山富市","count":17,"url":"https://kokkai.ndl.go.jp/txt/112905254X01819940512/6"},{"date":"1994-06-06","speaker":"林紀子","count":14,"url":"https://kokkai.ndl.go.jp/txt/112915254X01919940606/17"},{"date":"1994-02-16","speaker":"細川護煕","count":11,"url":"https://kokkai.ndl.go.jp/txt/112905254X00419940216/11"}]},{"word":"ガット","rank":21,"count":1407,"lift":8.846103,"source_candidates":[{"date":"1994-11-28","speaker":"宮村光重","count":12,"url":"https://kokkai.ndl.go.jp/txt/113104572X00119941128/76"},{"date":"1994-11-24","speaker":"信田邦雄","count":10,"url":"https://kokkai.ndl.go.jp/txt/113114571X00219941124/21"},{"date":"1994-03-22","speaker":"御法川英文","count":9,"url":"https://kokkai.ndl.go.jp/txt/112905007X00119940322/53"}]},{"word":"WTO","rank":28,"count":1772,"lift":5.455157,"source_candidates":[{"date":"1994-06-03","speaker":"橋本龍太郎","count":14,"url":"https://kokkai.ndl.go.jp/txt/112905254X02319940603/14"},{"date":"1994-11-21","speaker":"村山富市","count":14,"url":"https://kokkai.ndl.go.jp/txt/113115254X00819941121/49"},{"date":"1994-11-28","speaker":"宮村光重","count":14,"url":"https://kokkai.ndl.go.jp/txt/113104572X00119941128/76"}]},{"word":"農業","rank":35,"count":7016,"lift":1.894263,"source_candidates":[{"date":"1994-05-26","speaker":"塩谷立","count":112,"url":"https://kokkai.ndl.go.jp/txt/112904119X00119940526/10"},{"date":"1994-11-30","speaker":"石原邦","count":53,"url":"https://kokkai.ndl.go.jp/txt/113114571X00319941130/50"},{"date":"1994-06-01","speaker":"加藤六月","count":49,"url":"https://kokkai.ndl.go.jp/txt/112905007X00519940601/112"}]},{"word":"国際","rank":42,"count":7151,"lift":1.800604,"source_candidates":[{"date":"1994-02-09","speaker":"平野健一郎","count":151,"url":"https://kokkai.ndl.go.jp/txt/112914308X00119940209/9"},{"date":"1994-06-06","speaker":"二見伸明","count":35,"url":"https://kokkai.ndl.go.jp/txt/112913830X00419940606/204"},{"date":"1994-06-09","speaker":"二見伸明","count":34,"url":"https://kokkai.ndl.go.jp/txt/112903830X00619940609/170"}]},{"word":"WTO協定","rank":55,"count":561,"lift":14.092785,"source_candidates":[{"date":"1994-11-21","speaker":"村山富市","count":13,"url":"https://kokkai.ndl.go.jp/txt/113115254X00819941121/49"},{"date":"1994-12-08","speaker":"河野洋平","count":11,"url":"https://kokkai.ndl.go.jp/txt/113114571X00719941208/67"},{"date":"1994-11-02","speaker":"村山富市","count":10,"url":"https://kokkai.ndl.go.jp/txt/113105254X01019941102/29"}]},{"word":"価格差","rank":61,"count":665,"lift":8.481144,"source_candidates":[{"date":"1994-11-09","speaker":"富田俊基","count":16,"url":"https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"},{"date":"1994-05-30","speaker":"近藤鉄雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/112905261X01219940530/199"},{"date":"1994-11-30","speaker":"松田岩夫","count":9,"url":"https://kokkai.ndl.go.jp/txt/113104571X00919941130/141"}]},{"word":"内外","rank":62,"count":1215,"lift":3.920492,"source_candidates":[{"date":"1994-11-09","speaker":"富田俊基","count":15,"url":"https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"},{"date":"1994-10-05","speaker":"村山富市","count":8,"url":"https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"},{"date":"1994-11-30","speaker":"松田岩夫","count":8,"url":"https://kokkai.ndl.go.jp/txt/113104571X00919941130/141"}]}],"sources":[{"label":"国会会議録・「ラウンド」の代表発言候補（1994-11-30 渡邊頼純）","url":"https://kokkai.ndl.go.jp/txt/113114571X00319941130/8","kind":"related_record"}]},{"title":"福祉と地方分権","body":"高齢化に向けた福祉サービスの体制整備と被爆者援護法の制定が進んだ。地方分権も論点になり、生活に近い行政サービスの責任と財源が問われた。","ranked_words":[{"word":"福祉","rank":11,"count":6311,"lift":3.238635,"source_candidates":[{"date":"1994-03-24","speaker":"京極高宣","count":59,"url":"https://kokkai.ndl.go.jp/txt/112914330X00519940324/3"},{"date":"1994-11-18","speaker":"城戸喜子","count":51,"url":"https://kokkai.ndl.go.jp/txt/113114330X00519941118/37"},{"date":"1994-05-18","speaker":"一ノ瀬諭","count":47,"url":"https://kokkai.ndl.go.jp/txt/112914331X00119940518/8"}]},{"word":"被爆者","rank":17,"count":1625,"lift":9.844418,"source_candidates":[{"date":"1994-11-29","speaker":"田川時彦","count":34,"url":"https://kokkai.ndl.go.jp/txt/113104237X00919941129/6"},{"date":"1994-12-01","speaker":"深堀勝一","count":23,"url":"https://kokkai.ndl.go.jp/txt/113104237X01019941201/179"},{"date":"1994-12-07","speaker":"岩佐幹三","count":23,"url":"https://kokkai.ndl.go.jp/txt/113114237X01019941207/7"}]},{"word":"地方分権","rank":18,"count":2137,"lift":5.743959,"source_candidates":[{"date":"1994-11-30","speaker":"西尾勝","count":24,"url":"https://kokkai.ndl.go.jp/txt/113104775X00319941130/2"},{"date":"1994-11-30","speaker":"恒松制治","count":21,"url":"https://kokkai.ndl.go.jp/txt/113114776X00419941130/4"},{"date":"1994-06-03","speaker":"岩崎昭弥","count":17,"url":"https://kokkai.ndl.go.jp/txt/112914720X00419940603/63"}]},{"word":"高齢化","rank":19,"count":2604,"lift":4.400567,"source_candidates":[{"date":"1994-06-08","speaker":"吉岡吉典","count":19,"url":"https://kokkai.ndl.go.jp/txt/112914330X01019940608/7"},{"date":"1994-03-16","speaker":"高木安雄","count":12,"url":"https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"},{"date":"1994-06-20","speaker":"安川龍男","count":11,"url":"https://kokkai.ndl.go.jp/txt/112915262X00119940620/2"}]},{"word":"ゴールドプラン","rank":36,"count":1203,"lift":7.312051,"source_candidates":[{"date":"1994-10-20","speaker":"太田義武","count":15,"url":"https://kokkai.ndl.go.jp/txt/113114330X00219941020/3"},{"date":"1994-10-20","speaker":"阿部正俊","count":11,"url":"https://kokkai.ndl.go.jp/txt/113114237X00319941020/164"},{"date":"1994-10-28","speaker":"阿部正俊","count":10,"url":"https://kokkai.ndl.go.jp/txt/113114330X00319941028/10"}]},{"word":"年金","rank":37,"count":4493,"lift":2.267768,"source_candidates":[{"date":"1994-10-25","speaker":"鈴木静子","count":46,"url":"https://kokkai.ndl.go.jp/txt/113104237X00619941025/74"},{"date":"1994-11-01","speaker":"庭田範秋","count":44,"url":"https://kokkai.ndl.go.jp/txt/113114237X00619941101/7"},{"date":"1994-03-16","speaker":"山崎泰彦","count":42,"url":"https://kokkai.ndl.go.jp/txt/112914330X00319940316/3"}]},{"word":"高齢者","rank":38,"count":2920,"lift":2.898494,"source_candidates":[{"date":"1994-03-16","speaker":"高木安雄","count":85,"url":"https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"},{"date":"1994-05-18","speaker":"一ノ瀬諭","count":34,"url":"https://kokkai.ndl.go.jp/txt/112914331X00119940518/8"},{"date":"1994-06-08","speaker":"竹山裕","count":28,"url":"https://kokkai.ndl.go.jp/txt/112914330X01019940608/3"}]},{"word":"原爆","rank":43,"count":1158,"lift":6.660271,"source_candidates":[{"date":"1994-07-21","speaker":"森山眞弓","count":27,"url":"https://kokkai.ndl.go.jp/txt/113015077X00119940721/8"},{"date":"1994-12-07","speaker":"池田眞規","count":24,"url":"https://kokkai.ndl.go.jp/txt/113114237X01019941207/9"},{"date":"1994-12-01","speaker":"山田拓民","count":16,"url":"https://kokkai.ndl.go.jp/txt/113104237X01019941201/183"}]},{"word":"福祉ビジョン","rank":52,"count":655,"lift":10.794201,"source_candidates":[{"date":"1994-02-24","speaker":"丸尾直美","count":13,"url":"https://kokkai.ndl.go.jp/txt/112914330X00219940224/5"},{"date":"1994-06-20","speaker":"丸尾直美","count":11,"url":"https://kokkai.ndl.go.jp/txt/112915262X00119940620/122"},{"date":"1994-06-22","speaker":"大浜方栄","count":8,"url":"https://kokkai.ndl.go.jp/txt/112915254X02419940622/17"}]},{"word":"国家補償","rank":53,"count":653,"lift":10.70296,"source_candidates":[{"date":"1994-12-07","speaker":"池田眞規","count":15,"url":"https://kokkai.ndl.go.jp/txt/113114237X01019941207/9"},{"date":"1994-12-01","speaker":"石田明","count":13,"url":"https://kokkai.ndl.go.jp/txt/113104237X01019941201/135"},{"date":"1994-11-25","speaker":"冬柴鐵三","count":12,"url":"https://kokkai.ndl.go.jp/txt/113105254X01319941125/13"}]},{"word":"老人","rank":67,"count":1438,"lift":3.122692,"source_candidates":[{"date":"1994-03-18","speaker":"岡本祐三","count":55,"url":"https://kokkai.ndl.go.jp/txt/112914330X00419940318/39"},{"date":"1994-05-18","speaker":"高見国生","count":42,"url":"https://kokkai.ndl.go.jp/txt/112914331X00119940518/6"},{"date":"1994-03-16","speaker":"高木安雄","count":32,"url":"https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"}]},{"word":"介護","rank":68,"count":2563,"lift":2.201683,"source_candidates":[{"date":"1994-04-13","speaker":"木間昭子","count":66,"url":"https://kokkai.ndl.go.jp/txt/112914330X00619940413/25"},{"date":"1994-05-18","speaker":"高見国生","count":37,"url":"https://kokkai.ndl.go.jp/txt/112914331X00119940518/6"},{"date":"1994-03-18","speaker":"岡本祐三","count":34,"url":"https://kokkai.ndl.go.jp/txt/112914330X00419940318/39"}]}],"sources":[{"label":"国会会議録・「福祉」の代表発言候補（1994-03-24 京極高宣）","url":"https://kokkai.ndl.go.jp/txt/112914330X00519940324/3","kind":"related_record"},{"label":"国会会議録・「被爆者」の代表発言候補（1994-11-29 田川時彦）","url":"https://kokkai.ndl.go.jp/txt/113104237X00919941129/6","kind":"related_record"}]}],"remaining_review_words":[{"word":"改革","rank":3,"count":10701,"lift":3.065424,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"規制緩和","rank":12,"count":3280,"lift":5.881676,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"連立","rank":15,"count":1547,"lift":13.519163,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"行政改革","rank":22,"count":2134,"lift":4.924206,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"連立与党","rank":23,"count":962,"lift":18.925851,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"腐敗","rank":26,"count":1122,"lift":11.755839,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"与党","rank":29,"count":3079,"lift":3.159169,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世紀","rank":30,"count":2117,"lift":4.205344,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"政権","rank":31,"count":3199,"lift":2.924705,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"プラン","rank":34,"count":1651,"lift":5.143437,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高齢化社会","rank":44,"count":1308,"lift":5.450329,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"深山","rank":45,"count":528,"lift":32.411255,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世界","rank":46,"count":5769,"lift":1.85601,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"常任理事国","rank":47,"count":750,"lift":10.730918,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"看護","rank":49,"count":1199,"lift":5.087608,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"先駆け","rank":50,"count":670,"lift":11.175891,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保健","rank":51,"count":1572,"lift":3.535221,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ビジョン","rank":54,"count":1231,"lift":4.347354,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公約","rank":56,"count":1137,"lift":4.666402,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"弁護士","rank":59,"count":1896,"lift":2.874876,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"選挙運動","rank":60,"count":905,"lift":5.576074,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"充実","rank":63,"count":3726,"lift":1.964144,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"制裁","rank":64,"count":1021,"lift":4.386393,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"国連","rank":70,"count":2748,"lift":2.129916,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"候補者","rank":71,"count":1077,"lift":3.890114,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"助成","rank":72,"count":2277,"lift":2.301755,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"細川内閣","rank":73,"count":608,"lift":7.585039,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"献金","rank":74,"count":1072,"lift":3.837479,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"在宅","rank":75,"count":913,"lift":4.470223,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高齢","rank":76,"count":902,"lift":4.512614,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"地球","rank":77,"count":1437,"lift":2.964893,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"北朝鮮","rank":78,"count":2026,"lift":2.39715,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"欠陥","rank":79,"count":1265,"lift":3.226802,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"自民党","rank":80,"count":2966,"lift":1.9897,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"被爆","rank":81,"count":633,"lift":6.403346,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"トリハロメタン","rank":82,"count":364,"lift":17.489801,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"冷戦","rank":83,"count":654,"lift":5.94463,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"女性","rank":84,"count":2318,"lift":2.158892,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"課税","rank":85,"count":2947,"lift":1.939842,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水道","rank":86,"count":1114,"lift":3.344113,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"付き添い","rank":87,"count":492,"lift":8.368875,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"民意","rank":88,"count":634,"lift":5.722804,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"水質","rank":89,"count":1037,"lift":3.440469,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共料金","rank":90,"count":906,"lift":3.861987,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"ミニマム・アクセス","rank":91,"count":467,"lift":8.90315,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"連座制","rank":92,"count":475,"lift":8.456652,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"保全","rank":93,"count":2058,"lift":2.175303,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"厚生省","rank":94,"count":3051,"lift":1.841596,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"世界貿易","rank":95,"count":339,"lift":14.11048,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"政党助成","rank":96,"count":479,"lift":7.28257,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"内外価格差","rank":97,"count":593,"lift":5.411685,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"公共投資","rank":98,"count":849,"lift":3.703985,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"総務","rank":99,"count":1354,"lift":2.619194,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"},{"word":"高齢社会","rank":100,"count":567,"lift":5.620668,"reason":"本文のテーマには採用しなかった。年別ランキングには収録。"}],"method_note":"v6特徴語上位100語を確認し、時代背景と関連づけられる語をテーマに整理した。代表発言候補は集計データから選定した参照先であり、本文の歴史的説明を一つ一つの発言が裏付けると確認したものではない。背景資料と会議録を区別して掲載。集計値は言及の多さであり発言の賛否を示さない。全発言の精読は行っていない。","coverage":{"analyzed":100,"used_in_themes":46,"remaining":54}}
+{
+  "year": 1994,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "政治改革の成立、三つの政権と新たな税・貿易制度",
+  "summary": "細川・政党・改革が上位。政治改革関連法の成立と政権の相次ぐ交代、消費税・WTO・福祉・被爆者援護をめぐる議論が続いた。",
+  "period": {
+    "from": "1994-01-01",
+    "until": "1994-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "衆議院選挙の仕組みが変わる",
+      "body": "前年から続く政治改革は、1月に関連4法が成立し、3月の修正を経て新制度の骨格が固まった。衆議院の中選挙区制を改め、小選挙区300議席と比例代表200議席を組み合わせる並立制が導入されることになった。\n\n同じ政党の候補者どうしで競う構造を変え、政策や政党を軸とする選挙を促そうとした。区割りを決める機関の設置、政治資金規制の強化、国費による政党助成も一連の改革に含まれた。より公正な政治を目指す一方で、どの制度が民意を議席に適切に反映するのかという論争は続く。新制度で総選挙が行われるのは1996年となった。",
+      "ranked_words": [
+        {
+          "word": "政党",
+          "rank": 2,
+          "count": 5550,
+          "lift": 5.875459,
+          "source_candidates": [
+            {
+              "date": "1994-11-02",
+              "speaker": "松永光",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X01019941102/38"
+            },
+            {
+              "date": "1994-11-02",
+              "speaker": "松永光",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/113104573X00619941102/2"
+            },
+            {
+              "date": "1994-03-01",
+              "speaker": "石井一",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00619940301/6"
+            }
+          ]
+        },
+        {
+          "word": "改革",
+          "rank": 3,
+          "count": 10701,
+          "lift": 3.065424,
+          "source_candidates": [
+            {
+              "date": "1994-03-09",
+              "speaker": "松尾官平",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"
+            },
+            {
+              "date": "1994-01-17",
+              "speaker": "亀井正夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112814576X00119940117/73"
+            }
+          ]
+        },
+        {
+          "word": "選挙区",
+          "rank": 4,
+          "count": 3881,
+          "lift": 8.399286,
+          "source_candidates": [
+            {
+              "date": "1994-09-06",
+              "speaker": "石川忠雄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113014575X00119940906/5"
+            },
+            {
+              "date": "1994-09-02",
+              "speaker": "石川忠雄",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/113004573X00319940902/2"
+            },
+            {
+              "date": "1994-01-11",
+              "speaker": "志田なや子",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01019940111/87"
+            }
+          ]
+        },
+        {
+          "word": "選挙",
+          "rank": 5,
+          "count": 7556,
+          "lift": 3.44718,
+          "source_candidates": [
+            {
+              "date": "1994-11-02",
+              "speaker": "松永光",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X01019941102/38"
+            },
+            {
+              "date": "1994-11-09",
+              "speaker": "大島理森",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/113114575X00219941109/7"
+            },
+            {
+              "date": "1994-10-13",
+              "speaker": "三塚博",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00519941013/11"
+            }
+          ]
+        },
+        {
+          "word": "政治改革",
+          "rank": 7,
+          "count": 3082,
+          "lift": 10.122338,
+          "source_candidates": [
+            {
+              "date": "1994-01-17",
+              "speaker": "亀井正夫",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112814576X00119940117/73"
+            },
+            {
+              "date": "1994-01-19",
+              "speaker": "帆苅謙治",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/466"
+            },
+            {
+              "date": "1994-02-18",
+              "speaker": "深谷隆司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X00119940218/235"
+            }
+          ]
+        },
+        {
+          "word": "比例",
+          "rank": 24,
+          "count": 1517,
+          "lift": 7.402311,
+          "source_candidates": [
+            {
+              "date": "1994-01-19",
+              "speaker": "芳賀一太",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/371"
+            },
+            {
+              "date": "1994-01-05",
+              "speaker": "猪熊重二",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X00619940105/63"
+            },
+            {
+              "date": "1994-01-11",
+              "speaker": "芦田甚之助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01019940111/6"
+            }
+          ]
+        },
+        {
+          "word": "区割り",
+          "rank": 39,
+          "count": 975,
+          "lift": 10.098445,
+          "source_candidates": [
+            {
+              "date": "1994-06-22",
+              "speaker": "石川忠雄",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/112914575X00519940622/4"
+            },
+            {
+              "date": "1994-06-20",
+              "speaker": "石川忠雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/112904573X00419940620/7"
+            },
+            {
+              "date": "1994-09-06",
+              "speaker": "石川忠雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113014575X00119940906/5"
+            }
+          ]
+        },
+        {
+          "word": "比例代表",
+          "rank": 48,
+          "count": 806,
+          "lift": 9.183219,
+          "source_candidates": [
+            {
+              "date": "1994-01-19",
+              "speaker": "芳賀一太",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/371"
+            },
+            {
+              "date": "1994-01-11",
+              "speaker": "芦田甚之助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01019940111/6"
+            },
+            {
+              "date": "1994-01-05",
+              "speaker": "猪熊重二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X00619940105/63"
+            }
+          ]
+        },
+        {
+          "word": "並立",
+          "rank": 65,
+          "count": 519,
+          "lift": 11.466318,
+          "source_candidates": [
+            {
+              "date": "1994-01-11",
+              "speaker": "志田なや子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01019940111/87"
+            },
+            {
+              "date": "1994-01-14",
+              "speaker": "久世公堯",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01319940114/103"
+            },
+            {
+              "date": "1994-01-19",
+              "speaker": "金子一夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/468"
+            }
+          ]
+        },
+        {
+          "word": "助成",
+          "rank": 72,
+          "count": 2277,
+          "lift": 2.301755,
+          "source_candidates": [
+            {
+              "date": "1994-11-11",
+              "speaker": "山本貞雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113114379X00319941111/74"
+            },
+            {
+              "date": "1994-01-17",
+              "speaker": "右崎正博",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112814576X00119940117/75"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "堀越克明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905262X00119940603/2"
+            }
+          ]
+        },
+        {
+          "word": "民意",
+          "rank": 88,
+          "count": 634,
+          "lift": 5.722804,
+          "source_candidates": [
+            {
+              "date": "1994-10-13",
+              "speaker": "中村正三郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113104024X00519941013/3"
+            },
+            {
+              "date": "1994-10-13",
+              "speaker": "鯨岡兵輔",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00519941013/3"
+            },
+            {
+              "date": "1994-01-10",
+              "speaker": "立木洋",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X00919940110/164"
+            }
+          ]
+        },
+        {
+          "word": "政党助成",
+          "rank": 96,
+          "count": 479,
+          "lift": 7.28257,
+          "source_candidates": [
+            {
+              "date": "1994-01-19",
+              "speaker": "川添睦身",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/685"
+            },
+            {
+              "date": "1994-03-01",
+              "speaker": "石井一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00619940301/6"
+            },
+            {
+              "date": "1994-01-21",
+              "speaker": "上野雄文",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/112815254X01119940121/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "選挙制度研究・小選挙区比例代表並立制",
+          "url": "https://www.jstage.jst.go.jp/article/takahogaku/41/0/41_93/_pdf#page=13",
+          "kind": "background"
+        },
+        {
+          "label": "法政大学大原社会問題研究所・政治改革関連法",
+          "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9003943",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「政党」の代表発言候補（1994-11-02 松永光）",
+          "url": "https://kokkai.ndl.go.jp/txt/113105254X01019941102/38",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（1994-03-09 松尾官平）",
+          "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "細川、羽田、村山――連立政権の模索",
+      "body": "特徴語1位の細川護熙は、政治改革を実現したものの、佐川急便からの借入金問題などをめぐって4月に退陣した。後任の羽田孜は、社会党が連立から離脱したことで少数与党となり、6月に退陣した。\n\nそして自民党・社会党・新党さきがけの連立による村山富市内閣が成立した。長年対立してきた自民党と社会党が同じ政府を構成するという変化だった。連立政権の運営は、単独政党では議席の過半数を確保できない状況で、従来の政党間の対立を越えて何に合意できるかを問う段階に入った。",
+      "ranked_words": [
+        {
+          "word": "細川",
+          "rank": 1,
+          "count": 2673,
+          "lift": 26.260524,
+          "source_candidates": [
+            {
+              "date": "1994-03-07",
+              "speaker": "柿澤弘治",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00819940307/13"
+            },
+            {
+              "date": "1994-02-16",
+              "speaker": "橋本龍太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00419940216/7"
+            },
+            {
+              "date": "1994-03-24",
+              "speaker": "久野統一郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01119940324/7"
+            }
+          ]
+        },
+        {
+          "word": "羽田",
+          "rank": 14,
+          "count": 1683,
+          "lift": 12.098973,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-05-16",
+              "speaker": "浜本万三",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01719940516/6"
+            },
+            {
+              "date": "1994-05-12",
+              "speaker": "河野洋平",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01819940512/3"
+            }
+          ]
+        },
+        {
+          "word": "連立",
+          "rank": 15,
+          "count": 1547,
+          "lift": 13.519163,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-06-08",
+              "speaker": "衛藤征士郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X01819940608/298"
+            },
+            {
+              "date": "1994-01-19",
+              "speaker": "帆苅謙治",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/466"
+            }
+          ]
+        },
+        {
+          "word": "村山",
+          "rank": 16,
+          "count": 1388,
+          "lift": 14.537815,
+          "source_candidates": [
+            {
+              "date": "1994-10-05",
+              "speaker": "近江巳記夫",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/14"
+            },
+            {
+              "date": "1994-10-07",
+              "speaker": "及川順郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00419941007/16"
+            },
+            {
+              "date": "1994-07-21",
+              "speaker": "米沢隆",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113005254X00319940721/3"
+            }
+          ]
+        },
+        {
+          "word": "政権",
+          "rank": 31,
+          "count": 3199,
+          "lift": 2.924705,
+          "source_candidates": [
+            {
+              "date": "1994-07-21",
+              "speaker": "米沢隆",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113005254X00319940721/3"
+            },
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-12-02",
+              "speaker": "小林正人",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X01019941202/12"
+            }
+          ]
+        },
+        {
+          "word": "連立政権",
+          "rank": 32,
+          "count": 1004,
+          "lift": 11.477816,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-12-02",
+              "speaker": "小林正人",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X01019941202/12"
+            },
+            {
+              "date": "1994-05-12",
+              "speaker": "村山富市",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01819940512/6"
+            }
+          ]
+        },
+        {
+          "word": "自民党",
+          "rank": 80,
+          "count": 2966,
+          "lift": 1.9897,
+          "source_candidates": [
+            {
+              "date": "1994-07-20",
+              "speaker": "石田幸四郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113005254X00219940720/16"
+            },
+            {
+              "date": "1994-07-21",
+              "speaker": "米沢隆",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/113005254X00319940721/3"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "近江巳記夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "首相官邸・歴代内閣",
+          "url": "https://www.kantei.go.jp/jp/rekidainaikaku/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「細川」の代表発言候補（1994-03-07 柿澤弘治）",
+          "url": "https://kokkai.ndl.go.jp/txt/112905254X00819940307/13",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「羽田」の代表発言候補（1994-05-13 平井卓志）",
+          "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "景気回復と、高齢社会の財源",
+      "body": "低迷する景気を支えるために所得税を減らす必要性が議論された。その一方で、進む高齢化に対応した社会保障の財源を確保する課題があった。2月、細川首相が消費税に代わる国民福祉税7％の構想を発表したが、連立与党内からも反発を受け、撤回した。\n\n年末には税制改革関連法が成立し、所得税・住民税の負担軽減とともに、1997年4月から消費税率を3％から5％へ引き上げることが決まった。このうち1％分は新設する地方消費税である。景気対策の減税と将来の福祉財源の確保が、同じ税制改革の中に組み込まれた。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 3,
+          "count": 10701,
+          "lift": 3.065424,
+          "source_candidates": [
+            {
+              "date": "1994-03-09",
+              "speaker": "松尾官平",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"
+            },
+            {
+              "date": "1994-01-17",
+              "speaker": "亀井正夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112814576X00119940117/73"
+            }
+          ]
+        },
+        {
+          "word": "税制改革",
+          "rank": 6,
+          "count": 2503,
+          "lift": 16.622205,
+          "source_candidates": [
+            {
+              "date": "1994-11-22",
+              "speaker": "牛嶋正",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113114629X00419941122/89"
+            },
+            {
+              "date": "1994-11-11",
+              "speaker": "牛嶋正",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"
+            }
+          ]
+        },
+        {
+          "word": "消費税",
+          "rank": 8,
+          "count": 4833,
+          "lift": 5.178794,
+          "source_candidates": [
+            {
+              "date": "1994-11-21",
+              "speaker": "関本秀治",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/113114724X00119941121/81"
+            },
+            {
+              "date": "1994-11-07",
+              "speaker": "斉藤朝興",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113104583X00719941107/213"
+            },
+            {
+              "date": "1994-10-18",
+              "speaker": "村井仁",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00619941018/15"
+            }
+          ]
+        },
+        {
+          "word": "税制",
+          "rank": 9,
+          "count": 5264,
+          "lift": 3.863154,
+          "source_candidates": [
+            {
+              "date": "1994-11-11",
+              "speaker": "牛嶋正",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"
+            },
+            {
+              "date": "1994-11-22",
+              "speaker": "牛嶋正",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/113114629X00419941122/89"
+            },
+            {
+              "date": "1994-11-21",
+              "speaker": "神野直彦",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/113114724X00119941121/6"
+            }
+          ]
+        },
+        {
+          "word": "連立",
+          "rank": 15,
+          "count": 1547,
+          "lift": 13.519163,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-06-08",
+              "speaker": "衛藤征士郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X01819940608/298"
+            },
+            {
+              "date": "1994-01-19",
+              "speaker": "帆苅謙治",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/466"
+            }
+          ]
+        },
+        {
+          "word": "高齢化",
+          "rank": 19,
+          "count": 2604,
+          "lift": 4.400567,
+          "source_candidates": [
+            {
+              "date": "1994-06-08",
+              "speaker": "吉岡吉典",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X01019940608/7"
+            },
+            {
+              "date": "1994-03-16",
+              "speaker": "高木安雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"
+            },
+            {
+              "date": "1994-06-20",
+              "speaker": "安川龍男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112915262X00119940620/2"
+            }
+          ]
+        },
+        {
+          "word": "連立与党",
+          "rank": 23,
+          "count": 962,
+          "lift": 18.925851,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-03-28",
+              "speaker": "須藤良太郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00919940328/6"
+            },
+            {
+              "date": "1994-01-19",
+              "speaker": "帆苅謙治",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112814575X01419940119/466"
+            }
+          ]
+        },
+        {
+          "word": "減税",
+          "rank": 25,
+          "count": 3410,
+          "lift": 3.06248,
+          "source_candidates": [
+            {
+              "date": "1994-03-24",
+              "speaker": "久野統一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01119940324/7"
+            },
+            {
+              "date": "1994-03-08",
+              "speaker": "不破哲三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00919940308/8"
+            },
+            {
+              "date": "1994-03-08",
+              "speaker": "山本富雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00719940308/2"
+            }
+          ]
+        },
+        {
+          "word": "与党",
+          "rank": 29,
+          "count": 3079,
+          "lift": 3.159169,
+          "source_candidates": [
+            {
+              "date": "1994-05-13",
+              "speaker": "平井卓志",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01619940513/4"
+            },
+            {
+              "date": "1994-05-18",
+              "speaker": "中川秀直",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X00619940518/13"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "上原康助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/8"
+            }
+          ]
+        },
+        {
+          "word": "地方消費税",
+          "rank": 33,
+          "count": 875,
+          "lift": 14.838414,
+          "source_candidates": [
+            {
+              "date": "1994-06-03",
+              "speaker": "滝実",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112914720X00419940603/67"
+            },
+            {
+              "date": "1994-10-20",
+              "speaker": "野中広務",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113104583X00219941020/4"
+            },
+            {
+              "date": "1994-11-15",
+              "speaker": "野中広務",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113114720X00419941115/3"
+            }
+          ]
+        },
+        {
+          "word": "景気",
+          "rank": 40,
+          "count": 3092,
+          "lift": 2.666599,
+          "source_candidates": [
+            {
+              "date": "1994-06-20",
+              "speaker": "一河秀洋",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112915262X00119940620/120"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "紺谷典子",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112905262X00119940603/54"
+            },
+            {
+              "date": "1994-07-21",
+              "speaker": "宮澤弘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113015254X00219940721/11"
+            }
+          ]
+        },
+        {
+          "word": "所得税",
+          "rank": 58,
+          "count": 1944,
+          "lift": 2.919077,
+          "source_candidates": [
+            {
+              "date": "1994-03-28",
+              "speaker": "藤井裕久",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00919940328/4"
+            },
+            {
+              "date": "1994-03-24",
+              "speaker": "藤井裕久",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112904629X00219940324/89"
+            },
+            {
+              "date": "1994-03-24",
+              "speaker": "藤井裕久",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01119940324/5"
+            }
+          ]
+        },
+        {
+          "word": "高齢",
+          "rank": 76,
+          "count": 902,
+          "lift": 4.512614,
+          "source_candidates": [
+            {
+              "date": "1994-06-08",
+              "speaker": "下村泰",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X01019940608/8"
+            },
+            {
+              "date": "1994-11-11",
+              "speaker": "牛嶋正",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"
+            },
+            {
+              "date": "1994-04-13",
+              "speaker": "木間昭子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00619940413/25"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本記者クラブ・国民福祉税構想の経緯",
+          "url": "https://s3-us-west-2.amazonaws.com/jnpc-prd-public-oregon/files/2010/08/2cf8b3fcfed52cc7c714297802830ecd.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "政府税制調査会・平成6年税制改革",
+          "url": "https://www.cao.go.jp/zei-cho/shimon/5zen27kai_toshin.pdf#page=42",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（1994-03-09 松尾官平）",
+          "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「税制改革」の代表発言候補（1994-11-22 牛嶋正）",
+          "url": "https://kokkai.ndl.go.jp/txt/113114629X00419941122/89",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "世界貿易機関とコメの輸入",
+      "body": "前年末のガット・ウルグアイ・ラウンド交渉の妥結を受け、4月にマラケシュ協定が署名された。12月、日本の国会ではWTO協定などが承認され、翌年の世界貿易機関（WTO）発足へと進んだ。関税だけでなくサービスや知的財産などを含む共通ルールが整備された。\n\n日本の農業では特にコメが課題となった。輸入制限の関税化に直面した日本は、当面の特例と引換えに一定の輸入機会（ミニマム・アクセス）を設けることになった。国際貿易のルールを受け入れることと、国内の生産者を守ることの両立が議論された。",
+      "ranked_words": [
+        {
+          "word": "ラウンド",
+          "rank": 10,
+          "count": 2079,
+          "lift": 14.366782,
+          "source_candidates": [
+            {
+              "date": "1994-11-30",
+              "speaker": "渡邊頼純",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00319941130/8"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "羽田孜",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/12"
+            },
+            {
+              "date": "1994-06-06",
+              "speaker": "羽田孜",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01919940606/4"
+            }
+          ]
+        },
+        {
+          "word": "ウルグアイ",
+          "rank": 13,
+          "count": 1827,
+          "lift": 11.721613,
+          "source_candidates": [
+            {
+              "date": "1994-11-30",
+              "speaker": "渡邊頼純",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00319941130/8"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "羽田孜",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/12"
+            },
+            {
+              "date": "1994-06-06",
+              "speaker": "羽田孜",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X01919940606/4"
+            }
+          ]
+        },
+        {
+          "word": "ガット",
+          "rank": 21,
+          "count": 1407,
+          "lift": 8.846103,
+          "source_candidates": [
+            {
+              "date": "1994-11-28",
+              "speaker": "宮村光重",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113104572X00119941128/76"
+            },
+            {
+              "date": "1994-11-24",
+              "speaker": "信田邦雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00219941124/21"
+            },
+            {
+              "date": "1994-03-22",
+              "speaker": "御法川英文",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112905007X00119940322/53"
+            }
+          ]
+        },
+        {
+          "word": "WTO",
+          "rank": 28,
+          "count": 1772,
+          "lift": 5.455157,
+          "source_candidates": [
+            {
+              "date": "1994-06-03",
+              "speaker": "橋本龍太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/14"
+            },
+            {
+              "date": "1994-11-21",
+              "speaker": "村山富市",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00819941121/49"
+            },
+            {
+              "date": "1994-11-28",
+              "speaker": "宮村光重",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/113104572X00119941128/76"
+            }
+          ]
+        },
+        {
+          "word": "農業",
+          "rank": 35,
+          "count": 7016,
+          "lift": 1.894263,
+          "source_candidates": [
+            {
+              "date": "1994-05-26",
+              "speaker": "塩谷立",
+              "count": 112,
+              "url": "https://kokkai.ndl.go.jp/txt/112904119X00119940526/10"
+            },
+            {
+              "date": "1994-11-30",
+              "speaker": "石原邦",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00319941130/50"
+            },
+            {
+              "date": "1994-06-01",
+              "speaker": "加藤六月",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/112905007X00519940601/112"
+            }
+          ]
+        },
+        {
+          "word": "世界",
+          "rank": 46,
+          "count": 5769,
+          "lift": 1.85601,
+          "source_candidates": [
+            {
+              "date": "1994-03-23",
+              "speaker": "吉田和男",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112914308X00219940323/7"
+            },
+            {
+              "date": "1994-10-13",
+              "speaker": "鯨岡兵輔",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00519941013/7"
+            },
+            {
+              "date": "1994-03-04",
+              "speaker": "羽田孜",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X00719940304/5"
+            }
+          ]
+        },
+        {
+          "word": "WTO協定",
+          "rank": 55,
+          "count": 561,
+          "lift": 14.092785,
+          "source_candidates": [
+            {
+              "date": "1994-11-21",
+              "speaker": "村山富市",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00819941121/49"
+            },
+            {
+              "date": "1994-12-08",
+              "speaker": "河野洋平",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00719941208/67"
+            },
+            {
+              "date": "1994-11-02",
+              "speaker": "村山富市",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X01019941102/29"
+            }
+          ]
+        },
+        {
+          "word": "ミニマム・アクセス",
+          "rank": 91,
+          "count": 467,
+          "lift": 8.90315,
+          "source_candidates": [
+            {
+              "date": "1994-05-27",
+              "speaker": "加藤六月",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X01119940527/252"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "保利耕輔",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/23"
+            },
+            {
+              "date": "1994-02-21",
+              "speaker": "保利耕輔",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X00219940221/184"
+            }
+          ]
+        },
+        {
+          "word": "世界貿易",
+          "rank": 95,
+          "count": 339,
+          "lift": 14.11048,
+          "source_candidates": [
+            {
+              "date": "1994-11-07",
+              "speaker": "与謝野馨",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113104571X00219941107/4"
+            },
+            {
+              "date": "1994-11-24",
+              "speaker": "与謝野馨",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113114571X00219941124/5"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "羽田孜",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・WTO主要協定の概要",
+          "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/wto/c03.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "経済産業研究所・ウルグアイ・ラウンド交渉と農業改革",
+          "url": "https://www.rieti.go.jp/jp/papers/contribution/yamashita/151.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ラウンド」の代表発言候補（1994-11-30 渡邊頼純）",
+          "url": "https://kokkai.ndl.go.jp/txt/113114571X00319941130/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ウルグアイ」の代表発言候補（1994-06-03 羽田孜）",
+          "url": "https://kokkai.ndl.go.jp/txt/112905254X02319940603/12",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "新ゴールドプランと被爆者援護法",
+      "body": "介護を必要とする高齢者が増える中、1989年に始まったゴールドプランが見直され、年末に新ゴールドプランが策定された。施設だけでなく、ホームヘルパーなどを通じて自宅で生活を続けられる在宅福祉の充実が課題だった。家族だけで介護を担う負担を、社会全体で支える仕組みが求められた。\n\n12月には原爆被爆者の医療と各種手当の根拠となる従来の二つの法律を統合した被爆者援護法が成立した。被爆から半世紀近くが経っても続く健康被害に対し、国がどのような責任を負うのかという問題は残った。高齢者施策と被爆者援護はそれぞれ異なる制度だが、長い時間を経て現れる生活上の負担に国がどう応えるかが問われた。",
+      "ranked_words": [
+        {
+          "word": "福祉",
+          "rank": 11,
+          "count": 6311,
+          "lift": 3.238635,
+          "source_candidates": [
+            {
+              "date": "1994-03-24",
+              "speaker": "京極高宣",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00519940324/3"
+            },
+            {
+              "date": "1994-11-18",
+              "speaker": "城戸喜子",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/113114330X00519941118/37"
+            },
+            {
+              "date": "1994-05-18",
+              "speaker": "一ノ瀬諭",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/112914331X00119940518/8"
+            }
+          ]
+        },
+        {
+          "word": "被爆者",
+          "rank": 17,
+          "count": 1625,
+          "lift": 9.844418,
+          "source_candidates": [
+            {
+              "date": "1994-11-29",
+              "speaker": "田川時彦",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/113104237X00919941129/6"
+            },
+            {
+              "date": "1994-12-01",
+              "speaker": "深堀勝一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113104237X01019941201/179"
+            },
+            {
+              "date": "1994-12-07",
+              "speaker": "岩佐幹三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113114237X01019941207/7"
+            }
+          ]
+        },
+        {
+          "word": "プラン",
+          "rank": 34,
+          "count": 1651,
+          "lift": 5.143437,
+          "source_candidates": [
+            {
+              "date": "1994-10-20",
+              "speaker": "太田義武",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113114330X00219941020/3"
+            },
+            {
+              "date": "1994-10-20",
+              "speaker": "阿部正俊",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113114237X00319941020/164"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "横尾和子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00919940603/3"
+            }
+          ]
+        },
+        {
+          "word": "ゴールドプラン",
+          "rank": 36,
+          "count": 1203,
+          "lift": 7.312051,
+          "source_candidates": [
+            {
+              "date": "1994-10-20",
+              "speaker": "太田義武",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113114330X00219941020/3"
+            },
+            {
+              "date": "1994-10-20",
+              "speaker": "阿部正俊",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113114237X00319941020/164"
+            },
+            {
+              "date": "1994-10-28",
+              "speaker": "阿部正俊",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113114330X00319941028/10"
+            }
+          ]
+        },
+        {
+          "word": "高齢者",
+          "rank": 38,
+          "count": 2920,
+          "lift": 2.898494,
+          "source_candidates": [
+            {
+              "date": "1994-03-16",
+              "speaker": "高木安雄",
+              "count": 85,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"
+            },
+            {
+              "date": "1994-05-18",
+              "speaker": "一ノ瀬諭",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/112914331X00119940518/8"
+            },
+            {
+              "date": "1994-06-08",
+              "speaker": "竹山裕",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X01019940608/3"
+            }
+          ]
+        },
+        {
+          "word": "原爆",
+          "rank": 43,
+          "count": 1158,
+          "lift": 6.660271,
+          "source_candidates": [
+            {
+              "date": "1994-07-21",
+              "speaker": "森山眞弓",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113015077X00119940721/8"
+            },
+            {
+              "date": "1994-12-07",
+              "speaker": "池田眞規",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113114237X01019941207/9"
+            },
+            {
+              "date": "1994-12-01",
+              "speaker": "山田拓民",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113104237X01019941201/183"
+            }
+          ]
+        },
+        {
+          "word": "介護",
+          "rank": 68,
+          "count": 2563,
+          "lift": 2.201683,
+          "source_candidates": [
+            {
+              "date": "1994-04-13",
+              "speaker": "木間昭子",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00619940413/25"
+            },
+            {
+              "date": "1994-05-18",
+              "speaker": "高見国生",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112914331X00119940518/6"
+            },
+            {
+              "date": "1994-03-18",
+              "speaker": "岡本祐三",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00419940318/39"
+            }
+          ]
+        },
+        {
+          "word": "在宅",
+          "rank": 75,
+          "count": 913,
+          "lift": 4.470223,
+          "source_candidates": [
+            {
+              "date": "1994-03-16",
+              "speaker": "高木安雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00319940316/31"
+            },
+            {
+              "date": "1994-05-18",
+              "speaker": "太田貞司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112914331X00119940518/37"
+            },
+            {
+              "date": "1994-02-24",
+              "speaker": "丸尾直美",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00219940224/5"
+            }
+          ]
+        },
+        {
+          "word": "高齢",
+          "rank": 76,
+          "count": 902,
+          "lift": 4.512614,
+          "source_candidates": [
+            {
+              "date": "1994-06-08",
+              "speaker": "下村泰",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X01019940608/8"
+            },
+            {
+              "date": "1994-11-11",
+              "speaker": "牛嶋正",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X00719941111/27"
+            },
+            {
+              "date": "1994-04-13",
+              "speaker": "木間昭子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112914330X00619940413/25"
+            }
+          ]
+        },
+        {
+          "word": "被爆",
+          "rank": 81,
+          "count": 633,
+          "lift": 6.403346,
+          "source_candidates": [
+            {
+              "date": "1994-11-29",
+              "speaker": "田川時彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113104237X00919941129/6"
+            },
+            {
+              "date": "1994-12-01",
+              "speaker": "重松逸造",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113104237X01019941201/129"
+            },
+            {
+              "date": "1994-12-09",
+              "speaker": "横尾和伸",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113115254X01219941209/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・福祉制度の変遷",
+          "url": "https://www.mhlw.go.jp/content/12000000/000351004.pdf#page=15",
+          "kind": "background"
+        },
+        {
+          "label": "警察庁掲載資料・被爆者援護施策の沿革",
+          "url": "https://www.npa.go.jp/hanzaihigai/suisin/kentokai/kentokai1/data5/shiryo5-1.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「福祉」の代表発言候補（1994-03-24 京極高宣）",
+          "url": "https://kokkai.ndl.go.jp/txt/112914330X00519940324/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「被爆者」の代表発言候補（1994-11-29 田川時彦）",
+          "url": "https://kokkai.ndl.go.jp/txt/113104237X00919941129/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "規制緩和と行政改革、国内市場の見直し",
+      "body": "不況が長引く中、規制緩和によって新しい事業を生み出し、消費者の選択肢を増やす考え方が重視された。7月、政府は内外価格差の縮小や輸入促進などを目的とする規制緩和の方針を示した。技術革新が進む情報通信などの分野も対象となった。\n\n行政の役割と権限を見直す行政改革や、国・自治体の役割を調整する地方分権も並行して議論された。経済への行政の関わり方を変えることで、活動の自由と消費者の利益を確保することが期待された。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 3,
+          "count": 10701,
+          "lift": 3.065424,
+          "source_candidates": [
+            {
+              "date": "1994-03-09",
+              "speaker": "松尾官平",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"
+            },
+            {
+              "date": "1994-01-17",
+              "speaker": "亀井正夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112814576X00119940117/73"
+            }
+          ]
+        },
+        {
+          "word": "規制緩和",
+          "rank": 12,
+          "count": 3280,
+          "lift": 5.881676,
+          "source_candidates": [
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/6"
+            },
+            {
+              "date": "1994-10-26",
+              "speaker": "岩崎昭弥",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113114776X00319941026/52"
+            },
+            {
+              "date": "1994-11-21",
+              "speaker": "山本拓",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113104571X00419941121/164"
+            }
+          ]
+        },
+        {
+          "word": "地方分権",
+          "rank": 18,
+          "count": 2137,
+          "lift": 5.743959,
+          "source_candidates": [
+            {
+              "date": "1994-11-30",
+              "speaker": "西尾勝",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113104775X00319941130/2"
+            },
+            {
+              "date": "1994-11-30",
+              "speaker": "恒松制治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113114776X00419941130/4"
+            },
+            {
+              "date": "1994-06-03",
+              "speaker": "岩崎昭弥",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112914720X00419940603/63"
+            }
+          ]
+        },
+        {
+          "word": "行政改革",
+          "rank": 22,
+          "count": 2134,
+          "lift": 4.924206,
+          "source_candidates": [
+            {
+              "date": "1994-10-18",
+              "speaker": "中島章夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00619941018/20"
+            },
+            {
+              "date": "1994-06-02",
+              "speaker": "福永信彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X02219940602/6"
+            },
+            {
+              "date": "1994-05-13",
+              "speaker": "羽田孜",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905254X01919940513/13"
+            }
+          ]
+        },
+        {
+          "word": "価格差",
+          "rank": 61,
+          "count": 665,
+          "lift": 8.481144,
+          "source_candidates": [
+            {
+              "date": "1994-11-09",
+              "speaker": "富田俊基",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"
+            },
+            {
+              "date": "1994-05-30",
+              "speaker": "近藤鉄雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112905261X01219940530/199"
+            },
+            {
+              "date": "1994-11-30",
+              "speaker": "松田岩夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113104571X00919941130/141"
+            }
+          ]
+        },
+        {
+          "word": "内外",
+          "rank": 62,
+          "count": 1215,
+          "lift": 3.920492,
+          "source_candidates": [
+            {
+              "date": "1994-11-09",
+              "speaker": "富田俊基",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"
+            },
+            {
+              "date": "1994-10-05",
+              "speaker": "村山富市",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/15"
+            },
+            {
+              "date": "1994-11-30",
+              "speaker": "松田岩夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113104571X00919941130/141"
+            }
+          ]
+        },
+        {
+          "word": "内外価格差",
+          "rank": 97,
+          "count": 593,
+          "lift": 5.411685,
+          "source_candidates": [
+            {
+              "date": "1994-11-09",
+              "speaker": "富田俊基",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113114379X00219941109/81"
+            },
+            {
+              "date": "1994-11-30",
+              "speaker": "松田岩夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113104571X00919941130/141"
+            },
+            {
+              "date": "1994-06-22",
+              "speaker": "和里田義雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112914149X00819940622/125"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "規制緩和の推進に関する1994年7月5日閣議決定資料",
+          "url": "https://www.retio.or.jp/wp-content/uploads/2024/11/chikababuru_013.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（1994-03-09 松尾官平）",
+          "url": "https://kokkai.ndl.go.jp/txt/112915254X00819940309/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「規制緩和」の代表発言候補（1994-10-05 村山富市）",
+          "url": "https://kokkai.ndl.go.jp/txt/113105254X00319941005/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "合意",
+      "rank": 20,
+      "count": 4099,
+      "lift": 2.806422,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "腐敗",
+      "rank": 26,
+      "count": 1122,
+      "lift": 11.755839,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "選挙制度",
+      "rank": 27,
+      "count": 1537,
+      "lift": 6.791423,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世紀",
+      "rank": 30,
+      "count": 2117,
+      "lift": 4.205344,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 37,
+      "count": 4493,
+      "lift": 2.267768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "選挙区制",
+      "rank": 41,
+      "count": 990,
+      "lift": 8.647345,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際",
+      "rank": 42,
+      "count": 7151,
+      "lift": 1.800604,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高齢化社会",
+      "rank": 44,
+      "count": 1308,
+      "lift": 5.450329,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "深山",
+      "rank": 45,
+      "count": 528,
+      "lift": 32.411255,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "常任理事国",
+      "rank": 47,
+      "count": 750,
+      "lift": 10.730918,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "看護",
+      "rank": 49,
+      "count": 1199,
+      "lift": 5.087608,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "先駆け",
+      "rank": 50,
+      "count": 670,
+      "lift": 11.175891,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保健",
+      "rank": 51,
+      "count": 1572,
+      "lift": 3.535221,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福祉ビジョン",
+      "rank": 52,
+      "count": 655,
+      "lift": 10.794201,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国家補償",
+      "rank": 53,
+      "count": 653,
+      "lift": 10.70296,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ビジョン",
+      "rank": 54,
+      "count": 1231,
+      "lift": 4.347354,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公約",
+      "rank": 56,
+      "count": 1137,
+      "lift": 4.666402,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用",
+      "rank": 57,
+      "count": 4201,
+      "lift": 1.954632,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "弁護士",
+      "rank": 59,
+      "count": 1896,
+      "lift": 2.874876,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "選挙運動",
+      "rank": 60,
+      "count": 905,
+      "lift": 5.576074,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "充実",
+      "rank": 63,
+      "count": 3726,
+      "lift": 1.964144,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "制裁",
+      "rank": 64,
+      "count": 1021,
+      "lift": 4.386393,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "空洞化",
+      "rank": 66,
+      "count": 702,
+      "lift": 6.575936,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "老人",
+      "rank": 67,
+      "count": 1438,
+      "lift": 3.122692,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税率",
+      "rank": 69,
+      "count": 2037,
+      "lift": 2.479631,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国連",
+      "rank": 70,
+      "count": 2748,
+      "lift": 2.129916,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "候補者",
+      "rank": 71,
+      "count": 1077,
+      "lift": 3.890114,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "細川内閣",
+      "rank": 73,
+      "count": 608,
+      "lift": 7.585039,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "献金",
+      "rank": 74,
+      "count": 1072,
+      "lift": 3.837479,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球",
+      "rank": 77,
+      "count": 1437,
+      "lift": 2.964893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 78,
+      "count": 2026,
+      "lift": 2.39715,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "欠陥",
+      "rank": 79,
+      "count": 1265,
+      "lift": 3.226802,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トリハロメタン",
+      "rank": 82,
+      "count": 364,
+      "lift": 17.489801,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "冷戦",
+      "rank": 83,
+      "count": 654,
+      "lift": 5.94463,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 84,
+      "count": 2318,
+      "lift": 2.158892,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "課税",
+      "rank": 85,
+      "count": 2947,
+      "lift": 1.939842,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水道",
+      "rank": 86,
+      "count": 1114,
+      "lift": 3.344113,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "付き添い",
+      "rank": 87,
+      "count": 492,
+      "lift": 8.368875,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水質",
+      "rank": 89,
+      "count": 1037,
+      "lift": 3.440469,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共料金",
+      "rank": 90,
+      "count": 906,
+      "lift": 3.861987,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "連座制",
+      "rank": 92,
+      "count": 475,
+      "lift": 8.456652,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保全",
+      "rank": 93,
+      "count": 2058,
+      "lift": 2.175303,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生省",
+      "rank": 94,
+      "count": 3051,
+      "lift": 1.841596,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共投資",
+      "rank": 98,
+      "count": 849,
+      "lift": 3.703985,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "総務",
+      "rank": 99,
+      "count": 1354,
+      "lift": 2.619194,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高齢社会",
+      "rank": 100,
+      "count": 567,
+      "lift": 5.620668,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 54,
+    "remaining": 46
+  }
+}
