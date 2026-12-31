@@ -1,0 +1,80 @@
+name: Build AGON discovery preview 1987–1996
+on:
+  push:
+    branches: [history-discover-v5]
+    paths: ['.github/triggers/discovery-preview.txt']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: history-discover-v5-evidence
+          path: _evidence
+          persist-credentials: false
+      - name: Build and validate content
+        run: |
+          set -euo pipefail
+          cp -r preview-site "$RUNNER_TEMP/baseline"
+          python discovery-tools/build.py --site preview-site --source discovery-tools/items.json --evidence _evidence/evidence
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          base=Path(os.environ['RUNNER_TEMP'])/'baseline'
+          site=Path('preview-site')
+          count=0
+          for f in base.rglob('*'):
+              if not f.is_file():continue
+              p=site/f.relative_to(base)
+              assert p.is_file(),p
+              if f.suffix=='.html':
+                  assert 'name="robots" content="noindex,nofollow"' in p.read_text(),p
+                  count+=1
+              if f.relative_to(base).as_posix()=='discovery/index.html':continue
+              assert p.read_bytes()==f.read_bytes(),p
+          assert count>=86
+          print('PRESERVED_EXISTING_HTML_AND_DATA',count)
+          PY
+          node --check preview-site/discovery/discovery.js
+      - name: Test desktop and mobile interaction
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/agon-ui" --no-save --no-package-lock playwright-core@1.54.2
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/agon-ui/node_modules/playwright-core"
+          export CHROME_BIN="$(command -v google-chrome || command -v chromium)"
+          python -m http.server 8765 --directory preview-site >/tmp/agon-http.log 2>&1 &
+          sleep 1
+          node discovery-tools/test.cjs
+      - name: Freeze verified preview
+        run: |
+          set -euo pipefail
+          branch=history-preview-v6-discover-v5-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then exit 1; fi
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('discovery-tools')
+          old=json.loads((p/'items-1947-1986.json').read_text())
+          new=json.loads((p/'items.json').read_text())
+          assert len(old)==220 and len({x['id'] for x in old+new})==len(old)+len(new)
+          (p/'items-1947-1996.json').write_text(json.dumps(old+new,ensure_ascii=False,indent=2)+'\n')
+          guide=(p/'EDITORIAL.md').read_text().replace('1947〜1986年','1947〜1996年').replace('items-1947-1986.json','items-1947-1996.json')
+          (p/'EDITORIAL.md').write_text(guide)
+          PY
+          cp discovery-tools/items-1947-1996.json "$RUNNER_TEMP/items-1947-1996.json"
+          cp discovery-tools/EDITORIAL.md "$RUNNER_TEMP/EDITORIAL.md"
+          mv preview-site "$RUNNER_TEMP/verified-preview-site"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --discard-changes --orphan "$branch"
+          mv "$RUNNER_TEMP/verified-preview-site" preview-site
+          mkdir -p discovery-tools
+          cp "$RUNNER_TEMP/items-1947-1996.json" "$RUNNER_TEMP/EDITORIAL.md" discovery-tools/
+          git add -f preview-site/ discovery-tools/
+          git commit -m "Publish verified fifth-decade discovery preview"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "SNAPSHOT_SHA=$(git rev-parse HEAD)"
