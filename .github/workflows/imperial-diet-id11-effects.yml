@@ -1,0 +1,85 @@
+name: Imperial Diet ID-0.11.0 full side-effect audit
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-id11-effects.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id11-effects
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    name: Effect audit shard ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        shard: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify frozen normalization policies and install tokenizer
+        run: |
+          test "$(git rev-parse HEAD:scripts/imperial_id10_policy.py)" = 2f359adf95ba105902111c0226979802428b8c17
+          test "$(git rev-parse HEAD:scripts/imperial_id11_policy.py)" = 3f74384f49421b47fdcf25a2c3d2980f477613fb
+          python -m py_compile scripts/imperial_id11_effects.py scripts/imperial_id11_effects_merge.py
+          python -m pip install -r requirements-trends.txt
+      - name: Compare all assigned raw years with both frozen outputs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          mkdir -p effect-results
+          for year in $(seq $((1890+SHARD)) 5 1947); do
+            case "$year" in
+              1890) raw_run=52999174077; raw_name=imperial-diet-raw-1890-pilot ;;
+              1905|1925|1937|1944) raw_run=53001949129; raw_name=imperial-diet-raw-$year-research ;;
+              *) raw_run=53004426248; raw_name=imperial-diet-raw-$year-full ;;
+            esac
+            if [ "$year" -lt 1940 ]; then old_run=53032557758; else old_run=53033523708; fi
+            work="$(mktemp -d)"
+            trap 'rm -rf "$work"' EXIT
+            gh run download "$raw_run" --repo "$GITHUB_REPOSITORY" -n "$raw_name" --dir "$work/raw"
+            gh run download "$old_run" --repo "$GITHUB_REPOSITORY" -n "imperial-diet-id-0.10.0-year-$year" --dir "$work/old"
+            gh run download 53099057110 --repo "$GITHUB_REPOSITORY" -n "imperial-diet-id-0.11.0-year-$year" --dir "$work/new"
+            PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id11_effects.py --year "$year" --raw "$work/raw" --old "$work/old" --new "$work/new" --output effect-results
+            rm -rf "$work"
+            trap - EXIT
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: imperial-id11-effect-shard-${{ matrix.shard }}
+          path: effect-results/
+          retention-days: 30
+          if-no-files-found: warn
+  verify:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-id11-effect-shard-*
+          path: audit-shards
+      - run: python scripts/imperial_id11_effects_merge.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-id11-effect-audit-1890-1947
+          path: effect-report/
+          retention-days: 30
+          if-no-files-found: error
