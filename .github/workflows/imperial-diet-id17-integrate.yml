@@ -1,0 +1,285 @@
+name: Imperial Diet ID-0.17.0 58-year integrated normalization
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths: ['.github/workflows/imperial-diet-id17-integrate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id17-integration
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      gate_matrix: ${{ steps.plan.outputs.gate_matrix }}
+      first: ${{ steps.plan.outputs.first }}
+      last: ${{ steps.plan.outputs.last }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Preflight policy and staging tests
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python - <<'PY'
+          import tempfile
+          from pathlib import Path
+          import imperial_id17_policy as p
+          import py_compile, subprocess, sys, os, json
+          p.self_test()
+          for name in ("imperial_id17_batch.py","imperial_id17_compare.py","imperial_history_id17.py"):
+              py_compile.compile("scripts/"+name,doraise=True)
+          with tempfile.TemporaryDirectory() as d:
+              target=Path(d)/"stage"
+              p.stage_code(Path("scripts"),target,p.VERSION)
+              for n in ("trends_core.py","trends_normalize.py","trends_metrics.py","trends_stopwords.py","trends_public.py","benchmark_trends_metrics.py"):
+                  py_compile.compile(str(target/n),doraise=True)
+              env=dict(os.environ,PYTHONPATH=str(Path("research/imperial-diet").resolve())+":"+str(Path("scripts").resolve()))
+              code="""from trends_stopwords import display_rankable,DISPLAY_ONLY_STOP
+          from trends_normalize import modern_spelling, ALIASES
+          from trends_core import normalize_term
+          from trends_experiment import piece_form
+          from trends_metrics import MetricsTerms
+          from imperial_id17_policy import PROTECTED_REVIEW,extra_display_stop,RESTORE_TERMS,NEW_RANK_ONLY,restore_counts,oracle_counts,ID16_TERMS,count16,oracle16,ID17_TERMS,count17,oracle17,PRESERVE17
+          import os
+          os.environ["IMPERIAL_RESEARCH_VERSION"]="ID-0.17.0"
+          assert all(not extra_display_stop(w) for w in PROTECTED_REVIEW)
+          assert all(not display_rankable(w) for w in ("銀行蛾","会社蛾","戦争蛾","イマスガ","イマシテ","ヘヲ","拍手起","同上","貳拾","二十三"))
+          assert all(display_rankable(w) for w in ("タバコ","モルヒネ","ペスト","チェコ","ガス","アルコール","普通選挙","鉄道","蚕蛾"))
+          assert modern_spelling("齒科檢察專賣擔保靑年映畫")=="歯科検察専売担保青年映画"
+          t=MetricsTerms(); list(t("銀行ガ正當ノ事由ヲ説明ス。會社ガ發展ス。大東亞戰爭ガ終ル。養蠶業及び蛾。タバコ、モルヒネ、歯科、検察。"))
+          c=t.pending[0]
+          assert not any(w in c for w in ("銀行蛾","会社蛾","戦争蛾","大東亜戦争蛾")),c
+          assert c.get("大東亜",0)==1 and c.get("大東亜戦争",0)==1,c
+          assert all(c.get(w,0)>0 for w in ("銀行","会社","戦争","タバコ","モルヒネ","歯科","検察")),c
+          print("ID17_REAL_TOKENIZER_GATE",dict(c))
+          assert all(normalize_term(w)==piece_form(w)=="ビール" for w in ("麦酒","麥酒","ビール"))
+          assert ALIASES["麦酒"]=="ビール" and normalize_term("大麦")=="大麦"
+          t=MetricsTerms(); list(t("麥酒。麦酒。ビール。"))
+          c=t.pending[0]; assert c.get("ビール",0)==3 and not ({"麦酒","麥酒"} & c.keys()),c
+          t=MetricsTerms(); list(t("麥酒稅。"))
+          tax=t.pending[0]; assert tax.get("ビール税",0)==1 and not ({"麦酒税","麥酒税"} & tax.keys()),tax
+          print("ID17_BEER_TOKENIZER_GATE",dict(c),dict(tax))
+          assert all(not display_rankable(w) for w in ("羅","巴","羅巴","覧会","覽会","色ミナ","イロ","随ヒマシテ","付キマ","冊及"))
+          t=MetricsTerms(); list(t("歐羅巴。欧洲。欧州。ヨーロッパ。博覽會。展覽會。色ミナ準備。"))
+          c=t.pending[0]; assert c.get("欧州")==4 and c.get("博覧会")==1 and c.get("展覧会")==1,c
+          assert not ({"欧羅巴","歐羅巴","欧洲","羅巴","歐洲","ヨーロッパ","博覽會","展覽會","色ミナ"} & c.keys()),c
+          print("ID17_HISTORICAL_TOKENIZER_GATE",dict(c))
+          assert all(display_rankable(w) for w in RESTORE_TERMS)
+          assert all(not display_rankable(w) for w in NEW_RANK_ONLY)
+          raw="粗製樟腦樟腦油專賣法。露探事件。航海奬勵法。元田肇、星亨、鈴木富士彌。加藤友三郞。內閣總理大臣子爵高橋是〓殿。高橋是清。高橋是。西伯利亞。チエック、スロバック。チエック。商品劵。歸化。虛偽。樞要。"
+          expected=oracle_counts(raw)
+          assert expected==restore_counts(raw)
+          t=MetricsTerms(); list(t(raw)); c=t.pending[0]
+          assert {w:n for w,n in c.items() if w in RESTORE_TERMS}==dict(expected),(c,expected)
+          assert c["樟脳"]==2 and c["高橋是清"]==2 and c["チェコ"]==1
+          print("ID17_PARENT_FULL_TERM_GATE",dict(expected))
+          raw16="西園寺公望。養蠶實行組合。鈴木商店。實業同志會。積極政策。鈴木富士彌君。富士山。"
+          actual16,total16,removed16=count16(raw16)
+          assert (actual16,total16,removed16)==oracle16(raw16) and set(actual16)==ID16_TERMS and all(n==1 for n in actual16.values()) and removed16==1,(actual16,total16,removed16)
+          t=MetricsTerms(); list(t(raw16)); c=t.pending[0]
+          assert {w:n for w,n in c.items() if w in ID16_TERMS}==dict(actual16),(c,actual16)
+          assert c["鈴木富士弥"]==1 and c["富士"]==1,c
+          print("ID16_CONTEXT_TOKENIZER_GATE",dict(actual16),total16,removed16)
+          raw17="近衞篤麿。井上角五郞。川崎安之助。靑山憲三。加藤高明。近衞文麿。產業組合中央金庫。負債整理組合中央金庫。農事實行組合。農業實行組合。粗製糖。銀行劵。"
+          expected17=oracle17(raw17)
+          assert expected17==count17(raw17) and set(expected17)==ID17_TERMS
+          t=MetricsTerms(); list(t(raw17)); c=t.pending[0]
+          assert {w:n for w,n in c.items() if w in ID17_TERMS}==dict(expected17),(c,expected17)
+          assert all(display_rankable(w) for w in ID17_TERMS)
+          assert all(not extra_display_stop(w) for w in PRESERVE17)
+          print("ID17_FULL_TERM_GATE",dict(expected17))
+          """
+              subprocess.run([sys.executable,"-c",code],cwd=target,env=env,check=True)
+          PY
+      - name: Plan the complete 58-year corpus and resolve verified archive origins
+        id: plan
+        env:
+          FIRST: '1890'
+          RAW_RUN: '53004426248'
+        run: |
+          python - <<'PY'
+          import json,os
+          first=int(os.environ["FIRST"]);raw_run=int(os.environ["RAW_RUN"])
+          assert first==1890
+          last=first+57
+          pilot={1890:(52999174077,"imperial-diet-raw-1890-pilot"),1905:(53001949129,"imperial-diet-raw-1905-research"),1925:(53001949129,"imperial-diet-raw-1925-research"),1937:(53001949129,"imperial-diet-raw-1937-research"),1944:(53001949129,"imperial-diet-raw-1944-research")}
+          include=[];gate=[]
+          for year in range(first,last+1):
+              run,name=pilot.get(year,(raw_run,f"imperial-diet-raw-{year}-full"))
+              (gate if year in (1891,1902,1923,1935,1942) else include).append({"year":year,"raw_run":str(run),"raw_artifact":name})
+          assert len(gate)==5 and len(include)==53
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("matrix="+json.dumps({"include":include},separators=(",",":"))+"\n")
+              f.write("gate_matrix="+json.dumps({"include":gate},separators=(",",":"))+"\n")
+              f.write(f"first={first}\nlast={last}\n")
+          PY
+      - name: Await completed verified archive artifacts if collector is still running
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,json,subprocess,time
+          repo=os.environ["GITHUB_REPOSITORY"]
+          required={53004426248:{f"imperial-diet-raw-{y}-full" for y in range(1890,1948) if y not in (1890,1905,1925,1937,1944)},
+                    53001949129:{"imperial-diet-raw-1905-research","imperial-diet-raw-1925-research","imperial-diet-raw-1937-research","imperial-diet-raw-1944-research"},
+                    52999174077:{"imperial-diet-raw-1890-pilot"}}
+          for attempt in range(60):
+              missing=set()
+              for run,names in required.items():
+                  pages=subprocess.check_output(["gh","api","--paginate","--slurp",f"repos/{repo}/actions/runs/{run}/artifacts?per_page=100"],text=True)
+                  found={a["name"] for p in json.loads(pages) for a in p["artifacts"] if not a["expired"] and a["size_in_bytes"]>0}
+                  missing.update(names-found)
+              if not missing:
+                  print("All 58 source archives are available",flush=True)
+                  break
+              print("Waiting for verified archive artifacts: "+", ".join(sorted(missing)),flush=True)
+              time.sleep(15)
+          else:
+              raise SystemExit("One or more source archives have not arrived; no partial decade passed off as complete")
+          PY
+  gate:
+    needs: plan
+    name: ID-0.17.0 historical source gate — ${{ matrix.year }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.gate_matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.raw_artifact }}
+          run-id: ${{ matrix.raw_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-id-0.16.0-year-${{ matrix.year }}
+          run-id: '53150142222'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: old
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Verify real archive and source-attested historical terms
+        env:
+          YEAR: ${{ matrix.year }}
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id17_batch.py --year ${{ matrix.year }} --raw raw --output normalized --raw-run ${{ matrix.raw_run }} --raw-artifact '${{ matrix.raw_artifact }}'
+          PYTHONPATH=research/imperial-diet:scripts python - <<'PY'
+          from pathlib import Path
+          import json,os
+          from imperial_id17_policy import extra_display_stop,HISTORY_TERMS,RESTORE_TERMS,ID17_TERMS,REVIEWED17
+          def read(p):return json.loads(Path(p).read_text())
+          y=int(os.environ["YEAR"]);a=read("old/year-audit.json");b=read("normalized/year-audit.json")
+          assert a["year"]==b["year"]==y
+          for k in ("source_run","source_artifact","source_manifest_sha256"):
+              assert a["provenance"][k]==b["provenance"][k],(y,k)
+          for k in ("speech_records","meetings","literal_source_counts","literal_retained_counts","history_literal_source_counts","history_literal_retained_counts","baseline_tokens","analyzed_speeches","id15_literal_source_counts","id15_literal_retained_counts","id15_literal_all_cleaned_counts","id16_literal_source_counts","id16_literal_retained_counts","id16_literal_all_cleaned_counts","id16_fuji_context"):
+              assert a[k]==b[k],(y,k)
+          counts=b["history_literal_source_counts"];kept=b["history_literal_retained_counts"]
+          assert all(kept[w]==(counts[w] if counts[w]>=20 else 0) for w in HISTORY_TERMS)
+          exact=b["id17_literal_source_counts"]; retained=b["id17_literal_retained_counts"]
+          assert set(exact)==ID17_TERMS
+          assert all(retained[w]==(n if n>=20 else 0) for w,n in exact.items())
+          expected={1891:("井上角五郎",),1902:("近衛篤麿","粗製糖"),1923:("産業組合中央金庫",),1935:("農事実行組合","近衛文麿"),1942:("銀行券",)}
+          assert all(exact[w]>0 for w in expected[y]),(y,exact,expected[y])
+          ow={r[0]:r[1] for r in read("old/public/words/index.json")}
+          nw={r[0]:r[1] for r in read("normalized/public/words/index.json")}
+          assert all(ow.get(w,0)==nw.get(w,0) for w in REVIEWED17),(y,"rank-only count changed",[(w,ow.get(w,0),nw.get(w,0)) for w in REVIEWED17 if ow.get(w,0)!=nw.get(w,0)])
+          ix=read("normalized/public/index.json")
+          assert all(not extra_display_stop(r[1]) for k in ("top_frequent","top_phrases","top_widespread_members","top_widespread_meetings") for r in ix[k])
+          print("ID17_REAL_SOURCE_GATE "+json.dumps({"year":y,"history_source":counts,"history_retained":kept,"id17_source":{w:exact[w] for w in expected[y]},"id17_retained":{w:retained[w] for w in expected[y]},"old_tokens":a["baseline_tokens"],"new_tokens":b["baseline_tokens"]},ensure_ascii=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.17.0-year-${{ matrix.year }}
+          path: normalized/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  normalize:
+    needs: [plan, gate]
+    name: ID-0.17.0 — ${{ matrix.year }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download verified archive without new NDL requests
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.raw_artifact }}
+          run-id: ${{ matrix.raw_run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: raw
+      - run: python -m pip install -r requirements-trends.txt
+      - name: Normalize complete year using integrated ID-0.17.0
+        run: |
+          PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id17_batch.py --year ${{ matrix.year }} --raw raw --output normalized --raw-run ${{ matrix.raw_run }} --raw-artifact '${{ matrix.raw_artifact }}'
+      - name: Store year research aggregate and audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.17.0-year-${{ matrix.year }}
+          path: normalized/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
+  compare:
+    needs: [plan, gate, normalize]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.17.0-year-*
+          path: batch
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: imperial-diet-id-0.16.0-year-*
+          run-id: '53150142222'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: baseline
+      - uses: actions/download-artifact@v4
+        with:
+          name: imperial-diet-id-0.16.0-integrated-1890-1947
+          run-id: '53150142222'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: prior-integrated
+      - name: Verify 58 complete same-source years and compare feature rankings
+        run: PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id17_compare.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-0.17.0-integrated-1890-1947
+          path: |
+            batch-review/
+            id17-history/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
