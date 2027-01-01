@@ -101,6 +101,12 @@ jobs:
           ref: 8cc91b31292c7f0464984f97479636e44f4e55b7
           path: _history_snapshot
           persist-credentials: false
+      - name: Checkout verified Imperial Diet edition
+        uses: actions/checkout@v4
+        with:
+          ref: d91dcc8b474f6944917ac495a97b0198a0d26787
+          path: _imperial_snapshot
+          persist-credentials: false
       - name: Prepare static site
         run: |
           mkdir -p _site
@@ -108,6 +114,28 @@ jobs:
           cp -r data photos _site/
           test -f _history_snapshot/preview-site/data/index.json
           cp -r _history_snapshot/preview-site _site/history
+          test -f _imperial_snapshot/imperial-site/data/audit.json
+          cp -r _imperial_snapshot/imperial-site _site/imperial
+          python - <<'PY'
+          from pathlib import Path
+          import json, os, re
+          root=Path("_site")
+          audit=json.loads((root/"imperial/data/audit.json").read_text())
+          assert audit["years"]==58 and audit["series_rows"]==735354
+          for p in (root/"history").rglob("*.html"):
+              s=p.read_text(encoding="utf-8")
+              href=os.path.relpath(root/"imperial",p.parent)+"/"
+              s,n=re.subn(r'(<div class="inner explore-tabs">.*?)(</div>\s*</nav>)',lambda m:m[1]+'<a href="'+href+'">帝国議会編</a>'+m[2],s,flags=re.S)
+              if n: p.write_text(s,encoding="utf-8")
+          p=root/"index.html"
+          s=p.read_text(encoding="utf-8")
+          assert "</footer>" in s
+          s=s.replace("</footer>",'<div class="wrap" style="padding:12px 0"><a href="./history/">戦後国会編</a>　<a href="./imperial/">帝国議会編</a></div></footer>',1)
+          p.write_text(s,encoding="utf-8")
+          assert 'href="../imperial/"' in (root/"history/index.html").read_text(encoding="utf-8")
+          assert 'href="../history/"' in (root/"imperial/index.html").read_text(encoding="utf-8")
+          PY
+          find _site/imperial -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
           # Unlisted review page; do not invite search engines before editorial review.
           # All standalone history HTML, including articles, must remain unlisted.
           find _site/history -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
