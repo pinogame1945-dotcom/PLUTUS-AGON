@@ -1,0 +1,75 @@
+name: Build Imperial Diet ID-0.12.0 publication
+on:
+  push:
+    branches: [research/imperial-diet]
+    paths:
+      - '.github/workflows/imperial-history-publication.yml'
+      - 'scripts/imperial_history_id12.py'
+      - 'scripts/imperial_history_audit_id12.py'
+      - 'scripts/imperial_site_id12.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: imperial-history-publication
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/research/imperial-diet'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 8cc91b31292c7f0464984f97479636e44f4e55b7
+          path: _template
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 53115232244
+          pattern: imperial-diet-id-0.12.0-year-*
+          path: _annual
+          merge-multiple: false
+      - name: Build and independently audit all 58 annual aggregates
+        run: |
+          python scripts/imperial_history_id12.py --input _annual --output _cross_year
+          python scripts/imperial_history_audit_id12.py --history _cross_year --source _annual --output imperial-site
+          python scripts/imperial_site_id12.py --template _template/preview-site --source _annual --output imperial-site
+          node --check imperial-site/history.js
+          node --check imperial-site/explorer.js
+      - name: Verify aggregate-only export
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          root=Path("imperial-site")
+          i=json.loads((root/"data/index.json").read_text())
+          assert len(i["annual"])==58 and i["total_speech_records"]==1747478
+          assert i["total_word_year_rows"]==735354
+          assert len(list((root/"data/years").glob("*.json")))==58
+          assert len(list((root/"stories").glob("*.html")))==59
+          assert all(p.suffix in (".json",".html",".js",".css") for p in root.rglob("*") if p.is_file())
+          print("Aggregate-only site verified")
+          PY
+      - name: Publish immutable audited data branch
+        run: |
+          branch=history-imperial-id12-data
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch"; then
+            echo "Refusing to overwrite an existing publication snapshot"; exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan "$branch"
+          git add -f imperial-site/
+          git commit -m "data: verified Imperial Diet ID-0.12.0 static edition"
+          git push origin "HEAD:refs/heads/$branch"
+          echo "IMPERIAL_PUBLICATION_SHA=$(git rev-parse HEAD)"
