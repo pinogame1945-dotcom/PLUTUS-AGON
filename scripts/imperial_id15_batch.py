@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Apply integrated ID-0.15.0 per calendar year; preserve prior baselines."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+import imperial_id15_policy as engine
+
+VERSION="ID-0.15.0"
+ENGINE_BLOB="fa485c4ab7448b2bd07140dc7cbb7b28a9919ddb"
+ID5_BLOB="7a1a906df447fed1f54fd2b2fe73586a650cffe9"
+ID6_BLOB="897d23a766eabe4e1d3a208b4ebba593dbdbacf6"
+ID7_BLOB="d23454994ccc5da851bcc5786f824a0f85b9e4f6"
+ID8_BLOB="8997538a57fe20ecc550c25ef691e2887d5261bb"
+ID9_BLOB="6032002d41b54cb4459860c506ed4bcb119f8fa4"
+ID10_BLOB="2f359adf95ba105902111c0226979802428b8c17"
+ID11_BLOB="3f74384f49421b47fdcf25a2c3d2980f477613fb"
+ID12_BLOB="3bab0ed9085a300486d999d81aa7e6b280e8453c"
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def git_blob_hash(path):
+    b=path.read_bytes()
+    return hashlib.sha1(f"blob {len(b)}\0".encode()+b).hexdigest()
+
+def overview(rows):
+    return [{"rank":i+1,"word":r[1],"count":r[2],"members":r[3],"caucuses":r[4],"meetings":r[5]}
+            for i,r in enumerate(rows[:50])]
+
+def source_examples(public,index,rows):
+    result={}
+    for item in rows[:30]:
+        wid,word=item[:2]
+        shard=read(public/"words"/("%04d.json"%(wid//index["word_shard"])))
+        refs=shard["rows"][wid%index["word_shard"]][-1]
+        items=[]
+        for source_id,count in refs[:2]:
+            ref=shard["sources"][source_id]
+            issue,order=ref[0].rsplit("_",1)
+            items.append({"speech_id":ref[0],"date":ref[1],"speaker":ref[2],
+                          "url":ref[3] or "https://teikokugikai-i.ndl.go.jp/txt/"+issue+"/"+str(int(order)),
+                          "occurrences":count})
+        result[word]=items
+    return result
+
+def verify_literal_source(raw,year):
+    # Independent raw-spelling oracle; unlike the production overlay it
+    # does not use literal_counts or normalized text.
+    from imperial_archive_collect import date_window
+    from trends_archive import load_month
+    from trends_core import clean_speech,month_ranges
+    patterns={
+        "大東亜":r"大東[亞亜]",
+        "大東亜戦争":r"大東[亞亜][戰戦][爭争]",
+        "大東亜共栄圏":r"大東[亞亜]共[榮栄][圈圏]",
+        "大東亜省":r"大東[亞亜]省",
+    }
+    history_patterns={"欧州":r"(?:[歐欧]羅巴|[歐欧][洲州]|ヨーロッパ)", "博覧会":r"博[覽覧][會会]", "展覧会":r"展[覽覧][會会]"}
+    compiled={w:re.compile(p) for w,p in (patterns|history_patterns).items()}
+    result=Counter({w:0 for w in compiled})
+    first,last=date_window(year)
+    for a,b in month_ranges(first,last):
+        for meeting in load_month(raw,a,b):
+            if meeting.get("imageKind")!="会議録":continue
+            for speech in meeting.get("speechRecord") or []:
+                body,reason=clean_speech(speech)
+                if reason:continue
+                for w,p in compiled.items():result[w]+=len(p.findall(body))
+    return {w:result[w] for w in patterns},{w:result[w] for w in history_patterns}
+
+def one(year,raw,out,code,raw_run,raw_artifact):
+    sys.path.insert(0,str(code))
+    os.environ["IMPERIAL_RESEARCH_VERSION"]=VERSION
+    from imperial_archive_collect import verify_existing,date_window
+    import benchmark_trends_metrics as bench
+    from trends_normalize import ANALYSIS_REVISION
+    assert ANALYSIS_REVISION==VERSION
+    manifest=verify_existing(raw,year)
+    first,last=date_window(year)
+    excluded=Counter();source_counts=Counter();source_all_clean=Counter();original=bench.prepare_meeting
+    from trends_core import clean_speech
+    def audited(meeting,tokenizer):
+        row=original(meeting,tokenizer)
+        excluded.update(row["excluded"])
+        # Independently count exact source forms, once per eligible analyzed
+        # speech, and record cleaned but non-analyzed occurrences separately.
+        if meeting.get("imageKind")=="会議録":
+            source_by_id={str(s["speechID"]):s for s in meeting.get("speechRecord",[])}
+            analyzed={s["speechID"]:s for s in row["speeches"]}
+            for sid,source in source_by_id.items():
+                body,reason=clean_speech(source)
+                if reason:continue
+                expected=engine.oracle_counts(body)
+                source_all_clean.update(expected)
+                if sid not in analyzed:continue
+                actual={w:n for w,n in analyzed[sid]["terms"].items() if w in engine.RESTORE_TERMS}
+                assert actual==dict(expected),(year,sid,actual,dict(expected))
+                source_counts.update(expected)
+        return row
+    bench.prepare_meeting=audited
+    with tempfile.TemporaryDirectory(prefix="imperial-id-batch-") as work:
+        bench.run(first,last,Path(work),out,raw_archive=raw,source_snapshot=manifest)
+    report=read(out/"summary.json");public=out/"public";index=read(public/"index.json")
+    assert index["analysis_revision"]==report["normalization"]["version"]==VERSION
+    assert report["source_mode"]=="archive" and report["api_requests"]==0
+    assert (report["meetings"],report["speech_records"])==(manifest["meetings"],manifest["speech_records"])
+    assert report["analyzed_speeches"]+sum(excluded.values())==manifest["speech_records"]
+    # Only aggregate output and source references are retained.
+    words=read(public/"words/index.json")
+    raw_literal,history_literal=verify_literal_source(raw,year)
+    from trends_metrics import MIN_TERM_COUNT
+    actual={r[0]:r[1] for r in words}
+    diag=report["normalization"]["diagnostics"]
+    assert not {"麦酒","麥酒"} & actual.keys(),(year,"beer alias split")
+    for w,n in raw_literal.items():
+        assert diag.get("id12_literal:"+w,0)==n,(year,w,"direct literal count",diag.get("id12_literal:"+w,0),n)
+        assert actual.get(w,0)==(n if n>=MIN_TERM_COUNT else 0),(year,w,"retained literal count",actual.get(w,0),n)
+    assert not (engine.REPLACED_LABELS-engine.LITERAL_TERMS) & actual.keys()
+    for w,n in history_literal.items():
+        assert diag.get("id14_literal:"+w,0)==n,(year,w,"historical source count",diag.get("id14_literal:"+w,0),n)
+        assert actual.get(w,0)==(n if n>=MIN_TERM_COUNT else 0),(year,w,"historical retained count",actual.get(w,0),n)
+    assert not (engine.HISTORY_REPLACED-engine.HISTORY_TERMS) & actual.keys(),(year,"historical alias split")
+    restored={w:source_counts[w] for w in sorted(engine.RESTORE_TERMS)}
+    restored_all={w:source_all_clean[w] for w in sorted(engine.RESTORE_TERMS)}
+    for w,n in restored.items():
+        assert diag.get("id15_literal:"+w,0)==n,(year,w,"raw source count",diag.get("id15_literal:"+w,0),n)
+        assert actual.get(w,0)==(n if n>=MIN_TERM_COUNT else 0),(year,w,"retained restored count",actual.get(w,0),n)
+    report["normalization"]["id15_literal_rescue"]={"source_verified":True,"counts_on_cleaned_analyzed_speeches":restored,"counts_on_all_cleaned_speeches":restored_all,"threshold":MIN_TERM_COUNT,"method":"independent per-source regex oracle, per-speech equality, canonical replacement, source variants are search-only"}
+    report["normalization"]["history_literal_rescue"]={"source_verified":True,"per_label_counts":history_literal,"labels":sorted(engine.HISTORY_TERMS),"threshold":MIN_TERM_COUNT,"method":"exact raw spelling oracle; replacement, no duplicate count per label"}
+    report["normalization"]["literal_rescue"]={"source_verified":True,"per_label_counts":raw_literal,"labels":sorted(engine.LITERAL_TERMS),"threshold":MIN_TERM_COUNT,"method":"exact source-spelling count replaces prior per-speech candidates; overlapping different labels permitted; baseline unchanged"}
+    blocked_by_label=Counter()
+    for (label,surface,pos),count in engine.BLOCKED.items():blocked_by_label[label]+=count
+    provenance={"series":"ID","version":VERSION,"base_rules_blob":ENGINE_BLOB, "previous_rules_blob":engine.BASE14_BLOB, "id131_rules_blob":engine.BASE131_BLOB, "id13_rules_blob":engine.BASE13_BLOB, "id12_rules_blob":ID12_BLOB, "id11_rules_blob":ID11_BLOB, "feature_review_snapshot":engine.RANK_REVIEW_SNAPSHOT, "feature_review_run":engine.REVIEW_RUN, "id10_rules_blob":ID10_BLOB, "id9_rules_blob":ID9_BLOB, "id8_rules_blob":ID8_BLOB, "id7_rules_blob":ID7_BLOB, "id6_rules_blob":ID6_BLOB, "id5_rules_blob":ID5_BLOB, "rules_blob":git_blob_hash(Path(engine.__file__)), "context_audit_run":engine.CONTEXT_AUDIT_RUN,
+                "workflow_commit":os.environ.get("GITHUB_SHA"),"source_run":raw_run,
+                "source_artifact":raw_artifact,"source_manifest_sha256":hashlib.sha256((raw/"manifest.json").read_bytes()).hexdigest()}
+    report["research"]=provenance
+    engine.write_json(out/"summary.json",report)
+    audit={"year":year,"version":VERSION,"meetings":manifest["meetings"],"speech_records":manifest["speech_records"],
+           "raw_gzip_bytes":manifest["raw_gzip_bytes"],"analyzed_speeches":report["analyzed_speeches"],
+           "excluded":dict(excluded),"baseline_tokens":report["baseline_tokens"],"retained_words":index["word_count"],
+           "blocked_morphemes":sum(engine.BLOCKED.values()),"blocked_by_label":dict(blocked_by_label),
+           "blocked_forms":engine.serialize_counter(engine.BLOCKED),"observed_forms":engine.serialize_counter(engine.OBSERVED),
+           "top_frequent":overview(index["top_frequent"]),"top_phrases":overview(index["top_phrases"]),
+           "top_widespread":overview(index["top_widespread_meetings"]),
+           "top_sources":source_examples(public,index,index["top_frequent"]),
+           "phrase_sources":source_examples(public,index,index["top_phrases"]),
+           "search_watch":{r[0]:r[1] for r in words if r[0] in engine.SEARCH_WATCH},
+           "monthly":manifest["months"],"diagnostics":report["normalization"]["diagnostics"],"provenance":provenance}
+    assert not (engine.ID3_RANK_ONLY|engine.ID4_RANK_ONLY|engine.ID5_RANK_ONLY|engine.ID6_RANK_ONLY|engine.ID7_RANK_ONLY|engine.ID8_RANK_ONLY|engine.ID9_RANK_ONLY|engine.ID10_RANK_ONLY|engine.ID11_RANK_ONLY|engine.ID12_RANK_ONLY|engine.ID15_RANK_ONLY)&{r["word"] for r in audit["top_frequent"]+audit["top_phrases"]}
+    assert (engine.ID8_RANK_ONLY|engine.ID9_RANK_ONLY|engine.ID10_RANK_ONLY|engine.ID11_RANK_ONLY|engine.ID12_RANK_ONLY|engine.ID15_RANK_ONLY) <= set(index["ranking_excluded_labels"])
+    for key in ("top_frequent","top_phrases","top_widespread_members","top_widespread_meetings"):
+        assert not (engine.ID8_RANK_ONLY|engine.ID9_RANK_ONLY|engine.ID10_RANK_ONLY|engine.ID11_RANK_ONLY|engine.ID12_RANK_ONLY|engine.ID15_RANK_ONLY) & {r[1] for r in index[key]}
+    audit["id15_literal_source_counts"]=restored
+    audit["id15_literal_all_cleaned_counts"]=restored_all
+    audit["id15_literal_retained_counts"]={w:actual.get(w,0) for w in restored}
+    audit["history_literal_source_counts"]=history_literal
+    audit["history_literal_retained_counts"]={w:actual.get(w,0) for w in history_literal}
+    audit["literal_source_counts"]=raw_literal
+    audit["literal_retained_counts"]={w:actual.get(w,0) for w in raw_literal}
+    audit["display_only_excluded_search_counts"]={r[0]:r[1] for r in words if r[0] in (engine.ID8_RANK_ONLY|engine.ID9_RANK_ONLY|engine.ID10_RANK_ONLY|engine.ID11_RANK_ONLY|engine.ID12_RANK_ONLY|engine.ID15_RANK_ONLY)}
+    # Exact and dynamic display exclusions must never leak into annual public rankings.
+    audit["id13_dynamic_excluded_labels"]=index.get("id13_dynamic_excluded_labels",[])
+    audit["id13_particle_blocks"]=sum(n for (label,surface,pos),n in engine.BLOCKED.items() if label=="蛾" and surface in ("ガ","が"))
+    for key in ("top_frequent","top_phrases","top_widespread_members","top_widespread_meetings"):
+        assert not any(engine.extra_display_stop(r[1]) for r in index[key]),(year,key)
+    engine.write_json(out/"year-audit.json",audit)
+    print("ID_BATCH_YEAR "+json.dumps({k:v for k,v in audit.items() if k in {"year","version","meetings","speech_records","analyzed_speeches","baseline_tokens","retained_words","blocked_morphemes"}},ensure_ascii=False),flush=True)
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--year",type=int,required=True)
+    p.add_argument("--raw",type=Path,required=True)
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--raw-run",type=int,required=True)
+    p.add_argument("--raw-artifact",required=True)
+    p.add_argument("--code",type=Path)
+    args=p.parse_args()
+    assert 1890<=args.year<=1947
+    if args.code:
+        one(args.year,args.raw,args.output,args.code,args.raw_run,args.raw_artifact);return
+    repo=Path(__file__).resolve().parents[1]
+    engine.self_test()
+    rules=repo/"research/imperial-diet/imperial_runner.py"
+    assert git_blob_hash(rules)==ENGINE_BLOB,"Unexpected change to ID-0.4.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id5_policy.py")==ID5_BLOB,"Unexpected change to ID-0.5.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id6_policy.py")==ID6_BLOB,"Unexpected change to ID-0.6.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id7_policy.py")==ID7_BLOB,"Unexpected change to ID-0.7.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id8_policy.py")==ID8_BLOB,"Unexpected change to ID-0.8.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id9_policy.py")==ID9_BLOB,"Unexpected change to ID-0.9.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id10_policy.py")==ID10_BLOB,"Unexpected change to ID-0.10.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id11_policy.py")==ID11_BLOB,"Unexpected change to ID-0.11.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id12_policy.py")==ID12_BLOB,"Unexpected change to ID-0.12.0 rules"
+    assert git_blob_hash(repo/"scripts/imperial_id13_policy.py")=="f1b5600aad759b26e4ee4466dffff377d7b3a280","Unexpected ID-0.13.0 parent policy blob"
+    assert git_blob_hash(repo/"scripts/imperial_id131_policy.py")=="8b45d6f0011fd345e7ec4e1f824d8d04604d4146","Unexpected ID-0.13.1 parent policy blob"
+    assert git_blob_hash(repo/"scripts/imperial_id14_policy.py")==engine.BASE14_BLOB,"Unexpected ID-0.14.0 parent policy blob"
+    assert git_blob_hash(repo/"scripts/imperial_id15_policy.py")=="edce18d902f7829724001ff32b92fbc75e430786","Unexpected ID-0.15.0 policy blob"
+    with tempfile.TemporaryDirectory(prefix="id-batch-code-") as work:
+        code=Path(work)/VERSION
+        engine.stage_code(repo/"scripts",code,VERSION)
+        subprocess.run([sys.executable,str(Path(__file__).resolve()),"--year",str(args.year),
+                        "--raw",str(args.raw.resolve()),"--output",str(args.output.resolve()),
+                        "--raw-run",str(args.raw_run),"--raw-artifact",args.raw_artifact,"--code",str(code)],check=True)
+
+if __name__=="__main__":
+    main()
