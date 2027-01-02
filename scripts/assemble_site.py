@@ -3,8 +3,8 @@
 
 The source activity app remains runnable at the repository root for its tests.
 Published activity HTML is mounted at /activity/; data and photos retain their
-original public URLs. Historical snapshots retain all existing paths and robots
-metadata; annual essays receive a conservative reading-edition pass.
+original public URLs. Historical snapshots retain all existing paths; annual essays receive a
+conservative reading-edition pass and the public edition gets its SEO policy.
 """
 from __future__ import annotations
 
@@ -20,11 +20,13 @@ if __package__:
     from .history_frequent import mount as mount_frequency
     from .archive_quality import patch_archive_apps, remove_coverage_note
     from .site_link_audit import audit as audit_links
+    from .site_seo import apply as apply_seo
 else:
     from story_editorial import edit_story, load_rules
     from history_frequent import mount as mount_frequency
     from archive_quality import patch_archive_apps, remove_coverage_note
     from site_link_audit import audit as audit_links
+    from site_seo import apply as apply_seo
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -239,6 +241,7 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
             count += 1
         print(f"{section}: {count} HTML pages integrated")
     print(f"Annual-story editorial pass: {dict(editorial_stats)}")
+    apply_seo(output)
     audit_links(output)
     print("Public site assembled: portal, activity, history and imperial")
 

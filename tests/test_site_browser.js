@@ -38,8 +38,13 @@ async function checkNav(page,label,width,expected,archive=false,reference=null){
     assert.equal(await page.locator('.agon-subnav a').count(),7);
     assert.equal(await page.locator('.agon-subnav a[aria-current]').count(),1);
     assert.equal(await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史'}).count(),1);
-    assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex,nofollow');
+    assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'index,follow');
   }
+  const url=new URL(page.url());
+  const canonical=await page.locator('link[rel=canonical]').getAttribute('href');
+  assert.equal(canonical,'https://pinogame1945-dotcom.github.io'+url.pathname.replace(/index\.html$/,''));
+  assert.equal(await page.locator('meta[name=description]').count(),1);
+  assert.equal(await page.locator('meta[property="og:url"]').getAttribute('content'),canonical);
   const geometry=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,menu:[...document.querySelectorAll('.agon-global-nav a,.agon-subnav a')].map(e=>({name:e.textContent,box:e.getBoundingClientRect().toJSON()}))}));
   assert.ok(geometry.scroll<=geometry.width+1,`${label} ${width}px horizontal overflow: ${geometry.scroll}`);
   for(const item of geometry.menu){assert.ok(item.box.left>=-1&&item.box.right<=geometry.width+1&&item.box.height>=44,`${label} ${width}px navigation out of bounds: ${item.name}`)}
@@ -296,6 +301,16 @@ async function checkStory(page,width,label){
       assert.deepEqual(errors,[],`Runtime errors at ${width}px: ${errors.join('; ')}`);
       assert.deepEqual(failed,[],`Failed internal requests at ${width}px: ${failed.join('; ')}`);
       if(width===390){
+        await page.goto(base+'history/discovery/review-1947-1956.html');
+        assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex,nofollow');
+        assert.equal(await page.locator('link[rel=canonical]').count(),0);
+        await page.goto(base+'imperial/debates/3.html');
+        assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://pinogame1945-dotcom.github.io/PLUTUS-AGON/imperial/themes/5.html');
+        await page.goto(base+'history/stories/1947.html');
+        assert.ok((await page.title()).startsWith('1947年の戦後国会'));
+        const meta=JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+        assert.equal(meta['@type'],'Article');
+        assert.equal(meta.headline,'憲法と復興、戦後国家の出発');
         await page.goto(base+'activity/#member=%E0%A4%A');
         await page.getByText('議員のURLが正しくありません。').waitFor();
         await page.getByRole('button',{name:'一覧に戻る'}).click();
@@ -303,6 +318,6 @@ async function checkStory(page,width,label){
       }
       await context.close();
     }
-    console.log('PASS all five widths, section transitions, legacy profile links and archive noindex policy');
+    console.log('PASS all five widths, section transitions, legacy profile links and search-publication policy');
   }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
