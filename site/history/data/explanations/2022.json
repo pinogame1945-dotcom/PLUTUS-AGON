@@ -1,0 +1,1929 @@
+{
+  "year": 2022,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "ウクライナ侵攻、こども家庭庁と寄附被害救済",
+  "summary": "子どもが1位、ウクライナとロシアが2・3位。戦争の影響が暮らしに及ぶ中で、感染症、社会保障、経済安全保障、被害救済が問われた。",
+  "period": {
+    "from": "2022-01-01",
+    "until": "2022-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "子ども政策の責任をどこに置くか",
+      "body": "出生数の減少、子どもの貧困や虐待、働きながらの子育てなど、子どもを取り巻く問題は複数の省庁にまたがっていた。制度の谷間を埋めて支援を届けるため、子ども家庭政策を一体的に進める新しい組織の構想が進んだ。\n\n6月15日にこども家庭庁設置法とこども基本法などが成立し、翌年4月の発足が決まった。家庭への援助に加えて、子どもの意見や権利を尊重する施策が理念に置かれた。1位の子どもと6位の子ども家庭は、少子化への対処と子ども自身の権利を結び付ける議論を反映している。",
+      "ranked_words": [
+        {
+          "word": "子ども",
+          "rank": 1,
+          "count": 21002,
+          "lift": 5.200511,
+          "source_candidates": [
+            {
+              "date": "2022-06-07",
+              "speaker": "清原慶子",
+              "count": 89,
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X02020220607/3"
+            },
+            {
+              "date": "2022-05-18",
+              "speaker": "宮沢由佳",
+              "count": 72,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X02320220518/10"
+            },
+            {
+              "date": "2022-04-28",
+              "speaker": "末冨芳",
+              "count": 71,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X02320220428/8"
+            }
+          ]
+        },
+        {
+          "word": "子ども家庭",
+          "rank": 6,
+          "count": 3531,
+          "lift": 57.269912,
+          "source_candidates": [
+            {
+              "date": "2022-06-07",
+              "speaker": "清原慶子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X02020220607/3"
+            },
+            {
+              "date": "2022-05-18",
+              "speaker": "自見はなこ",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X02320220518/5"
+            },
+            {
+              "date": "2022-04-19",
+              "speaker": "岸田文雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02120220419/33"
+            }
+          ]
+        },
+        {
+          "word": "家庭",
+          "rank": 11,
+          "count": 6808,
+          "lift": 4.347981,
+          "source_candidates": [
+            {
+              "date": "2022-06-02",
+              "speaker": "橋本達昌",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/120814260X01720220602/7"
+            },
+            {
+              "date": "2022-02-09",
+              "speaker": "駒崎弘樹",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120814324X00220220209/9"
+            },
+            {
+              "date": "2022-05-18",
+              "speaker": "高瀬弘美",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X02320220518/14"
+            }
+          ]
+        },
+        {
+          "word": "虐待",
+          "rank": 63,
+          "count": 2197,
+          "lift": 3.934713,
+          "source_candidates": [
+            {
+              "date": "2022-11-18",
+              "speaker": "梅村みずほ",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00720221118/8"
+            },
+            {
+              "date": "2022-04-22",
+              "speaker": "松本尚",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X02120220422/46"
+            },
+            {
+              "date": "2022-05-11",
+              "speaker": "藥師寺順子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120804260X01820220511/8"
+            }
+          ]
+        },
+        {
+          "word": "省庁",
+          "rank": 86,
+          "count": 5587,
+          "lift": 1.93833,
+          "source_candidates": [
+            {
+              "date": "2022-11-08",
+              "speaker": "谷公一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00720221108/11"
+            },
+            {
+              "date": "2022-04-12",
+              "speaker": "江崎孝",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X00920220412/160"
+            },
+            {
+              "date": "2022-04-28",
+              "speaker": "末冨芳",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X02320220428/8"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省資料・こども家庭庁の設立準備",
+          "url": "https://www.mhlw.go.jp/content/10802000/001162191.pdf#page=56",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「子ども」の代表発言候補（2022-06-07 清原慶子）",
+          "url": "https://kokkai.ndl.go.jp/txt/120814889X02020220607/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "厚生労働省・こども家庭庁設置法及びこども基本法概要",
+          "url": "https://www.mhlw.go.jp/content/10802000/001162191.pdf#page=57",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「子ども」の代表発言候補（2022-05-18 宮沢由佳）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X02320220518/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「子ども家庭」の代表発言候補（2022-05-18 自見はなこ）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X02320220518/5",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "海の向こうの戦争と身近な物価",
+      "body": "2月24日にロシアがウクライナへの全面侵攻を開始。国会は国際社会と協調した制裁、戦争を逃れた避難民の受け入れや支援を議論した。遠い戦場の影響は資源や農産物の市場にも広がる。\n\n5月25日の衆議院本会議で岸田文雄首相は、原油・資源・穀物の価格上昇が購買力や企業活動を損なう可能性を説明した。日本では円安も重なり、輸入するエネルギーや食料の価格高騰が家計を圧迫した。2位と3位の国名は、外交だけでなく、食卓や燃料代にもつながっていた。",
+      "ranked_words": [
+        {
+          "word": "ウクライナ",
+          "rank": 2,
+          "count": 9677,
+          "lift": 16.789271,
+          "source_candidates": [
+            {
+              "date": "2022-03-29",
+              "speaker": "河東哲夫",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/120813950X00520220329/3"
+            },
+            {
+              "date": "2022-04-06",
+              "speaker": "畔蒜泰助",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/5"
+            },
+            {
+              "date": "2022-04-01",
+              "speaker": "岸田文雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01320220401/19"
+            }
+          ]
+        },
+        {
+          "word": "ロシア",
+          "rank": 3,
+          "count": 9967,
+          "lift": 15.339842,
+          "source_candidates": [
+            {
+              "date": "2022-04-06",
+              "speaker": "畔蒜泰助",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/5"
+            },
+            {
+              "date": "2022-03-29",
+              "speaker": "河東哲夫",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/120813950X00520220329/3"
+            },
+            {
+              "date": "2022-04-12",
+              "speaker": "末松義規",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01920220412/26"
+            }
+          ]
+        },
+        {
+          "word": "岸田",
+          "rank": 8,
+          "count": 5020,
+          "lift": 15.482862,
+          "source_candidates": [
+            {
+              "date": "2022-06-09",
+              "speaker": "泉健太",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X03220220609/29"
+            },
+            {
+              "date": "2022-10-05",
+              "speaker": "上川陽子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/14"
+            },
+            {
+              "date": "2022-01-20",
+              "speaker": "松山政司",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00220220120/6"
+            }
+          ]
+        },
+        {
+          "word": "高騰",
+          "rank": 13,
+          "count": 3910,
+          "lift": 6.944374,
+          "source_candidates": [
+            {
+              "date": "2022-10-06",
+              "speaker": "石井啓一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/6"
+            },
+            {
+              "date": "2022-05-25",
+              "speaker": "石井啓一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02920220525/27"
+            },
+            {
+              "date": "2022-10-07",
+              "speaker": "山口那津男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00320221007/4"
+            }
+          ]
+        },
+        {
+          "word": "エネルギー",
+          "rank": 18,
+          "count": 7592,
+          "lift": 2.940304,
+          "source_candidates": [
+            {
+              "date": "2022-04-20",
+              "speaker": "田辺新一",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/120804080X01120220420/2"
+            },
+            {
+              "date": "2022-04-05",
+              "speaker": "山崎誠",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01720220405/8"
+            },
+            {
+              "date": "2022-04-06",
+              "speaker": "小山堅",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/3"
+            }
+          ]
+        },
+        {
+          "word": "制裁",
+          "rank": 24,
+          "count": 2521,
+          "lift": 6.67246,
+          "source_candidates": [
+            {
+              "date": "2022-04-15",
+              "speaker": "大塚耕平",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01720220415/19"
+            },
+            {
+              "date": "2022-04-06",
+              "speaker": "畔蒜泰助",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/5"
+            },
+            {
+              "date": "2022-03-29",
+              "speaker": "鶴岡路人",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120813950X00520220329/7"
+            }
+          ]
+        },
+        {
+          "word": "食料",
+          "rank": 26,
+          "count": 3178,
+          "lift": 4.435189,
+          "source_candidates": [
+            {
+              "date": "2022-03-15",
+              "speaker": "空本誠喜",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01120220315/22"
+            },
+            {
+              "date": "2022-04-20",
+              "speaker": "空本誠喜",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/120805007X01220220420/6"
+            },
+            {
+              "date": "2022-04-08",
+              "speaker": "横沢高徳",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01520220408/5"
+            }
+          ]
+        },
+        {
+          "word": "避難",
+          "rank": 31,
+          "count": 4301,
+          "lift": 3.193786,
+          "source_candidates": [
+            {
+              "date": "2022-12-06",
+              "speaker": "山本太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121014006X00320221206/219"
+            },
+            {
+              "date": "2022-02-17",
+              "speaker": "尾崎正直",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120805266X00220220217/17"
+            },
+            {
+              "date": "2022-11-15",
+              "speaker": "山口晋",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121004339X00320221115/14"
+            }
+          ]
+        },
+        {
+          "word": "国際社会",
+          "rank": 39,
+          "count": 3014,
+          "lift": 3.887603,
+          "source_candidates": [
+            {
+              "date": "2022-04-01",
+              "speaker": "岸田文雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01320220401/19"
+            },
+            {
+              "date": "2022-10-05",
+              "speaker": "上川陽子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/14"
+            },
+            {
+              "date": "2022-01-17",
+              "speaker": "林芳正",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X00120220117/12"
+            }
+          ]
+        },
+        {
+          "word": "円安",
+          "rank": 48,
+          "count": 1740,
+          "lift": 6.239973,
+          "source_candidates": [
+            {
+              "date": "2022-11-22",
+              "speaker": "竹詰仁",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00820221122/21"
+            },
+            {
+              "date": "2022-10-05",
+              "speaker": "上川陽子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/14"
+            },
+            {
+              "date": "2022-10-26",
+              "speaker": "落合貴之",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/121004080X00220221026/71"
+            }
+          ]
+        },
+        {
+          "word": "エネ",
+          "rank": 53,
+          "count": 1888,
+          "lift": 5.378559,
+          "source_candidates": [
+            {
+              "date": "2022-05-19",
+              "speaker": "桃井貴子",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/120814006X00720220519/7"
+            },
+            {
+              "date": "2022-02-02",
+              "speaker": "吉野彰",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00120220202/11"
+            },
+            {
+              "date": "2022-02-16",
+              "speaker": "石川和男",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00320220216/3"
+            }
+          ]
+        },
+        {
+          "word": "避難民",
+          "rank": 72,
+          "count": 900,
+          "lift": 12.193855,
+          "source_candidates": [
+            {
+              "date": "2022-03-31",
+              "speaker": "岸田文雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01620220331/23"
+            },
+            {
+              "date": "2022-04-01",
+              "speaker": "岸田文雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01320220401/19"
+            },
+            {
+              "date": "2022-04-15",
+              "speaker": "岸田文雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01720220415/14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会会議録・「ウクライナ」の代表発言候補（2022-03-29 河東哲夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/120813950X00520220329/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ロシア」の代表発言候補（2022-04-06 畔蒜泰助）",
+          "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院本会議・5月25日 岸田首相答弁",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=120805254X02920220525&spkNum=0",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ウクライナ」の代表発言候補（2022-04-01 岸田文雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X01320220401/19",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ロシア」の代表発言候補（2022-04-12 末松義規）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805254X01920220412/26",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "ワクチンと医療、社会経済活動の再開",
+      "body": "感染力の強いオミクロン株が広がり、感染者の増加に対して追加のワクチン接種や検査、治療薬の確保が進んだ。医療機関の負担や病床確保、自宅療養者の対応をめぐる問題も続いた。\n\n一方、長引くコロナ禍を経て、経済活動を回復させることも重要になった。マスクなどの感染症対策と社会の活動をどう両立させるかが問われる。ワクチン4位、接種5位、感染7位の順位には、前年から続く政策と生活の変化が刻まれた。",
+      "ranked_words": [
+        {
+          "word": "ワクチン",
+          "rank": 4,
+          "count": 7200,
+          "lift": 13.239685,
+          "source_candidates": [
+            {
+              "date": "2022-11-11",
+              "speaker": "川田龍平",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9"
+            },
+            {
+              "date": "2022-11-18",
+              "speaker": "長尾和宏",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/121014260X00720221118/9"
+            },
+            {
+              "date": "2022-01-21",
+              "speaker": "宇都隆史",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19"
+            }
+          ]
+        },
+        {
+          "word": "接種",
+          "rank": 5,
+          "count": 6399,
+          "lift": 13.543956,
+          "source_candidates": [
+            {
+              "date": "2022-01-21",
+              "speaker": "宇都隆史",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19"
+            },
+            {
+              "date": "2022-05-17",
+              "speaker": "川田龍平",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/120814260X01420220517/91"
+            },
+            {
+              "date": "2022-11-11",
+              "speaker": "川田龍平",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9"
+            }
+          ]
+        },
+        {
+          "word": "感染",
+          "rank": 7,
+          "count": 6540,
+          "lift": 9.566307,
+          "source_candidates": [
+            {
+              "date": "2022-02-04",
+              "speaker": "脇田隆字",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/120805261X01020220204/2"
+            },
+            {
+              "date": "2022-02-15",
+              "speaker": "大竹文雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/120805262X00120220215/110"
+            },
+            {
+              "date": "2022-11-01",
+              "speaker": "糸数公",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121004260X00420221101/4"
+            }
+          ]
+        },
+        {
+          "word": "感染症",
+          "rank": 19,
+          "count": 4344,
+          "lift": 4.797133,
+          "source_candidates": [
+            {
+              "date": "2022-10-25",
+              "speaker": "遠藤良太",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00420221025/38"
+            },
+            {
+              "date": "2022-11-01",
+              "speaker": "脇田隆字",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/121004260X00420221101/2"
+            },
+            {
+              "date": "2022-04-22",
+              "speaker": "梅村聡",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01920220422/17"
+            }
+          ]
+        },
+        {
+          "word": "医療機関",
+          "rank": 22,
+          "count": 3954,
+          "lift": 4.222898,
+          "source_candidates": [
+            {
+              "date": "2022-11-11",
+              "speaker": "加藤勝信",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/7"
+            },
+            {
+              "date": "2022-10-25",
+              "speaker": "遠藤良太",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00420221025/38"
+            },
+            {
+              "date": "2022-11-01",
+              "speaker": "佐々木悦子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121004260X00420221101/10"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 23,
+          "count": 10210,
+          "lift": 2.151205,
+          "source_candidates": [
+            {
+              "date": "2022-12-05",
+              "speaker": "辻本哲士",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/121014260X00920221205/14"
+            },
+            {
+              "date": "2022-11-18",
+              "speaker": "河原林正敏",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121014260X00720221118/5"
+            },
+            {
+              "date": "2022-11-01",
+              "speaker": "佐々木悦子",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/121004260X00420221101/10"
+            }
+          ]
+        },
+        {
+          "word": "マスク",
+          "rank": 30,
+          "count": 1722,
+          "lift": 9.449139,
+          "source_candidates": [
+            {
+              "date": "2022-05-12",
+              "speaker": "伊藤孝恵",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/120815104X00920220512/60"
+            },
+            {
+              "date": "2022-01-24",
+              "speaker": "長妻昭",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120805261X00220220124/299"
+            },
+            {
+              "date": "2022-05-24",
+              "speaker": "後藤茂之",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120814260X01620220524/229"
+            }
+          ]
+        },
+        {
+          "word": "自宅",
+          "rank": 71,
+          "count": 1373,
+          "lift": 6.330323,
+          "source_candidates": [
+            {
+              "date": "2022-04-13",
+              "speaker": "中島克仁",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120804260X01320220413/8"
+            },
+            {
+              "date": "2022-04-12",
+              "speaker": "高田かおり",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120804260X01220220412/4"
+            },
+            {
+              "date": "2022-10-25",
+              "speaker": "中島克仁",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00420221025/34"
+            }
+          ]
+        },
+        {
+          "word": "経済活動",
+          "rank": 76,
+          "count": 1481,
+          "lift": 5.226452,
+          "source_candidates": [
+            {
+              "date": "2022-05-10",
+              "speaker": "江崎孝",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X01520220510/6"
+            },
+            {
+              "date": "2022-03-17",
+              "speaker": "小林鷹之",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01220220317/59"
+            },
+            {
+              "date": "2022-04-13",
+              "speaker": "塩田博昭",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01620220413/13"
+            }
+          ]
+        },
+        {
+          "word": "ワクチン接種",
+          "rank": 84,
+          "count": 1598,
+          "lift": 4.465699,
+          "source_candidates": [
+            {
+              "date": "2022-01-21",
+              "speaker": "宇都隆史",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19"
+            },
+            {
+              "date": "2022-11-11",
+              "speaker": "川田龍平",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9"
+            },
+            {
+              "date": "2022-03-02",
+              "speaker": "川合孝典",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/120815261X00620220302/303"
+            }
+          ]
+        },
+        {
+          "word": "病床",
+          "rank": 85,
+          "count": 1492,
+          "lift": 4.764051,
+          "source_candidates": [
+            {
+              "date": "2022-11-18",
+              "speaker": "河原林正敏",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121014260X00720221118/5"
+            },
+            {
+              "date": "2022-11-02",
+              "speaker": "榎本健太郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121004260X00520221102/35"
+            },
+            {
+              "date": "2022-11-11",
+              "speaker": "倉林明子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・経済安全保障推進法",
+          "url": "https://www.cao.go.jp/keizai_anzen_hosho/suishinhou/suishinhou.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ワクチン」の代表発言候補（2022-11-11 川田龍平）",
+          "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「接種」の代表発言候補（2022-01-21 宇都隆史）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ワクチン」の代表発言候補（2022-11-18 長尾和宏）",
+          "url": "https://kokkai.ndl.go.jp/txt/121014260X00720221118/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「接種」の代表発言候補（2022-05-17 川田龍平）",
+          "url": "https://kokkai.ndl.go.jp/txt/120814260X01420220517/91",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "経済安全保障と供給網",
+      "body": "コロナ禍による供給網の混乱や国際的な緊張が、重要な部品・原料を海外に依存するリスクを明らかにした。5月に経済安全保障推進法が成立し、重要物資の安定供給、基幹インフラの安全性、重要な技術の研究開発、特許出願の非公開などの制度が整えられた。\n\n12月には国家安全保障戦略など3文書が決まり、防衛のあり方も転換点を迎えた。10位の安全保障は軍事や外交に加え、物資や技術を国内で確保できるかという経済上の問題にも結び付いた。",
+      "ranked_words": [
+        {
+          "word": "安全保障",
+          "rank": 10,
+          "count": 8239,
+          "lift": 4.64249,
+          "source_candidates": [
+            {
+              "date": "2022-03-17",
+              "speaker": "青柳仁士",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01220220317/64"
+            },
+            {
+              "date": "2022-03-31",
+              "speaker": "鈴木一人",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01420220331/6"
+            },
+            {
+              "date": "2022-04-13",
+              "speaker": "柴田巧",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01620220413/22"
+            }
+          ]
+        },
+        {
+          "word": "保障",
+          "rank": 15,
+          "count": 9923,
+          "lift": 2.720791,
+          "source_candidates": [
+            {
+              "date": "2022-03-17",
+              "speaker": "青柳仁士",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01220220317/64"
+            },
+            {
+              "date": "2022-03-31",
+              "speaker": "鈴木一人",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01420220331/6"
+            },
+            {
+              "date": "2022-04-13",
+              "speaker": "柴田巧",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01620220413/22"
+            }
+          ]
+        },
+        {
+          "word": "リスク",
+          "rank": 28,
+          "count": 4150,
+          "lift": 3.345612,
+          "source_candidates": [
+            {
+              "date": "2022-06-08",
+              "speaker": "山口彰",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/120804194X00620220608/5"
+            },
+            {
+              "date": "2022-04-01",
+              "speaker": "吉高まり",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120804006X00520220401/2"
+            },
+            {
+              "date": "2022-02-15",
+              "speaker": "近藤和也",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/120805262X00120220215/42"
+            }
+          ]
+        },
+        {
+          "word": "経済安全保障",
+          "rank": 44,
+          "count": 3085,
+          "lift": 3.625024,
+          "source_candidates": [
+            {
+              "date": "2022-03-17",
+              "speaker": "青柳仁士",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01220220317/64"
+            },
+            {
+              "date": "2022-03-31",
+              "speaker": "鈴木一人",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01420220331/6"
+            },
+            {
+              "date": "2022-04-13",
+              "speaker": "田村智子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X01620220413/25"
+            }
+          ]
+        },
+        {
+          "word": "安定供給",
+          "rank": 58,
+          "count": 1895,
+          "lift": 4.84076,
+          "source_candidates": [
+            {
+              "date": "2022-04-20",
+              "speaker": "大橋弘",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120804080X01120220420/6"
+            },
+            {
+              "date": "2022-04-20",
+              "speaker": "細田健一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00520220420/5"
+            },
+            {
+              "date": "2022-03-25",
+              "speaker": "三貝哲",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01220220325/30"
+            }
+          ]
+        },
+        {
+          "word": "技術",
+          "rank": 82,
+          "count": 8695,
+          "lift": 1.691116,
+          "source_candidates": [
+            {
+              "date": "2022-02-02",
+              "speaker": "吉野彰",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00120220202/11"
+            },
+            {
+              "date": "2022-04-21",
+              "speaker": "白石隆",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X01220220421/3"
+            },
+            {
+              "date": "2022-03-25",
+              "speaker": "小林鷹之",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01220220325/188"
+            }
+          ]
+        },
+        {
+          "word": "研究開発",
+          "rank": 94,
+          "count": 2530,
+          "lift": 2.849176,
+          "source_candidates": [
+            {
+              "date": "2022-04-26",
+              "speaker": "西銘恒三郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02320220426/41"
+            },
+            {
+              "date": "2022-03-25",
+              "speaker": "三貝哲",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X01220220325/26"
+            },
+            {
+              "date": "2022-10-25",
+              "speaker": "永岡桂子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121015104X00120221025/9"
+            }
+          ]
+        },
+        {
+          "word": "供給",
+          "rank": 99,
+          "count": 5292,
+          "lift": 1.936912,
+          "source_candidates": [
+            {
+              "date": "2022-04-20",
+              "speaker": "大橋弘",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/120804080X01120220420/6"
+            },
+            {
+              "date": "2022-04-06",
+              "speaker": "小山堅",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00420220406/3"
+            },
+            {
+              "date": "2022-04-20",
+              "speaker": "細田健一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/120814396X00520220420/5"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・経済安全保障推進法",
+          "url": "https://www.cao.go.jp/keizai_anzen_hosho/suishinhou/suishinhou.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ワクチン」の代表発言候補（2022-11-11 川田龍平）",
+          "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「接種」の代表発言候補（2022-01-21 宇都隆史）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「安全保障」の代表発言候補（2022-03-17 青柳仁士）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805254X01220220317/64",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「保障」の代表発言候補（2022-03-31 鈴木一人）",
+          "url": "https://kokkai.ndl.go.jp/txt/120804889X01420220331/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "家族の生活を壊す不当な寄附勧誘",
+      "body": "7月に安倍元首相が殺害された事件を契機に、旧統一教会をめぐる高額献金や勧誘の問題、信者の家族が直面する生活上の困難に注目が集まった。宗教や政治との関係が問われると同時に、被害を受けた人が法律によって救済される仕組みが必要になった。\n\n12月8日の参議院本会議で岸田首相は、被害者救済と再発防止を重要課題と位置づけ、勧誘についての配慮義務や取消権について説明した。10日に不当な寄附の勧誘を防ぐ法律が成立。寄付や取り消し権が特徴語に並んだのは、家族の問題が消費者保護の法整備へと発展したためだ。",
+      "ranked_words": [
+        {
+          "word": "統一教会",
+          "rank": 21,
+          "count": 2342,
+          "lift": 8.383886,
+          "source_candidates": [
+            {
+              "date": "2022-10-05",
+              "speaker": "西村智奈美",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/17"
+            },
+            {
+              "date": "2022-10-06",
+              "speaker": "岸田文雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/14"
+            },
+            {
+              "date": "2022-10-07",
+              "speaker": "石垣のりこ",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00320221007/19"
+            }
+          ]
+        },
+        {
+          "word": "統一",
+          "rank": 35,
+          "count": 4113,
+          "lift": 3.074783,
+          "source_candidates": [
+            {
+              "date": "2022-10-06",
+              "speaker": "志位和夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/13"
+            },
+            {
+              "date": "2022-10-05",
+              "speaker": "西村智奈美",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/17"
+            },
+            {
+              "date": "2022-10-07",
+              "speaker": "石垣のりこ",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X00320221007/19"
+            }
+          ]
+        },
+        {
+          "word": "勧誘",
+          "rank": 38,
+          "count": 1665,
+          "lift": 8.138278,
+          "source_candidates": [
+            {
+              "date": "2022-12-08",
+              "speaker": "岸田文雄",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X01120221208/10"
+            },
+            {
+              "date": "2022-12-06",
+              "speaker": "岸田文雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X01320221206/10"
+            },
+            {
+              "date": "2022-05-18",
+              "speaker": "増田悦子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120814536X00720220518/5"
+            }
+          ]
+        },
+        {
+          "word": "被害者",
+          "rank": 43,
+          "count": 4329,
+          "lift": 2.81921,
+          "source_candidates": [
+            {
+              "date": "2022-06-03",
+              "speaker": "藤田友敬",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/120804319X01720220603/2"
+            },
+            {
+              "date": "2022-04-07",
+              "speaker": "藤田友敬",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/120814319X00720220407/3"
+            },
+            {
+              "date": "2022-12-06",
+              "speaker": "柚木道義",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X01320221206/9"
+            }
+          ]
+        },
+        {
+          "word": "寄付",
+          "rank": 50,
+          "count": 2687,
+          "lift": 3.790609,
+          "source_candidates": [
+            {
+              "date": "2022-12-08",
+              "speaker": "岸田文雄",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X01120221208/10"
+            },
+            {
+              "date": "2022-12-06",
+              "speaker": "岸田文雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X01320221206/24"
+            },
+            {
+              "date": "2022-12-08",
+              "speaker": "柿沢未途",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X01420221208/16"
+            }
+          ]
+        },
+        {
+          "word": "取り消し権",
+          "rank": 51,
+          "count": 1253,
+          "lift": 10.04263,
+          "source_candidates": [
+            {
+              "date": "2022-03-25",
+              "speaker": "若宮健嗣",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01420220325/12"
+            },
+            {
+              "date": "2022-05-18",
+              "speaker": "鈴木敦士",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/120814536X00720220518/7"
+            },
+            {
+              "date": "2022-04-22",
+              "speaker": "山井和則",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/120804889X02120220422/173"
+            }
+          ]
+        },
+        {
+          "word": "旧統一教会",
+          "rank": 83,
+          "count": 1605,
+          "lift": 4.462036,
+          "source_candidates": [
+            {
+              "date": "2022-10-05",
+              "speaker": "西村智奈美",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/17"
+            },
+            {
+              "date": "2022-10-06",
+              "speaker": "岸田文雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/14"
+            },
+            {
+              "date": "2022-12-08",
+              "speaker": "岸田文雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X01120221208/28"
+            }
+          ]
+        },
+        {
+          "word": "配慮義務",
+          "rank": 90,
+          "count": 657,
+          "lift": 16.668925,
+          "source_candidates": [
+            {
+              "date": "2022-12-07",
+              "speaker": "川井康雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/121004536X00520221207/4"
+            },
+            {
+              "date": "2022-12-08",
+              "speaker": "岸田文雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/121015254X01120221208/10"
+            },
+            {
+              "date": "2022-12-06",
+              "speaker": "岸田文雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/121005254X01320221206/24"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "消費者庁・法人等による寄附の不当な勧誘の防止法",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_policy/donation_solicitation/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「統一教会」の代表発言候補（2022-10-05 西村智奈美）",
+          "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「侮辱罪」の代表発言候補（2022-05-19 階猛）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805254X02820220519/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "参議院本会議・12月8日 岸田首相答弁",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=121015254X01120221208&spkNum=29",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「統一教会」の代表発言候補（2022-10-06 岸田文雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「統一」の代表発言候補（2022-10-06 志位和夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/121005254X00320221006/13",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "賃上げと社会制度の見直し",
+      "body": "物価上昇が続く中、岸田政権は新しい資本主義を掲げ、企業の賃上げや人材への投資を重視した。デジタル化とオンライン手続も進む一方、熱海の土石流災害の教訓を踏まえた盛土規制法（盛り土などに対する規制）が成立した。また、ネット上の誹謗中傷を受けた人の保護を背景に侮辱罪の法定刑が引き上げられた。世界情勢の変化と並行し、国内の安全と暮らしを支える制度も見直された。",
+      "ranked_words": [
+        {
+          "word": "デジタル",
+          "rank": 9,
+          "count": 7153,
+          "lift": 5.740381,
+          "source_candidates": [
+            {
+              "date": "2022-03-25",
+              "speaker": "別所直哉",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/120805206X00720220325/6"
+            },
+            {
+              "date": "2022-12-08",
+              "speaker": "山本龍彦",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/121004183X00620221208/4"
+            },
+            {
+              "date": "2022-01-19",
+              "speaker": "岸田文雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X00220220119/7"
+            }
+          ]
+        },
+        {
+          "word": "盛り土",
+          "rank": 12,
+          "count": 2051,
+          "lift": 40.489631,
+          "source_candidates": [
+            {
+              "date": "2022-03-29",
+              "speaker": "斉藤鉄夫",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X01520220329/12"
+            },
+            {
+              "date": "2022-04-08",
+              "speaker": "中井検裕",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/120804319X00820220408/2"
+            },
+            {
+              "date": "2022-05-11",
+              "speaker": "斉藤鉄夫",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X02120220511/14"
+            }
+          ]
+        },
+        {
+          "word": "賃上げ",
+          "rank": 14,
+          "count": 3390,
+          "lift": 8.252353,
+          "source_candidates": [
+            {
+              "date": "2022-03-04",
+              "speaker": "岸田文雄",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00620220304/14"
+            },
+            {
+              "date": "2022-04-04",
+              "speaker": "浜田昌良",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/120814281X00220220404/66"
+            },
+            {
+              "date": "2022-03-25",
+              "speaker": "井林辰憲",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/120804376X01220220325/6"
+            }
+          ]
+        },
+        {
+          "word": "人材",
+          "rank": 16,
+          "count": 5646,
+          "lift": 4.020163,
+          "source_candidates": [
+            {
+              "date": "2022-03-25",
+              "speaker": "玉城絵美",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120815359X00520220325/5"
+            },
+            {
+              "date": "2022-02-02",
+              "speaker": "海野光行",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120814305X00120220202/15"
+            },
+            {
+              "date": "2022-04-26",
+              "speaker": "大門実紀史",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/120814370X01220220426/83"
+            }
+          ]
+        },
+        {
+          "word": "オンライン",
+          "rank": 17,
+          "count": 3090,
+          "lift": 8.092795,
+          "source_candidates": [
+            {
+              "date": "2022-04-13",
+              "speaker": "川崎政司",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/120814183X00320220413/4"
+            },
+            {
+              "date": "2022-02-17",
+              "speaker": "奥野総一郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/120804183X00220220217/9"
+            },
+            {
+              "date": "2022-04-06",
+              "speaker": "赤坂幸一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/120814183X00220220406/4"
+            }
+          ]
+        },
+        {
+          "word": "侮辱罪",
+          "rank": 29,
+          "count": 1106,
+          "lift": 26.151014,
+          "source_candidates": [
+            {
+              "date": "2022-05-19",
+              "speaker": "階猛",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02820220519/9"
+            },
+            {
+              "date": "2022-05-20",
+              "speaker": "古川禎久",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X02420220520/6"
+            },
+            {
+              "date": "2022-04-21",
+              "speaker": "米山隆一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02220220421/39"
+            }
+          ]
+        },
+        {
+          "word": "資本主義",
+          "rank": 45,
+          "count": 1659,
+          "lift": 7.311317,
+          "source_candidates": [
+            {
+              "date": "2022-03-25",
+              "speaker": "岸本周平",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120804376X01220220325/119"
+            },
+            {
+              "date": "2022-01-17",
+              "speaker": "岸田文雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X00120220117/10"
+            },
+            {
+              "date": "2022-01-17",
+              "speaker": "岸田文雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/120815254X00120220117/11"
+            }
+          ]
+        },
+        {
+          "word": "誹謗",
+          "rank": 57,
+          "count": 850,
+          "lift": 19.430904,
+          "source_candidates": [
+            {
+              "date": "2022-04-21",
+              "speaker": "米山隆一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/120805254X02220220421/39"
+            },
+            {
+              "date": "2022-04-22",
+              "speaker": "鎌田さゆり",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120805206X01120220422/304"
+            },
+            {
+              "date": "2022-04-26",
+              "speaker": "趙誠峰",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/120805206X01220220426/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・経済安全保障推進法",
+          "url": "https://www.cao.go.jp/keizai_anzen_hosho/suishinhou/suishinhou.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ワクチン」の代表発言候補（2022-11-11 川田龍平）",
+          "url": "https://kokkai.ndl.go.jp/txt/121015254X00620221111/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「接種」の代表発言候補（2022-01-21 宇都隆史）",
+          "url": "https://kokkai.ndl.go.jp/txt/120815254X00320220121/19",
+          "kind": "related_record"
+        },
+        {
+          "label": "消費者庁・法人等による寄附の不当な勧誘の防止法",
+          "url": "https://www.caa.go.jp/policies/policy/consumer_policy/donation_solicitation/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「統一教会」の代表発言候補（2022-10-05 西村智奈美）",
+          "url": "https://kokkai.ndl.go.jp/txt/121005254X00220221005/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「侮辱罪」の代表発言候補（2022-05-19 階猛）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805254X02820220519/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「デジタル」の代表発言候補（2022-03-25 別所直哉）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805206X00720220325/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「盛り土」の代表発言候補（2022-03-29 斉藤鉄夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/120805254X01520220329/12",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "有機",
+      "rank": 20,
+      "count": 2283,
+      "lift": 11.944402,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "周知",
+      "rank": 25,
+      "count": 4289,
+      "lift": 3.470151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共有",
+      "rank": 27,
+      "count": 3144,
+      "lift": 4.36007,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "侵略",
+      "rank": 32,
+      "count": 2772,
+      "lift": 4.724766,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水素",
+      "rank": 33,
+      "count": 1773,
+      "lift": 8.069484,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "発信",
+      "rank": 34,
+      "count": 2485,
+      "lift": 4.868288,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "想定",
+      "rank": 36,
+      "count": 5235,
+      "lift": 2.606943,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 37,
+      "count": 4876,
+      "lift": 2.709747,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "コロナ",
+      "rank": 40,
+      "count": 6340,
+      "lift": 2.308527,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "戦略",
+      "rank": 41,
+      "count": 4355,
+      "lift": 2.877821,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検証",
+      "rank": 42,
+      "count": 3512,
+      "lift": 3.314519,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子供達",
+      "rank": 46,
+      "count": 3940,
+      "lift": 2.900637,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "博物館",
+      "rank": 47,
+      "count": 1223,
+      "lift": 11.160878,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "児童",
+      "rank": 49,
+      "count": 4427,
+      "lift": 2.628055,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事案",
+      "rank": 52,
+      "count": 3959,
+      "lift": 2.776456,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ウクライナ情勢",
+      "rank": 54,
+      "count": 1151,
+      "lift": 11.176717,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "策定",
+      "rank": 55,
+      "count": 4426,
+      "lift": 2.545749,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アンモニア",
+      "rank": 56,
+      "count": 1083,
+      "lift": 12.353208,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "システム",
+      "rank": 59,
+      "count": 5642,
+      "lift": 2.168297,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "困惑",
+      "rank": 60,
+      "count": 804,
+      "lift": 20.316177,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "攻撃",
+      "rank": 61,
+      "count": 3232,
+      "lift": 2.929027,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出演",
+      "rank": 62,
+      "count": 822,
+      "lift": 18.239379,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医薬品",
+      "rank": 64,
+      "count": 1941,
+      "lift": 4.380945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "緊急事態",
+      "rank": 65,
+      "count": 1486,
+      "lift": 5.961931,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "気候",
+      "rank": 66,
+      "count": 1602,
+      "lift": 5.397282,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "研修",
+      "rank": 67,
+      "count": 3587,
+      "lift": 2.661334,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "データ",
+      "rank": 68,
+      "count": 4859,
+      "lift": 2.245328,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "脱炭素",
+      "rank": 69,
+      "count": 3332,
+      "lift": 2.771944,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ミサイル",
+      "rank": 70,
+      "count": 2560,
+      "lift": 3.349543,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有効性",
+      "rank": 73,
+      "count": 1278,
+      "lift": 6.578327,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "燃料",
+      "rank": 74,
+      "count": 2746,
+      "lift": 3.020955,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "蔓延",
+      "rank": 75,
+      "count": 1121,
+      "lift": 7.823848,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国葬",
+      "rank": 77,
+      "count": 688,
+      "lift": 20.529273,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福島",
+      "rank": 78,
+      "count": 2453,
+      "lift": 3.199952,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成長",
+      "rank": 79,
+      "count": 5132,
+      "lift": 2.054119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "侵攻",
+      "rank": 80,
+      "count": 1003,
+      "lift": 8.500034,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有機農業",
+      "rank": 81,
+      "count": 1055,
+      "lift": 7.696748,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トリガー",
+      "rank": 87,
+      "count": 777,
+      "lift": 12.202167,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "注視",
+      "rank": 88,
+      "count": 1403,
+      "lift": 4.853575,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出産",
+      "rank": 89,
+      "count": 1280,
+      "lift": 5.371886,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物価高騰",
+      "rank": 91,
+      "count": 1131,
+      "lift": 6.194955,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "逼迫",
+      "rank": 92,
+      "count": 1244,
+      "lift": 5.459584,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "知見",
+      "rank": 93,
+      "count": 2201,
+      "lift": 3.149192,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "懸念",
+      "rank": 95,
+      "count": 3992,
+      "lift": 2.199879,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "統計",
+      "rank": 96,
+      "count": 3702,
+      "lift": 2.282009,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処遇",
+      "rank": 97,
+      "count": 2328,
+      "lift": 3.00327,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開催",
+      "rank": 98,
+      "count": 3274,
+      "lift": 2.426607,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費者",
+      "rank": 100,
+      "count": 6310,
+      "lift": 1.812867,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 52,
+    "remaining": 48
+  }
+}

@@ -1,0 +1,1755 @@
+{
+  "year": 2000,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "少年法、警察改革とIT革命、循環型社会の出発",
+  "summary": "少年・世紀・女性・IT・警察が上位。刑事・警察制度と情報通信、企業再編、消費者保護、環境・生命倫理の新制度が整った。",
+  "period": {
+    "from": "2000-01-01",
+    "until": "2000-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "少年法改正、被害者と少年の更生",
+      "body": "少年による重大事件を受け、少年法による保護・更生を重視する制度と、犯罪の責任をどのように問うかという議論が強まった。また少年事件では審判が原則非公開のため、犯罪被害者や遺族が事件の経過を十分に知ることができないという問題もあった。\n\n11月に改正少年法が成立した。刑事処分可能年齢が16歳以上から14歳以上に引き下げられ、一定の重大事件では16歳以上の少年を原則検察官送致（逆送）とする仕組みが定められた。少年犯罪の事実認定の適正化や被害者による記録閲覧、意見の聴取なども制度化された。少年の更生と司法に対する被害者の信頼を両立させることが課題だった。",
+      "ranked_words": [
+        {
+          "word": "少年",
+          "rank": 1,
+          "count": 6461,
+          "lift": 9.126569,
+          "source_candidates": [
+            {
+              "date": "2000-10-17",
+              "speaker": "原口幹雄",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00420001017/6"
+            },
+            {
+              "date": "2000-10-13",
+              "speaker": "岩井宜子",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00320001013/2"
+            },
+            {
+              "date": "2000-10-27",
+              "speaker": "斎藤義房",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00720001027/126"
+            }
+          ]
+        },
+        {
+          "word": "被害者",
+          "rank": 7,
+          "count": 5715,
+          "lift": 3.944758,
+          "source_candidates": [
+            {
+              "date": "2000-04-18",
+              "speaker": "諸澤英道",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01320000418/2"
+            },
+            {
+              "date": "2000-05-09",
+              "speaker": "高橋シズヱ",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X01220000509/135"
+            },
+            {
+              "date": "2000-05-11",
+              "speaker": "宮澤浩一",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X01320000511/3"
+            }
+          ]
+        },
+        {
+          "word": "少年法",
+          "rank": 10,
+          "count": 2006,
+          "lift": 16.872204,
+          "source_candidates": [
+            {
+              "date": "2000-10-17",
+              "speaker": "森田明",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00420001017/2"
+            },
+            {
+              "date": "2000-10-27",
+              "speaker": "葛野尋之",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00720001027/70"
+            },
+            {
+              "date": "2000-11-17",
+              "speaker": "村井敏邦",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/115015206X00820001117/5"
+            }
+          ]
+        },
+        {
+          "word": "犯罪",
+          "rank": 19,
+          "count": 5594,
+          "lift": 2.760122,
+          "source_candidates": [
+            {
+              "date": "2000-10-17",
+              "speaker": "小田晋",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00420001017/4"
+            },
+            {
+              "date": "2000-11-17",
+              "speaker": "前田雅英",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/115015206X00820001117/3"
+            },
+            {
+              "date": "2000-04-13",
+              "speaker": "北村哲男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02420000413/20"
+            }
+          ]
+        },
+        {
+          "word": "少年犯罪",
+          "rank": 66,
+          "count": 670,
+          "lift": 12.796104,
+          "source_candidates": [
+            {
+              "date": "2000-11-17",
+              "speaker": "前田雅英",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115015206X00820001117/3"
+            },
+            {
+              "date": "2000-10-17",
+              "speaker": "小田晋",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00420001017/4"
+            },
+            {
+              "date": "2000-05-11",
+              "speaker": "保坂展人",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X03220000511/71"
+            }
+          ]
+        },
+        {
+          "word": "逆送",
+          "rank": 68,
+          "count": 743,
+          "lift": 9.289742,
+          "source_candidates": [
+            {
+              "date": "2000-11-17",
+              "speaker": "千葉一美",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115015206X00820001117/74"
+            },
+            {
+              "date": "2000-10-10",
+              "speaker": "杉浦正健",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00220001010/30"
+            },
+            {
+              "date": "2000-10-24",
+              "speaker": "杉浦正健",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00520001024/156"
+            }
+          ]
+        },
+        {
+          "word": "犯罪被害者",
+          "rank": 84,
+          "count": 1024,
+          "lift": 4.837336,
+          "source_candidates": [
+            {
+              "date": "2000-04-18",
+              "speaker": "児玉公男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01320000418/4"
+            },
+            {
+              "date": "2000-04-26",
+              "speaker": "江田五月",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X02020000426/22"
+            },
+            {
+              "date": "2000-04-27",
+              "speaker": "江田五月",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X01120000427/5"
+            }
+          ]
+        },
+        {
+          "word": "事実認定",
+          "rank": 86,
+          "count": 592,
+          "lift": 10.60626,
+          "source_candidates": [
+            {
+              "date": "2000-10-24",
+              "speaker": "平岡秀夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00520001024/265"
+            },
+            {
+              "date": "2000-10-25",
+              "speaker": "平岡秀夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00620001025/26"
+            },
+            {
+              "date": "2000-10-31",
+              "speaker": "日野市朗",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00820001031/88"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "法務省・少年法改正の概要",
+          "url": "https://www.moj.go.jp/houan1/houan_shonenhoy2k_refer01.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院法務委員会（2000年11月2日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=115015206X00220001102",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「少年」の代表発言候補（2000-10-17 原口幹雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/115005206X00420001017/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「被害者」の代表発言候補（2000-04-18 諸澤英道）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705206X01320000418/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "警察不祥事、監察を誰が行うのか",
+      "body": "1999年からこの年にかけて警察をめぐる不祥事が続き、犯罪の取締りを行う組織を内部から管理する仕組みが問われた。3月に国家公安委員会の求めで有識者による警察刷新会議が発足し、7月に緊急提言を提出した。\n\nこれを受けて警察法改正などが進み、監察機能、公安委員会による管理、住民からの苦情申出制度などが整備された。また5月に成立したストーカー規制法は、被害が深刻化する前の警告や禁止命令、被害者への援助を定めた。捜査の権限と、その行使を適切に確認する手続は一体の課題だった。",
+      "ranked_words": [
+        {
+          "word": "警察",
+          "rank": 5,
+          "count": 9580,
+          "lift": 2.712625,
+          "source_candidates": [
+            {
+              "date": "2000-11-14",
+              "speaker": "山田善二郎",
+              "count": 76,
+              "url": "https://kokkai.ndl.go.jp/txt/115014700X00320001114/16"
+            },
+            {
+              "date": "2000-11-28",
+              "speaker": "岩村智文",
+              "count": 71,
+              "url": "https://kokkai.ndl.go.jp/txt/115014700X00620001128/189"
+            },
+            {
+              "date": "2000-10-31",
+              "speaker": "岩村智文",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00320001031/6"
+            }
+          ]
+        },
+        {
+          "word": "監察",
+          "rank": 13,
+          "count": 2799,
+          "lift": 6.659989,
+          "source_candidates": [
+            {
+              "date": "2000-03-14",
+              "speaker": "千葉景子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114714601X00220000314/37"
+            },
+            {
+              "date": "2000-11-14",
+              "speaker": "小幡純子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/115014700X00320001114/12"
+            },
+            {
+              "date": "2000-11-08",
+              "speaker": "富樫練三",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115015254X00720001108/36"
+            }
+          ]
+        },
+        {
+          "word": "国家公安委員会",
+          "rank": 16,
+          "count": 1768,
+          "lift": 13.579622,
+          "source_candidates": [
+            {
+              "date": "2000-10-24",
+              "speaker": "石川重明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00120001024/160"
+            },
+            {
+              "date": "2000-02-21",
+              "speaker": "田中節夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114714281X00120000221/11"
+            },
+            {
+              "date": "2000-10-26",
+              "speaker": "松崎公昭",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00220001026/43"
+            }
+          ]
+        },
+        {
+          "word": "公安委員会",
+          "rank": 17,
+          "count": 2080,
+          "lift": 8.44238,
+          "source_candidates": [
+            {
+              "date": "2000-11-14",
+              "speaker": "小幡純子",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/115014700X00320001114/12"
+            },
+            {
+              "date": "2000-11-29",
+              "speaker": "浅尾慶一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115015254X01420001129/9"
+            },
+            {
+              "date": "2000-10-31",
+              "speaker": "高木光",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00320001031/2"
+            }
+          ]
+        },
+        {
+          "word": "苦情",
+          "rank": 38,
+          "count": 1769,
+          "lift": 4.89801,
+          "source_candidates": [
+            {
+              "date": "2000-11-09",
+              "speaker": "阿南一成",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/115014700X00220001109/223"
+            },
+            {
+              "date": "2000-10-26",
+              "speaker": "松崎公昭",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00220001026/47"
+            },
+            {
+              "date": "2000-10-31",
+              "speaker": "桑原豊",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00320001031/152"
+            }
+          ]
+        },
+        {
+          "word": "刷新会議",
+          "rank": 77,
+          "count": 580,
+          "lift": 12.52149,
+          "source_candidates": [
+            {
+              "date": "2000-05-18",
+              "speaker": "保利耕輔",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/114714700X01120000518/46"
+            },
+            {
+              "date": "2000-08-09",
+              "speaker": "松岡滿壽男",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/114914700X00120000809/106"
+            },
+            {
+              "date": "2000-10-24",
+              "speaker": "松崎公昭",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00120001024/38"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・警察改革",
+          "url": "https://www.npa.go.jp/about/overview/kaikaku.html",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・ストーカー規制法の経緯",
+          "url": "https://www.mofa.go.jp/mofaj/files/100949583.pdf#page=30",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「警察」の代表発言候補（2000-11-14 山田善二郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/115014700X00320001114/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「監察」の代表発言候補（2000-03-14 千葉景子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114714601X00220000314/37",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "IT革命、ネット社会を制度から支える",
+      "body": "インターネットの普及に伴い、情報の入手、企業間取引、行政への申請などが通信回線を通じて行われる時代に入った。7月の沖縄サミットでも情報格差などが論点となり、国内では利用環境を整えることが国家政策になった。\n\n11月に高度情報通信ネットワーク社会形成基本法（IT基本法）が成立し、翌年1月のIT戦略本部の設置、e-Japan戦略の決定へとつながった。電子商取引や行政の電子化に向けて法制度、基盤整備、人材育成を推進する方向が示された。特徴語4位のITは、新しい世紀の経済と行政を変える期待の大きさを示している。",
+      "ranked_words": [
+        {
+          "word": "IT",
+          "rank": 4,
+          "count": 5405,
+          "lift": 6.328627,
+          "source_candidates": [
+            {
+              "date": "2000-11-10",
+              "speaker": "高橋千秋",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/115015254X00820001110/27"
+            },
+            {
+              "date": "2000-11-14",
+              "speaker": "筒井信隆",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115005254X01320001114/3"
+            },
+            {
+              "date": "2000-10-24",
+              "speaker": "久保哲司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/115005254X00620001024/20"
+            }
+          ]
+        },
+        {
+          "word": "沖縄",
+          "rank": 48,
+          "count": 4502,
+          "lift": 2.230313,
+          "source_candidates": [
+            {
+              "date": "2000-11-08",
+              "speaker": "末広まきこ",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/115013895X00220001108/3"
+            },
+            {
+              "date": "2000-05-30",
+              "speaker": "村山富市",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X03820000530/5"
+            },
+            {
+              "date": "2000-04-21",
+              "speaker": "上原康助",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114703895X00420000421/15"
+            }
+          ]
+        },
+        {
+          "word": "インターネット",
+          "rank": 51,
+          "count": 3164,
+          "lift": 2.621785,
+          "source_candidates": [
+            {
+              "date": "2000-03-14",
+              "speaker": "村井純",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/114704816X00420000314/4"
+            },
+            {
+              "date": "2000-11-07",
+              "speaker": "村井純",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/115004889X00620001107/4"
+            },
+            {
+              "date": "2000-05-11",
+              "speaker": "小坂憲次",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114714197X01620000511/276"
+            }
+          ]
+        },
+        {
+          "word": "サミット",
+          "rank": 55,
+          "count": 2202,
+          "lift": 3.327882,
+          "source_candidates": [
+            {
+              "date": "2000-07-31",
+              "speaker": "鳩山由紀夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114905254X00220000731/7"
+            },
+            {
+              "date": "2000-02-01",
+              "speaker": "小渕恵三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X00320000201/3"
+            },
+            {
+              "date": "2000-08-01",
+              "speaker": "陣内孝雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114915254X00220000801/9"
+            }
+          ]
+        },
+        {
+          "word": "情報通信",
+          "rank": 56,
+          "count": 1600,
+          "lift": 4.38618,
+          "source_candidates": [
+            {
+              "date": "2000-03-09",
+              "speaker": "八代英太",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114714197X00120000309/11"
+            },
+            {
+              "date": "2000-02-16",
+              "speaker": "八代英太",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114704816X00120000216/6"
+            },
+            {
+              "date": "2000-11-08",
+              "speaker": "達増拓也",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115004461X00520001108/94"
+            }
+          ]
+        },
+        {
+          "word": "通信",
+          "rank": 79,
+          "count": 4311,
+          "lift": 1.915799,
+          "source_candidates": [
+            {
+              "date": "2000-03-09",
+              "speaker": "八代英太",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114714197X00120000309/11"
+            },
+            {
+              "date": "2000-03-14",
+              "speaker": "月尾嘉男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114704816X00420000314/2"
+            },
+            {
+              "date": "2000-10-24",
+              "speaker": "久保哲司",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115005254X00620001024/20"
+            }
+          ]
+        },
+        {
+          "word": "電子",
+          "rank": 89,
+          "count": 1351,
+          "lift": 3.552551,
+          "source_candidates": [
+            {
+              "date": "2000-11-21",
+              "speaker": "西垣浩司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115014197X00520001121/3"
+            },
+            {
+              "date": "2000-03-21",
+              "speaker": "山本有二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X00520000321/4"
+            },
+            {
+              "date": "2000-04-04",
+              "speaker": "山本有二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01020000404/35"
+            }
+          ]
+        },
+        {
+          "word": "電子商取引",
+          "rank": 100,
+          "count": 596,
+          "lift": 8.034337,
+          "source_candidates": [
+            {
+              "date": "2000-11-08",
+              "speaker": "達増拓也",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115004461X00520001108/94"
+            },
+            {
+              "date": "2000-11-16",
+              "speaker": "村上喜堂",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115014197X00420001116/24"
+            },
+            {
+              "date": "2000-04-20",
+              "speaker": "茂木敏充",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114704130X00120000420/31"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・IT基本法以降の情報政策",
+          "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9104301#page=12",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「IT」の代表発言候補（2000-11-10 高橋千秋）",
+          "url": "https://kokkai.ndl.go.jp/txt/115015254X00820001110/27",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「沖縄」の代表発言候補（2000-11-08 末広まきこ）",
+          "url": "https://kokkai.ndl.go.jp/txt/115013895X00220001108/3",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "循環型社会、ごみを資源として扱う",
+      "body": "大量生産・大量消費が続けば、採掘する資源も処分場も限られる。従来の廃棄物政策は処理方法の規制が中心だったが、廃棄物の発生自体を減らす仕組みが必要とされた。\n\n6月に循環型社会形成推進基本法が公布された。発生抑制、再使用、リサイクル、熱回収、適正処分という優先順位を定め、製品の生産者・消費者・行政の役割を制度化した。建設資材や食品の再資源化に関する個別法も整えられた。ごみを捨てた後だけでなく、製造や購入の段階から資源の使い方を考えることが政策の対象になった。",
+      "ranked_words": [
+        {
+          "word": "循環",
+          "rank": 8,
+          "count": 2750,
+          "lift": 10.211374,
+          "source_candidates": [
+            {
+              "date": "2000-04-18",
+              "speaker": "清水嘉与子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/29"
+            },
+            {
+              "date": "2000-04-25",
+              "speaker": "山口耕二",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114704006X00520000425/6"
+            },
+            {
+              "date": "2000-05-19",
+              "speaker": "福本潤一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X02620000519/12"
+            }
+          ]
+        },
+        {
+          "word": "廃棄物",
+          "rank": 9,
+          "count": 4555,
+          "lift": 4.64623,
+          "source_candidates": [
+            {
+              "date": "2000-04-18",
+              "speaker": "小林守",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/28"
+            },
+            {
+              "date": "2000-05-09",
+              "speaker": "小林守",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X03120000509/21"
+            },
+            {
+              "date": "2000-05-25",
+              "speaker": "前田肇",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114714062X01820000525/72"
+            }
+          ]
+        },
+        {
+          "word": "リサイクル",
+          "rank": 28,
+          "count": 2410,
+          "lift": 4.907583,
+          "source_candidates": [
+            {
+              "date": "2000-04-25",
+              "speaker": "加藤三郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114704006X00520000425/4"
+            },
+            {
+              "date": "2000-04-18",
+              "speaker": "清水嘉与子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/29"
+            },
+            {
+              "date": "2000-11-17",
+              "speaker": "鈴木孝男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115004006X00420001117/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・循環型社会形成推進基本法の概要",
+          "url": "https://www.env.go.jp/recycle/circul/kihonho/gaiyo.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「循環」の代表発言候補（2000-04-18 清水嘉与子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/29",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「廃棄物」の代表発言候補（2000-04-18 小林守）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/28",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "会社分割と財投改革、消費者の権利",
+      "body": "経済の低迷が続く中、企業が採算の取れる事業に経営資源を集中できるよう、商法改正によって会社分割制度が創設された。事業に伴う権利義務を新会社や既存会社に承継できる一方、そこで働く人の労働契約をどう扱うかが問題となり、労働契約承継法も成立した。\n\nまた郵便貯金・年金積立金の預託を原資とする財投の仕組みを見直す改革が決まり、翌年度から資金調達方式が変わった。消費者契約法も成立し、事業者との情報格差により不当な勧誘を受けた消費者の取消権などを定めた。市場を柔軟にする改革と、その中で立場の弱い人を保護する制度が同時に整えられた。",
+      "ranked_words": [
+        {
+          "word": "分割",
+          "rank": 12,
+          "count": 2935,
+          "lift": 6.42138,
+          "source_candidates": [
+            {
+              "date": "2000-05-09",
+              "speaker": "上村達男",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01820000509/2"
+            },
+            {
+              "date": "2000-04-20",
+              "speaker": "佐々木陸海",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02720000420/54"
+            },
+            {
+              "date": "2000-05-15",
+              "speaker": "臼井日出男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X02420000515/2"
+            }
+          ]
+        },
+        {
+          "word": "会社分割",
+          "rank": 22,
+          "count": 1153,
+          "lift": 22.923806,
+          "source_candidates": [
+            {
+              "date": "2000-05-09",
+              "speaker": "上村達男",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01820000509/2"
+            },
+            {
+              "date": "2000-04-20",
+              "speaker": "保坂展人",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02720000420/58"
+            },
+            {
+              "date": "2000-05-18",
+              "speaker": "前田庸",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X01520000518/121"
+            }
+          ]
+        },
+        {
+          "word": "承継",
+          "rank": 25,
+          "count": 1844,
+          "lift": 7.908023,
+          "source_candidates": [
+            {
+              "date": "2000-05-09",
+              "speaker": "和田肇",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01820000509/4"
+            },
+            {
+              "date": "2000-04-20",
+              "speaker": "牧野隆守",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02720000420/45"
+            },
+            {
+              "date": "2000-04-21",
+              "speaker": "牧野隆守",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114705289X00920000421/150"
+            }
+          ]
+        },
+        {
+          "word": "財投",
+          "rank": 32,
+          "count": 1909,
+          "lift": 5.478544,
+          "source_candidates": [
+            {
+              "date": "2000-03-27",
+              "speaker": "松原聡",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/114714281X00420000327/11"
+            },
+            {
+              "date": "2000-05-12",
+              "speaker": "羽田雄一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X02320000512/23"
+            },
+            {
+              "date": "2000-04-13",
+              "speaker": "中川正春",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02420000413/11"
+            }
+          ]
+        },
+        {
+          "word": "消費者",
+          "rank": 33,
+          "count": 6837,
+          "lift": 2.061589,
+          "source_candidates": [
+            {
+              "date": "2000-04-05",
+              "speaker": "及川昭伍",
+              "count": 80,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X00820000405/10"
+            },
+            {
+              "date": "2000-04-19",
+              "speaker": "円より子",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X01820000419/9"
+            },
+            {
+              "date": "2000-04-25",
+              "speaker": "角田博",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/114714062X01220000425/7"
+            }
+          ]
+        },
+        {
+          "word": "契約法",
+          "rank": 49,
+          "count": 984,
+          "lift": 9.396467,
+          "source_candidates": [
+            {
+              "date": "2000-04-25",
+              "speaker": "角田博",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114714062X01220000425/7"
+            },
+            {
+              "date": "2000-04-05",
+              "speaker": "及川昭伍",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X00820000405/10"
+            },
+            {
+              "date": "2000-04-14",
+              "speaker": "塩田晋",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X01020000414/100"
+            }
+          ]
+        },
+        {
+          "word": "消費者契約法",
+          "rank": 75,
+          "count": 910,
+          "lift": 6.137898,
+          "source_candidates": [
+            {
+              "date": "2000-04-25",
+              "speaker": "角田博",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114714062X01220000425/7"
+            },
+            {
+              "date": "2000-04-05",
+              "speaker": "落合誠一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X00820000405/2"
+            },
+            {
+              "date": "2000-04-14",
+              "speaker": "塩田晋",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X01020000414/100"
+            }
+          ]
+        },
+        {
+          "word": "労働契約",
+          "rank": 99,
+          "count": 693,
+          "lift": 6.455554,
+          "source_candidates": [
+            {
+              "date": "2000-05-09",
+              "speaker": "和田肇",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01820000509/4"
+            },
+            {
+              "date": "2000-04-20",
+              "speaker": "牧野隆守",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02720000420/45"
+            },
+            {
+              "date": "2000-04-21",
+              "speaker": "牧野隆守",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114705289X00920000421/150"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "労働政策研究・研修機構・会社分割と労働者保護",
+          "url": "https://www.jil.go.jp/event/jil/kouen/20000711/siryou.html",
+          "kind": "background"
+        },
+        {
+          "label": "財務省・財政投融資の仕組み",
+          "url": "https://www.mof.go.jp/public_relations/publication/report2025.pdf#page=12",
+          "kind": "background"
+        },
+        {
+          "label": "消費者庁・消費者政策の歩み",
+          "url": "https://www.kportal.caa.go.jp/history/pdf/BasicCPHistory1990-2000s.pdf#page=9",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「分割」の代表発言候補（2000-05-09 上村達男）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705206X01820000509/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「会社分割」の代表発言候補（2000-04-20 保坂展人）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705254X02720000420/58",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "女性の参画、生命倫理と移動の自由",
+      "body": "12月には前年の男女共同参画社会基本法に基づく最初の基本計画が閣議決定された。女性が職場や政治、家庭で対等に活動できる条件を整えることや、暴力などへの対応が課題だった。\n\n同年にはクローン技術を用いた人の個体の生成を規制する法律が成立した。科学技術の進歩に伴う倫理的な判断を社会のルールとして整える必要が生じた。また交通バリアフリー法により、高齢者や障害者の公共交通機関の利用を円滑にする制度が整備された。新世紀を迎えるに当たり、技術や交通の整備を誰のために進めるのかも問われた。",
+      "ranked_words": [
+        {
+          "word": "女性",
+          "rank": 3,
+          "count": 7788,
+          "lift": 4.630814,
+          "source_candidates": [
+            {
+              "date": "2000-02-23",
+              "speaker": "岩本美砂子",
+              "count": 90,
+              "url": "https://kokkai.ndl.go.jp/txt/114714046X00220000223/3"
+            },
+            {
+              "date": "2000-03-01",
+              "speaker": "岡澤憲芙",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/114714046X00320000301/5"
+            },
+            {
+              "date": "2000-04-26",
+              "speaker": "樽川通子",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/114714047X00120000426/53"
+            }
+          ]
+        },
+        {
+          "word": "クローン",
+          "rank": 14,
+          "count": 1683,
+          "lift": 16.984003,
+          "source_candidates": [
+            {
+              "date": "2000-05-18",
+              "speaker": "位田隆一",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/114703911X00620000518/6"
+            },
+            {
+              "date": "2000-11-14",
+              "speaker": "御輿久美子",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/115003911X00420001114/8"
+            },
+            {
+              "date": "2000-11-24",
+              "speaker": "位田隆一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/115015074X00520001124/7"
+            }
+          ]
+        },
+        {
+          "word": "バリアフリー",
+          "rank": 30,
+          "count": 2204,
+          "lift": 5.150495,
+          "source_candidates": [
+            {
+              "date": "2000-03-10",
+              "speaker": "二階俊博",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X01020000310/18"
+            },
+            {
+              "date": "2000-04-07",
+              "speaker": "西尾迢富",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114703830X00820000407/4"
+            },
+            {
+              "date": "2000-04-19",
+              "speaker": "弘友和夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X01820000419/30"
+            }
+          ]
+        },
+        {
+          "word": "高齢者",
+          "rank": 54,
+          "count": 3817,
+          "lift": 2.342434,
+          "source_candidates": [
+            {
+              "date": "2000-11-21",
+              "speaker": "糸氏英吉",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115014333X00520001121/23"
+            },
+            {
+              "date": "2000-11-28",
+              "speaker": "井上美代",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115014333X00620001128/132"
+            },
+            {
+              "date": "2000-02-24",
+              "speaker": "八代尚弘",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114705262X00120000224/161"
+            }
+          ]
+        },
+        {
+          "word": "倫理",
+          "rank": 59,
+          "count": 1525,
+          "lift": 4.333809,
+          "source_candidates": [
+            {
+              "date": "2000-10-31",
+              "speaker": "林道義",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115004720X00320001031/4"
+            },
+            {
+              "date": "2000-04-26",
+              "speaker": "石橋純二",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X01620000426/126"
+            },
+            {
+              "date": "2000-05-29",
+              "speaker": "土本武司",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114714024X03120000529/8"
+            }
+          ]
+        },
+        {
+          "word": "障害者",
+          "rank": 70,
+          "count": 2895,
+          "lift": 2.361403,
+          "source_candidates": [
+            {
+              "date": "2000-04-14",
+              "speaker": "中林よし子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02520000414/27"
+            },
+            {
+              "date": "2000-03-10",
+              "speaker": "平賀高成",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X01020000310/21"
+            },
+            {
+              "date": "2000-04-27",
+              "speaker": "吉本哲夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114704237X01220000427/74"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・男女共同参画基本計画",
+          "url": "https://www.gender.go.jp/kaigi/danjo_kaigi/siryo/pdf/ka16-3.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・ヒトに関するクローン技術等の規制に関する法律",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=1&lawId=0000088413",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・バリアフリー法の歩み",
+          "url": "https://www.mlit.go.jp/sogoseisaku/barrierfree/content/001402338.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「女性」の代表発言候補（2000-02-23 岩本美砂子）",
+          "url": "https://kokkai.ndl.go.jp/txt/114714046X00220000223/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「クローン」の代表発言候補（2000-05-18 位田隆一）",
+          "url": "https://kokkai.ndl.go.jp/txt/114703911X00620000518/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "首相交代と、そごうの経営破綻",
+      "body": "4月、小渕恵三首相が病に倒れ、森喜朗内閣が発足した。新世紀を前に衆参両院に憲法調査会も設置され、憲法について幅広く調査する場となった。\n\n7月には大手百貨店のそごうが経営再建を断念し、民事再生法の適用を申請した。債権放棄による救済の是非が注目され、企業再建に伴う負担のあり方も問われた。",
+      "ranked_words": [
+        {
+          "word": "世紀",
+          "rank": 2,
+          "count": 5736,
+          "lift": 7.397094,
+          "source_candidates": [
+            {
+              "date": "2000-11-30",
+              "speaker": "櫻井よしこ",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/115004184X00520001130/63"
+            },
+            {
+              "date": "2000-11-09",
+              "speaker": "小林武",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/115004184X00420001109/73"
+            },
+            {
+              "date": "2000-09-21",
+              "speaker": "森喜朗",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/115005254X00120000921/17"
+            }
+          ]
+        },
+        {
+          "word": "小渕",
+          "rank": 6,
+          "count": 2452,
+          "lift": 13.79561,
+          "source_candidates": [
+            {
+              "date": "2000-02-09",
+              "speaker": "鳩山由紀夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X00620000209/14"
+            },
+            {
+              "date": "2000-02-18",
+              "speaker": "日野市朗",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114705261X00920000218/14"
+            },
+            {
+              "date": "2000-02-10",
+              "speaker": "本岡昭次",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114715254X00520000210/7"
+            }
+          ]
+        },
+        {
+          "word": "憲法",
+          "rank": 11,
+          "count": 10440,
+          "lift": 2.294432,
+          "source_candidates": [
+            {
+              "date": "2000-03-23",
+              "speaker": "長谷川正安",
+              "count": 281,
+              "url": "https://kokkai.ndl.go.jp/txt/114704184X00520000323/2"
+            },
+            {
+              "date": "2000-11-09",
+              "speaker": "小林武",
+              "count": 159,
+              "url": "https://kokkai.ndl.go.jp/txt/115004184X00420001109/73"
+            },
+            {
+              "date": "2000-02-24",
+              "speaker": "青山武憲",
+              "count": 125,
+              "url": "https://kokkai.ndl.go.jp/txt/114704184X00320000224/91"
+            }
+          ]
+        },
+        {
+          "word": "再生",
+          "rank": 20,
+          "count": 4822,
+          "lift": 3.050308,
+          "source_candidates": [
+            {
+              "date": "2000-11-07",
+              "speaker": "細川清",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/115015206X00320001107/17"
+            },
+            {
+              "date": "2000-11-15",
+              "speaker": "保岡興治",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X00920001115/168"
+            },
+            {
+              "date": "2000-11-17",
+              "speaker": "細川清",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/115005206X01020001117/67"
+            }
+          ]
+        },
+        {
+          "word": "民事",
+          "rank": 46,
+          "count": 2217,
+          "lift": 3.659028,
+          "source_candidates": [
+            {
+              "date": "2000-04-18",
+              "speaker": "山本和彦",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114715206X00920000418/149"
+            },
+            {
+              "date": "2000-03-28",
+              "speaker": "長谷部由起子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114705206X00720000328/2"
+            },
+            {
+              "date": "2000-04-05",
+              "speaker": "落合誠一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114704461X00820000405/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・第147回国会本会議の概況",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/ugoki/h12ugoki/147/147honka.htm",
+          "kind": "background"
+        },
+        {
+          "label": "金融再生委員会・そごうの債権放棄問題",
+          "url": "https://www.fsa.go.jp/frc/sogo/sogo.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「世紀」の代表発言候補（2000-11-30 櫻井よしこ）",
+          "url": "https://kokkai.ndl.go.jp/txt/115004184X00520001130/63",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「小渕」の代表発言候補（2000-02-09 鳩山由紀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/114705254X00620000209/14",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "森",
+      "rank": 15,
+      "count": 2391,
+      "lift": 7.798771,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "革命",
+      "rank": 18,
+      "count": 2081,
+      "lift": 8.191658,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "IT革命",
+      "rank": 21,
+      "count": 1457,
+      "lift": 13.226656,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改革",
+      "rank": 23,
+      "count": 10929,
+      "lift": 1.922267,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "そごう",
+      "rank": 24,
+      "count": 1173,
+      "lift": 20.250425,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処分",
+      "rank": 26,
+      "count": 6158,
+      "lift": 2.406009,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "児童手当",
+      "rank": 27,
+      "count": 1817,
+      "lift": 7.083826,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "秘書",
+      "rank": 29,
+      "count": 1882,
+      "lift": 6.344489,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財投機関",
+      "rank": 31,
+      "count": 1116,
+      "lift": 13.613897,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "破綻",
+      "rank": 34,
+      "count": 2157,
+      "lift": 4.429187,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "基本法",
+      "rank": 35,
+      "count": 3563,
+      "lift": 2.83571,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与党",
+      "rank": 36,
+      "count": 4022,
+      "lift": 2.551427,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新生",
+      "rank": 37,
+      "count": 1015,
+      "lift": 11.342421,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用",
+      "rank": 39,
+      "count": 6782,
+      "lift": 1.954368,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法律扶助",
+      "rank": 40,
+      "count": 972,
+      "lift": 11.951701,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "システム",
+      "rank": 41,
+      "count": 5363,
+      "lift": 2.155931,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警察庁",
+      "rank": 42,
+      "count": 2694,
+      "lift": 3.217833,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共事業",
+      "rank": 43,
+      "count": 3378,
+      "lift": 2.716554,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "回復",
+      "rank": 44,
+      "count": 4253,
+      "lift": 2.367883,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生省",
+      "rank": 45,
+      "count": 5541,
+      "lift": 2.076274,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "扶助",
+      "rank": 47,
+      "count": 1483,
+      "lift": 5.3984,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 50,
+      "count": 7652,
+      "lift": 1.768283,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生殖",
+      "rank": 52,
+      "count": 844,
+      "lift": 11.331579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サービス",
+      "rank": 53,
+      "count": 5452,
+      "lift": 1.988237,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "私設",
+      "rank": 57,
+      "count": 823,
+      "lift": 11.355088,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "非行",
+      "rank": 58,
+      "count": 1205,
+      "lift": 5.950623,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "船舶検査",
+      "rank": 60,
+      "count": 924,
+      "lift": 7.983486,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "深度",
+      "rank": 61,
+      "count": 704,
+      "lift": 13.089054,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "斡旋",
+      "rank": 62,
+      "count": 2299,
+      "lift": 2.983221,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有珠山",
+      "rank": 63,
+      "count": 771,
+      "lift": 10.199756,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "不祥事",
+      "rank": 64,
+      "count": 1173,
+      "lift": 5.292176,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "都市計画",
+      "rank": 65,
+      "count": 2166,
+      "lift": 2.98984,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人権",
+      "rank": 67,
+      "count": 3756,
+      "lift": 2.151981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "男女",
+      "rank": 69,
+      "count": 1723,
+      "lift": 3.326064,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "景気",
+      "rank": 71,
+      "count": 3852,
+      "lift": 2.048934,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "名簿",
+      "rank": 72,
+      "count": 1372,
+      "lift": 3.966766,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商法",
+      "rank": 73,
+      "count": 1440,
+      "lift": 3.742674,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地層",
+      "rank": 74,
+      "count": 645,
+      "lift": 10.714944,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融再生",
+      "rank": 76,
+      "count": 1489,
+      "lift": 3.606948,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "研修",
+      "rank": 78,
+      "count": 2937,
+      "lift": 2.268334,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再編",
+      "rank": 80,
+      "count": 1569,
+      "lift": 3.355211,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "瑕疵",
+      "rank": 81,
+      "count": 774,
+      "lift": 7.057842,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "審判",
+      "rank": 82,
+      "count": 1332,
+      "lift": 3.766628,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "構造",
+      "rank": 83,
+      "count": 5341,
+      "lift": 1.7571,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "細胞",
+      "rank": 85,
+      "count": 681,
+      "lift": 8.42996,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人間",
+      "rank": 87,
+      "count": 4263,
+      "lift": 1.874317,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "センター",
+      "rank": 88,
+      "count": 3733,
+      "lift": 1.962245,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育改革",
+      "rank": 90,
+      "count": 1057,
+      "lift": 4.436038,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "利用者",
+      "rank": 91,
+      "count": 2241,
+      "lift": 2.45553,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "本部長",
+      "rank": 92,
+      "count": 1119,
+      "lift": 3.903097,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "虐待",
+      "rank": 93,
+      "count": 1593,
+      "lift": 2.92846,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福祉",
+      "rank": 94,
+      "count": 5353,
+      "lift": 1.679545,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "形成",
+      "rank": 95,
+      "count": 2392,
+      "lift": 2.293058,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拘束名簿",
+      "rank": 96,
+      "count": 536,
+      "lift": 10.011237,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "臨時代理",
+      "rank": 97,
+      "count": 464,
+      "lift": 13.209699,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "利得",
+      "rank": 98,
+      "count": 695,
+      "lift": 6.537379,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 44,
+    "remaining": 56
+  }
+}

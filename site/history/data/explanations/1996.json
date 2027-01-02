@@ -1,0 +1,2052 @@
+{
+  "year": 1996,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "住専処理と薬害エイズ、行政と金融の責任",
+  "summary": "住専・母体・母体行・エイズが上位。公的資金による不良債権処理、薬害の和解、日米安保と海洋法、新しい金融・司法制度をめぐる年となった。",
+  "period": {
+    "from": "1996-01-01",
+    "until": "1996-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "住専問題、6850億円を誰が負担するのか",
+      "body": "住専（住宅金融専門会社）は、もともと個人向け住宅ローンなどを扱うノンバンクだったが、不動産業者への融資を拡大し、バブル崩壊後に巨額の不良債権を抱えた。設立に関わった母体行、資金の供給を行った農協系統金融機関（信連など）の間で、損失をどのように分担するかが問題となった。\n\n住専問題を受け、政府は住専処理に6850億円の財政資金を投入する枠組みを予算に計上した。民間企業の失敗の一部を国民の負担で処理することに反発が広がり、橋本内閣の下で国会審議が紛糾した。最終的に処理のための法整備が行われた。上位3語が住専と母体行関連の語であることは、単なる倒産処理を超え、誰が金融の損失を引き受けるかが焦点になったことを示している。",
+      "ranked_words": [
+        {
+          "word": "住専",
+          "rank": 1,
+          "count": 13519,
+          "lift": 97.566483,
+          "source_candidates": [
+            {
+              "date": "1996-01-25",
+              "speaker": "大久保直彦",
+              "count": 67,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "愛知和男",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/5"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "森本晃司",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/14"
+            }
+          ]
+        },
+        {
+          "word": "母体",
+          "rank": 2,
+          "count": 5400,
+          "lift": 94.125984,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "野田正穂",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/6"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "佐々木陸海",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/25"
+            },
+            {
+              "date": "1996-06-12",
+              "speaker": "寺村信行",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/113614059X00419960612/73"
+            }
+          ]
+        },
+        {
+          "word": "母体行",
+          "rank": 3,
+          "count": 4843,
+          "lift": 48.293619,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "野田正穂",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/6"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "佐々木陸海",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/25"
+            },
+            {
+              "date": "1996-06-12",
+              "speaker": "寺村信行",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/113614059X00419960612/73"
+            }
+          ]
+        },
+        {
+          "word": "住専処理",
+          "rank": 5,
+          "count": 2421,
+          "lift": 42.040833,
+          "source_candidates": [
+            {
+              "date": "1996-06-07",
+              "speaker": "愛知和男",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/5"
+            },
+            {
+              "date": "1996-05-29",
+              "speaker": "加藤六月",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00419960529/46"
+            },
+            {
+              "date": "1996-06-10",
+              "speaker": "平井卓志",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X02519960610/15"
+            }
+          ]
+        },
+        {
+          "word": "住専問題",
+          "rank": 6,
+          "count": 2459,
+          "lift": 28.393655,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "植田和男",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/50"
+            },
+            {
+              "date": "1996-01-25",
+              "speaker": "大久保直彦",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2"
+            },
+            {
+              "date": "1996-02-20",
+              "speaker": "久保亘",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113604629X00419960220/23"
+            }
+          ]
+        },
+        {
+          "word": "系統",
+          "rank": 8,
+          "count": 3213,
+          "lift": 8.878162,
+          "source_candidates": [
+            {
+              "date": "1996-12-17",
+              "speaker": "内藤滿夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/113915007X00119961217/13"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "大原一三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/8"
+            },
+            {
+              "date": "1996-02-15",
+              "speaker": "角道謙一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X01319960215/8"
+            }
+          ]
+        },
+        {
+          "word": "金融機関",
+          "rank": 9,
+          "count": 5918,
+          "lift": 3.86807,
+          "source_candidates": [
+            {
+              "date": "1996-04-30",
+              "speaker": "宗田親彦",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113615262X00119960430/4"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "愛知和男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/5"
+            },
+            {
+              "date": "1996-01-25",
+              "speaker": "大久保直彦",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2"
+            }
+          ]
+        },
+        {
+          "word": "債権",
+          "rank": 11,
+          "count": 3162,
+          "lift": 6.563703,
+          "source_candidates": [
+            {
+              "date": "1996-05-21",
+              "speaker": "永井哲男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/23"
+            },
+            {
+              "date": "1996-06-14",
+              "speaker": "永井哲男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614059X00619960614/22"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "高鳥修",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/3"
+            }
+          ]
+        },
+        {
+          "word": "不良債権",
+          "rank": 13,
+          "count": 3011,
+          "lift": 6.438012,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "池尾和人",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/2"
+            },
+            {
+              "date": "1996-01-25",
+              "speaker": "中野寛成",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00319960125/3"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "愛知和男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/5"
+            }
+          ]
+        },
+        {
+          "word": "信連",
+          "rank": 14,
+          "count": 1529,
+          "lift": 22.827352,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "堤英隆",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X00819960207/35"
+            },
+            {
+              "date": "1996-02-13",
+              "speaker": "堤英隆",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X01119960213/250"
+            },
+            {
+              "date": "1996-12-17",
+              "speaker": "内藤滿夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113915007X00119961217/29"
+            }
+          ]
+        },
+        {
+          "word": "橋本",
+          "rank": 16,
+          "count": 2221,
+          "lift": 9.405196,
+          "source_candidates": [
+            {
+              "date": "1996-01-25",
+              "speaker": "大久保直彦",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2"
+            },
+            {
+              "date": "1996-12-02",
+              "speaker": "西岡武夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/113905254X00219961202/3"
+            },
+            {
+              "date": "1996-05-24",
+              "speaker": "野田佳彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02819960524/9"
+            }
+          ]
+        },
+        {
+          "word": "農協",
+          "rank": 18,
+          "count": 3195,
+          "lift": 4.915686,
+          "source_candidates": [
+            {
+              "date": "1996-12-12",
+              "speaker": "矢上雅義",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/113905254X00519961212/18"
+            },
+            {
+              "date": "1996-12-12",
+              "speaker": "岩原紳作",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/113905007X00119961212/13"
+            },
+            {
+              "date": "1996-12-16",
+              "speaker": "高橋令則",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113915254X00519961216/4"
+            }
+          ]
+        },
+        {
+          "word": "金融",
+          "rank": 19,
+          "count": 8416,
+          "lift": 2.270239,
+          "source_candidates": [
+            {
+              "date": "1996-06-14",
+              "speaker": "田尻嗣夫",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/113614060X00119960614/40"
+            },
+            {
+              "date": "1996-06-04",
+              "speaker": "田尻嗣夫",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00819960604/171"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "田中甲",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/20"
+            }
+          ]
+        },
+        {
+          "word": "ノンバンク",
+          "rank": 23,
+          "count": 1532,
+          "lift": 11.851115,
+          "source_candidates": [
+            {
+              "date": "1996-05-31",
+              "speaker": "北側一雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00619960531/35"
+            },
+            {
+              "date": "1996-06-13",
+              "speaker": "山下栄一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614059X00519960613/87"
+            },
+            {
+              "date": "1996-05-02",
+              "speaker": "角道謙一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X01719960502/18"
+            }
+          ]
+        },
+        {
+          "word": "農協系統",
+          "rank": 56,
+          "count": 644,
+          "lift": 17.937183,
+          "source_candidates": [
+            {
+              "date": "1996-06-07",
+              "speaker": "大原一三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/8"
+            },
+            {
+              "date": "1996-12-12",
+              "speaker": "菅原喜重郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113905007X00119961212/139"
+            },
+            {
+              "date": "1996-12-17",
+              "speaker": "内藤滿夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113915007X00119961217/13"
+            }
+          ]
+        },
+        {
+          "word": "投入",
+          "rank": 58,
+          "count": 1400,
+          "lift": 4.563352,
+          "source_candidates": [
+            {
+              "date": "1996-06-14",
+              "speaker": "田尻嗣夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614060X00119960614/6"
+            },
+            {
+              "date": "1996-06-04",
+              "speaker": "田尻嗣夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00819960604/171"
+            },
+            {
+              "date": "1996-01-25",
+              "speaker": "中野寛成",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00319960125/3"
+            }
+          ]
+        },
+        {
+          "word": "系統金融機関",
+          "rank": 60,
+          "count": 518,
+          "lift": 25.30863,
+          "source_candidates": [
+            {
+              "date": "1996-04-17",
+              "speaker": "久保亘",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X00819960417/92"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "愛知和男",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/5"
+            },
+            {
+              "date": "1996-06-05",
+              "speaker": "竹内譲",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00919960605/62"
+            }
+          ]
+        },
+        {
+          "word": "住宅ローン",
+          "rank": 74,
+          "count": 758,
+          "lift": 7.715058,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "野田正穂",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/6"
+            },
+            {
+              "date": "1996-04-01",
+              "speaker": "山田正彦",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X02219960401/59"
+            },
+            {
+              "date": "1996-05-01",
+              "speaker": "原秀三",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X01619960501/14"
+            }
+          ]
+        },
+        {
+          "word": "融資",
+          "rank": 83,
+          "count": 3749,
+          "lift": 1.92911,
+          "source_candidates": [
+            {
+              "date": "1996-05-30",
+              "speaker": "稲垣実男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113604118X00119960530/76"
+            },
+            {
+              "date": "1996-02-23",
+              "speaker": "野田正穂",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/6"
+            },
+            {
+              "date": "1996-02-26",
+              "speaker": "山田宏",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X01819960226/201"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会計検査院・住専の公的資金投入に関する検査",
+          "url": "https://report.jbaudit.go.jp/org/h08/1996-h08-0473-0.htm",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院本会議（1996年6月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113605254X03319960606&spkNum=0",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「住専」の代表発言候補（1996-01-25 大久保直彦）",
+          "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「母体」の代表発言候補（1996-02-23 野田正穂）",
+          "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "薬害エイズ、患者に対する国の責任",
+      "body": "血友病の治療に使われた非加熱製剤などによって、患者がHIVに感染し、健康被害を受けた。危険性が明らかになった段階で情報提供や承認・販売の管理を適切に行ったのか、厚生省、製薬企業、医療関係者の対応が問われた。\n\n1989年に提起された薬害エイズ訴訟は3月29日に国・製薬企業と原告との和解が成立した。6月17日の参議院厚生委員会で菅直人厚相は、患者への情報提供や販売停止など期待された対策が十分に取られず、被害拡大につながったという裁判所の指摘を受け止めた。血液製剤を必要とする患者が治療によって感染するという被害は、医薬品の安全管理と行政の責任のあり方を根本から問い直すものだった。",
+      "ranked_words": [
+        {
+          "word": "エイズ",
+          "rank": 4,
+          "count": 4575,
+          "lift": 26.55533,
+          "source_candidates": [
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-06-17",
+              "speaker": "荒賀泰太",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00519960617/3"
+            },
+            {
+              "date": "1996-05-17",
+              "speaker": "菅直人",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02519960517/18"
+            }
+          ]
+        },
+        {
+          "word": "製剤",
+          "rank": 7,
+          "count": 1952,
+          "lift": 36.432483,
+          "source_candidates": [
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-04-17",
+              "speaker": "鈴木利廣",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113605206X00719960417/205"
+            },
+            {
+              "date": "1996-02-29",
+              "speaker": "荒賀泰太",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113605270X00119960229/24"
+            }
+          ]
+        },
+        {
+          "word": "厚生",
+          "rank": 10,
+          "count": 7831,
+          "lift": 2.766854,
+          "source_candidates": [
+            {
+              "date": "1996-05-23",
+              "speaker": "高市早苗",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02719960523/20"
+            },
+            {
+              "date": "1996-12-03",
+              "speaker": "不破哲三",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/113905254X00319961203/7"
+            },
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            }
+          ]
+        },
+        {
+          "word": "厚生省",
+          "rank": 12,
+          "count": 5794,
+          "lift": 3.321661,
+          "source_candidates": [
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "家西悟",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00919960412/7"
+            },
+            {
+              "date": "1996-05-30",
+              "speaker": "前田武志",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113604121X00119960530/10"
+            }
+          ]
+        },
+        {
+          "word": "血友病",
+          "rank": 22,
+          "count": 1245,
+          "lift": 20.29505,
+          "source_candidates": [
+            {
+              "date": "1996-04-12",
+              "speaker": "古賀正文",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00919960412/9"
+            },
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-04-19",
+              "speaker": "五島正規",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X01119960419/99"
+            }
+          ]
+        },
+        {
+          "word": "加熱",
+          "rank": 24,
+          "count": 1099,
+          "lift": 26.121165,
+          "source_candidates": [
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "風間睦美",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X01819960521/30"
+            },
+            {
+              "date": "1996-06-17",
+              "speaker": "西山登紀子",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00519960617/58"
+            }
+          ]
+        },
+        {
+          "word": "責任",
+          "rank": 35,
+          "count": 10424,
+          "lift": 1.785575,
+          "source_candidates": [
+            {
+              "date": "1996-01-25",
+              "speaker": "大久保直彦",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00219960125/2"
+            },
+            {
+              "date": "1996-05-28",
+              "speaker": "早川勝",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00319960528/163"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "佐々木陸海",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/25"
+            }
+          ]
+        },
+        {
+          "word": "薬害",
+          "rank": 42,
+          "count": 960,
+          "lift": 14.367651,
+          "source_candidates": [
+            {
+              "date": "1996-06-05",
+              "speaker": "片平洌彦",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X02519960605/12"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "家西悟",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00919960412/7"
+            },
+            {
+              "date": "1996-06-18",
+              "speaker": "釘宮磐",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614237X02119960618/3"
+            }
+          ]
+        },
+        {
+          "word": "血液製剤",
+          "rank": 47,
+          "count": 827,
+          "lift": 15.158085,
+          "source_candidates": [
+            {
+              "date": "1996-05-17",
+              "speaker": "菅直人",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02519960517/18"
+            },
+            {
+              "date": "1996-06-17",
+              "speaker": "荒賀泰太",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00519960617/3"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "家西悟",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00919960412/7"
+            }
+          ]
+        },
+        {
+          "word": "加熱製剤",
+          "rank": 52,
+          "count": 735,
+          "lift": 14.532088,
+          "source_candidates": [
+            {
+              "date": "1996-03-01",
+              "speaker": "菅直人",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00419960301/21"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "荒賀泰太",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X00519960412/270"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "風間睦美",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X01819960521/30"
+            }
+          ]
+        },
+        {
+          "word": "非加熱製剤",
+          "rank": 54,
+          "count": 604,
+          "lift": 21.929883,
+          "source_candidates": [
+            {
+              "date": "1996-05-17",
+              "speaker": "鴨下一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02519960517/23"
+            },
+            {
+              "date": "1996-04-04",
+              "speaker": "竹村泰子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113614237X00619960404/200"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "荒賀泰太",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X00519960412/270"
+            }
+          ]
+        },
+        {
+          "word": "薬害エイズ",
+          "rank": 73,
+          "count": 515,
+          "lift": 16.314234,
+          "source_candidates": [
+            {
+              "date": "1996-06-03",
+              "speaker": "光石忠敬",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00319960603/9"
+            },
+            {
+              "date": "1996-04-17",
+              "speaker": "高原洋太",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6"
+            },
+            {
+              "date": "1996-05-17",
+              "speaker": "櫻井よしこ",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/113605206X00919960517/6"
+            }
+          ]
+        },
+        {
+          "word": "血液",
+          "rank": 77,
+          "count": 725,
+          "lift": 7.824167,
+          "source_candidates": [
+            {
+              "date": "1996-02-29",
+              "speaker": "荒賀泰太",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605270X00119960229/24"
+            },
+            {
+              "date": "1996-03-13",
+              "speaker": "五島正規",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00519960313/45"
+            },
+            {
+              "date": "1996-04-19",
+              "speaker": "坂口力",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X01119960419/266"
+            }
+          ]
+        },
+        {
+          "word": "HIV",
+          "rank": 79,
+          "count": 556,
+          "lift": 11.910629,
+          "source_candidates": [
+            {
+              "date": "1996-05-17",
+              "speaker": "菅直人",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02519960517/18"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "古賀正文",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113604237X00919960412/9"
+            },
+            {
+              "date": "1996-06-17",
+              "speaker": "荒賀泰太",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614258X00519960617/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・薬害HIV事件と和解",
+          "url": "https://www.mhlw.go.jp/content/001651220.pdf#page=9",
+          "kind": "background"
+        },
+        {
+          "label": "菅厚相答弁・参議院厚生委員会（1996年6月17日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113614237X02019960617",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「エイズ」の代表発言候補（1996-04-17 高原洋太）",
+          "url": "https://kokkai.ndl.go.jp/txt/113614258X00119960417/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「製剤」の代表発言候補（1996-04-17 鈴木利廣）",
+          "url": "https://kokkai.ndl.go.jp/txt/113605206X00719960417/205",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日米安保の再確認と沖縄の基地負担",
+      "body": "冷戦終結後も東アジアの情勢は不安定で、台湾海峡の緊張なども背景に、日米間で安全保障体制の意義を改めて確認する必要が生じた。4月、橋本首相とクリントン米大統領は日米安保共同宣言を発表し、アジア太平洋地域における同盟の役割を確認した。\n\n一方、前年から沖縄では基地負担の軽減を求める声が強まっていた。日米両政府は沖縄に関する特別行動委員会（SACO）で協議し、普天間飛行場の返還を含む米軍施設の整理・縮小について合意を進めた。日米安保体制の維持と、基地が集中する地域の負担を減らすという二つの課題が同時に進むことになった。",
+      "ranked_words": [
+        {
+          "word": "日米",
+          "rank": 32,
+          "count": 4447,
+          "lift": 2.822265,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "浅井基文",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/40"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/13"
+            },
+            {
+              "date": "1996-04-22",
+              "speaker": "橋本龍太郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X01219960422/18"
+            }
+          ]
+        },
+        {
+          "word": "沖縄",
+          "rank": 38,
+          "count": 3726,
+          "lift": 2.807403,
+          "source_candidates": [
+            {
+              "date": "1996-05-31",
+              "speaker": "田中昭一",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/113604120X00219960531/86"
+            },
+            {
+              "date": "1996-01-31",
+              "speaker": "伊藤茂",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X00319960131/70"
+            },
+            {
+              "date": "1996-04-30",
+              "speaker": "新垣勉",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113615262X00119960430/126"
+            }
+          ]
+        },
+        {
+          "word": "日米安保",
+          "rank": 39,
+          "count": 1200,
+          "lift": 9.655706,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "浅井基文",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/40"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/13"
+            },
+            {
+              "date": "1996-02-28",
+              "speaker": "上田耕一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00319960228/10"
+            }
+          ]
+        },
+        {
+          "word": "台湾",
+          "rank": 44,
+          "count": 2014,
+          "lift": 4.149936,
+          "source_candidates": [
+            {
+              "date": "1996-03-27",
+              "speaker": "田中明彦",
+              "count": 76,
+              "url": "https://kokkai.ndl.go.jp/txt/113613974X00319960327/9"
+            },
+            {
+              "date": "1996-03-19",
+              "speaker": "平松茂雄",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/113613974X00219960319/3"
+            },
+            {
+              "date": "1996-04-03",
+              "speaker": "若林正丈",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/113613974X00419960403/3"
+            }
+          ]
+        },
+        {
+          "word": "アジア太平洋",
+          "rank": 49,
+          "count": 1066,
+          "lift": 8.707927,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "秋山昌廣",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/9"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/13"
+            },
+            {
+              "date": "1996-01-22",
+              "speaker": "池田行彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00119960122/17"
+            }
+          ]
+        },
+        {
+          "word": "安保",
+          "rank": 55,
+          "count": 2282,
+          "lift": 3.124012,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "浅井基文",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/40"
+            },
+            {
+              "date": "1996-05-15",
+              "speaker": "山内敏弘",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00419960515/10"
+            },
+            {
+              "date": "1996-02-28",
+              "speaker": "上田耕一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00319960228/10"
+            }
+          ]
+        },
+        {
+          "word": "アジア",
+          "rank": 59,
+          "count": 3352,
+          "lift": 2.33417,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "中西輝政",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/42"
+            },
+            {
+              "date": "1996-05-15",
+              "speaker": "山内敏弘",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00419960515/10"
+            },
+            {
+              "date": "1996-02-14",
+              "speaker": "前田哲男",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00219960214/2"
+            }
+          ]
+        },
+        {
+          "word": "アジア太平洋地域",
+          "rank": 75,
+          "count": 765,
+          "lift": 7.467233,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "秋山昌廣",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/9"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/17"
+            },
+            {
+              "date": "1996-04-22",
+              "speaker": "橋本龍太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X01219960422/30"
+            }
+          ]
+        },
+        {
+          "word": "米軍",
+          "rank": 78,
+          "count": 2952,
+          "lift": 2.201862,
+          "source_candidates": [
+            {
+              "date": "1996-04-30",
+              "speaker": "新垣勉",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/113615262X00119960430/126"
+            },
+            {
+              "date": "1996-01-25",
+              "speaker": "不破哲三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00319960125/8"
+            },
+            {
+              "date": "1996-01-26",
+              "speaker": "立木洋",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00319960126/17"
+            }
+          ]
+        },
+        {
+          "word": "太平洋",
+          "rank": 80,
+          "count": 1331,
+          "lift": 3.65139,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "秋山昌廣",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/9"
+            },
+            {
+              "date": "1996-02-14",
+              "speaker": "前田哲男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00219960214/2"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/13"
+            }
+          ]
+        },
+        {
+          "word": "安保体制",
+          "rank": 81,
+          "count": 734,
+          "lift": 7.054347,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "橋本龍太郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00619960223/21"
+            },
+            {
+              "date": "1996-02-16",
+              "speaker": "大野功統",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00619960216/5"
+            },
+            {
+              "date": "1996-02-21",
+              "speaker": "池田行彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113603968X00319960221/56"
+            }
+          ]
+        },
+        {
+          "word": "日米安保体制",
+          "rank": 87,
+          "count": 621,
+          "lift": 8.292901,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "橋本龍太郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X00619960223/21"
+            },
+            {
+              "date": "1996-02-16",
+              "speaker": "大野功統",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X00619960216/5"
+            },
+            {
+              "date": "1996-04-09",
+              "speaker": "橋本龍太郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01519960409/10"
+            }
+          ]
+        },
+        {
+          "word": "共同宣言",
+          "rank": 91,
+          "count": 562,
+          "lift": 8.910363,
+          "source_candidates": [
+            {
+              "date": "1996-05-15",
+              "speaker": "山内敏弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113614308X00419960515/10"
+            },
+            {
+              "date": "1996-04-23",
+              "speaker": "橋本龍太郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01919960423/13"
+            },
+            {
+              "date": "1996-04-22",
+              "speaker": "橋本龍太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X01219960422/30"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・日米安全保障共同宣言",
+          "url": "https://www.mofa.go.jp/mofaj/area/usa/hosho/sengen.html",
+          "kind": "background"
+        },
+        {
+          "label": "防衛省・SACO中間報告",
+          "url": "https://www.mod.go.jp/j/approach/zaibeigun/saco/midterm.html",
+          "kind": "background"
+        },
+        {
+          "label": "防衛省・普天間飛行場代替施設",
+          "url": "https://www.mod.go.jp/j/approach/zaibeigun/frf/index.html?hl=ja-JP",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「日米」の代表発言候補（1996-02-07 浅井基文）",
+          "url": "https://kokkai.ndl.go.jp/txt/113614308X00119960207/40",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「沖縄」の代表発言候補（1996-05-31 田中昭一）",
+          "url": "https://kokkai.ndl.go.jp/txt/113604120X00219960531/86",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "海洋法条約、海の資源を管理するルール",
+      "body": "日本は広い海域を持つ国として漁業を営み、海外との貿易を海上輸送に依存している。国際的な海洋法の枠組みである国連海洋法条約を1996年に批准し、7月に日本について発効した。\n\nこれに伴って、沿岸から原則200海里までの排他的経済水域や大陸棚に関する法律が施行された。沿岸国には水産資源などの探査・利用・保存・管理に関する権利が認められる一方、他国の航行の自由にも配慮する必要がある。海洋をめぐる議論は、領土の問題だけでなく、漁業資源や経済活動のルールをどのように整えるかにも及んだ。",
+      "ranked_words": [
+        {
+          "word": "海洋",
+          "rank": 25,
+          "count": 2681,
+          "lift": 4.918186,
+          "source_candidates": [
+            {
+              "date": "1996-05-14",
+              "speaker": "大原一三",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/113605007X01019960514/2"
+            },
+            {
+              "date": "1996-05-31",
+              "speaker": "大原一三",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/113613938X00219960531/7"
+            },
+            {
+              "date": "1996-06-05",
+              "speaker": "山本草二",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/113613938X00419960605/3"
+            }
+          ]
+        },
+        {
+          "word": "海洋法",
+          "rank": 34,
+          "count": 1254,
+          "lift": 12.096448,
+          "source_candidates": [
+            {
+              "date": "1996-06-05",
+              "speaker": "山本草二",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113613938X00419960605/3"
+            },
+            {
+              "date": "1996-05-10",
+              "speaker": "鈴木俊一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02319960510/21"
+            },
+            {
+              "date": "1996-05-14",
+              "speaker": "大原一三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605007X01019960514/2"
+            }
+          ]
+        },
+        {
+          "word": "海洋法条約",
+          "rank": 43,
+          "count": 818,
+          "lift": 18.249821,
+          "source_candidates": [
+            {
+              "date": "1996-06-05",
+              "speaker": "山本草二",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113613938X00419960605/3"
+            },
+            {
+              "date": "1996-05-10",
+              "speaker": "鈴木俊一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02319960510/21"
+            },
+            {
+              "date": "1996-05-31",
+              "speaker": "青木幹雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X02219960531/11"
+            }
+          ]
+        },
+        {
+          "word": "排他的経済水域",
+          "rank": 76,
+          "count": 632,
+          "lift": 9.941915,
+          "source_candidates": [
+            {
+              "date": "1996-05-14",
+              "speaker": "大原一三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113605007X01019960514/2"
+            },
+            {
+              "date": "1996-05-31",
+              "speaker": "大原一三",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/113613938X00219960531/7"
+            },
+            {
+              "date": "1996-06-07",
+              "speaker": "寺澤芳男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X02419960607/12"
+            }
+          ]
+        },
+        {
+          "word": "国連海洋法条約",
+          "rank": 94,
+          "count": 451,
+          "lift": 12.930397,
+          "source_candidates": [
+            {
+              "date": "1996-05-10",
+              "speaker": "鈴木俊一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02319960510/21"
+            },
+            {
+              "date": "1996-05-31",
+              "speaker": "青木幹雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X02219960531/11"
+            },
+            {
+              "date": "1996-05-28",
+              "speaker": "松前仰",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02919960528/40"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・海洋の状況及び海洋に関して講じた施策",
+          "url": "https://www8.cao.go.jp/ocean/info/annual/h22_annual/pdf/h22_annual_all.pdf#page=17",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「海洋」の代表発言候補（1996-05-14 大原一三）",
+          "url": "https://kokkai.ndl.go.jp/txt/113605007X01019960514/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「海洋法」の代表発言候補（1996-06-05 山本草二）",
+          "url": "https://kokkai.ndl.go.jp/txt/113613938X00419960605/3",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "金融ビッグバン、危機の中で市場を変える",
+      "body": "住専処理と信用組合などの破綻が続く中、日本の金融システムには健全性の回復と競争力の強化という課題があった。金融機関を保護する色彩が強い金融行政から、市場の競争と公正な取引を重視する仕組みへの転換が求められた。\n\n11月、橋本首相は自由、公正、国際的な市場を掲げる金融システム改革構想を打ち出した。日本版ビッグバンと呼ばれる改革である。規制緩和で金融サービスの選択肢を広げる一方、預金者や投資家を守る制度が必要となる。銀行が抱えた損失を処理しながら、新しい金融市場を設計する仕事が始まった。",
+      "ranked_words": [
+        {
+          "word": "規制緩和",
+          "rank": 17,
+          "count": 3163,
+          "lift": 5.300664,
+          "source_candidates": [
+            {
+              "date": "1996-05-15",
+              "speaker": "続訓弘",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/113615254X01719960515/16"
+            },
+            {
+              "date": "1996-04-02",
+              "speaker": "西川太一郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01219960402/6"
+            },
+            {
+              "date": "1996-05-22",
+              "speaker": "内橋克人",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/113604019X00819960522/2"
+            }
+          ]
+        },
+        {
+          "word": "金融",
+          "rank": 19,
+          "count": 8416,
+          "lift": 2.270239,
+          "source_candidates": [
+            {
+              "date": "1996-06-14",
+              "speaker": "田尻嗣夫",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/113614060X00119960614/40"
+            },
+            {
+              "date": "1996-06-04",
+              "speaker": "田尻嗣夫",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00819960604/171"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "田中甲",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/20"
+            }
+          ]
+        },
+        {
+          "word": "銀行",
+          "rank": 26,
+          "count": 5789,
+          "lift": 2.596599,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "植田和男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/50"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "佐々木陸海",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/25"
+            },
+            {
+              "date": "1996-02-22",
+              "speaker": "大場智満",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00119960222/54"
+            }
+          ]
+        },
+        {
+          "word": "システム",
+          "rank": 30,
+          "count": 4587,
+          "lift": 2.807046,
+          "source_candidates": [
+            {
+              "date": "1996-02-23",
+              "speaker": "植田和男",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/113605262X00219960223/50"
+            },
+            {
+              "date": "1996-04-16",
+              "speaker": "牛嶋正",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113615261X00719960416/151"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "加藤六月",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/9"
+            }
+          ]
+        },
+        {
+          "word": "金融システム",
+          "rank": 40,
+          "count": 1669,
+          "lift": 5.767916,
+          "source_candidates": [
+            {
+              "date": "1996-05-21",
+              "speaker": "加藤六月",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/9"
+            },
+            {
+              "date": "1996-06-04",
+              "speaker": "橋本俊作",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113604059X00819960604/169"
+            },
+            {
+              "date": "1996-05-07",
+              "speaker": "伊藤基隆",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/113614816X00819960507/133"
+            }
+          ]
+        },
+        {
+          "word": "行政",
+          "rank": 48,
+          "count": 11932,
+          "lift": 1.593017,
+          "source_candidates": [
+            {
+              "date": "1996-02-07",
+              "speaker": "片岡寛光",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/113614277X00119960207/7"
+            },
+            {
+              "date": "1996-12-17",
+              "speaker": "末松義規",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/113905254X00719961217/3"
+            },
+            {
+              "date": "1996-04-05",
+              "speaker": "東田親司",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/113614776X00419960405/3"
+            }
+          ]
+        },
+        {
+          "word": "信用組合",
+          "rank": 50,
+          "count": 969,
+          "lift": 9.680716,
+          "source_candidates": [
+            {
+              "date": "1996-06-07",
+              "speaker": "久保亘",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X03419960607/7"
+            },
+            {
+              "date": "1996-05-21",
+              "speaker": "橋本龍太郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X02619960521/10"
+            },
+            {
+              "date": "1996-06-13",
+              "speaker": "保坂三蔵",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113614059X00519960613/44"
+            }
+          ]
+        },
+        {
+          "word": "金融行政",
+          "rank": 88,
+          "count": 574,
+          "lift": 9.232755,
+          "source_candidates": [
+            {
+              "date": "1996-06-14",
+              "speaker": "田尻嗣夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113614060X00119960614/40"
+            },
+            {
+              "date": "1996-03-01",
+              "speaker": "田中秀征",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113605274X00219960301/8"
+            },
+            {
+              "date": "1996-01-31",
+              "speaker": "五十嵐ふみひこ",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/113605261X00319960131/80"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "経済企画庁・平成9年経済白書（金融市場の規制改革）",
+          "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je97/wp-je97-00203.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「規制緩和」の代表発言候補（1996-05-15 続訓弘）",
+          "url": "https://kokkai.ndl.go.jp/txt/113615254X01719960515/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「金融」の代表発言候補（1996-06-14 田尻嗣夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/113614060X00119960614/40",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "民事訴訟法の全面改正、裁判を利用しやすく",
+      "body": "社会の取引や紛争が複雑化する一方、民事裁判の制度は長い間、大正期の改正を基礎として運用されていた。6月13日の参議院法務委員会では、その問題を踏まえ、訴訟の争点を早く明確にし、証拠調べを効率化する必要性が説明された。\n\n6月に新しい民事訴訟法が成立した。争点整理の手続、証拠を収集する手段、比較的小額の金銭請求に対応する少額訴訟などが整備され、1998年に施行された。行政改革や情報公開への関心が広がる中、司法の側でも、国民が権利を実現するための手続を利用しやすくすることが求められた。",
+      "ranked_words": [
+        {
+          "word": "民事訴訟法",
+          "rank": 53,
+          "count": 730,
+          "lift": 14.302697,
+          "source_candidates": [
+            {
+              "date": "1996-05-17",
+              "speaker": "谷口安平",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605206X00919960517/8"
+            },
+            {
+              "date": "1996-06-17",
+              "speaker": "竹下守夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/113615206X00919960617/2"
+            },
+            {
+              "date": "1996-04-12",
+              "speaker": "長尾立子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/113605254X01719960412/11"
+            }
+          ]
+        },
+        {
+          "word": "公開",
+          "rank": 63,
+          "count": 2492,
+          "lift": 2.655984,
+          "source_candidates": [
+            {
+              "date": "1996-05-16",
+              "speaker": "堀部政男",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/113604889X00719960516/6"
+            },
+            {
+              "date": "1996-04-17",
+              "speaker": "清水勉",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/113605206X00719960417/77"
+            },
+            {
+              "date": "1996-05-15",
+              "speaker": "正森成二",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/113605206X00819960515/223"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院法務委員会（1996年6月13日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113615206X00819960613&spkNum=8",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院本会議（1996年6月11日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113605254X03519960611",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「民事訴訟法」の代表発言候補（1996-05-17 谷口安平）",
+          "url": "https://kokkai.ndl.go.jp/txt/113605206X00919960517/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「公開」の代表発言候補（1996-05-16 堀部政男）",
+          "url": "https://kokkai.ndl.go.jp/txt/113604889X00719960516/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "研究班",
+      "rank": 15,
+      "count": 1434,
+      "lift": 25.564819,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "預金",
+      "rank": 20,
+      "count": 3400,
+      "lift": 4.288783,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "回収",
+      "rank": 21,
+      "count": 2835,
+      "lift": 5.213413,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "治験",
+      "rank": 27,
+      "count": 1324,
+      "lift": 14.085931,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "症例",
+      "rank": 28,
+      "count": 1049,
+      "lift": 24.628752,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "TBS",
+      "rank": 29,
+      "count": 866,
+      "lift": 40.931115,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オンブズマン",
+      "rank": 31,
+      "count": 1107,
+      "lift": 17.545289,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "安部",
+      "rank": 33,
+      "count": 994,
+      "lift": 22.146695,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地方分権",
+      "rank": 36,
+      "count": 2009,
+      "lift": 5.049226,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スキーム",
+      "rank": 37,
+      "count": 1682,
+      "lift": 6.109092,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "破綻",
+      "rank": 41,
+      "count": 1744,
+      "lift": 5.415634,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 45,
+      "count": 4873,
+      "lift": 2.214617,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "患者",
+      "rank": 46,
+      "count": 3388,
+      "lift": 2.687719,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政改革",
+      "rank": 51,
+      "count": 1861,
+      "lift": 4.005895,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機構",
+      "rank": 57,
+      "count": 3974,
+      "lift": 2.175685,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オウム",
+      "rank": 61,
+      "count": 1066,
+      "lift": 5.952066,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世紀",
+      "rank": 62,
+      "count": 1817,
+      "lift": 3.36971,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新進",
+      "rank": 64,
+      "count": 1520,
+      "lift": 3.760877,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ナトリウム",
+      "rank": 65,
+      "count": 592,
+      "lift": 14.509166,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医薬品",
+      "rank": 66,
+      "count": 1261,
+      "lift": 4.466881,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中国",
+      "rank": 67,
+      "count": 4150,
+      "lift": 2.00989,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "移転",
+      "rank": 68,
+      "count": 2294,
+      "lift": 2.70288,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新進党",
+      "rank": 69,
+      "count": 1442,
+      "lift": 3.831045,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "銀行局",
+      "rank": 70,
+      "count": 1020,
+      "lift": 5.480399,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "預金保険機構",
+      "rank": 71,
+      "count": 842,
+      "lift": 6.772834,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "郡司",
+      "rank": 72,
+      "count": 524,
+      "lift": 15.772139,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再建計画",
+      "rank": 82,
+      "count": 806,
+      "lift": 6.083922,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 84,
+      "count": 3869,
+      "lift": 1.900207,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "破産",
+      "rank": 85,
+      "count": 759,
+      "lift": 6.205724,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "債権回収",
+      "rank": 86,
+      "count": 512,
+      "lift": 11.853112,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "阪神",
+      "rank": 89,
+      "count": 753,
+      "lift": 5.84633,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共同訓練",
+      "rank": 90,
+      "count": 587,
+      "lift": 8.284048,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "研究",
+      "rank": 92,
+      "count": 7546,
+      "lift": 1.521085,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "損失",
+      "rank": 93,
+      "count": 1419,
+      "lift": 3.063627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "文殊",
+      "rank": 95,
+      "count": 685,
+      "lift": 6.094624,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "報道",
+      "rank": 96,
+      "count": 3569,
+      "lift": 1.861911,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "因子",
+      "rank": 97,
+      "count": 403,
+      "lift": 15.114396,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "緑十字",
+      "rank": 98,
+      "count": 452,
+      "lift": 11.799072,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "帝京",
+      "rank": 99,
+      "count": 413,
+      "lift": 14.112599,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "バブル",
+      "rank": 100,
+      "count": 1217,
+      "lift": 3.287452,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 60,
+    "remaining": 40
+  }
+}

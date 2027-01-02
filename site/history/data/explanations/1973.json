@@ -1,0 +1,2151 @@
+{
+  "year": 1973,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "物価高と石油危機、列島改造を見直す",
+  "summary": "公害が1位、港湾が3位、物価が4位、土地が5位。石油危機以前から進んだ値上がり、開発・環境の対立、鉄道と大学改革に注目する。",
+  "period": {
+    "from": "1973-01-01",
+    "until": "1973-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "石油危機の前から始まっていた物価高",
+      "body": "1973年の特徴語4位は物価、9位に商社、10位に買い占め、15位に投機が入った。秋の石油危機は急激な物価上昇をもたらしたが、その前から金融緩和や列島改造を背景に資金が増え、土地や原材料の価格が上がっていた。海外の穀物需給も悪化し、米国の大豆輸出規制が食料の供給不安を高めた。\n\n5月の国会では生活関連物資の買い占めや売り惜しみを調査し、必要な措置をとる法律が審議された。家庭が値上がりを恐れて物資を購入し、流通業者も今後の価格を見通して取引を変えると、需給の混乱がさらに大きくなる。物価問題は、企業の取引と家庭の消費行動が連動する問題でもあった。",
+      "ranked_words": [
+        {
+          "word": "物価",
+          "rank": 4,
+          "count": 15630,
+          "lift": 3.065581,
+          "source_candidates": [
+            {
+              "date": "1973-07-11",
+              "speaker": "中山伊知郎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X02019730711/4"
+            },
+            {
+              "date": "1973-04-17",
+              "speaker": "小島英敏",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107104889X01619730417/23"
+            },
+            {
+              "date": "1973-08-28",
+              "speaker": "小島英敏",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X02519730828/129"
+            }
+          ]
+        },
+        {
+          "word": "商社",
+          "rank": 9,
+          "count": 5467,
+          "lift": 7.560557,
+          "source_candidates": [
+            {
+              "date": "1973-04-05",
+              "speaker": "唐沢平治",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X00519730405/10"
+            },
+            {
+              "date": "1973-04-24",
+              "speaker": "吉田文剛",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107104461X02019730424/38"
+            },
+            {
+              "date": "1973-03-02",
+              "speaker": "峯山昭範",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X00719730302/25"
+            }
+          ]
+        },
+        {
+          "word": "買い占め",
+          "rank": 10,
+          "count": 3123,
+          "lift": 18.937279,
+          "source_candidates": [
+            {
+              "date": "1973-04-13",
+              "speaker": "庄司幸助",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107104720X01519730413/77"
+            },
+            {
+              "date": "1973-04-19",
+              "speaker": "近藤鉄雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X00919730419/15"
+            },
+            {
+              "date": "1973-04-03",
+              "speaker": "松浦利尚",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X02119730403/12"
+            }
+          ]
+        },
+        {
+          "word": "価格",
+          "rank": 14,
+          "count": 21662,
+          "lift": 1.927536,
+          "source_candidates": [
+            {
+              "date": "1973-11-09",
+              "speaker": "杉山克己",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6"
+            },
+            {
+              "date": "1973-02-22",
+              "speaker": "宮崎義一",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/107105262X00119730222/4"
+            },
+            {
+              "date": "1973-12-14",
+              "speaker": "沢田政治",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X00419731214/22"
+            }
+          ]
+        },
+        {
+          "word": "投機",
+          "rank": 15,
+          "count": 2728,
+          "lift": 14.473698,
+          "source_candidates": [
+            {
+              "date": "1973-03-02",
+              "speaker": "塚田大願",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X00719730302/39"
+            },
+            {
+              "date": "1973-03-01",
+              "speaker": "玉置一徳",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01219730301/34"
+            },
+            {
+              "date": "1973-03-09",
+              "speaker": "荒木宏",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105261X02019730309/184"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 16,
+          "count": 9573,
+          "lift": 2.770784,
+          "source_candidates": [
+            {
+              "date": "1973-12-12",
+              "speaker": "藤田巖",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X00319731212/8"
+            },
+            {
+              "date": "1973-12-19",
+              "speaker": "山形栄治",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107214461X00519731219/7"
+            },
+            {
+              "date": "1973-12-08",
+              "speaker": "中曽根康弘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00219731208/7"
+            }
+          ]
+        },
+        {
+          "word": "列島",
+          "rank": 17,
+          "count": 3027,
+          "lift": 8.621147,
+          "source_candidates": [
+            {
+              "date": "1973-07-13",
+              "speaker": "前原光雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107113895X00919730713/5"
+            },
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-12-04",
+              "speaker": "塚本三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00319731204/15"
+            }
+          ]
+        },
+        {
+          "word": "列島改造",
+          "rank": 21,
+          "count": 2263,
+          "lift": 10.971976,
+          "source_candidates": [
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-04-11",
+              "speaker": "田中角榮",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107115261X02019730411/40"
+            },
+            {
+              "date": "1973-04-26",
+              "speaker": "田中角榮",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X01119730426/59"
+            }
+          ]
+        },
+        {
+          "word": "改造",
+          "rank": 22,
+          "count": 2941,
+          "lift": 6.149337,
+          "source_candidates": [
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-04-11",
+              "speaker": "田中角榮",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115261X02019730411/40"
+            },
+            {
+              "date": "1973-12-03",
+              "speaker": "勝間田清一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00219731203/3"
+            }
+          ]
+        },
+        {
+          "word": "値上がり",
+          "rank": 26,
+          "count": 3532,
+          "lift": 4.164323,
+          "source_candidates": [
+            {
+              "date": "1973-12-12",
+              "speaker": "板川正吾",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00519731212/36"
+            },
+            {
+              "date": "1973-09-18",
+              "speaker": "彦坂茂一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05419730918/6"
+            },
+            {
+              "date": "1973-03-03",
+              "speaker": "楢崎弥之助",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107105272X00219730303/216"
+            }
+          ]
+        },
+        {
+          "word": "大豆",
+          "rank": 27,
+          "count": 2820,
+          "lift": 5.230044,
+          "source_candidates": [
+            {
+              "date": "1973-04-05",
+              "speaker": "黒柳明",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107115268X00119730405/128"
+            },
+            {
+              "date": "1973-04-19",
+              "speaker": "福田繁",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X00919730419/12"
+            },
+            {
+              "date": "1973-05-31",
+              "speaker": "島田琢郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X02619730531/48"
+            }
+          ]
+        },
+        {
+          "word": "売り惜しみ",
+          "rank": 60,
+          "count": 1340,
+          "lift": 8.162138,
+          "source_candidates": [
+            {
+              "date": "1973-04-03",
+              "speaker": "松浦利尚",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X02119730403/12"
+            },
+            {
+              "date": "1973-04-05",
+              "speaker": "唐沢平治",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X00519730405/10"
+            },
+            {
+              "date": "1973-04-20",
+              "speaker": "松浦利尚",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X01319730420/9"
+            }
+          ]
+        },
+        {
+          "word": "物資",
+          "rank": 97,
+          "count": 3488,
+          "lift": 2.27811,
+          "source_candidates": [
+            {
+              "date": "1973-12-08",
+              "speaker": "内田常雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X00219731208/4"
+            },
+            {
+              "date": "1973-12-19",
+              "speaker": "内田常雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00319731219/7"
+            },
+            {
+              "date": "1973-04-03",
+              "speaker": "羽田野忠文",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X02119730403/14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本銀行・卸売物価指数100年の歩み",
+          "url": "https://www3.boj.or.jp/josa/past_release/chosa198712b.pdf#page=15",
+          "kind": "background"
+        },
+        {
+          "label": "農林水産省・1973年の米国産大豆の禁輸",
+          "url": "https://www.maff.go.jp/j/wpaper/w_maff/r7/r7_h/trend/part1/chap1/c1_2_00.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・買占め及び売惜しみ緊急措置法案（5月11日）",
+          "url": "https://kokkai.ndl.go.jp/minutes/api/v1/detailPDF/img/107115061X00419730511#page=21",
+          "kind": "related_record"
+        },
+        {
+          "label": "資源エネルギー庁・第一次オイルショックへの対応",
+          "url": "https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/2023/054/054_004.pdf#page=5",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「物価」の代表発言候補（1973-07-11 中山伊知郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/107105063X02019730711/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「商社」の代表発言候補（1973-04-05 唐沢平治）",
+          "url": "https://kokkai.ndl.go.jp/txt/107105063X00519730405/10",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "第一次石油危機と生活物資",
+      "body": "10月の第四次中東戦争を契機に、産油国の供給制限や価格引上げによって日本のエネルギー事情は一変した。燃料の中心を石炭から石油に移し、高い生産力を実現してきた日本にとって、石油の供給不安は工場、発電、運輸、家庭のあらゆる分野に影響した。\n\n生活物資が不足するという不安が広がり、買いだめや値上がりが深刻な問題になった。12月、政府は石油需給適正化法と国民生活安定緊急措置法を制定した。石油の供給・使用を調整し、必要に応じて生活物資の標準価格などを設ける仕組みである。インフレ対策は、単に需要を調整するだけでなく、必要な物を確保し国民生活を守ることを目的とする政策に変わった。",
+      "ranked_words": [
+        {
+          "word": "価格",
+          "rank": 14,
+          "count": 21662,
+          "lift": 1.927536,
+          "source_candidates": [
+            {
+              "date": "1973-11-09",
+              "speaker": "杉山克己",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6"
+            },
+            {
+              "date": "1973-02-22",
+              "speaker": "宮崎義一",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/107105262X00119730222/4"
+            },
+            {
+              "date": "1973-12-14",
+              "speaker": "沢田政治",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X00419731214/22"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 16,
+          "count": 9573,
+          "lift": 2.770784,
+          "source_candidates": [
+            {
+              "date": "1973-12-12",
+              "speaker": "藤田巖",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/107205007X00319731212/8"
+            },
+            {
+              "date": "1973-12-19",
+              "speaker": "山形栄治",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107214461X00519731219/7"
+            },
+            {
+              "date": "1973-12-08",
+              "speaker": "中曽根康弘",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00219731208/7"
+            }
+          ]
+        },
+        {
+          "word": "工場",
+          "rank": 24,
+          "count": 8275,
+          "lift": 2.345196,
+          "source_candidates": [
+            {
+              "date": "1973-08-30",
+              "speaker": "高橋清",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X04419730830/184"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "堀江湛",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00219730712/12"
+            },
+            {
+              "date": "1973-06-22",
+              "speaker": "藤波恒雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107103968X02419730622/10"
+            }
+          ]
+        },
+        {
+          "word": "値上がり",
+          "rank": 26,
+          "count": 3532,
+          "lift": 4.164323,
+          "source_candidates": [
+            {
+              "date": "1973-12-12",
+              "speaker": "板川正吾",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00519731212/36"
+            },
+            {
+              "date": "1973-09-18",
+              "speaker": "彦坂茂一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05419730918/6"
+            },
+            {
+              "date": "1973-03-03",
+              "speaker": "楢崎弥之助",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107105272X00219730303/216"
+            }
+          ]
+        },
+        {
+          "word": "標準価格",
+          "rank": 30,
+          "count": 1822,
+          "lift": 9.179967,
+          "source_candidates": [
+            {
+              "date": "1973-12-12",
+              "speaker": "野間友一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X00519731212/171"
+            },
+            {
+              "date": "1973-12-13",
+              "speaker": "中林貞男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X00619731213/4"
+            },
+            {
+              "date": "1973-12-21",
+              "speaker": "田代富士男",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00419731221/49"
+            }
+          ]
+        },
+        {
+          "word": "インフレ",
+          "rank": 31,
+          "count": 3984,
+          "lift": 3.506393,
+          "source_candidates": [
+            {
+              "date": "1973-12-03",
+              "speaker": "藤田高敏",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00219731203/14"
+            },
+            {
+              "date": "1973-12-10",
+              "speaker": "細谷治嘉",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00419731210/8"
+            },
+            {
+              "date": "1973-03-30",
+              "speaker": "大山綱隆",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107115262X00219730330/25"
+            }
+          ]
+        },
+        {
+          "word": "物資",
+          "rank": 97,
+          "count": 3488,
+          "lift": 2.27811,
+          "source_candidates": [
+            {
+              "date": "1973-12-08",
+              "speaker": "内田常雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X00219731208/4"
+            },
+            {
+              "date": "1973-12-19",
+              "speaker": "内田常雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107215061X00319731219/7"
+            },
+            {
+              "date": "1973-04-03",
+              "speaker": "羽田野忠文",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X02119730403/14"
+            }
+          ]
+        },
+        {
+          "word": "標準",
+          "rank": 100,
+          "count": 3596,
+          "lift": 2.218022,
+          "source_candidates": [
+            {
+              "date": "1973-11-09",
+              "speaker": "杉山克己",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6"
+            },
+            {
+              "date": "1973-04-25",
+              "speaker": "木島喜兵衞",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X01519730425/2"
+            },
+            {
+              "date": "1973-12-12",
+              "speaker": "野間友一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107205063X00519731212/171"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "資源エネルギー庁・第一次オイルショックと石油二法",
+          "url": "https://www.enecho.meti.go.jp/about/whitepaper/2018html/1-1-4.html",
+          "kind": "background"
+        },
+        {
+          "label": "資源エネルギー庁・オイルショックの歴史",
+          "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/history4shouwa2.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「価格」の代表発言候補（1973-11-09 杉山克己）",
+          "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「石油」の代表発言候補（1973-12-12 藤田巖）",
+          "url": "https://kokkai.ndl.go.jp/txt/107205007X00319731212/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "土地と列島改造の期待",
+      "body": "前年に掲げられた列島改造論は、地方にも交通・産業の基盤を整える構想だった。しかし新幹線や道路の計画を見越して用地を取得する動きが広がり、企業の土地取得需要と住宅用宅地の需要も重なって地価が高騰した。過剰流動性によって豊富な資金が土地へ流れたことも、価格を押し上げる要因となった。\n\n土地の取引価格に客観的な指標を提供するための地価公示制度はすでに始まっていたが、価格が急上昇する状況では、公示価格と実際の取引の関係も重要になる。土地を利用するための需要と値上がり益を期待する需要をどう区別し、計画的な開発を進めるかが議論された。石油危機は、こうした投資の前提にも変化をもたらした。",
+      "ranked_words": [
+        {
+          "word": "土地",
+          "rank": 5,
+          "count": 21996,
+          "lift": 2.452872,
+          "source_candidates": [
+            {
+              "date": "1973-07-13",
+              "speaker": "井上普方",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/107104149X02719730713/288"
+            },
+            {
+              "date": "1973-03-02",
+              "speaker": "佐々木喜久治",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/107104720X00719730302/12"
+            },
+            {
+              "date": "1973-04-03",
+              "speaker": "佐々木喜久治",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/107114720X00319730403/5"
+            }
+          ]
+        },
+        {
+          "word": "価格",
+          "rank": 14,
+          "count": 21662,
+          "lift": 1.927536,
+          "source_candidates": [
+            {
+              "date": "1973-11-09",
+              "speaker": "杉山克己",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6"
+            },
+            {
+              "date": "1973-02-22",
+              "speaker": "宮崎義一",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/107105262X00119730222/4"
+            },
+            {
+              "date": "1973-12-14",
+              "speaker": "沢田政治",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X00419731214/22"
+            }
+          ]
+        },
+        {
+          "word": "列島",
+          "rank": 17,
+          "count": 3027,
+          "lift": 8.621147,
+          "source_candidates": [
+            {
+              "date": "1973-07-13",
+              "speaker": "前原光雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107113895X00919730713/5"
+            },
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-12-04",
+              "speaker": "塚本三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00319731204/15"
+            }
+          ]
+        },
+        {
+          "word": "列島改造",
+          "rank": 21,
+          "count": 2263,
+          "lift": 10.971976,
+          "source_candidates": [
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-04-11",
+              "speaker": "田中角榮",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107115261X02019730411/40"
+            },
+            {
+              "date": "1973-04-26",
+              "speaker": "田中角榮",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105063X01119730426/59"
+            }
+          ]
+        },
+        {
+          "word": "改造",
+          "rank": 22,
+          "count": 2941,
+          "lift": 6.149337,
+          "source_candidates": [
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-04-11",
+              "speaker": "田中角榮",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115261X02019730411/40"
+            },
+            {
+              "date": "1973-12-03",
+              "speaker": "勝間田清一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00219731203/3"
+            }
+          ]
+        },
+        {
+          "word": "公示",
+          "rank": 23,
+          "count": 2771,
+          "lift": 6.399186,
+          "source_candidates": [
+            {
+              "date": "1973-07-05",
+              "speaker": "春日正一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01819730705/131"
+            },
+            {
+              "date": "1973-07-03",
+              "speaker": "高橋弘篤",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01719730703/63"
+            },
+            {
+              "date": "1973-07-17",
+              "speaker": "大塩洋一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107114720X01719730717/93"
+            }
+          ]
+        },
+        {
+          "word": "地価",
+          "rank": 28,
+          "count": 3909,
+          "lift": 3.706892,
+          "source_candidates": [
+            {
+              "date": "1973-05-30",
+              "speaker": "中島武敏",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107104149X01719730530/146"
+            },
+            {
+              "date": "1973-07-05",
+              "speaker": "春日正一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01819730705/131"
+            },
+            {
+              "date": "1973-05-09",
+              "speaker": "高橋弘篤",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107104149X01519730509/19"
+            }
+          ]
+        },
+        {
+          "word": "開発",
+          "rank": 32,
+          "count": 18469,
+          "lift": 1.623451,
+          "source_candidates": [
+            {
+              "date": "1973-07-12",
+              "speaker": "宮本憲一",
+              "count": 83,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00219730712/16"
+            },
+            {
+              "date": "1973-06-22",
+              "speaker": "鈴木力",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02219730622/9"
+            },
+            {
+              "date": "1973-06-29",
+              "speaker": "矢追秀彦",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107113913X00619730629/3"
+            }
+          ]
+        },
+        {
+          "word": "流動性",
+          "rank": 43,
+          "count": 1653,
+          "lift": 7.208436,
+          "source_candidates": [
+            {
+              "date": "1973-03-30",
+              "speaker": "力石定一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107115262X00219730330/33"
+            },
+            {
+              "date": "1973-06-21",
+              "speaker": "徳田博美",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107114889X01419730621/140"
+            },
+            {
+              "date": "1973-05-09",
+              "speaker": "吉田太郎一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107104629X03319730509/53"
+            }
+          ]
+        },
+        {
+          "word": "宅地",
+          "rank": 44,
+          "count": 3737,
+          "lift": 3.05674,
+          "source_candidates": [
+            {
+              "date": "1973-04-12",
+              "speaker": "田中角榮",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X02519730412/34"
+            },
+            {
+              "date": "1973-07-13",
+              "speaker": "小山省二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107104720X04419730713/75"
+            },
+            {
+              "date": "1973-08-24",
+              "speaker": "大塩洋一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107114339X01119730824/66"
+            }
+          ]
+        },
+        {
+          "word": "過剰流動性",
+          "rank": 56,
+          "count": 1219,
+          "lift": 10.441818,
+          "source_candidates": [
+            {
+              "date": "1973-03-30",
+              "speaker": "力石定一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115262X00219730330/33"
+            },
+            {
+              "date": "1973-02-23",
+              "speaker": "足立篤郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107105262X00219730223/9"
+            },
+            {
+              "date": "1973-05-09",
+              "speaker": "平林剛",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/107104629X03319730509/52"
+            }
+          ]
+        },
+        {
+          "word": "地価公示",
+          "rank": 74,
+          "count": 1286,
+          "lift": 6.194043,
+          "source_candidates": [
+            {
+              "date": "1973-05-30",
+              "speaker": "福岡義登",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107104149X01719730530/139"
+            },
+            {
+              "date": "1973-06-28",
+              "speaker": "高橋弘篤",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01619730628/4"
+            },
+            {
+              "date": "1973-07-03",
+              "speaker": "高橋弘篤",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01719730703/63"
+            }
+          ]
+        },
+        {
+          "word": "列島改造論",
+          "rank": 86,
+          "count": 1211,
+          "lift": 5.82707,
+          "source_candidates": [
+            {
+              "date": "1973-03-09",
+              "speaker": "坂本恭一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01519730309/5"
+            },
+            {
+              "date": "1973-12-03",
+              "speaker": "勝間田清一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107205254X00219731203/3"
+            },
+            {
+              "date": "1973-06-29",
+              "speaker": "村田敬次郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107104149X02419730629/6"
+            }
+          ]
+        },
+        {
+          "word": "公示価格",
+          "rank": 90,
+          "count": 1231,
+          "lift": 5.655558,
+          "source_candidates": [
+            {
+              "date": "1973-07-03",
+              "speaker": "高橋弘篤",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01719730703/63"
+            },
+            {
+              "date": "1973-03-08",
+              "speaker": "前田義徳",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107114816X00319730308/40"
+            },
+            {
+              "date": "1973-06-28",
+              "speaker": "二宮文造",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01619730628/45"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・地価高騰と列島改造ブーム",
+          "url": "https://www.mlit.go.jp/common/001237700.pdf#page=39",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「土地」の代表発言候補（1973-07-13 井上普方）",
+          "url": "https://kokkai.ndl.go.jp/txt/107104149X02719730713/288",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「価格」の代表発言候補（1973-11-09 杉山克己）",
+          "url": "https://kokkai.ndl.go.jp/txt/107105007X05719731109/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "港湾の整備と瀬戸内海の保全",
+      "body": "3位の港湾は、原材料の輸入、製品の輸出、重化学工業の発展を支える施設だった。沿岸の埋め立てで工業用地を確保する一方、工場排水や廃棄物によって海の環境が悪化し、漁業や住民生活にも影響が及んだ。\n\n1973年の港湾法改正では、港湾管理者の業務に水域の清掃などが加えられ、緑地や公害防止施設の整備を進める制度が設けられた。また瀬戸内海環境保全臨時措置法が制定され、開発による海の負荷を軽減する政策が進んだ。公害が1位、汚染、水銀、PCBなどが上位に残るのは、工業活動が生んだ被害に対して社会が引き続き対応を迫られていたことを示している。経済を支える港が、環境を守る責任も担うことになった。",
+      "ranked_words": [
+        {
+          "word": "公害",
+          "rank": 1,
+          "count": 14093,
+          "lift": 4.206386,
+          "source_candidates": [
+            {
+              "date": "1973-03-02",
+              "speaker": "小澤文雄",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/107114205X00219730302/17"
+            },
+            {
+              "date": "1973-07-16",
+              "speaker": "後藤清忠",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107104211X00119730716/10"
+            },
+            {
+              "date": "1973-02-13",
+              "speaker": "船後正道",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X00219730213/9"
+            }
+          ]
+        },
+        {
+          "word": "港湾",
+          "rank": 3,
+          "count": 9693,
+          "lift": 4.836524,
+          "source_candidates": [
+            {
+              "date": "1973-02-27",
+              "speaker": "新谷寅三郎",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/107103830X00419730227/2"
+            },
+            {
+              "date": "1973-04-19",
+              "speaker": "新谷寅三郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X00819730419/2"
+            },
+            {
+              "date": "1973-06-22",
+              "speaker": "新谷寅三郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/107113836X00119730622/2"
+            }
+          ]
+        },
+        {
+          "word": "汚染",
+          "rank": 7,
+          "count": 8630,
+          "lift": 4.365169,
+          "source_candidates": [
+            {
+              "date": "1973-06-27",
+              "speaker": "工藤良平",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02319730627/10"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "菱田一雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X03719730712/9"
+            },
+            {
+              "date": "1973-05-09",
+              "speaker": "滝澤行雄",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107103913X01119730509/14"
+            }
+          ]
+        },
+        {
+          "word": "水銀",
+          "rank": 8,
+          "count": 4224,
+          "lift": 12.122786,
+          "source_candidates": [
+            {
+              "date": "1973-06-06",
+              "speaker": "白木博次",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X02419730606/60"
+            },
+            {
+              "date": "1973-04-12",
+              "speaker": "白木博次",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X01419730412/2"
+            },
+            {
+              "date": "1973-06-29",
+              "speaker": "浦田純一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X03419730629/13"
+            }
+          ]
+        },
+        {
+          "word": "埋め立て",
+          "rank": 13,
+          "count": 3944,
+          "lift": 7.840463,
+          "source_candidates": [
+            {
+              "date": "1973-07-17",
+              "speaker": "仁藤一",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X02119730717/65"
+            },
+            {
+              "date": "1973-06-25",
+              "speaker": "西村肇",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00119730625/12"
+            },
+            {
+              "date": "1973-09-13",
+              "speaker": "春日正一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X02519730913/177"
+            }
+          ]
+        },
+        {
+          "word": "PCB",
+          "rank": 20,
+          "count": 3052,
+          "lift": 7.34008,
+          "source_candidates": [
+            {
+              "date": "1973-07-12",
+              "speaker": "金谷芳雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X03719730712/80"
+            },
+            {
+              "date": "1973-02-05",
+              "speaker": "渡部一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105261X00619730205/219"
+            },
+            {
+              "date": "1973-06-06",
+              "speaker": "松村克之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107105007X02819730606/126"
+            }
+          ]
+        },
+        {
+          "word": "工場",
+          "rank": 24,
+          "count": 8275,
+          "lift": 2.345196,
+          "source_candidates": [
+            {
+              "date": "1973-08-30",
+              "speaker": "高橋清",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X04419730830/184"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "堀江湛",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00219730712/12"
+            },
+            {
+              "date": "1973-06-22",
+              "speaker": "藤波恒雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107103968X02419730622/10"
+            }
+          ]
+        },
+        {
+          "word": "緑地",
+          "rank": 45,
+          "count": 1926,
+          "lift": 5.663315,
+          "source_candidates": [
+            {
+              "date": "1973-06-19",
+              "speaker": "吉田泰夫",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01319730619/7"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "吉田泰夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X02019730712/21"
+            },
+            {
+              "date": "1973-07-10",
+              "speaker": "竹内藤男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01919730710/79"
+            }
+          ]
+        },
+        {
+          "word": "瀬戸内海",
+          "rank": 48,
+          "count": 1776,
+          "lift": 6.107209,
+          "source_candidates": [
+            {
+              "date": "1973-09-14",
+              "speaker": "林義郎",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X04919730914/3"
+            },
+            {
+              "date": "1973-09-11",
+              "speaker": "河野通博",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X04719730911/62"
+            },
+            {
+              "date": "1973-08-31",
+              "speaker": "塩出啓典",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107114205X01419730831/8"
+            }
+          ]
+        },
+        {
+          "word": "港湾管理者",
+          "rank": 53,
+          "count": 1308,
+          "lift": 9.385629,
+          "source_candidates": [
+            {
+              "date": "1973-06-26",
+              "speaker": "新谷寅三郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X01619730626/51"
+            },
+            {
+              "date": "1973-02-23",
+              "speaker": "大久保喜市",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X00319730223/13"
+            },
+            {
+              "date": "1973-04-19",
+              "speaker": "岡部保",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X00819730419/22"
+            }
+          ]
+        },
+        {
+          "word": "住民",
+          "rank": 75,
+          "count": 9049,
+          "lift": 1.694457,
+          "source_candidates": [
+            {
+              "date": "1973-07-12",
+              "speaker": "宮本憲一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00219730712/16"
+            },
+            {
+              "date": "1973-03-08",
+              "speaker": "神崎敏雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107105267X00619730308/84"
+            },
+            {
+              "date": "1973-06-26",
+              "speaker": "春日正一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01519730626/57"
+            }
+          ]
+        },
+        {
+          "word": "保全",
+          "rank": 83,
+          "count": 5085,
+          "lift": 2.042203,
+          "source_candidates": [
+            {
+              "date": "1973-09-14",
+              "speaker": "林義郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/107104209X04919730914/3"
+            },
+            {
+              "date": "1973-06-19",
+              "speaker": "吉田泰夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X01319730619/7"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "吉田泰夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X02019730712/21"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "運輸省・昭和48年運輸白書（港湾法改正）",
+          "url": "https://www.mlit.go.jp/hakusyo/transport/shouwa48/ind060501/002.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・瀬戸内海法と環境保全",
+          "url": "https://www.env.go.jp/water/info/50symposium/pdf/kobayashi.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "環境庁・瀬戸内海環境保全臨時措置法の施行",
+          "url": "https://www.env.go.jp/hourei/05/000154.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「公害」の代表発言候補（1973-03-02 小澤文雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/107114205X00219730302/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「港湾」の代表発言候補（1973-02-27 新谷寅三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/107103830X00419730227/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "国鉄の再建計画と運輸の変化",
+      "body": "国鉄が6位に入ったこの年も、鉄道の経営問題が続いていた。6月12日の衆議院運輸委員会で政府は、1972年度末に約3,600億円の欠損、累積赤字約1兆2,000億円に達したと説明した。自動車輸送の普及、人件費上昇が続き、これまでの財政再建策では十分な改善を得られなかったのである。\n\n政府は過去の債務に対する支援を拡充する一方、新幹線、都市部の通勤輸送、貨物輸送、安全などに投資する新たな計画を打ち出した。鉄道網を拡大しながら、増える維持費や債務、運賃をどう管理するかが課題だった。",
+      "ranked_words": [
+        {
+          "word": "国鉄",
+          "rank": 6,
+          "count": 15323,
+          "lift": 2.757986,
+          "source_candidates": [
+            {
+              "date": "1973-06-14",
+              "speaker": "松本忠助",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X04319730614/22"
+            },
+            {
+              "date": "1973-04-27",
+              "speaker": "広岡治哉",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/107103856X00119730427/12"
+            },
+            {
+              "date": "1973-06-18",
+              "speaker": "阿部憲一",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02119730618/17"
+            }
+          ]
+        },
+        {
+          "word": "通勤",
+          "rank": 33,
+          "count": 2394,
+          "lift": 5.685892,
+          "source_candidates": [
+            {
+              "date": "1973-06-29",
+              "speaker": "江崎真澄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107104720X03819730629/2"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "江崎真澄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/107114720X01619730712/173"
+            },
+            {
+              "date": "1973-04-12",
+              "speaker": "坪川信三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107104889X01419730412/5"
+            }
+          ]
+        },
+        {
+          "word": "運賃",
+          "rank": 37,
+          "count": 5369,
+          "lift": 2.604194,
+          "source_candidates": [
+            {
+              "date": "1973-07-16",
+              "speaker": "澤富彦",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/107113856X00119730716/3"
+            },
+            {
+              "date": "1973-04-27",
+              "speaker": "広岡治哉",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/107103856X00119730427/12"
+            },
+            {
+              "date": "1973-04-11",
+              "speaker": "武藤儀一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/107104199X00619730411/4"
+            }
+          ]
+        },
+        {
+          "word": "貨物",
+          "rank": 40,
+          "count": 3832,
+          "lift": 3.227611,
+          "source_candidates": [
+            {
+              "date": "1973-07-03",
+              "speaker": "磯崎叡",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X01819730703/120"
+            },
+            {
+              "date": "1973-07-16",
+              "speaker": "井手文雄",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/107113856X00119730716/11"
+            },
+            {
+              "date": "1973-06-18",
+              "speaker": "新谷寅三郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02119730618/12"
+            }
+          ]
+        },
+        {
+          "word": "新幹線",
+          "rank": 41,
+          "count": 3740,
+          "lift": 3.254836,
+          "source_candidates": [
+            {
+              "date": "1973-07-10",
+              "speaker": "瀬谷英行",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X02019730710/165"
+            },
+            {
+              "date": "1973-08-30",
+              "speaker": "加瀬完",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X02619730830/86"
+            },
+            {
+              "date": "1973-04-17",
+              "speaker": "瀬谷英行",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X00719730417/124"
+            }
+          ]
+        },
+        {
+          "word": "輸送",
+          "rank": 58,
+          "count": 6124,
+          "lift": 2.162781,
+          "source_candidates": [
+            {
+              "date": "1973-07-03",
+              "speaker": "磯崎叡",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/107113830X01819730703/120"
+            },
+            {
+              "date": "1973-06-18",
+              "speaker": "新谷寅三郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02119730618/12"
+            },
+            {
+              "date": "1973-12-11",
+              "speaker": "武藤儀一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/107204461X00419731211/92"
+            }
+          ]
+        },
+        {
+          "word": "都市",
+          "rank": 84,
+          "count": 9282,
+          "lift": 1.650705,
+          "source_candidates": [
+            {
+              "date": "1973-09-12",
+              "speaker": "高山英華",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/107104339X01219730912/2"
+            },
+            {
+              "date": "1973-03-06",
+              "speaker": "吉田泰夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/107114149X00219730306/21"
+            },
+            {
+              "date": "1973-07-12",
+              "speaker": "小林與三次",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107104158X00219730712/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・国鉄財政再建計画（6月12日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=107103830X02919730612",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国鉄」の代表発言候補（1973-06-14 松本忠助）",
+          "url": "https://kokkai.ndl.go.jp/txt/107105254X04319730614/22",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「通勤」の代表発言候補（1973-06-29 江崎真澄）",
+          "url": "https://kokkai.ndl.go.jp/txt/107104720X03819730629/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "筑波大学、大学紛争後の改革",
+      "body": "1969年には大学紛争が大きな社会問題となったが、1973年の特徴語では筑波大学が12位、東京教育大学が29位に入る。筑波研究学園都市への移転を機に、教育・研究の組織や大学運営のあり方を改める構想が進められた。\n\n10月に筑波大学は第一学群、医学専門学群、体育専門学群などをもって発足した。従来の学部や教授会が中心だった運営に対し、新しい教育・研究組織、学長や副学長の役割が議論された。学生の要求にどう応えるかという1960年代末の問題から、教育研究を行う組織をどう設計するかという改革に論点が移っていた。",
+      "ranked_words": [
+        {
+          "word": "大学",
+          "rank": 11,
+          "count": 15802,
+          "lift": 2.40303,
+          "source_candidates": [
+            {
+              "date": "1973-09-24",
+              "speaker": "宮之原貞光",
+              "count": 90,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/44"
+            },
+            {
+              "date": "1973-09-25",
+              "speaker": "加藤進",
+              "count": 81,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03919730925/14"
+            },
+            {
+              "date": "1973-06-20",
+              "speaker": "高柳信一",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X02319730620/8"
+            }
+          ]
+        },
+        {
+          "word": "筑波大学",
+          "rank": 12,
+          "count": 2563,
+          "lift": 19.484844,
+          "source_candidates": [
+            {
+              "date": "1973-09-25",
+              "speaker": "加藤進",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03919730925/14"
+            },
+            {
+              "date": "1973-09-24",
+              "speaker": "宮之原貞光",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/44"
+            },
+            {
+              "date": "1973-03-29",
+              "speaker": "嶋崎譲",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01919730329/25"
+            }
+          ]
+        },
+        {
+          "word": "東京教育大学",
+          "rank": 29,
+          "count": 1324,
+          "lift": 18.581426,
+          "source_candidates": [
+            {
+              "date": "1973-09-25",
+              "speaker": "奥野誠亮",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03919730925/11"
+            },
+            {
+              "date": "1973-09-13",
+              "speaker": "木田宏",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02719730913/153"
+            },
+            {
+              "date": "1973-09-24",
+              "speaker": "奥野誠亮",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/61"
+            }
+          ]
+        },
+        {
+          "word": "学部",
+          "rank": 35,
+          "count": 2095,
+          "lift": 6.185659,
+          "source_candidates": [
+            {
+              "date": "1973-09-19",
+              "speaker": "堀尾正雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02819730919/8"
+            },
+            {
+              "date": "1973-09-24",
+              "speaker": "矢追秀彦",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/59"
+            },
+            {
+              "date": "1973-06-20",
+              "speaker": "高柳信一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X02319730620/62"
+            }
+          ]
+        },
+        {
+          "word": "筑波",
+          "rank": 42,
+          "count": 1645,
+          "lift": 7.531568,
+          "source_candidates": [
+            {
+              "date": "1973-09-24",
+              "speaker": "矢追秀彦",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/59"
+            },
+            {
+              "date": "1973-06-29",
+              "speaker": "宮之原貞光",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X02419730629/10"
+            },
+            {
+              "date": "1973-06-20",
+              "speaker": "渡辺洋三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X02319730620/89"
+            }
+          ]
+        },
+        {
+          "word": "副学長",
+          "rank": 70,
+          "count": 938,
+          "lift": 12.082732,
+          "source_candidates": [
+            {
+              "date": "1973-09-24",
+              "speaker": "安永英雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/52"
+            },
+            {
+              "date": "1973-09-19",
+              "speaker": "綿貫芳源",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02819730919/64"
+            },
+            {
+              "date": "1973-03-29",
+              "speaker": "嶋崎譲",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X01919730329/25"
+            }
+          ]
+        },
+        {
+          "word": "学群",
+          "rank": 77,
+          "count": 923,
+          "lift": 10.141762,
+          "source_candidates": [
+            {
+              "date": "1973-06-13",
+              "speaker": "嶋崎譲",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X02119730613/95"
+            },
+            {
+              "date": "1973-06-08",
+              "speaker": "木田宏",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X02019730608/59"
+            },
+            {
+              "date": "1973-06-29",
+              "speaker": "田中正巳",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107105254X04819730629/17"
+            }
+          ]
+        },
+        {
+          "word": "教授会",
+          "rank": 78,
+          "count": 1283,
+          "lift": 6.024395,
+          "source_candidates": [
+            {
+              "date": "1973-06-06",
+              "speaker": "嶋崎譲",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/107105077X01919730606/228"
+            },
+            {
+              "date": "1973-09-24",
+              "speaker": "安永英雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/52"
+            },
+            {
+              "date": "1973-09-19",
+              "speaker": "大浦猛",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02819730919/60"
+            }
+          ]
+        },
+        {
+          "word": "学長",
+          "rank": 80,
+          "count": 1612,
+          "lift": 4.481426,
+          "source_candidates": [
+            {
+              "date": "1973-08-30",
+              "speaker": "松永忠二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02319730830/81"
+            },
+            {
+              "date": "1973-09-24",
+              "speaker": "松下正寿",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/42"
+            },
+            {
+              "date": "1973-09-19",
+              "speaker": "大浦猛",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/107115077X02819730919/60"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "筑波大学・沿革と1973年の開学",
+          "url": "https://www.tsukuba.ac.jp/about/outline-history/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「大学」の代表発言候補（1973-09-24 宮之原貞光）",
+          "url": "https://kokkai.ndl.go.jp/txt/107115254X03819730924/44",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「筑波大学」の代表発言候補（1973-09-25 加藤進）",
+          "url": "https://kokkai.ndl.go.jp/txt/107115254X03919730925/14",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "四十八",
+      "rank": 2,
+      "count": 5275,
+      "lift": 15.881685,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "田中",
+      "rank": 18,
+      "count": 5932,
+      "lift": 3.753394,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 19,
+      "count": 12379,
+      "lift": 2.264688,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産省",
+      "rank": 25,
+      "count": 8133,
+      "lift": 2.330747,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本列島",
+      "rank": 34,
+      "count": 1707,
+      "lift": 8.798944,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金大中",
+      "rank": 36,
+      "count": 2445,
+      "lift": 5.046197,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "評議会",
+      "rank": 38,
+      "count": 1617,
+      "lift": 8.969547,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "相場",
+      "rank": 39,
+      "count": 2416,
+      "lift": 5.062038,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "相場制",
+      "rank": 46,
+      "count": 1165,
+      "lift": 12.590066,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 47,
+      "count": 6550,
+      "lift": 2.162026,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補償",
+      "rank": 49,
+      "count": 7618,
+      "lift": 2.009921,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ヘクタール",
+      "rank": 50,
+      "count": 4183,
+      "lift": 2.731797,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "セメント",
+      "rank": 51,
+      "count": 1682,
+      "lift": 6.404637,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境庁",
+      "rank": 52,
+      "count": 5920,
+      "lift": 2.233067,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小売り",
+      "rank": 54,
+      "count": 3038,
+      "lift": 3.382689,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福祉",
+      "rank": 55,
+      "count": 9496,
+      "lift": 1.829243,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値上げ",
+      "rank": 57,
+      "count": 6115,
+      "lift": 2.175333,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通貨",
+      "rank": 59,
+      "count": 2809,
+      "lift": 3.491708,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 61,
+      "count": 9652,
+      "lift": 1.777448,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指導",
+      "rank": 62,
+      "count": 17579,
+      "lift": 1.500482,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林",
+      "rank": 63,
+      "count": 11501,
+      "lift": 1.669729,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "韓国",
+      "rank": 64,
+      "count": 6546,
+      "lift": 1.996361,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "沖繩",
+      "rank": 65,
+      "count": 9633,
+      "lift": 1.72758,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教官",
+      "rank": 66,
+      "count": 1541,
+      "lift": 5.683053,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "水俣病",
+      "rank": 67,
+      "count": 1838,
+      "lift": 4.601383,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海洋",
+      "rank": 68,
+      "count": 3604,
+      "lift": 2.649789,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 69,
+      "count": 7362,
+      "lift": 1.875943,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ドル",
+      "rank": 71,
+      "count": 7208,
+      "lift": 1.867369,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 72,
+      "count": 9068,
+      "lift": 1.727043,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ベトナム",
+      "rank": 73,
+      "count": 3118,
+      "lift": 2.731799,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "PPM",
+      "rank": 76,
+      "count": 1771,
+      "lift": 4.205398,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原因",
+      "rank": 79,
+      "count": 9828,
+      "lift": 1.640709,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "百貨店",
+      "rank": 81,
+      "count": 1375,
+      "lift": 5.327665,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "総合開発",
+      "rank": 82,
+      "count": 2194,
+      "lift": 3.353243,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 85,
+      "count": 7837,
+      "lift": 1.727554,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "飼料",
+      "rank": 87,
+      "count": 2948,
+      "lift": 2.629296,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公聴会",
+      "rank": 88,
+      "count": 2027,
+      "lift": 3.418496,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本列島改造",
+      "rank": 89,
+      "count": 1231,
+      "lift": 5.677714,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "化学",
+      "rank": 91,
+      "count": 2408,
+      "lift": 2.976019,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "変動相場制",
+      "rank": 92,
+      "count": 960,
+      "lift": 7.957978,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁民",
+      "rank": 93,
+      "count": 2289,
+      "lift": 3.080113,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "切り上げ",
+      "rank": 94,
+      "count": 1776,
+      "lift": 3.657902,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "田中内閣",
+      "rank": 95,
+      "count": 1293,
+      "lift": 4.912669,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "異常",
+      "rank": 96,
+      "count": 3110,
+      "lift": 2.419389,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政指導",
+      "rank": 98,
+      "count": 2736,
+      "lift": 2.601626,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平米",
+      "rank": 99,
+      "count": 1722,
+      "lift": 3.574497,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 54,
+    "remaining": 46
+  }
+}

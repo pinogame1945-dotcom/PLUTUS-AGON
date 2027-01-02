@@ -1,0 +1,1962 @@
+{
+  "year": 2012,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "社会保障と税の一体改革、震災後の再建と政権交代",
+  "summary": "消費税・社会保障・復興が1〜3位。税率引上げをめぐる三党合意と、震災後の原子力政策・復興が国会の大きな課題だった。",
+  "period": {
+    "from": "2012-01-01",
+    "until": "2012-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "消費税、社会保障を誰が支えるか",
+      "body": "少子高齢化が進み、年金や医療、介護などの給付を支える安定的な財源が必要とされた。野田内閣は2月、社会保障と税の一体改革大綱を閣議決定した。国会では民主党の政策変更や、増税が家計・景気に及ぼす影響が問われた。\n\n6月25日の衆議院特別委員会で野田首相は、2009年のマニフェストに消費税率引上げの明記がなかったことを認めた上で、政権を担って以降の施策について説明した。民主・自民・公明党の三党合意を経て、8月に消費税率を2014年4月に8％、2015年10月に10％へと段階的に引き上げる法律が成立した。低所得者への配慮として軽減税率や給付付き税額控除も検討課題となった。",
+      "ranked_words": [
+        {
+          "word": "消費税",
+          "rank": 1,
+          "count": 10839,
+          "lift": 10.806627,
+          "source_candidates": [
+            {
+              "date": "2012-03-02",
+              "speaker": "浦野広明",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/130"
+            },
+            {
+              "date": "2012-08-02",
+              "speaker": "秋元照夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/118014401X01220120802/404"
+            },
+            {
+              "date": "2012-08-09",
+              "speaker": "鈴木克昌",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X03320120809/12"
+            }
+          ]
+        },
+        {
+          "word": "社会保障",
+          "rank": 2,
+          "count": 9985,
+          "lift": 7.96757,
+          "source_candidates": [
+            {
+              "date": "2012-03-02",
+              "speaker": "湯元健治",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/8"
+            },
+            {
+              "date": "2012-08-07",
+              "speaker": "渡部記安",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00220120807/13"
+            },
+            {
+              "date": "2012-07-13",
+              "speaker": "野田佳彦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X02020120713/30"
+            }
+          ]
+        },
+        {
+          "word": "民主党",
+          "rank": 4,
+          "count": 8142,
+          "lift": 6.425684,
+          "source_candidates": [
+            {
+              "date": "2012-01-27",
+              "speaker": "井上義久",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00320120127/3"
+            },
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            },
+            {
+              "date": "2012-11-01",
+              "speaker": "井上義久",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00320121101/3"
+            }
+          ]
+        },
+        {
+          "word": "増税",
+          "rank": 5,
+          "count": 5743,
+          "lift": 11.255037,
+          "source_candidates": [
+            {
+              "date": "2012-08-06",
+              "speaker": "飯田泰之",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/116"
+            },
+            {
+              "date": "2012-08-10",
+              "speaker": "小野次郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X02320120810/22"
+            },
+            {
+              "date": "2012-08-09",
+              "speaker": "渡辺喜美",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X03320120809/8"
+            }
+          ]
+        },
+        {
+          "word": "野田",
+          "rank": 6,
+          "count": 3834,
+          "lift": 24.807984,
+          "source_candidates": [
+            {
+              "date": "2012-08-09",
+              "speaker": "渡辺喜美",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X03320120809/8"
+            },
+            {
+              "date": "2012-11-02",
+              "speaker": "広野ただし",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/118115254X00220121102/9"
+            },
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            }
+          ]
+        },
+        {
+          "word": "一体改革",
+          "rank": 9,
+          "count": 3592,
+          "lift": 13.980845,
+          "source_candidates": [
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            },
+            {
+              "date": "2012-07-11",
+              "speaker": "野田佳彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/24"
+            },
+            {
+              "date": "2012-02-21",
+              "speaker": "野田佳彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00520120221/25"
+            }
+          ]
+        },
+        {
+          "word": "改革",
+          "rank": 10,
+          "count": 11679,
+          "lift": 2.966822,
+          "source_candidates": [
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            },
+            {
+              "date": "2012-05-11",
+              "speaker": "野田佳彦",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02020120511/19"
+            },
+            {
+              "date": "2012-06-13",
+              "speaker": "高橋進",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/118004402X00220120613/2"
+            }
+          ]
+        },
+        {
+          "word": "年金",
+          "rank": 14,
+          "count": 7229,
+          "lift": 3.263017,
+          "source_candidates": [
+            {
+              "date": "2012-02-27",
+              "speaker": "細野真宏",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01620120227/8"
+            },
+            {
+              "date": "2012-05-08",
+              "speaker": "鴨下一郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01820120508/18"
+            },
+            {
+              "date": "2012-08-07",
+              "speaker": "田中秀明",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00220120807/7"
+            }
+          ]
+        },
+        {
+          "word": "マニフェスト",
+          "rank": 20,
+          "count": 2412,
+          "lift": 7.305121,
+          "source_candidates": [
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            },
+            {
+              "date": "2012-02-01",
+              "speaker": "齋藤健",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X00320120201/183"
+            },
+            {
+              "date": "2012-02-09",
+              "speaker": "野田佳彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X00620120209/65"
+            }
+          ]
+        },
+        {
+          "word": "一体",
+          "rank": 25,
+          "count": 5186,
+          "lift": 3.002049,
+          "source_candidates": [
+            {
+              "date": "2012-01-26",
+              "speaker": "谷垣禎一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00220120126/3"
+            },
+            {
+              "date": "2012-02-24",
+              "speaker": "野田佳彦",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X00520120224/8"
+            },
+            {
+              "date": "2012-02-21",
+              "speaker": "野田佳彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00520120221/25"
+            }
+          ]
+        },
+        {
+          "word": "合意",
+          "rank": 44,
+          "count": 4316,
+          "lift": 2.617826,
+          "source_candidates": [
+            {
+              "date": "2012-02-21",
+              "speaker": "野田佳彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00520120221/25"
+            },
+            {
+              "date": "2012-07-11",
+              "speaker": "野田佳彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/13"
+            },
+            {
+              "date": "2012-03-08",
+              "speaker": "塩谷立",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00820120308/8"
+            }
+          ]
+        },
+        {
+          "word": "財源",
+          "rank": 45,
+          "count": 6269,
+          "lift": 2.136195,
+          "source_candidates": [
+            {
+              "date": "2012-03-02",
+              "speaker": "仲川げん",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/2"
+            },
+            {
+              "date": "2012-08-07",
+              "speaker": "田中秀明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00220120807/7"
+            },
+            {
+              "date": "2012-07-13",
+              "speaker": "野田佳彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X02020120713/30"
+            }
+          ]
+        },
+        {
+          "word": "低所得者",
+          "rank": 61,
+          "count": 1123,
+          "lift": 6.309088,
+          "source_candidates": [
+            {
+              "date": "2012-05-23",
+              "speaker": "馬淵澄夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00620120523/34"
+            },
+            {
+              "date": "2012-07-09",
+              "speaker": "斉藤鉄夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X02620120709/254"
+            },
+            {
+              "date": "2012-06-14",
+              "speaker": "西博義",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X01920120614/125"
+            }
+          ]
+        },
+        {
+          "word": "税率",
+          "rank": 64,
+          "count": 2538,
+          "lift": 2.746629,
+          "source_candidates": [
+            {
+              "date": "2012-06-11",
+              "speaker": "湯原俊二",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X01820120611/11"
+            },
+            {
+              "date": "2012-06-13",
+              "speaker": "田淵隆明",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118004402X00220120613/10"
+            },
+            {
+              "date": "2012-08-06",
+              "speaker": "長谷川聰哲",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/118"
+            }
+          ]
+        },
+        {
+          "word": "税額控除",
+          "rank": 71,
+          "count": 809,
+          "lift": 8.620763,
+          "source_candidates": [
+            {
+              "date": "2012-06-13",
+              "speaker": "森信茂樹",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118004402X00220120613/6"
+            },
+            {
+              "date": "2012-02-27",
+              "speaker": "森信茂樹",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01620120227/6"
+            },
+            {
+              "date": "2012-06-14",
+              "speaker": "西博義",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X01920120614/125"
+            }
+          ]
+        },
+        {
+          "word": "公明党",
+          "rank": 82,
+          "count": 2180,
+          "lift": 2.793392,
+          "source_candidates": [
+            {
+              "date": "2012-01-27",
+              "speaker": "井上義久",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00320120127/3"
+            },
+            {
+              "date": "2012-01-30",
+              "speaker": "山口那津男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X00320120130/2"
+            },
+            {
+              "date": "2012-11-01",
+              "speaker": "井上義久",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00320121101/3"
+            }
+          ]
+        },
+        {
+          "word": "医療",
+          "rank": 95,
+          "count": 5422,
+          "lift": 1.703148,
+          "source_candidates": [
+            {
+              "date": "2012-04-18",
+              "speaker": "小西洋之",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00420120418/36"
+            },
+            {
+              "date": "2012-03-28",
+              "speaker": "鈴木寛",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/118015104X00420120328/6"
+            },
+            {
+              "date": "2012-07-31",
+              "speaker": "大口善徳",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/118005206X01020120731/14"
+            }
+          ]
+        },
+        {
+          "word": "軽減税率",
+          "rank": 96,
+          "count": 691,
+          "lift": 7.239249,
+          "source_candidates": [
+            {
+              "date": "2012-07-27",
+              "speaker": "西田実仁",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/118014401X00920120727/329"
+            },
+            {
+              "date": "2012-05-23",
+              "speaker": "馬淵澄夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00620120523/34"
+            },
+            {
+              "date": "2012-08-06",
+              "speaker": "長谷川聰哲",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/118"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・社会保障と税の一体改革の経緯",
+          "url": "https://www.mhlw.go.jp/content/12600000/001449644.pdf#page=13",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院社会保障と税の一体改革特別委員会（2012年6月25日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118004401X02120120625",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立国会図書館・税制改正をめぐる議論",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_8068771_po_0773.pdf?contentNo=1#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「消費税」の代表発言候補（2012-03-02 浦野広明）",
+          "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/130",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「社会保障」の代表発言候補（2012-03-02 湯元健治）",
+          "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "原子力規制、推進と監督を分ける",
+      "body": "前年の福島第一原発事故では、事業者と原子力利用を推進する行政、安全規制の関係が問題となった。事故原因を検証する国会や政府の事故調査委員会の活動と並行して、従来の原子力安全行政を改める議論が進んだ。\n\n6月には原子力規制委員会設置法が成立し、9月に独立性を高めた原子力規制委員会が発足した。一方、電力需給への懸念から、政府は6月に大飯原発の再起動を決定した。事故原因の検証、既存の発電設備の安全確認、電力の安定供給という課題が同時に進む中、原発の稼働を認める条件をどう定めるかが大きな争点だった。",
+      "ranked_words": [
+        {
+          "word": "原発",
+          "rank": 7,
+          "count": 6452,
+          "lift": 7.597217,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "斎藤やすのり",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29"
+            },
+            {
+              "date": "2012-11-02",
+              "speaker": "福島みずほ",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118115254X00220121102/20"
+            },
+            {
+              "date": "2012-11-01",
+              "speaker": "志位和夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00320121101/6"
+            }
+          ]
+        },
+        {
+          "word": "福島",
+          "rank": 12,
+          "count": 3914,
+          "lift": 7.907414,
+          "source_candidates": [
+            {
+              "date": "2012-06-19",
+              "speaker": "柿澤未途",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00720120619/104"
+            },
+            {
+              "date": "2012-03-05",
+              "speaker": "平野博文",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005270X00120120305/289"
+            },
+            {
+              "date": "2012-03-08",
+              "speaker": "吉野正芳",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00620120308/2"
+            }
+          ]
+        },
+        {
+          "word": "原子力",
+          "rank": 15,
+          "count": 5925,
+          "lift": 3.465527,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "細野豪志",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/3"
+            },
+            {
+              "date": "2012-06-01",
+              "speaker": "細野豪志",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00320120601/2"
+            },
+            {
+              "date": "2012-06-20",
+              "speaker": "加藤修一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/118014006X00820120620/204"
+            }
+          ]
+        },
+        {
+          "word": "稼働",
+          "rank": 22,
+          "count": 2127,
+          "lift": 8.411589,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "斎藤やすのり",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29"
+            },
+            {
+              "date": "2012-10-31",
+              "speaker": "甘利明",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00220121031/16"
+            },
+            {
+              "date": "2012-08-20",
+              "speaker": "風間直樹",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118014281X00620120820/20"
+            }
+          ]
+        },
+        {
+          "word": "事故",
+          "rank": 31,
+          "count": 6855,
+          "lift": 2.32421,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "野田佳彦",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/24"
+            },
+            {
+              "date": "2012-06-08",
+              "speaker": "北澤宏一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00520120608/4"
+            },
+            {
+              "date": "2012-06-19",
+              "speaker": "森本敏",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118013950X00620120619/5"
+            }
+          ]
+        },
+        {
+          "word": "検証",
+          "rank": 32,
+          "count": 2943,
+          "lift": 4.165892,
+          "source_candidates": [
+            {
+              "date": "2012-07-25",
+              "speaker": "坂本哲志",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118004319X01120120725/29"
+            },
+            {
+              "date": "2012-07-25",
+              "speaker": "望月義夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118004339X01120120725/42"
+            },
+            {
+              "date": "2012-03-05",
+              "speaker": "津川祥吾",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118005273X00120120305/509"
+            }
+          ]
+        },
+        {
+          "word": "原発事故",
+          "rank": 55,
+          "count": 1523,
+          "lift": 4.879662,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "斎藤やすのり",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29"
+            },
+            {
+              "date": "2012-01-27",
+              "speaker": "野田佳彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X00220120127/7"
+            },
+            {
+              "date": "2012-06-15",
+              "speaker": "北川イッセイ",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01620120615/46"
+            }
+          ]
+        },
+        {
+          "word": "原子力安全",
+          "rank": 58,
+          "count": 1187,
+          "lift": 6.362971,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "細野豪志",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/3"
+            },
+            {
+              "date": "2012-06-01",
+              "speaker": "細野豪志",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00320120601/2"
+            },
+            {
+              "date": "2012-06-18",
+              "speaker": "生方幸夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118014006X00620120618/167"
+            }
+          ]
+        },
+        {
+          "word": "大飯",
+          "rank": 73,
+          "count": 651,
+          "lift": 12.53086,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "斎藤やすのり",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29"
+            },
+            {
+              "date": "2012-07-09",
+              "speaker": "服部良一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X02620120709/337"
+            },
+            {
+              "date": "2012-11-02",
+              "speaker": "福島みずほ",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/118115254X00220121102/20"
+            }
+          ]
+        },
+        {
+          "word": "規制",
+          "rank": 98,
+          "count": 6128,
+          "lift": 1.63699,
+          "source_candidates": [
+            {
+              "date": "2012-05-29",
+              "speaker": "佐藤茂樹",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/18"
+            },
+            {
+              "date": "2012-06-08",
+              "speaker": "宮野廣",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00520120608/6"
+            },
+            {
+              "date": "2012-06-05",
+              "speaker": "江田康幸",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00420120605/175"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本原子力研究開発機構・原子力規制委員会",
+          "url": "https://atomica.jaea.go.jp/dic/detail/dic_detail_12.html",
+          "kind": "background"
+        },
+        {
+          "label": "原子力委員会・2012年の原子力を巡る情勢",
+          "url": "https://www.aec.go.jp/kaigi/teirei/2012/siryo45/1-7_haifu.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「原発」の代表発言候補（2012-05-29 斎藤やすのり）",
+          "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「福島」の代表発言候補（2012-06-19 柿澤未途）",
+          "url": "https://kokkai.ndl.go.jp/txt/118004858X00720120619/104",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "復興庁が動き出す、暮らしの再建は続く",
+      "body": "2月、前年の復興基本法を受けて復興庁が発足した。被災地の自治体が省庁ごとに手続を進めることの負担を減らし、復興交付金などにより地域全体の再生を支援する仕組みが動き出した。\n\n津波で失われた住宅の再建には、土地利用や高台移転の計画も必要となった。福島県では原発事故の影響による避難が続き、除染や放射性物質を含む廃棄物の処理、住民の帰還に向けた環境整備が課題だった。震災から1年を経ても復興が特徴語3位に残ることは、応急的な支援から長期的な地域再建へと議論が移っていったことを示している。 津波などに備えた防災も、街を再建する上で欠かせない課題だった。",
+      "ranked_words": [
+        {
+          "word": "復興",
+          "rank": 3,
+          "count": 8726,
+          "lift": 7.237596,
+          "source_candidates": [
+            {
+              "date": "2012-03-02",
+              "speaker": "平野達男",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00220120302/2"
+            },
+            {
+              "date": "2012-03-16",
+              "speaker": "平野達男",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/118014858X00220120316/3"
+            },
+            {
+              "date": "2012-11-15",
+              "speaker": "後藤田正純",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/118104127X00220121115/1"
+            }
+          ]
+        },
+        {
+          "word": "被災地",
+          "rank": 11,
+          "count": 3695,
+          "lift": 9.318352,
+          "source_candidates": [
+            {
+              "date": "2012-11-15",
+              "speaker": "後藤田正純",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118104127X00220121115/1"
+            },
+            {
+              "date": "2012-10-23",
+              "speaker": "山花郁夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118004128X00320121023/193"
+            },
+            {
+              "date": "2012-03-02",
+              "speaker": "平野達男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00220120302/2"
+            }
+          ]
+        },
+        {
+          "word": "福島",
+          "rank": 12,
+          "count": 3914,
+          "lift": 7.907414,
+          "source_candidates": [
+            {
+              "date": "2012-06-19",
+              "speaker": "柿澤未途",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00720120619/104"
+            },
+            {
+              "date": "2012-03-05",
+              "speaker": "平野博文",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005270X00120120305/289"
+            },
+            {
+              "date": "2012-03-08",
+              "speaker": "吉野正芳",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00620120308/2"
+            }
+          ]
+        },
+        {
+          "word": "再生",
+          "rank": 13,
+          "count": 5066,
+          "lift": 4.630852,
+          "source_candidates": [
+            {
+              "date": "2012-06-14",
+              "speaker": "川端達夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/118004889X00920120614/2"
+            },
+            {
+              "date": "2012-08-28",
+              "speaker": "川端達夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/118014889X01320120828/10"
+            },
+            {
+              "date": "2012-02-29",
+              "speaker": "石田勝之",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00320120229/5"
+            }
+          ]
+        },
+        {
+          "word": "震災",
+          "rank": 16,
+          "count": 2327,
+          "lift": 9.341281,
+          "source_candidates": [
+            {
+              "date": "2012-02-23",
+              "speaker": "森まさこ",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118015206X00120120223/13"
+            },
+            {
+              "date": "2012-03-15",
+              "speaker": "高橋千鶴子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118004339X00420120315/96"
+            },
+            {
+              "date": "2012-02-27",
+              "speaker": "宇井成一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01620120227/308"
+            }
+          ]
+        },
+        {
+          "word": "防災",
+          "rank": 18,
+          "count": 4264,
+          "lift": 4.159202,
+          "source_candidates": [
+            {
+              "date": "2012-03-13",
+              "speaker": "中川正春",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/118004339X00320120313/6"
+            },
+            {
+              "date": "2012-03-16",
+              "speaker": "中川正春",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/118014339X00420120316/3"
+            },
+            {
+              "date": "2012-04-02",
+              "speaker": "竹谷とし子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118015261X01620120402/365"
+            }
+          ]
+        },
+        {
+          "word": "福島県",
+          "rank": 23,
+          "count": 1977,
+          "lift": 9.438917,
+          "source_candidates": [
+            {
+              "date": "2012-03-07",
+              "speaker": "秋葉賢也",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00520120307/146"
+            },
+            {
+              "date": "2012-01-27",
+              "speaker": "井上義久",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00320120127/3"
+            },
+            {
+              "date": "2012-10-18",
+              "speaker": "森まさこ",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118014103X00120121018/72"
+            }
+          ]
+        },
+        {
+          "word": "被災",
+          "rank": 28,
+          "count": 2512,
+          "lift": 5.387498,
+          "source_candidates": [
+            {
+              "date": "2012-05-28",
+              "speaker": "山本正徳",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118014281X00420120528/7"
+            },
+            {
+              "date": "2012-02-23",
+              "speaker": "森まさこ",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118015206X00120120223/13"
+            },
+            {
+              "date": "2012-10-23",
+              "speaker": "櫻井充",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118004128X00320121023/73"
+            }
+          ]
+        },
+        {
+          "word": "津波",
+          "rank": 29,
+          "count": 1870,
+          "lift": 8.010799,
+          "source_candidates": [
+            {
+              "date": "2012-03-14",
+              "speaker": "羽鳥光彦",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/118004319X00220120314/75"
+            },
+            {
+              "date": "2012-11-09",
+              "speaker": "伴野豊",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118104319X00220121109/11"
+            },
+            {
+              "date": "2012-08-01",
+              "speaker": "小山展弘",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/118005007X01120120801/21"
+            }
+          ]
+        },
+        {
+          "word": "避難",
+          "rank": 42,
+          "count": 3081,
+          "lift": 3.415369,
+          "source_candidates": [
+            {
+              "date": "2012-03-06",
+              "speaker": "塩川鉄也",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118004601X00520120306/298"
+            },
+            {
+              "date": "2012-03-07",
+              "speaker": "秋葉賢也",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118004858X00520120307/146"
+            },
+            {
+              "date": "2012-03-23",
+              "speaker": "秋野公造",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118014339X00520120323/77"
+            }
+          ]
+        },
+        {
+          "word": "除染",
+          "rank": 49,
+          "count": 1789,
+          "lift": 4.980295,
+          "source_candidates": [
+            {
+              "date": "2012-01-27",
+              "speaker": "野田佳彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X00220120127/7"
+            },
+            {
+              "date": "2012-02-27",
+              "speaker": "永田研二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01620120227/312"
+            },
+            {
+              "date": "2012-03-16",
+              "speaker": "江田康幸",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118004006X00220120316/34"
+            }
+          ]
+        },
+        {
+          "word": "交付金",
+          "rank": 85,
+          "count": 2611,
+          "lift": 2.446766,
+          "source_candidates": [
+            {
+              "date": "2012-03-21",
+              "speaker": "金子原二郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X00720120321/12"
+            },
+            {
+              "date": "2012-03-27",
+              "speaker": "平将明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118005007X00420120327/65"
+            },
+            {
+              "date": "2012-02-24",
+              "speaker": "重松博之",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118014103X00120120224/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "仙台市震災記録・復興特区と復興交付金",
+          "url": "https://dwasteinfo.nies.go.jp/archive/past_doc/201103sendai/20110311_quake_sendai17_Chapter14-s.pdf#page=21",
+          "kind": "background"
+        },
+        {
+          "label": "復興庁・復興の取組の経緯",
+          "url": "https://www.reconstruction.go.jp/files/user/topics/120214_sankoshiryo2_ver4.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「復興」の代表発言候補（2012-03-02 平野達男）",
+          "url": "https://kokkai.ndl.go.jp/txt/118004858X00220120302/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「被災地」の代表発言候補（2012-11-15 後藤田正純）",
+          "url": "https://kokkai.ndl.go.jp/txt/118104127X00220121115/1",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "保育と認定こども園、働きながら育てる環境",
+      "body": "都市部では保育所の不足、一方で人口が減る地方では施設維持の難しさが問題だった。幼稚園と保育所は制度や所管が異なり、親の働き方や子どもの年齢によって利用条件も変わる。\n\n8月に子ども・子育て支援関連3法が成立した。認定こども園、幼稚園、保育所に共通する給付を整備し、小規模な事業所による保育なども支援する仕組みが整えられた。2015年度から本格的に導入される新制度へとつながった。子どもの数だけでなく、家族が安心して働き続けられる環境も社会保障の課題となった。",
+      "ranked_words": [
+        {
+          "word": "保育",
+          "rank": 19,
+          "count": 2710,
+          "lift": 6.833231,
+          "source_candidates": [
+            {
+              "date": "2012-07-11",
+              "speaker": "小宮山洋子",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/2"
+            },
+            {
+              "date": "2012-05-10",
+              "speaker": "小宮山洋子",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01920120510/16"
+            },
+            {
+              "date": "2012-06-12",
+              "speaker": "林文子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/118004402X00120120612/127"
+            }
+          ]
+        },
+        {
+          "word": "子ども",
+          "rank": 30,
+          "count": 6668,
+          "lift": 2.383991,
+          "source_candidates": [
+            {
+              "date": "2012-07-11",
+              "speaker": "小宮山洋子",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/2"
+            },
+            {
+              "date": "2012-08-06",
+              "speaker": "菅家功",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/3"
+            },
+            {
+              "date": "2012-05-10",
+              "speaker": "小宮山洋子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01920120510/3"
+            }
+          ]
+        },
+        {
+          "word": "こども園",
+          "rank": 35,
+          "count": 1071,
+          "lift": 19.535487,
+          "source_candidates": [
+            {
+              "date": "2012-05-10",
+              "speaker": "小宮山洋子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01920120510/16"
+            },
+            {
+              "date": "2012-05-16",
+              "speaker": "小宮山洋子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00220120516/2"
+            },
+            {
+              "date": "2012-05-28",
+              "speaker": "小宮山洋子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00920120528/44"
+            }
+          ]
+        },
+        {
+          "word": "子育て",
+          "rank": 47,
+          "count": 3034,
+          "lift": 3.232855,
+          "source_candidates": [
+            {
+              "date": "2012-07-11",
+              "speaker": "小宮山洋子",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/2"
+            },
+            {
+              "date": "2012-05-10",
+              "speaker": "小宮山洋子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01920120510/3"
+            },
+            {
+              "date": "2012-08-06",
+              "speaker": "菅家功",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/3"
+            }
+          ]
+        },
+        {
+          "word": "幼稚園",
+          "rank": 78,
+          "count": 1273,
+          "lift": 4.448788,
+          "source_candidates": [
+            {
+              "date": "2012-06-12",
+              "speaker": "林文子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/118004402X00120120612/127"
+            },
+            {
+              "date": "2012-07-18",
+              "speaker": "藤谷光信",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118014401X00320120718/89"
+            },
+            {
+              "date": "2012-07-11",
+              "speaker": "寺田典城",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/34"
+            }
+          ]
+        },
+        {
+          "word": "認定こども園",
+          "rank": 93,
+          "count": 816,
+          "lift": 6.116365,
+          "source_candidates": [
+            {
+              "date": "2012-08-06",
+              "speaker": "吉田正幸",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/5"
+            },
+            {
+              "date": "2012-07-18",
+              "speaker": "藤谷光信",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/118014401X00320120718/89"
+            },
+            {
+              "date": "2012-07-11",
+              "speaker": "小宮山洋子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/36"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "こども家庭庁・子ども・子育て支援制度の概要",
+          "url": "https://www.cfa.go.jp/policies/kokoseido/outline",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・関連3法の趣旨と主なポイント",
+          "url": "https://www.mhlw.go.jp/file/05-Shingikai-12201000-Shakaiengokyokushougaihokenfukushibu-Kikakuka/0000036483.pdf#page=40",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「保育」の代表発言候補（2012-07-11 小宮山洋子）",
+          "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「子ども」の代表発言候補（2012-08-06 菅家功）",
+          "url": "https://kokkai.ndl.go.jp/txt/118014402X00120120806/3",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "尖閣諸島、領土問題と外交関係",
+      "body": "9月、日本政府が尖閣諸島の三島を民間所有者から取得し、国有財産とした。これを受けて中国政府は独自の領有権主張に基づく措置や抗議を強めた。日中関係の悪化は、安全保障に加え経済活動や人的交流への影響も懸念された。\n\n国会では領土・領海を管理するための行政の対応と、外交交渉による緊張緩和が課題となった。前年から続く震災対応と並行して、沖縄の基地負担を含む外交・安全保障問題にも対処する必要があった。",
+      "ranked_words": [
+        {
+          "word": "沖縄",
+          "rank": 24,
+          "count": 4596,
+          "lift": 3.285217,
+          "source_candidates": [
+            {
+              "date": "2012-03-14",
+              "speaker": "川端達夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118003895X00420120314/2"
+            },
+            {
+              "date": "2012-03-23",
+              "speaker": "川端達夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/118013895X00420120323/2"
+            },
+            {
+              "date": "2012-03-16",
+              "speaker": "川端達夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118013895X00220120316/3"
+            }
+          ]
+        },
+        {
+          "word": "尖閣",
+          "rank": 57,
+          "count": 1251,
+          "lift": 6.083933,
+          "source_candidates": [
+            {
+              "date": "2012-06-11",
+              "speaker": "中山義隆",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/118004127X00520120611/6"
+            },
+            {
+              "date": "2012-08-03",
+              "speaker": "向山好一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/118004319X01320120803/49"
+            },
+            {
+              "date": "2012-08-23",
+              "speaker": "東順治",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X02820120823/192"
+            }
+          ]
+        },
+        {
+          "word": "諸島",
+          "rank": 90,
+          "count": 915,
+          "lift": 5.505551,
+          "source_candidates": [
+            {
+              "date": "2012-06-11",
+              "speaker": "中山義隆",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/118004127X00520120611/6"
+            },
+            {
+              "date": "2012-11-01",
+              "speaker": "野田佳彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00320121101/7"
+            },
+            {
+              "date": "2012-08-29",
+              "speaker": "鶴保庸介",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X02520120829/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書2013年版（日中関係）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2013/html/chapter2/chapter2_01_02.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「沖縄」の代表発言候補（2012-03-14 川端達夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/118003895X00420120314/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「尖閣」の代表発言候補（2012-06-11 中山義隆）",
+          "url": "https://kokkai.ndl.go.jp/txt/118004127X00520120611/6",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "政策の継続と、再びの政権交代",
+      "body": "社会保障と税の一体改革を進める過程で民主党内には対立が生じ、離党による新党結成も起きた。デフレが続く中、景気の立て直しや国の債務をどう管理するかについても与野党間で意見が分かれた。\n\n11月に衆議院が解散され、12月の総選挙で自民党が大勝した。26日に安倍晋三が首相に指名され、再び政権交代が起きた。消費税引上げや震災復興のように政権が変わっても取り組まなければならない課題が残る中、翌年には経済の成長戦略が国会の新たな焦点となった。",
+      "ranked_words": [
+        {
+          "word": "政権",
+          "rank": 8,
+          "count": 6616,
+          "lift": 5.482772,
+          "source_candidates": [
+            {
+              "date": "2012-10-31",
+              "speaker": "甘利明",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00220121031/16"
+            },
+            {
+              "date": "2012-11-01",
+              "speaker": "井上義久",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00320121101/3"
+            },
+            {
+              "date": "2012-08-29",
+              "speaker": "川口順子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X02520120829/82"
+            }
+          ]
+        },
+        {
+          "word": "デフレ",
+          "rank": 17,
+          "count": 2586,
+          "lift": 7.822594,
+          "source_candidates": [
+            {
+              "date": "2012-03-02",
+              "speaker": "菊池英博",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/126"
+            },
+            {
+              "date": "2012-02-22",
+              "speaker": "藤井聡",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00220120222/3"
+            },
+            {
+              "date": "2012-07-26",
+              "speaker": "菊池英博",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/118014401X00820120726/173"
+            }
+          ]
+        },
+        {
+          "word": "戦略",
+          "rank": 26,
+          "count": 3823,
+          "lift": 3.798281,
+          "source_candidates": [
+            {
+              "date": "2012-02-29",
+              "speaker": "石田勝之",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00320120229/5"
+            },
+            {
+              "date": "2012-10-31",
+              "speaker": "野田佳彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/118105254X00220121031/20"
+            },
+            {
+              "date": "2012-03-15",
+              "speaker": "古川元久",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/118014889X00120120315/13"
+            }
+          ]
+        },
+        {
+          "word": "交代",
+          "rank": 34,
+          "count": 1665,
+          "lift": 8.18718,
+          "source_candidates": [
+            {
+              "date": "2012-05-08",
+              "speaker": "長妻昭",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01820120508/7"
+            },
+            {
+              "date": "2012-02-23",
+              "speaker": "岸本周平",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01520120223/26"
+            },
+            {
+              "date": "2012-05-21",
+              "speaker": "鴨下一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00420120521/108"
+            }
+          ]
+        },
+        {
+          "word": "政権交代",
+          "rank": 40,
+          "count": 1447,
+          "lift": 8.593599,
+          "source_candidates": [
+            {
+              "date": "2012-05-08",
+              "speaker": "長妻昭",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X01820120508/7"
+            },
+            {
+              "date": "2012-02-23",
+              "speaker": "岸本周平",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118005261X01520120223/26"
+            },
+            {
+              "date": "2012-05-21",
+              "speaker": "鴨下一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/118004401X00420120521/108"
+            }
+          ]
+        },
+        {
+          "word": "成長",
+          "rank": 41,
+          "count": 4447,
+          "lift": 2.678862,
+          "source_candidates": [
+            {
+              "date": "2012-02-29",
+              "speaker": "石田勝之",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00320120229/5"
+            },
+            {
+              "date": "2012-02-22",
+              "speaker": "藤井聡",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/118014323X00220120222/3"
+            },
+            {
+              "date": "2012-03-02",
+              "speaker": "村岡富美雄",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/6"
+            }
+          ]
+        },
+        {
+          "word": "新党",
+          "rank": 86,
+          "count": 926,
+          "lift": 5.977675,
+          "source_candidates": [
+            {
+              "date": "2012-03-30",
+              "speaker": "自見庄三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/118015261X01520120330/62"
+            },
+            {
+              "date": "2012-01-24",
+              "speaker": "小平忠正",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118004024X00120120124/15"
+            },
+            {
+              "date": "2012-01-27",
+              "speaker": "内山晃",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X00320120127/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・平成24年衆議院の動き",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/ugoki/h24ugoki.pdf/%24File/h24ugoki.pdf#page=110",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・国会内勢力の推移",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_8689381_po_076103.pdf?alternativeNo=&contentNo=1#page=23",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「政権」の代表発言候補（2012-10-31 甘利明）",
+          "url": "https://kokkai.ndl.go.jp/txt/118105254X00220121031/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「デフレ」の代表発言候補（2012-03-02 菊池英博）",
+          "url": "https://kokkai.ndl.go.jp/txt/118005262X00120120302/126",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "消費税増税",
+      "rank": 21,
+      "count": 1576,
+      "lift": 15.960271,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "安住",
+      "rank": 27,
+      "count": 1122,
+      "lift": 31.056569,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "削減",
+      "rank": 33,
+      "count": 4154,
+      "lift": 3.03993,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "東京電力",
+      "rank": 36,
+      "count": 1581,
+      "lift": 8.534471,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "最低保障",
+      "rank": 37,
+      "count": 1126,
+      "lift": 16.68234,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小宮山",
+      "rank": 38,
+      "count": 1044,
+      "lift": 20.048573,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "岡田",
+      "rank": 39,
+      "count": 1567,
+      "lift": 8.414423,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "被災者",
+      "rank": 43,
+      "count": 1988,
+      "lift": 5.169464,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国債",
+      "rank": 46,
+      "count": 3426,
+      "lift": 2.968027,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世代",
+      "rank": 48,
+      "count": 2141,
+      "lift": 4.1404,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "東日本大震災",
+      "rank": 50,
+      "count": 3421,
+      "lift": 2.783725,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "細野",
+      "rank": 51,
+      "count": 896,
+      "lift": 13.962981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "給付",
+      "rank": 52,
+      "count": 3366,
+      "lift": 2.744913,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税収",
+      "rank": 53,
+      "count": 2173,
+      "lift": 3.792889,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 54,
+      "count": 3639,
+      "lift": 2.578769,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "交付国債",
+      "rank": 56,
+      "count": 703,
+      "lift": 17.978331,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平野",
+      "rank": 59,
+      "count": 910,
+      "lift": 9.437484,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大震災",
+      "rank": 60,
+      "count": 1087,
+      "lift": 6.828004,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "脱却",
+      "rank": 62,
+      "count": 1170,
+      "lift": 5.876592,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "エネルギー",
+      "rank": 63,
+      "count": 3823,
+      "lift": 2.194413,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特例公債",
+      "rank": 65,
+      "count": 1120,
+      "lift": 5.735052,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "東電",
+      "rank": 66,
+      "count": 1098,
+      "lift": 5.837525,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "枝野",
+      "rank": 67,
+      "count": 914,
+      "lift": 7.516267,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "最低保障年金",
+      "rank": 68,
+      "count": 783,
+      "lift": 9.624265,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "玄葉",
+      "rank": 69,
+      "count": 728,
+      "lift": 10.93219,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "瓦礫",
+      "rank": 70,
+      "count": 998,
+      "lift": 6.284474,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会保障制度",
+      "rank": 72,
+      "count": 1368,
+      "lift": 4.276134,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特例",
+      "rank": 74,
+      "count": 2709,
+      "lift": 2.513458,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金制度",
+      "rank": 75,
+      "count": 1518,
+      "lift": 3.789497,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "制度改革",
+      "rank": 76,
+      "count": 1274,
+      "lift": 4.464919,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "発射",
+      "rank": 77,
+      "count": 935,
+      "lift": 6.483459,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "苛め",
+      "rank": 79,
+      "count": 1083,
+      "lift": 5.323061,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "復旧",
+      "rank": 80,
+      "count": 3056,
+      "lift": 2.325909,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本再生",
+      "rank": 81,
+      "count": 565,
+      "lift": 15.8408,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険料",
+      "rank": 83,
+      "count": 2377,
+      "lift": 2.639972,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事故調",
+      "rank": 84,
+      "count": 695,
+      "lift": 9.468269,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ファンド",
+      "rank": 87,
+      "count": 1006,
+      "lift": 5.316005,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "浅川",
+      "rank": 88,
+      "count": 485,
+      "lift": 17.561877,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与野党",
+      "rank": 89,
+      "count": 1308,
+      "lift": 3.803345,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "竹島",
+      "rank": 91,
+      "count": 765,
+      "lift": 6.941916,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "問責",
+      "rank": 92,
+      "count": 516,
+      "lift": 13.43313,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放射性物質",
+      "rank": 94,
+      "count": 767,
+      "lift": 6.648506,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "復旧復興",
+      "rank": 97,
+      "count": 1079,
+      "lift": 4.186225,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "一元化",
+      "rank": 99,
+      "count": 1167,
+      "lift": 3.857282,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "仮設",
+      "rank": 100,
+      "count": 834,
+      "lift": 5.354031,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 55,
+    "remaining": 45
+  }
+}

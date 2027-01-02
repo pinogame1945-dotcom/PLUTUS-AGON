@@ -1,0 +1,1639 @@
+{
+  "year": 1948,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "占領下の政治と経済安定",
+  "summary": "請願が1位。復興金融による増産とインフレ、相次ぐ政権交代、公務員・刑事司法・公共企業体の制度改革を追う。",
+  "period": {
+    "from": "1948-01-01",
+    "until": "1948-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "国民の要求が集まる請願と陳情",
+      "body": "特徴語1位の請願は9,579回現れる。1948年11月30日の衆議院本会議では、多数の請願が日程に並び、1発言記録の中で397回もこの語が登場する。議員の紹介で提出される請願や、陳情を通じて、地域や団体の要望が国会へ届けられた。ランキングの突出には、こうした大量の案件を審議する国会の運営も反映されている。\n\n戦後の議会に寄せられる要求は、食料、物資、交通、生活の改善など、復興を進めるうえで切実な問題に及んだ。2月6日、衆議院本会議では請願の処理をめぐる議論も行われている。",
+      "ranked_words": [
+        {
+          "word": "請願",
+          "rank": 1,
+          "count": 9579,
+          "lift": 12.872815,
+          "source_candidates": [
+            {
+              "date": "1948-11-30",
+              "speaker": "松岡駒吉",
+              "count": 397,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X02519481130/159"
+            },
+            {
+              "date": "1948-06-29",
+              "speaker": "土井直作",
+              "count": 114,
+              "url": "https://kokkai.ndl.go.jp/txt/100204810X02319480629/3"
+            },
+            {
+              "date": "1948-06-30",
+              "speaker": "笹口晃",
+              "count": 76,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X07419480630/123"
+            }
+          ]
+        },
+        {
+          "word": "議会",
+          "rank": 44,
+          "count": 3815,
+          "lift": 3.349148
+        },
+        {
+          "word": "紹介",
+          "rank": 50,
+          "count": 3458,
+          "lift": 3.384324
+        },
+        {
+          "word": "陳情",
+          "rank": 56,
+          "count": 2377,
+          "lift": 4.529325
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・国会への請願",
+          "url": "https://ndlsearch.ndl.go.jp/rnavi/politics/post_1115",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院本会議・請願日程（11月30日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100305254X02519481130&spkNum=159",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院本会議（2月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100215254X01219480206&spkNum=7",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "請願": "請願",
+        "紹介": "紹介",
+        "陳情": "陳情",
+        "議会": "議会"
+      }
+    },
+    {
+      "title": "復興金融が生産を支える一方、インフレを招く",
+      "body": "終戦後の企業には、工場を動かすための設備・原料・運転資金が不足していた。政府は復興金融金庫（復金）を通じて、石炭など基幹産業の増産に必要な資金を供給した。商工省の産業政策とも連動した。民間金融では賄いにくい産業を特別な金庫で支えることにより、資材を確保し生産設備を動かして、復興を急いだ。\n\nしかし、復金債の多くを日本銀行が引き受ける仕組みは通貨供給を増やす要因となった。商品の供給不足が続くところへ資金が流れ込み、インフレが深刻化した。大蔵省にとっては、復興のための支出を続けながら、物価をどう抑えるかが課題だった。予算や追加予算の審議では復興への配分と財政規律がせめぎ合い、年末に占領当局から経済安定九原則が示され、翌年の緊縮政策につながった。",
+      "ranked_words": [
+        {
+          "word": "大藏",
+          "rank": 2,
+          "count": 8378,
+          "lift": 5.266209,
+          "source_candidates": [
+            {
+              "date": "1948-06-09",
+              "speaker": "高瀬荘太郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X04619480609/9"
+            },
+            {
+              "date": "1948-12-09",
+              "speaker": "中崎敏",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100405254X00719481209/7"
+            },
+            {
+              "date": "1948-06-07",
+              "speaker": "井出一太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X05719480607/11"
+            }
+          ]
+        },
+        {
+          "word": "資材",
+          "rank": 4,
+          "count": 4143,
+          "lift": 9.836307,
+          "source_candidates": [
+            {
+              "date": "1948-01-30",
+              "speaker": "藤田巖",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100214562X00119480130/19"
+            },
+            {
+              "date": "1948-04-16",
+              "speaker": "水谷長三郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100214099X00119480416/34"
+            },
+            {
+              "date": "1948-03-20",
+              "speaker": "内藤亮一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/100204398X01519480320/14"
+            }
+          ]
+        },
+        {
+          "word": "復金",
+          "rank": 14,
+          "count": 2610,
+          "lift": 12.358565,
+          "source_candidates": [
+            {
+              "date": "1948-02-06",
+              "speaker": "中西功",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X01219480206/7"
+            },
+            {
+              "date": "1948-02-20",
+              "speaker": "湊守篤",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/100214365X00819480220/5"
+            },
+            {
+              "date": "1948-06-17",
+              "speaker": "土屋清",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100215261X03219480617/34"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 17,
+          "count": 7062,
+          "lift": 3.037704,
+          "source_candidates": [
+            {
+              "date": "1948-06-18",
+              "speaker": "永野順三",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/100214365X03819480618/9"
+            },
+            {
+              "date": "1948-06-18",
+              "speaker": "高野清八郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/100215261X03319480618/11"
+            },
+            {
+              "date": "1948-06-17",
+              "speaker": "川北禎一",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/100205261X03519480617/115"
+            }
+          ]
+        },
+        {
+          "word": "終戦",
+          "rank": 20,
+          "count": 2770,
+          "lift": 7.29592
+        },
+        {
+          "word": "金庫",
+          "rank": 28,
+          "count": 1708,
+          "lift": 12.871136,
+          "source_candidates": [
+            {
+              "date": "1948-06-19",
+              "speaker": "小原鉄五郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/100205262X00219480619/69"
+            },
+            {
+              "date": "1948-04-06",
+              "speaker": "塚田十一郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X04019480406/5"
+            },
+            {
+              "date": "1948-09-03",
+              "speaker": "湊守篤",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100205052X05619480903/725"
+            }
+          ]
+        },
+        {
+          "word": "復興",
+          "rank": 29,
+          "count": 4538,
+          "lift": 3.473707
+        },
+        {
+          "word": "増産",
+          "rank": 31,
+          "count": 2459,
+          "lift": 6.48118,
+          "source_candidates": [
+            {
+              "date": "1948-05-06",
+              "speaker": "中嶋勝一",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X04519480506/22"
+            },
+            {
+              "date": "1948-06-26",
+              "speaker": "守田道輔",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X07119480626/29"
+            },
+            {
+              "date": "1948-05-25",
+              "speaker": "坪井亀藏",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100204988X00819480525/18"
+            }
+          ]
+        },
+        {
+          "word": "追加予算",
+          "rank": 34,
+          "count": 1675,
+          "lift": 11.623523,
+          "source_candidates": [
+            {
+              "date": "1948-06-11",
+              "speaker": "芦田均",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X04819480611/8"
+            },
+            {
+              "date": "1948-12-09",
+              "speaker": "中山伊知郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100415261X00419481209/41"
+            },
+            {
+              "date": "1948-06-09",
+              "speaker": "本間俊一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X05919480609/25"
+            }
+          ]
+        },
+        {
+          "word": "インフレ",
+          "rank": 35,
+          "count": 2736,
+          "lift": 5.342742,
+          "source_candidates": [
+            {
+              "date": "1948-02-03",
+              "speaker": "中西功",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X01019480203/27"
+            },
+            {
+              "date": "1948-06-17",
+              "speaker": "大内兵衛",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100215261X03219480617/2"
+            },
+            {
+              "date": "1948-01-23",
+              "speaker": "鈴木茂三郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X00519480123/5"
+            }
+          ]
+        },
+        {
+          "word": "生産",
+          "rank": 40,
+          "count": 7701,
+          "lift": 2.23275,
+          "source_candidates": [
+            {
+              "date": "1948-03-22",
+              "speaker": "淺沼稻次郎",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X02819480322/19"
+            },
+            {
+              "date": "1948-03-27",
+              "speaker": "鈴木義男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100215289X00219480327/2"
+            },
+            {
+              "date": "1948-01-26",
+              "speaker": "木村禧八郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X00719480126/14"
+            }
+          ]
+        },
+        {
+          "word": "予算",
+          "rank": 47,
+          "count": 20515,
+          "lift": 1.533931
+        },
+        {
+          "word": "復興金融",
+          "rank": 48,
+          "count": 1191,
+          "lift": 15.218082,
+          "source_candidates": [
+            {
+              "date": "1948-04-06",
+              "speaker": "塚田十一郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X04019480406/5"
+            },
+            {
+              "date": "1948-06-04",
+              "speaker": "永野正二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100204562X01719480604/3"
+            },
+            {
+              "date": "1948-06-19",
+              "speaker": "小原鉄五郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100205262X00219480619/69"
+            }
+          ]
+        },
+        {
+          "word": "商工省",
+          "rank": 52,
+          "count": 1757,
+          "lift": 6.949892
+        },
+        {
+          "word": "石炭",
+          "rank": 82,
+          "count": 3925,
+          "lift": 2.588777
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・占領期の経済政策",
+          "url": "https://www.mof.go.jp/pri/publication/research_paper_staff_report/staff25.pdf#page=22",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・ドッジ・ライン",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s24_1949_03.html",
+          "kind": "background"
+        },
+        {
+          "label": "アジア歴史資料センター・戦時と戦後の統治機構年表",
+          "url": "https://jacar.go.jp/exhibition/glossary/tochikiko-henten/table/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「大藏」の代表発言候補（1948-06-09 高瀬荘太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/100215254X04619480609/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「資材」の代表発言候補（1948-01-30 藤田巖）",
+          "url": "https://kokkai.ndl.go.jp/txt/100214562X00119480130/19",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "終戦": "終戦",
+        "復興金融": "復興金融",
+        "復金": "復金",
+        "石炭": "石炭",
+        "増産": "増産",
+        "商工省": "商工省",
+        "金庫": "金庫",
+        "資材": "資材",
+        "生産": "生産",
+        "インフレ": "インフレ",
+        "大藏": "大蔵",
+        "復興": "復興",
+        "物価": "物価",
+        "予算": "予算",
+        "追加予算": "追加予算"
+      }
+    },
+    {
+      "title": "手袋一つにも割当てが必要だった",
+      "body": "当時は食糧や衣類、石炭などの物資が不足しており、政府による統制が続いた。農民から米などの供出を受け、都市住民へ配給するが、十分に行き渡らなければやみ市場に頼らざるを得ない。工場や官公庁にも原料・製品が自由に届くとは限らなかった。\n\n5月22日の会議録では、作業用の手袋について250万双の要求に対し、79万5千双の割当てだったと説明されている。必要量の3分の1にも届かない水準であり、割り当てという語が23位に入るほど、行政による振り分けが生活と仕事を左右していた。商工行政の仕事には、生産計画を立てることと、少ない物資を届けることの両方が含まれていた。",
+      "ranked_words": [
+        {
+          "word": "配給",
+          "rank": 3,
+          "count": 4854,
+          "lift": 7.620204,
+          "source_candidates": [
+            {
+              "date": "1948-11-22",
+              "speaker": "吉次利二",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/100303830X00919481122/42"
+            },
+            {
+              "date": "1948-06-23",
+              "speaker": "井上菅次",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100214988X01419480623/29"
+            },
+            {
+              "date": "1948-11-30",
+              "speaker": "井上良次",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100304988X01219481130/12"
+            }
+          ]
+        },
+        {
+          "word": "物資",
+          "rank": 5,
+          "count": 4672,
+          "lift": 7.034476,
+          "source_candidates": [
+            {
+              "date": "1948-04-27",
+              "speaker": "水谷長三郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100204365X01919480427/6"
+            },
+            {
+              "date": "1948-04-28",
+              "speaker": "塚田十一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100204365X02019480428/49"
+            },
+            {
+              "date": "1948-03-04",
+              "speaker": "木村武",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100204562X00719480304/2"
+            }
+          ]
+        },
+        {
+          "word": "統制",
+          "rank": 7,
+          "count": 4338,
+          "lift": 6.828651,
+          "source_candidates": [
+            {
+              "date": "1948-02-03",
+              "speaker": "三好始",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X01019480203/12"
+            },
+            {
+              "date": "1948-06-11",
+              "speaker": "綱島正興",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X06119480611/7"
+            },
+            {
+              "date": "1948-05-31",
+              "speaker": "河合義一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100204103X00919480531/9"
+            }
+          ]
+        },
+        {
+          "word": "商工",
+          "rank": 12,
+          "count": 3308,
+          "lift": 8.154824
+        },
+        {
+          "word": "割り当て",
+          "rank": 23,
+          "count": 2860,
+          "lift": 6.002065,
+          "source_candidates": [
+            {
+              "date": "1948-06-23",
+              "speaker": "成田勝四郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100204103X01919480623/2"
+            },
+            {
+              "date": "1948-06-08",
+              "speaker": "成田勝四郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100205069X00919480608/47"
+            },
+            {
+              "date": "1948-05-22",
+              "speaker": "重富卓",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X04819480522/15"
+            }
+          ]
+        },
+        {
+          "word": "供出",
+          "rank": 24,
+          "count": 2703,
+          "lift": 6.437238,
+          "source_candidates": [
+            {
+              "date": "1948-12-22",
+              "speaker": "的場金右衞門",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100405254X02019481222/92"
+            },
+            {
+              "date": "1948-05-22",
+              "speaker": "重富卓",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X04819480522/15"
+            },
+            {
+              "date": "1948-07-05",
+              "speaker": "楠見義男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X06019480705/80"
+            }
+          ]
+        },
+        {
+          "word": "食糧",
+          "rank": 26,
+          "count": 4726,
+          "lift": 3.497249,
+          "source_candidates": [
+            {
+              "date": "1948-06-26",
+              "speaker": "守田道輔",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X07119480626/29"
+            },
+            {
+              "date": "1948-06-15",
+              "speaker": "片柳眞吉",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100204988X01819480615/4"
+            },
+            {
+              "date": "1948-05-27",
+              "speaker": "森幸太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X05119480527/5"
+            }
+          ]
+        },
+        {
+          "word": "やみ",
+          "rank": 51,
+          "count": 1559,
+          "lift": 8.614132,
+          "source_candidates": [
+            {
+              "date": "1948-06-14",
+              "speaker": "廣瀬理一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100204366X00119480614/17"
+            },
+            {
+              "date": "1948-06-26",
+              "speaker": "松本一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/100204103X02219480626/62"
+            },
+            {
+              "date": "1948-01-28",
+              "speaker": "北二郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X00919480128/6"
+            }
+          ]
+        },
+        {
+          "word": "農民",
+          "rank": 72,
+          "count": 3183,
+          "lift": 3.169292,
+          "source_candidates": [
+            {
+              "date": "1948-03-29",
+              "speaker": "加藤吉太夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X03419480329/14"
+            },
+            {
+              "date": "1948-06-16",
+              "speaker": "安井七次",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100204366X00219480616/70"
+            },
+            {
+              "date": "1948-11-17",
+              "speaker": "成瀬喜五郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100304988X00519481117/85"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院本会議・物資の割当てに関する説明（5月22日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100205254X04819480522&spkNum=15",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「請願」の代表発言候補（1948-11-30 松岡駒吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/100305254X02519481130/159",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「配給」の代表発言候補（1948-11-22 吉次利二）",
+          "url": "https://kokkai.ndl.go.jp/txt/100303830X00919481122/42",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "食糧": "食糧",
+        "物資": "物資",
+        "統制": "統制",
+        "農民": "農民",
+        "供出": "供出",
+        "配給": "配給",
+        "やみ": "やみ",
+        "割り当て": "割り当て",
+        "商工": "商工"
+      }
+    },
+    {
+      "title": "片山・芦田・吉田、政権交代と公務員制度",
+      "body": "1948年は連立の片山内閣が総辞職し、3月に芦田内閣が発足した。昭和電工をめぐる汚職事件を受けて芦田内閣も退陣し、10月には吉田茂が首相に就任した。12月に衆議院が解散され、翌年1月の総選挙を迎える。短期間に三つの内閣を経験したことが、首相経験者の名前がランキングに並ぶ背景にある。\n\nもう一つの焦点は、旧来の官吏制度から国家公務員法の下で働く公務員制度への移行だった。7月の占領当局の方針を受けて公務員の争議権が制約され、年末の公務員法改正では人事院を中心とする人事・俸給の仕組みが整えられた。職員の労働条件を守る仕組みと行政の継続性をどう両立するかは、翌年以降にも続く争点となった。",
+      "ranked_words": [
+        {
+          "word": "芦田",
+          "rank": 8,
+          "count": 1931,
+          "lift": 34.9449,
+          "source_candidates": [
+            {
+              "date": "1948-06-09",
+              "speaker": "植原悦二郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X05919480609/3"
+            },
+            {
+              "date": "1948-03-24",
+              "speaker": "古島義英",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X03019480324/3"
+            },
+            {
+              "date": "1948-03-23",
+              "speaker": "小林英三",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X02119480323/20"
+            }
+          ]
+        },
+        {
+          "word": "官吏",
+          "rank": 9,
+          "count": 2807,
+          "lift": 12.23824,
+          "source_candidates": [
+            {
+              "date": "1948-11-18",
+              "speaker": "平野義太郎",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/100304549X00219481118/16"
+            },
+            {
+              "date": "1948-03-30",
+              "speaker": "成田知巳",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100205254X03519480330/7"
+            },
+            {
+              "date": "1948-05-05",
+              "speaker": "岡咲恕一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X02119480505/2"
+            }
+          ]
+        },
+        {
+          "word": "公務員法",
+          "rank": 27,
+          "count": 1582,
+          "lift": 16.474527,
+          "source_candidates": [
+            {
+              "date": "1948-11-15",
+              "speaker": "板野勝次",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/100315254X01119481115/40"
+            },
+            {
+              "date": "1948-11-12",
+              "speaker": "野本品吉",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X01019481112/4"
+            },
+            {
+              "date": "1948-11-26",
+              "speaker": "木下源吾",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100314548X00419481126/46"
+            }
+          ]
+        },
+        {
+          "word": "国家公務員法",
+          "rank": 43,
+          "count": 1776,
+          "lift": 8.67223,
+          "source_candidates": [
+            {
+              "date": "1948-11-17",
+              "speaker": "佐藤安政",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100304549X00119481117/18"
+            },
+            {
+              "date": "1948-11-22",
+              "speaker": "佐藤安政",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100314548X00319481122/2"
+            },
+            {
+              "date": "1948-02-04",
+              "speaker": "大池眞",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100204024X01119480204/9"
+            }
+          ]
+        },
+        {
+          "word": "吉田",
+          "rank": 57,
+          "count": 2378,
+          "lift": 4.462789,
+          "source_candidates": [
+            {
+              "date": "1948-11-09",
+              "speaker": "吉川兼光",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X00719481109/18"
+            },
+            {
+              "date": "1948-12-23",
+              "speaker": "吉川兼光",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100405254X02119481223/17"
+            },
+            {
+              "date": "1948-11-10",
+              "speaker": "中原健次",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X00819481110/31"
+            }
+          ]
+        },
+        {
+          "word": "解散",
+          "rank": 58,
+          "count": 2186,
+          "lift": 4.850498,
+          "source_candidates": [
+            {
+              "date": "1948-11-16",
+              "speaker": "尾崎行雄",
+              "count": 88,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X01319481116/79"
+            },
+            {
+              "date": "1948-11-30",
+              "speaker": "兼子一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100315206X01119481130/23"
+            },
+            {
+              "date": "1948-12-08",
+              "speaker": "原彪之助",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100405254X00619481208/9"
+            }
+          ]
+        },
+        {
+          "word": "俸給",
+          "rank": 65,
+          "count": 1609,
+          "lift": 6.842776
+        },
+        {
+          "word": "片山",
+          "rank": 92,
+          "count": 1159,
+          "lift": 8.318387
+        },
+        {
+          "word": "公務員",
+          "rank": 100,
+          "count": 4274,
+          "lift": 2.293669,
+          "source_candidates": [
+            {
+              "date": "1948-11-22",
+              "speaker": "宮内勇",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100314548X00319481122/50"
+            },
+            {
+              "date": "1948-11-12",
+              "speaker": "野本品吉",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100305254X01019481112/4"
+            },
+            {
+              "date": "1948-11-18",
+              "speaker": "末弘嚴太郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/100304549X00219481118/13"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・昭和23年の政治",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s23_1948_02.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院本会議・政令201号と公務員（11月11日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100315254X00919481111",
+          "kind": "related_record"
+        },
+        {
+          "label": "アジア歴史資料センター・戦時と戦後の統治機構年表",
+          "url": "https://jacar.go.jp/exhibition/glossary/tochikiko-henten/table/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「芦田」の代表発言候補（1948-06-09 植原悦二郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/100205254X05919480609/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「官吏」の代表発言候補（1948-11-18 平野義太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/100304549X00219481118/16",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "片山": "片山",
+        "芦田": "芦田",
+        "吉田": "吉田",
+        "解散": "解散",
+        "官吏": "官吏",
+        "国家公務員法": "国家公務員法",
+        "公務員": "公務員",
+        "公務員法": "公務員法",
+        "俸給": "俸給"
+      }
+    },
+    {
+      "title": "刑事裁判は誰のためのものか",
+      "body": "新憲法が刑事手続における人権を保障したことから、1948年には刑事訴訟法が全面的に改められた。戦前からの手続を組み直し、被告人が弁護を受け、証人を尋問できることや、公開の公判で証拠を調べることが重要になった。裁判所、判事、検察の役割は、事件を解決することだけでなく、権利を保障しながら適正な手続を進めることにある。\n\n5月29日と6月15日の衆議院司法委員会では新法案の審議が行われた。何を証拠に使えるのか、証言をどう取り扱うのかといった細かな規則まで、憲法に沿って作り直す必要があった。改正法は翌1949年1月に施行された。",
+      "ranked_words": [
+        {
+          "word": "裁判所",
+          "rank": 10,
+          "count": 6536,
+          "lift": 3.779311
+        },
+        {
+          "word": "証人",
+          "rank": 11,
+          "count": 3916,
+          "lift": 6.581764,
+          "source_candidates": [
+            {
+              "date": "1948-06-15",
+              "speaker": "宮下明義",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X04119480615/27"
+            },
+            {
+              "date": "1948-05-29",
+              "speaker": "木内曾益",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X03419480529/4"
+            },
+            {
+              "date": "1948-05-19",
+              "speaker": "奧野健一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X02519480519/2"
+            }
+          ]
+        },
+        {
+          "word": "檢察",
+          "rank": 13,
+          "count": 5112,
+          "lift": 4.573515,
+          "source_candidates": [
+            {
+              "date": "1948-06-18",
+              "speaker": "宮下明義",
+              "count": 81,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X04319480618/2"
+            },
+            {
+              "date": "1948-06-28",
+              "speaker": "宮下明義",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X04919480628/4"
+            },
+            {
+              "date": "1948-05-29",
+              "speaker": "木内曾益",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X03419480529/4"
+            }
+          ]
+        },
+        {
+          "word": "被告人",
+          "rank": 46,
+          "count": 1526,
+          "lift": 9.556356
+        },
+        {
+          "word": "刑事訴訟法",
+          "rank": 67,
+          "count": 1346,
+          "lift": 8.734324
+        },
+        {
+          "word": "証言",
+          "rank": 74,
+          "count": 2117,
+          "lift": 4.48681,
+          "source_candidates": [
+            {
+              "date": "1948-06-15",
+              "speaker": "宮下明義",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X04119480615/27"
+            },
+            {
+              "date": "1948-05-29",
+              "speaker": "木内曾益",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100214390X03419480529/4"
+            },
+            {
+              "date": "1948-05-31",
+              "speaker": "木内曽益",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100204390X02319480531/2"
+            }
+          ]
+        },
+        {
+          "word": "判事",
+          "rank": 88,
+          "count": 1298,
+          "lift": 7.263853
+        },
+        {
+          "word": "公判",
+          "rank": 89,
+          "count": 1228,
+          "lift": 7.825338
+        },
+        {
+          "word": "新憲法",
+          "rank": 91,
+          "count": 1055,
+          "lift": 9.844889
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院司法委員会・刑事訴訟法案（5月29日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100214390X03419480529&spkNum=3",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院司法委員会・刑事訴訟法案（6月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100214390X04119480615&spkNum=67",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "新憲法": "新憲法",
+        "刑事訴訟法": "刑事訴訟法",
+        "被告人": "被告人",
+        "証人": "証人",
+        "公判": "公判",
+        "裁判所": "裁判所",
+        "判事": "判事",
+        "檢察": "検察",
+        "証言": "証言"
+      }
+    },
+    {
+      "title": "国鉄と通信を公共企業体にする",
+      "body": "戦後の鉄道と通信は、物資の輸送や連絡を支える社会基盤だった。運行と施設を維持するための運賃、職員の賃金、そして労働組合の権利は、国家財政と利用者の生活の双方に関わる。1948年には官営の国有鉄道と、逓信省が担っていた通信事業のあり方が大きく問われた。\n\n国鉄や専売事業を公共企業体へ移す制度が法制化され、従来の政府職員と異なる労働関係をどう定めるかが問題となった。国鉄の公共企業体化は翌年に実施される。通信の逓信行政も翌1949年に郵政省と電気通信省へ分かれ、その後の公共企業体化に向けた制度改革が進んだ。",
+      "ranked_words": [
+        {
+          "word": "逓信",
+          "rank": 6,
+          "count": 2969,
+          "lift": 13.386346,
+          "source_candidates": [
+            {
+              "date": "1948-06-19",
+              "speaker": "五坪茂雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/100204810X01719480619/62"
+            },
+            {
+              "date": "1948-06-25",
+              "speaker": "清水政一",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100204810X02019480625/7"
+            },
+            {
+              "date": "1948-01-30",
+              "speaker": "林百郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100204810X00219480130/25"
+            }
+          ]
+        },
+        {
+          "word": "鉄道",
+          "rank": 32,
+          "count": 4411,
+          "lift": 3.421949,
+          "source_candidates": [
+            {
+              "date": "1948-11-27",
+              "speaker": "赤木渉",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/100304720X00719481127/31"
+            },
+            {
+              "date": "1948-06-07",
+              "speaker": "荒船清一",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/100214103X02019480607/13"
+            },
+            {
+              "date": "1948-07-04",
+              "speaker": "板谷順助",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X05919480704/37"
+            }
+          ]
+        },
+        {
+          "word": "労働組合",
+          "rank": 39,
+          "count": 3056,
+          "lift": 4.325563,
+          "source_candidates": [
+            {
+              "date": "1948-12-10",
+              "speaker": "中原健次",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/100405289X00319481210/10"
+            },
+            {
+              "date": "1948-11-27",
+              "speaker": "關口喜代志",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100315289X00819481127/18"
+            },
+            {
+              "date": "1948-11-13",
+              "speaker": "前田種男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100304551X00119481113/12"
+            }
+          ]
+        },
+        {
+          "word": "逓信省",
+          "rank": 41,
+          "count": 1319,
+          "lift": 15.828591,
+          "source_candidates": [
+            {
+              "date": "1948-11-17",
+              "speaker": "降旗徳弥",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100304889X00319481117/10"
+            },
+            {
+              "date": "1948-06-14",
+              "speaker": "土橋一吉",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/100204811X00119480614/6"
+            },
+            {
+              "date": "1948-06-16",
+              "speaker": "土橋一吉",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/100214810X01319480616/10"
+            }
+          ]
+        },
+        {
+          "word": "賃金",
+          "rank": 42,
+          "count": 4852,
+          "lift": 2.914935,
+          "source_candidates": [
+            {
+              "date": "1948-05-25",
+              "speaker": "栗山良夫",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100215289X00719480525/21"
+            },
+            {
+              "date": "1948-06-12",
+              "speaker": "加藤勘十",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100205261X03119480612/30"
+            },
+            {
+              "date": "1948-06-18",
+              "speaker": "高野清八郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100215261X03319480618/11"
+            }
+          ]
+        },
+        {
+          "word": "運賃",
+          "rank": 53,
+          "count": 3249,
+          "lift": 3.501449,
+          "source_candidates": [
+            {
+              "date": "1948-06-16",
+              "speaker": "村木啓介",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/100213889X00519480616/25"
+            },
+            {
+              "date": "1948-07-04",
+              "speaker": "板谷順助",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/100215254X05919480704/37"
+            },
+            {
+              "date": "1948-11-24",
+              "speaker": "片岡謌郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100313830X00619481124/36"
+            }
+          ]
+        },
+        {
+          "word": "企業体",
+          "rank": 64,
+          "count": 1900,
+          "lift": 5.537562
+        },
+        {
+          "word": "政府職員",
+          "rank": 68,
+          "count": 976,
+          "lift": 16.479876,
+          "source_candidates": [
+            {
+              "date": "1948-12-09",
+              "speaker": "蓮見太一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/100404548X00519481209/3"
+            },
+            {
+              "date": "1948-03-19",
+              "speaker": "北村徳太郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/100204365X00919480319/2"
+            },
+            {
+              "date": "1948-03-19",
+              "speaker": "河野一之",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/100214365X01019480319/2"
+            }
+          ]
+        },
+        {
+          "word": "国有鉄道",
+          "rank": 99,
+          "count": 1261,
+          "lift": 6.558144,
+          "source_candidates": [
+            {
+              "date": "1948-11-13",
+              "speaker": "下山定則",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100303830X00519481113/2"
+            },
+            {
+              "date": "1948-11-20",
+              "speaker": "鈴木清彦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100303856X00119481120/4"
+            },
+            {
+              "date": "1948-11-24",
+              "speaker": "片岡謌郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100313830X00619481124/36"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院・公共企業体と労働関係（11月16日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100315289X00319481116&spkNum=20",
+          "kind": "related_record"
+        },
+        {
+          "label": "中央労働委員会・公労関係の沿革",
+          "url": "https://www.mhlw.go.jp/churoi/gaiyou/pdf/05a.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "アジア歴史資料センター・戦時と戦後の統治機構年表",
+          "url": "https://jacar.go.jp/exhibition/glossary/tochikiko-henten/table/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「逓信」の代表発言候補（1948-06-19 五坪茂雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/100204810X01719480619/62",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「鉄道」の代表発言候補（1948-11-27 赤木渉）",
+          "url": "https://kokkai.ndl.go.jp/txt/100304720X00719481127/31",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "鉄道": "鉄道",
+        "運賃": "運賃",
+        "賃金": "賃金",
+        "労働組合": "労働組合",
+        "国有鉄道": "国有鉄道",
+        "逓信省": "逓信省",
+        "企業体": "企業体",
+        "政府職員": "政府職員",
+        "逓信": "逓信"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "改訂",
+      "rank": 15,
+      "count": 3025,
+      "lift": 9.261493,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国家",
+      "rank": 16,
+      "count": 8430,
+      "lift": 2.758823,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "收",
+      "rank": 18,
+      "count": 9529,
+      "lift": 2.434556,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "組合",
+      "rank": 19,
+      "count": 6884,
+      "lift": 2.915546,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民主化",
+      "rank": 21,
+      "count": 2046,
+      "lift": 12.074767,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運動",
+      "rank": 22,
+      "count": 4918,
+      "lift": 3.573988,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働",
+      "rank": 25,
+      "count": 7013,
+      "lift": 2.646576,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "檢討",
+      "rank": 30,
+      "count": 3729,
+      "lift": 4.120564,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大衆",
+      "rank": 33,
+      "count": 2717,
+      "lift": 5.584619,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "記憶",
+      "rank": 36,
+      "count": 3656,
+      "lift": 3.854536,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勤労",
+      "rank": 37,
+      "count": 2030,
+      "lift": 7.665579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "眞木",
+      "rank": 38,
+      "count": 949,
+      "lift": 42.545078,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タバコ",
+      "rank": 45,
+      "count": 2668,
+      "lift": 4.597692,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処理委員会",
+      "rank": 49,
+      "count": 983,
+      "lift": 24.306753,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ベース",
+      "rank": 54,
+      "count": 3432,
+      "lift": 3.328156,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "修正",
+      "rank": 55,
+      "count": 4396,
+      "lift": 2.78337,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法規",
+      "rank": 59,
+      "count": 2067,
+      "lift": 5.170104,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 60,
+      "count": 3703,
+      "lift": 3.000273,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "辻",
+      "rank": 61,
+      "count": 1092,
+      "lift": 14.385602,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事委員会",
+      "rank": 62,
+      "count": 1248,
+      "lift": 10.793447,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "兵器",
+      "rank": 63,
+      "count": 2046,
+      "lift": 5.081486,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "引揚者",
+      "rank": 66,
+      "count": 1515,
+      "lift": 7.26837,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 69,
+      "count": 5122,
+      "lift": 2.369652,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "内務",
+      "rank": 70,
+      "count": 1120,
+      "lift": 11.934072,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "官庁",
+      "rank": 71,
+      "count": 2987,
+      "lift": 3.338028,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "議院",
+      "rank": 73,
+      "count": 1553,
+      "lift": 6.560659,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地方",
+      "rank": 75,
+      "count": 14317,
+      "lift": 1.590069,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "査察",
+      "rank": 76,
+      "count": 1383,
+      "lift": 7.729761,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宣誓",
+      "rank": 77,
+      "count": 1176,
+      "lift": 9.951048,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "西尾",
+      "rank": 78,
+      "count": 796,
+      "lift": 23.932368,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "図書館",
+      "rank": 79,
+      "count": 1865,
+      "lift": 5.001528,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民主",
+      "rank": 80,
+      "count": 1856,
+      "lift": 4.84932,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原案",
+      "rank": 81,
+      "count": 2945,
+      "lift": 3.159602,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "組織法",
+      "rank": 83,
+      "count": 1122,
+      "lift": 9.712886,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "能率",
+      "rank": 84,
+      "count": 1855,
+      "lift": 4.710689,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公債",
+      "rank": 85,
+      "count": 2532,
+      "lift": 3.489324,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民主的",
+      "rank": 86,
+      "count": 1714,
+      "lift": 5.099422,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "本予算",
+      "rank": 87,
+      "count": 1091,
+      "lift": 9.828394,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警察",
+      "rank": 90,
+      "count": 5532,
+      "lift": 2.116648,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "常任",
+      "rank": 93,
+      "count": 1295,
+      "lift": 6.977295,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "協同組合",
+      "rank": 94,
+      "count": 1818,
+      "lift": 4.475117,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賛成",
+      "rank": 95,
+      "count": 5292,
+      "lift": 2.110713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警察官",
+      "rank": 96,
+      "count": 2124,
+      "lift": 3.762791,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政整理",
+      "rank": 97,
+      "count": 1470,
+      "lift": 5.410884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "内務省",
+      "rank": 98,
+      "count": 894,
+      "lift": 11.728956,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 55,
+    "remaining": 45
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}

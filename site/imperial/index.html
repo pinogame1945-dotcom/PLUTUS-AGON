@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja" data-archive-first-year="1890" data-archive-last-year="1947">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="theme-color" content="#202124">
+<title>帝国議会の頻出語・特徴語ランキング（1890〜1947年） | PLUTUS 国会</title>
+
+<link rel="stylesheet" href="style.css?v=6e1">
+<script defer src="history.js?v=quality6"></script>
+<link rel="stylesheet" href="../site-shell.css?v=4"><link rel="stylesheet" href="../archive-ui.css?v=4">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="1890〜1947年の帝国議会会議録を年別に分析。頻出語・特徴語・前年比ランキング、出現回数と会議数、言葉の推移、代表発言の原典を探索。">
+<link rel="canonical" href="https://pinogame1945-dotcom.github.io/PLUTUS-AGON/imperial/">
+<meta property="og:site_name" content="PLUTUS 国会">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:title" content="帝国議会の頻出語・特徴語ランキング（1890〜1947年） | PLUTUS 国会">
+<meta property="og:description" content="1890〜1947年の帝国議会会議録を年別に分析。頻出語・特徴語・前年比ランキング、出現回数と会議数、言葉の推移、代表発言の原典を探索。">
+<meta property="og:url" content="https://pinogame1945-dotcom.github.io/PLUTUS-AGON/imperial/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="帝国議会の頻出語・特徴語ランキング（1890〜1947年） | PLUTUS 国会">
+<meta name="twitter:description" content="1890〜1947年の帝国議会会議録を年別に分析。頻出語・特徴語・前年比ランキング、出現回数と会議数、言葉の推移、代表発言の原典を探索。">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://pinogame1945-dotcom.github.io/PLUTUS-AGON/imperial/#page","url":"https://pinogame1945-dotcom.github.io/PLUTUS-AGON/imperial/","name":"帝国議会の頻出語・特徴語ランキング（1890〜1947年） | PLUTUS 国会","description":"1890〜1947年の帝国議会会議録を年別に分析。頻出語・特徴語・前年比ランキング、出現回数と会議数、言葉の推移、代表発言の原典を探索。","inLanguage":"ja","publisher":{"@type":"Organization","name":"PLUTUS","url":"https://plutus-jp.com/"},"isPartOf":{"@type":"WebSite","@id":"https://pinogame1945-dotcom.github.io/PLUTUS-AGON/#website","url":"https://pinogame1945-dotcom.github.io/PLUTUS-AGON/","name":"PLUTUS 国会"}}</script>
+</head>
+<body>
+<a class="agon-skip" href="#agon-main">本文へ</a><header class="agon-global"><div class="agon-global-inner"><a class="agon-global-brand" href="../">PLUTUS <span>国会</span></a><nav class="agon-global-nav" aria-label="国会サイトの主要メニュー"><a href="../activity/">議員活動</a><a href="../history/">戦後国会</a><a href="./" aria-current="true">帝国議会</a></nav><a class="agon-global-parent" href="https://plutus-jp.com/">PLUTUS ↗</a></div></header>
+<nav class="explore-nav agon-subnav" aria-label="帝国議会を探索"><div class="inner explore-tabs"><a href="./" aria-current="page">年別ランキング</a><a href="timeline.html">歴史年表</a><a href="themes.html">テーマ別</a><a href="debates/">政策論争史</a><a href="compare.html">ワード比較</a><a href="stories/">年別解説</a><a href="discovery/">国会発掘録</a></div></nav>
+<main id="agon-main" data-archive-region="imperial" data-archive-view="ranking" tabindex="-1" class="inner">
+  <h1>帝国議会トレンド</h1>
+  <p class="subtitle" id="coverage">1890–1947年の国会発言を分析</p>
+  <form id="word-form" class="search" role="search" autocomplete="off">
+    <label class="sr" for="word-input">ワードを検索</label>
+    <input id="word-input" placeholder="ワードを検索（例：普通選挙）" type="search" required>
+    <button type="submit">検索</button>
+    <ul id="suggestions" class="suggestions" hidden></ul>
+  </form>
+  <section id="word-detail" class="word-detail" hidden>
+    <div class="detail-title"><h2 id="word-title" tabindex="-1"></h2><button id="close-detail" class="quiet" aria-label="ワード詳細を閉じる">閉じる</button></div>
+    <div class="chart-meta"><span>58年間の出現推移</span><div class="metric-toggle" role="group" aria-label="推移の指標"><button id="rate-mode" type="button" aria-pressed="true">出現率</button><button id="count-mode" type="button" aria-pressed="false">回数</button></div></div>
+    <canvas id="chart" aria-label="年別のワード出現推移" role="img"></canvas>
+    <p class="small" id="series-note">空白は未収録（出現回数不明）。1890年・1947年は部分年。</p>
+    <label class="agon-detail-year" for="detail-year">原典を確認する年<select id="detail-year"></select></label><div id="year-focus" aria-live="polite"></div>
+    <div class="peak-head"><strong>出現率の高い年</strong><a id="compare-link" href="compare.html">他の語と比較する ›</a></div>
+    <div id="peak-years" class="peak-years"></div>
+    <details id="series-details"><summary>年別データを見る</summary><div class="series-scroll" role="region" aria-label="年別ワード出現データ" tabindex="0"><table class="series-table"><thead><tr><th>年</th><th>回数</th><th>名詞1万語当たり</th></tr></thead><tbody id="series-rows"></tbody></table></div></details>
+  </section>
+  <section class="rank-section">
+    <div class="year-picker">
+      <button id="prev-year" class="arrow" type="button" aria-label="前年">‹</button>
+      <label for="year" class="sr">年</label><select id="year"></select>
+      <button id="next-year" class="arrow" type="button" aria-label="翌年">›</button>
+    </div>
+    <div class="year-meta" id="year-meta"></div>
+    <a id="year-story" class="year-story" hidden><div><strong id="year-story-title"></strong><span id="year-story-summary"></span></div><span aria-hidden="true"> ›</span></a>
+    <nav class="tabs" aria-label="ランキング種別">
+      <button data-kind="frequent" aria-pressed="false">頻出語</button><button data-kind="distinctive" aria-pressed="true">特徴語</button><button data-kind="rising_yoy" aria-pressed="false">前年比</button><button data-kind="rising_5y" aria-pressed="false">過去5年比</button><button data-kind="newly_retained" aria-pressed="false">新規収録</button><button data-kind="concentrated" aria-pressed="false">収録集中</button>
+    </nav>
+    <p class="method" id="mode-note"></p>
+    <div id="status" class="status" role="status">読み込み中…</div>
+    <div id="ranking" class="ranking" hidden></div>
+    <button id="more" class="more" hidden>さらに表示</button>
+  </section>
+  <details class="method-box"><summary>集計方法・出典</summary>
+    <p>出典：<a href="https://teikokugikai-i.ndl.go.jp/" target="_blank" rel="noopener">国立国会図書館 帝国議会会議録検索システム</a>（1890〜1947年、帝国議会のみ）。名詞1万語当たりの出現率で年ごとの発言量の違いを補正。複合語の出現は重複し得ます。</p>
+    <p>ランキングは当年50回かつ3会議以上の語が対象。特徴語は他の収録年（3年以上）、急上昇は前年または直前5年すべてに収録された語と比較し、出現率1.5倍以上を増分×log₂（倍率）で順位付けします。</p>
+    <p>年ごとの収録条件（20回以上・重複除外等）により、未収録語の回数は不明です。「新規収録」はその年の初出を意味しません。原典はランキング語の代表発言へのリンクです。ID-1.0.0（正規化 ID-0.21.0）の確定集計です。特徴語・頻出語などは最大200位まで表示します。戦後国会とは別集計。収録月数や会期による偏りがあります。</p>
+  </details>
+</main>
+<footer class="inner footer">運営：<a href="https://plutus-jp.com/">PLUTUS</a>　<a class="agon-home-return" href="../">国会トップ</a></footer>
+</body>
+</html>

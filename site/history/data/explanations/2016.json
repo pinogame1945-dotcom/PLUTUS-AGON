@@ -1,0 +1,2045 @@
+{
+  "year": 2016,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "TPP、熊本地震と生活を支える制度",
+  "summary": "TPP・安倍・軽減税率・介護が上位。貿易のルールや金融政策に加え、熊本地震の避難支援、保育・介護人材が議論された。",
+  "period": {
+    "from": "2016-01-01",
+    "until": "2016-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "TPP協定、自由貿易と農業の将来",
+      "body": "2月、日本や米国など12か国がTPP協定に署名した。関税だけでなく投資や知的財産など幅広い分野の共通ルールを設け、貿易と経済活動の拡大を目指すものだった。国会では農林水産分野の関税削減や輸入枠の新設を受け、国内の生産者にどのような影響が生じるかが争点となった。\n\n米や乳製品などへの影響試算や、国内対策が議論される中、12月に協定承認と関連法の成立が進んだ。一方、米国大統領選でTPPに反対するトランプ氏が勝利し、協定の将来には不透明さが増した。市場を開くことで得られる利益と、競争に直面する国内産業の調整をどう行うかが問題だった。",
+      "ranked_words": [
+        {
+          "word": "TPP",
+          "rank": 1,
+          "count": 10537,
+          "lift": 5.241968,
+          "source_candidates": [
+            {
+              "date": "2016-11-18",
+              "speaker": "作山巧",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/119214011X00620161118/8"
+            },
+            {
+              "date": "2016-11-10",
+              "speaker": "福島伸享",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01020161110/6"
+            },
+            {
+              "date": "2016-04-05",
+              "speaker": "稲津久",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X02220160405/21"
+            }
+          ]
+        },
+        {
+          "word": "TPP協定",
+          "rank": 8,
+          "count": 1787,
+          "lift": 16.18243,
+          "source_candidates": [
+            {
+              "date": "2016-11-10",
+              "speaker": "福島伸享",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01020161110/6"
+            },
+            {
+              "date": "2016-11-25",
+              "speaker": "根本勝則",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119214012X00120161125/3"
+            },
+            {
+              "date": "2016-02-10",
+              "speaker": "勝田智明",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119014305X00120160210/21"
+            }
+          ]
+        },
+        {
+          "word": "ルール",
+          "rank": 23,
+          "count": 3744,
+          "lift": 2.9584,
+          "source_candidates": [
+            {
+              "date": "2016-10-21",
+              "speaker": "玉木雄一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119204260X00220161021/137"
+            },
+            {
+              "date": "2016-11-01",
+              "speaker": "柚木道義",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00820161101/18"
+            },
+            {
+              "date": "2016-02-10",
+              "speaker": "澁谷和久",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119014305X00120160210/11"
+            }
+          ]
+        },
+        {
+          "word": "試算",
+          "rank": 26,
+          "count": 2951,
+          "lift": 3.421924,
+          "source_candidates": [
+            {
+              "date": "2016-11-01",
+              "speaker": "柚木道義",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00820161101/18"
+            },
+            {
+              "date": "2016-11-16",
+              "speaker": "井坂信彦",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/119204260X00720161116/11"
+            },
+            {
+              "date": "2016-11-25",
+              "speaker": "初鹿明博",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119204260X00920161125/243"
+            }
+          ]
+        },
+        {
+          "word": "削減",
+          "rank": 29,
+          "count": 4679,
+          "lift": 2.444391,
+          "source_candidates": [
+            {
+              "date": "2016-04-01",
+              "speaker": "田島一成",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X02120160401/7"
+            },
+            {
+              "date": "2016-04-26",
+              "speaker": "佐々木毅",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119004577X00820160426/2"
+            },
+            {
+              "date": "2016-04-22",
+              "speaker": "浦野靖人",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X02720160422/30"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 41,
+          "count": 7508,
+          "lift": 1.880959,
+          "source_candidates": [
+            {
+              "date": "2016-11-25",
+              "speaker": "根本勝則",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/119214012X00120161125/3"
+            },
+            {
+              "date": "2016-05-17",
+              "speaker": "山岸尚之",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119014006X01020160517/5"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "岸田文雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00720161028/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・TPP協定の署名と国会承認",
+          "url": "https://www.mofa.go.jp/mofaj/ila/et/page24_000580.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・TPPの農業分野をめぐる論点",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_10207256_po_0924.pdf?contentNo=1#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「TPP」の代表発言候補（2016-11-18 作山巧）",
+          "url": "https://kokkai.ndl.go.jp/txt/119214011X00620161118/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「TPP協定」の代表発言候補（2016-11-10 福島伸享）",
+          "url": "https://kokkai.ndl.go.jp/txt/119205254X01020161110/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "JETRO・2016年米大統領選後のTPP離脱方針",
+          "url": "https://www.jetro.go.jp/ext_images/_Reports/01/a3fec9621aef4738/20160118.pdf#page=47",
+          "kind": "background"
+        }
+      ]
+    },
+    {
+      "title": "消費税増税を延期、軽減税率をどう設計するか",
+      "body": "前年までの議論を受け、安倍政権は消費税率を10％に引き上げる際、日常生活に欠かせない一定の飲食料品などに8％の軽減税率を適用する制度を整えた。対象となる食品の範囲や、複数の税率に対応する事業者の事務負担が問題になった。\n\n6月、政府は景気への影響などを理由に2017年4月に予定していた消費税率引上げを2年半延期する方針を表明し、11月には法律が成立した。少子高齢化の下で世代間の負担を調整し、社会保障の財源を確保する必要と、増税が消費に与える影響との間で、政策判断が繰り返し見直された。",
+      "ranked_words": [
+        {
+          "word": "安倍",
+          "rank": 2,
+          "count": 6559,
+          "lift": 6.597243,
+          "source_candidates": [
+            {
+              "date": "2016-05-31",
+              "speaker": "岡田克也",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X03620160531/6"
+            },
+            {
+              "date": "2016-01-26",
+              "speaker": "岡田克也",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X00720160126/3"
+            },
+            {
+              "date": "2016-01-06",
+              "speaker": "岡田克也",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X00220160106/3"
+            }
+          ]
+        },
+        {
+          "word": "軽減税率",
+          "rank": 3,
+          "count": 2526,
+          "lift": 24.0868,
+          "source_candidates": [
+            {
+              "date": "2016-02-29",
+              "speaker": "森信茂樹",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X00920160229/95"
+            },
+            {
+              "date": "2016-02-16",
+              "speaker": "安倍晋三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X01120160216/14"
+            },
+            {
+              "date": "2016-03-09",
+              "speaker": "尾立源幸",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X01120160309/4"
+            }
+          ]
+        },
+        {
+          "word": "軽減",
+          "rank": 7,
+          "count": 5142,
+          "lift": 3.618843,
+          "source_candidates": [
+            {
+              "date": "2016-02-29",
+              "speaker": "森信茂樹",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X00920160229/95"
+            },
+            {
+              "date": "2016-02-16",
+              "speaker": "安倍晋三",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X01120160216/14"
+            },
+            {
+              "date": "2016-02-05",
+              "speaker": "麻生太郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X00820160205/200"
+            }
+          ]
+        },
+        {
+          "word": "消費税",
+          "rank": 10,
+          "count": 5054,
+          "lift": 3.415917,
+          "source_candidates": [
+            {
+              "date": "2016-02-17",
+              "speaker": "佐藤主光",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/119014332X00320160217/7"
+            },
+            {
+              "date": "2016-10-18",
+              "speaker": "梅村さえこ",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00520161018/40"
+            },
+            {
+              "date": "2016-02-29",
+              "speaker": "太田義郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X00920160229/97"
+            }
+          ]
+        },
+        {
+          "word": "政権",
+          "rank": 13,
+          "count": 5127,
+          "lift": 2.991371,
+          "source_candidates": [
+            {
+              "date": "2016-02-17",
+              "speaker": "浅野善治",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/119014183X00120160217/8"
+            },
+            {
+              "date": "2016-09-29",
+              "speaker": "安倍晋三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00320160929/15"
+            },
+            {
+              "date": "2016-10-12",
+              "speaker": "山尾志桜里",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119205261X00520161012/174"
+            }
+          ]
+        },
+        {
+          "word": "世代",
+          "rank": 14,
+          "count": 3094,
+          "lift": 4.329975,
+          "source_candidates": [
+            {
+              "date": "2016-11-01",
+              "speaker": "とかしきなおみ",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00820161101/14"
+            },
+            {
+              "date": "2016-04-21",
+              "speaker": "相馬直子",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X01220160421/5"
+            },
+            {
+              "date": "2016-11-29",
+              "speaker": "井坂信彦",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01520161129/54"
+            }
+          ]
+        },
+        {
+          "word": "税率",
+          "rank": 18,
+          "count": 4189,
+          "lift": 3.27585,
+          "source_candidates": [
+            {
+              "date": "2016-02-29",
+              "speaker": "森信茂樹",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X00920160229/95"
+            },
+            {
+              "date": "2016-02-03",
+              "speaker": "赤羽一嘉",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X00620160203/112"
+            },
+            {
+              "date": "2016-02-16",
+              "speaker": "安倍晋三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X01120160216/14"
+            }
+          ]
+        },
+        {
+          "word": "社会保障",
+          "rank": 54,
+          "count": 4196,
+          "lift": 2.291331,
+          "source_candidates": [
+            {
+              "date": "2016-04-06",
+              "speaker": "竹内譲",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/119014332X00420160406/13"
+            },
+            {
+              "date": "2016-02-10",
+              "speaker": "鈴木準",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/119014332X00220160210/11"
+            },
+            {
+              "date": "2016-02-16",
+              "speaker": "安倍晋三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X01120160216/22"
+            }
+          ]
+        },
+        {
+          "word": "消費税率",
+          "rank": 74,
+          "count": 1239,
+          "lift": 4.670409,
+          "source_candidates": [
+            {
+              "date": "2016-11-09",
+              "speaker": "麻生太郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00920161109/20"
+            },
+            {
+              "date": "2016-10-18",
+              "speaker": "椎木保",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00520161018/46"
+            },
+            {
+              "date": "2016-02-19",
+              "speaker": "麻生太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X01520160219/227"
+            }
+          ]
+        },
+        {
+          "word": "増税",
+          "rank": 85,
+          "count": 2147,
+          "lift": 2.822825,
+          "source_candidates": [
+            {
+              "date": "2016-10-18",
+              "speaker": "梅村さえこ",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00520161018/40"
+            },
+            {
+              "date": "2016-11-09",
+              "speaker": "渡辺喜美",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00920161109/19"
+            },
+            {
+              "date": "2016-02-17",
+              "speaker": "佐藤主光",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119014332X00320160217/7"
+            }
+          ]
+        },
+        {
+          "word": "安倍政権",
+          "rank": 86,
+          "count": 1849,
+          "lift": 3.133912,
+          "source_candidates": [
+            {
+              "date": "2016-12-14",
+              "speaker": "近藤昭一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01820161214/20"
+            },
+            {
+              "date": "2016-09-27",
+              "speaker": "大串博志",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00220160927/16"
+            },
+            {
+              "date": "2016-12-15",
+              "speaker": "穀田恵二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01920161215/3"
+            }
+          ]
+        },
+        {
+          "word": "延期",
+          "rank": 100,
+          "count": 1328,
+          "lift": 3.881332,
+          "source_candidates": [
+            {
+              "date": "2016-11-09",
+              "speaker": "杉尾秀哉",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00920161109/30"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "鈴木克昌",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119204376X00520161028/18"
+            },
+            {
+              "date": "2016-04-20",
+              "speaker": "落合貴之",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119004080X00720160420/85"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "財務省・これまでに決定した消費税関連法等",
+          "url": "https://www.mof.go.jp/tax_policy/summary/consumption/consumption_tax/law/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国税庁・税制改正の経緯",
+          "url": "https://www.nta.go.jp/about/introduction/torikumi/70th/pdf/01/01.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「安倍」の代表発言候補（2016-05-31 岡田克也）",
+          "url": "https://kokkai.ndl.go.jp/txt/119005254X03620160531/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「軽減税率」の代表発言候補（2016-02-29 森信茂樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/119004376X00920160229/95",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "マイナス金利、デフレ脱却のための新しい金融政策",
+      "body": "2013年に日本銀行が導入した量的・質的金融緩和は、物価安定目標の実現を目指すものだった。しかし物価の伸びは目標に届かず、2016年1月には日銀当座預金の一部に年率マイナス0.1％の金利を適用するマイナス金利政策の導入が決定された。\n\n金融機関が預金を日銀に置くだけでなく、貸出や投資に資金を振り向けることが期待された。一方で貸出金利の低下が金融機関の収益や預金者、年金の運用などに及ぼす影響も議論された。デフレからの脱却を図るアベノミクスの一環として、金融政策の効果と副作用が問われた。",
+      "ranked_words": [
+        {
+          "word": "マイナス",
+          "rank": 9,
+          "count": 3678,
+          "lift": 4.60897,
+          "source_candidates": [
+            {
+              "date": "2016-03-10",
+              "speaker": "加藤出",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/119015262X00120160310/4"
+            },
+            {
+              "date": "2016-02-24",
+              "speaker": "松田元",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/8"
+            },
+            {
+              "date": "2016-02-18",
+              "speaker": "藤巻健史",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119014370X00120160218/123"
+            }
+          ]
+        },
+        {
+          "word": "マイナス金利",
+          "rank": 12,
+          "count": 1641,
+          "lift": 14.41912,
+          "source_candidates": [
+            {
+              "date": "2016-03-10",
+              "speaker": "加藤出",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119015262X00120160310/4"
+            },
+            {
+              "date": "2016-02-24",
+              "speaker": "松田元",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/8"
+            },
+            {
+              "date": "2016-04-20",
+              "speaker": "黒田東彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X01420160420/124"
+            }
+          ]
+        },
+        {
+          "word": "デフレ",
+          "rank": 34,
+          "count": 2070,
+          "lift": 4.391104,
+          "source_candidates": [
+            {
+              "date": "2016-09-29",
+              "speaker": "安倍晋三",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00320160929/15"
+            },
+            {
+              "date": "2016-02-08",
+              "speaker": "越智隆雄",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X00920160208/10"
+            },
+            {
+              "date": "2016-11-17",
+              "speaker": "大門実紀史",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119214370X00420161117/147"
+            }
+          ]
+        },
+        {
+          "word": "金融緩和",
+          "rank": 62,
+          "count": 1142,
+          "lift": 6.118916,
+          "source_candidates": [
+            {
+              "date": "2016-02-24",
+              "speaker": "小幡績",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/4"
+            },
+            {
+              "date": "2016-05-25",
+              "speaker": "前原誠司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X01920160525/33"
+            },
+            {
+              "date": "2016-04-20",
+              "speaker": "黒田東彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X01420160420/52"
+            }
+          ]
+        },
+        {
+          "word": "金利",
+          "rank": 63,
+          "count": 4520,
+          "lift": 2.074674,
+          "source_candidates": [
+            {
+              "date": "2016-02-17",
+              "speaker": "河村小百合",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/119014332X00320160217/5"
+            },
+            {
+              "date": "2016-03-10",
+              "speaker": "加藤出",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/119015262X00120160310/4"
+            },
+            {
+              "date": "2016-02-25",
+              "speaker": "黒田東彦",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X00720160225/119"
+            }
+          ]
+        },
+        {
+          "word": "アベノミクス",
+          "rank": 75,
+          "count": 1828,
+          "lift": 3.253955,
+          "source_candidates": [
+            {
+              "date": "2016-09-28",
+              "speaker": "蓮舫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00220160928/2"
+            },
+            {
+              "date": "2016-03-01",
+              "speaker": "福島伸享",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X01820160301/73"
+            },
+            {
+              "date": "2016-04-07",
+              "speaker": "柿沢未途",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119004011X00320160407/308"
+            }
+          ]
+        },
+        {
+          "word": "緩和",
+          "rank": 93,
+          "count": 3348,
+          "lift": 2.154702,
+          "source_candidates": [
+            {
+              "date": "2016-02-24",
+              "speaker": "小幡績",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/4"
+            },
+            {
+              "date": "2016-04-20",
+              "speaker": "黒田東彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X01420160420/52"
+            },
+            {
+              "date": "2016-05-25",
+              "speaker": "前原誠司",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119004376X01920160525/33"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "日本銀行・量的・質的金融緩和の下での金融政策",
+          "url": "https://www.boj.or.jp/mopo/outline/ref_qqe.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「マイナス」の代表発言候補（2016-03-10 加藤出）",
+          "url": "https://kokkai.ndl.go.jp/txt/119015262X00120160310/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「マイナス金利」の代表発言候補（2016-02-24 松田元）",
+          "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "熊本地震、避難所の外にいる人への支援",
+      "body": "4月の熊本地震では、熊本県を中心に2度にわたり最大震度7を観測し、その後も強い揺れが続いた。住宅に戻ることが難しい住民が多く、避難所や車内などでの生活を余儀なくされた。避難者数は最大約19万6,000人に上った。\n\n行政が支援を行うには、指定避難所以外で生活する被災者を把握することも必要だった。食料・水の供給、健康管理、仮設住宅の整備と長期的な地域の復興が議論された。2011年の福島など被災地の再建が続いている中、災害対応の経験を新しい被災地の支援にどう生かすかも課題だった。",
+      "ranked_words": [
+        {
+          "word": "避難",
+          "rank": 6,
+          "count": 4912,
+          "lift": 3.943044,
+          "source_candidates": [
+            {
+              "date": "2016-11-18",
+              "speaker": "山本太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119214858X00320161118/94"
+            },
+            {
+              "date": "2016-03-25",
+              "speaker": "平野達男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119015261X01820160325/304"
+            },
+            {
+              "date": "2016-05-02",
+              "speaker": "谷合正明",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119014339X00520160502/39"
+            }
+          ]
+        },
+        {
+          "word": "福島",
+          "rank": 15,
+          "count": 3075,
+          "lift": 4.356737,
+          "source_candidates": [
+            {
+              "date": "2016-03-18",
+              "speaker": "亀岡偉民",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119004858X00320160318/4"
+            },
+            {
+              "date": "2016-02-18",
+              "speaker": "斎藤富春",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X01420160218/164"
+            },
+            {
+              "date": "2016-12-08",
+              "speaker": "吉野正芳",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119204858X00420161208/1"
+            }
+          ]
+        },
+        {
+          "word": "復興",
+          "rank": 17,
+          "count": 5022,
+          "lift": 2.887492,
+          "source_candidates": [
+            {
+              "date": "2016-03-09",
+              "speaker": "高木毅",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/119004858X00220160309/2"
+            },
+            {
+              "date": "2016-03-16",
+              "speaker": "高木毅",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/119014857X00320160316/5"
+            },
+            {
+              "date": "2016-10-27",
+              "speaker": "今村雅弘",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/119204858X00220161027/2"
+            }
+          ]
+        },
+        {
+          "word": "被災者",
+          "rank": 27,
+          "count": 2301,
+          "lift": 4.28864,
+          "source_candidates": [
+            {
+              "date": "2016-05-13",
+              "speaker": "安倍晋三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X02620160513/69"
+            },
+            {
+              "date": "2016-05-13",
+              "speaker": "石田祝稔",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X03220160513/15"
+            },
+            {
+              "date": "2016-02-25",
+              "speaker": "真山祐一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/119005266X00120160225/225"
+            }
+          ]
+        },
+        {
+          "word": "地震",
+          "rank": 28,
+          "count": 3928,
+          "lift": 2.72891,
+          "source_candidates": [
+            {
+              "date": "2016-04-18",
+              "speaker": "岸本周平",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119004011X00620160418/82"
+            },
+            {
+              "date": "2016-11-02",
+              "speaker": "真島省三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119204080X00620161102/141"
+            },
+            {
+              "date": "2016-05-25",
+              "speaker": "橋田俊彦",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119004339X00720160525/19"
+            }
+          ]
+        },
+        {
+          "word": "熊本",
+          "rank": 31,
+          "count": 1374,
+          "lift": 7.545129,
+          "source_candidates": [
+            {
+              "date": "2016-05-17",
+              "speaker": "松村祥史",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119015261X02220160517/307"
+            },
+            {
+              "date": "2016-05-13",
+              "speaker": "馬場成志",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X02620160513/73"
+            },
+            {
+              "date": "2016-04-19",
+              "speaker": "岡本三成",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/119004319X00820160419/79"
+            }
+          ]
+        },
+        {
+          "word": "被災",
+          "rank": 32,
+          "count": 2468,
+          "lift": 3.761773,
+          "source_candidates": [
+            {
+              "date": "2016-05-13",
+              "speaker": "安倍晋三",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X02620160513/69"
+            },
+            {
+              "date": "2016-05-13",
+              "speaker": "安倍晋三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X03220160513/16"
+            },
+            {
+              "date": "2016-05-16",
+              "speaker": "安倍晋三",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/119005261X02020160516/22"
+            }
+          ]
+        },
+        {
+          "word": "避難所",
+          "rank": 67,
+          "count": 1456,
+          "lift": 4.180423,
+          "source_candidates": [
+            {
+              "date": "2016-04-20",
+              "speaker": "堀内照文",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119004260X01220160420/93"
+            },
+            {
+              "date": "2016-04-27",
+              "speaker": "塩崎恭久",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119004260X01420160427/31"
+            },
+            {
+              "date": "2016-05-13",
+              "speaker": "河野太郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X02620160513/80"
+            }
+          ]
+        },
+        {
+          "word": "熊本地震",
+          "rank": 88,
+          "count": 1210,
+          "lift": 4.500146,
+          "source_candidates": [
+            {
+              "date": "2016-05-13",
+              "speaker": "津田弥太郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X02620160513/68"
+            },
+            {
+              "date": "2016-05-18",
+              "speaker": "野田聖子",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/119004339X00620160518/1"
+            },
+            {
+              "date": "2016-05-23",
+              "speaker": "小泉昭男",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/119014103X01120160523/11"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "防災白書・平成28年熊本地震",
+          "url": "https://www.bousai.go.jp/kaigirep/hakusho/pdf/H29_honbun.pdf#page=298",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・熊本地震の概況と避難支援",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_9979249_po_0910.pdf?contentNo=1#page=14",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「避難」の代表発言候補（2016-11-18 山本太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/119214858X00320161118/94",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「福島」の代表発言候補（2016-03-18 亀岡偉民）",
+          "url": "https://kokkai.ndl.go.jp/txt/119004858X00320160318/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "待機児童と介護離職、働く人を支える人材",
+      "body": "保育所に入れず復職できない親や、家族の介護のために仕事を離れる人がいることは、労働力不足とも深く関係していた。政府は6月に一億総活躍プランを閣議決定し、待機児童や介護離職の解消に向けてサービスの受入れを拡大する方針を示した。\n\n1月26日の衆議院本会議でも政府は介護施設等の整備に加え、介護職の人材確保や処遇改善の必要を説明している。施設を建てても保育士や介護職員が不足すれば利用者を受け入れられない。また経済的理由で進学を断念することを防ぐため、給付型奨学金の創設に向けた検討も進んだ。",
+      "ranked_words": [
+        {
+          "word": "介護",
+          "rank": 4,
+          "count": 6188,
+          "lift": 3.446851,
+          "source_candidates": [
+            {
+              "date": "2016-03-16",
+              "speaker": "内田千惠子",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/119014260X00520160316/7"
+            },
+            {
+              "date": "2016-03-25",
+              "speaker": "武石惠美子",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/119014260X01020160325/5"
+            },
+            {
+              "date": "2016-04-21",
+              "speaker": "相馬直子",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X01220160421/5"
+            }
+          ]
+        },
+        {
+          "word": "活躍",
+          "rank": 5,
+          "count": 3160,
+          "lift": 6.622245,
+          "source_candidates": [
+            {
+              "date": "2016-03-15",
+              "speaker": "石破茂",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X01620160315/16"
+            },
+            {
+              "date": "2016-01-26",
+              "speaker": "安倍晋三",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X00720160126/6"
+            },
+            {
+              "date": "2016-09-28",
+              "speaker": "橋本聖子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00220160928/11"
+            }
+          ]
+        },
+        {
+          "word": "保育",
+          "rank": 11,
+          "count": 3065,
+          "lift": 5.541477,
+          "source_candidates": [
+            {
+              "date": "2016-02-24",
+              "speaker": "白石真澄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/6"
+            },
+            {
+              "date": "2016-04-21",
+              "speaker": "大日向雅美",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X01220160421/3"
+            },
+            {
+              "date": "2016-03-25",
+              "speaker": "猪熊弘子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119014260X01020160325/11"
+            }
+          ]
+        },
+        {
+          "word": "保育士",
+          "rank": 22,
+          "count": 2237,
+          "lift": 4.878084,
+          "source_candidates": [
+            {
+              "date": "2016-04-21",
+              "speaker": "藤井伸生",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X01220160421/7"
+            },
+            {
+              "date": "2016-02-24",
+              "speaker": "白石真澄",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/6"
+            },
+            {
+              "date": "2016-03-31",
+              "speaker": "江口克彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X00720160331/58"
+            }
+          ]
+        },
+        {
+          "word": "奨学金",
+          "rank": 37,
+          "count": 1478,
+          "lift": 6.42849,
+          "source_candidates": [
+            {
+              "date": "2016-10-12",
+              "speaker": "赤羽一嘉",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119205261X00520161012/44"
+            },
+            {
+              "date": "2016-03-10",
+              "speaker": "山本太郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119014889X00320160310/194"
+            },
+            {
+              "date": "2016-11-16",
+              "speaker": "富田茂之",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119205124X00620161116/20"
+            }
+          ]
+        },
+        {
+          "word": "人材",
+          "rank": 38,
+          "count": 3629,
+          "lift": 2.726081,
+          "source_candidates": [
+            {
+              "date": "2016-03-17",
+              "speaker": "島村大",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119014260X00620160317/187"
+            },
+            {
+              "date": "2016-04-22",
+              "speaker": "根本嘉昭",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119005206X01320160422/2"
+            },
+            {
+              "date": "2016-03-10",
+              "speaker": "田中俊一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119014006X00220160310/19"
+            }
+          ]
+        },
+        {
+          "word": "待機児童",
+          "rank": 78,
+          "count": 1377,
+          "lift": 4.152848,
+          "source_candidates": [
+            {
+              "date": "2016-02-24",
+              "speaker": "白石真澄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119005262X00120160224/6"
+            },
+            {
+              "date": "2016-03-30",
+              "speaker": "高橋千鶴子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/119004260X00920160330/182"
+            },
+            {
+              "date": "2016-03-18",
+              "speaker": "佐藤茂樹",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119004889X00720160318/220"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・一億総活躍プラン関連経済対策",
+          "url": "https://www.cao.go.jp/minister/1510_k_kato/kaiken/2016/0802kaiken-2.html",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院本会議（2016年1月26日）",
+          "url": "https://www.shugiin.go.jp/internet/itdb_kaigirokua.nsf/html/kaigirokua/000119020160126007.htm",
+          "kind": "related_record"
+        },
+        {
+          "label": "文部科学省・給付型奨学金創設の経緯",
+          "url": "https://www.mext.go.jp/a_menu/shotou/shougakukin/mext_00346.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「介護」の代表発言候補（2016-03-16 内田千惠子）",
+          "url": "https://kokkai.ndl.go.jp/txt/119014260X00520160316/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「活躍」の代表発言候補（2016-03-15 石破茂）",
+          "url": "https://kokkai.ndl.go.jp/txt/119005254X01620160315/16",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "外国人技能実習と刑事司法、権利を守る制度",
+      "body": "外国人技能実習生は働きながら技能を身に付ける制度の下で来日していたが、賃金や労働条件、人権侵害をめぐる問題も生じていた。11月に技能実習法が成立し、監理団体の許可や実習計画の認定、実習生保護の規定などが整えられた。\n\n5月には前年から議論されていた刑事訴訟法などの改正が成立した。一定の事件で取調べの録音・録画を義務化する制度や、通信傍受制度の見直し、捜査協力に関する合意制度などが盛り込まれた。外国人への不当な差別的言動の解消を目指す法律も成立した。働く人や捜査を受ける人の権利を具体的なルールで保障することが課題だった。",
+      "ranked_words": [
+        {
+          "word": "傍受",
+          "rank": 19,
+          "count": 1766,
+          "lift": 6.879588,
+          "source_candidates": [
+            {
+              "date": "2016-04-26",
+              "speaker": "川出敏裕",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X01020160426/3"
+            },
+            {
+              "date": "2016-04-14",
+              "speaker": "岩城光英",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00720160414/47"
+            },
+            {
+              "date": "2016-04-28",
+              "speaker": "岩城光英",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X01120160428/93"
+            }
+          ]
+        },
+        {
+          "word": "実習",
+          "rank": 39,
+          "count": 1266,
+          "lift": 7.661143,
+          "source_candidates": [
+            {
+              "date": "2016-11-17",
+              "speaker": "真山勇一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00820161117/209"
+            },
+            {
+              "date": "2016-04-22",
+              "speaker": "多賀谷一照",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119005206X01320160422/6"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "金田勝年",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00720161028/12"
+            }
+          ]
+        },
+        {
+          "word": "技能実習",
+          "rank": 42,
+          "count": 1433,
+          "lift": 6.26059,
+          "source_candidates": [
+            {
+              "date": "2016-11-17",
+              "speaker": "真山勇一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00820161117/209"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "金田勝年",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00720161028/5"
+            },
+            {
+              "date": "2016-11-15",
+              "speaker": "宮野甚一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00720161115/73"
+            }
+          ]
+        },
+        {
+          "word": "録音",
+          "rank": 45,
+          "count": 1109,
+          "lift": 8.811247,
+          "source_candidates": [
+            {
+              "date": "2016-04-19",
+              "speaker": "大澤裕",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00820160419/75"
+            },
+            {
+              "date": "2016-04-21",
+              "speaker": "谷亮子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00920160421/172"
+            },
+            {
+              "date": "2016-04-28",
+              "speaker": "谷亮子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X01120160428/67"
+            }
+          ]
+        },
+        {
+          "word": "録画",
+          "rank": 46,
+          "count": 1161,
+          "lift": 8.012996,
+          "source_candidates": [
+            {
+              "date": "2016-04-19",
+              "speaker": "小池振一郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00820160419/77"
+            },
+            {
+              "date": "2016-04-28",
+              "speaker": "谷亮子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X01120160428/67"
+            },
+            {
+              "date": "2016-04-21",
+              "speaker": "林眞琴",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00920160421/57"
+            }
+          ]
+        },
+        {
+          "word": "技能実習生",
+          "rank": 47,
+          "count": 1479,
+          "lift": 5.667766,
+          "source_candidates": [
+            {
+              "date": "2016-11-17",
+              "speaker": "真山勇一",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00820161117/209"
+            },
+            {
+              "date": "2016-10-21",
+              "speaker": "井出庸生",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119205206X00320161021/49"
+            },
+            {
+              "date": "2016-11-10",
+              "speaker": "斉藤善久",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00620161110/7"
+            }
+          ]
+        },
+        {
+          "word": "実習生",
+          "rank": 60,
+          "count": 892,
+          "lift": 9.270894,
+          "source_candidates": [
+            {
+              "date": "2016-04-22",
+              "speaker": "村尾和男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/119005206X01320160422/4"
+            },
+            {
+              "date": "2016-05-10",
+              "speaker": "上林千恵子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005206X01520160510/4"
+            },
+            {
+              "date": "2016-11-10",
+              "speaker": "レロンソン",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X00620161110/3"
+            }
+          ]
+        },
+        {
+          "word": "差別",
+          "rank": 69,
+          "count": 2396,
+          "lift": 2.769813,
+          "source_candidates": [
+            {
+              "date": "2016-03-22",
+              "speaker": "金尚均",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/119015206X00420160322/8"
+            },
+            {
+              "date": "2016-12-06",
+              "speaker": "西島藤彦",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X01220161206/3"
+            },
+            {
+              "date": "2016-12-08",
+              "speaker": "仁比聡平",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119215206X01320161208/78"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "出入国在留管理庁・技能実習法の制度改正",
+          "url": "https://www.moj.go.jp/isa/content/930004274.pdf#page=56",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院・刑事訴訟法等改正法",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603054.htm",
+          "kind": "background"
+        },
+        {
+          "label": "法務省・ヘイトスピーチ解消法",
+          "url": "https://www.moj.go.jp/KANBOU/KOHOSHI/no73/5.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「傍受」の代表発言候補（2016-04-26 川出敏裕）",
+          "url": "https://kokkai.ndl.go.jp/txt/119015206X01020160426/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「実習」の代表発言候補（2016-11-17 真山勇一）",
+          "url": "https://kokkai.ndl.go.jp/txt/119215206X00820161117/209",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "パリ協定とIR、国際社会と観光政策",
+      "body": "11月に気候変動に関するパリ協定が発効した。京都議定書の後の枠組みとして、途上国を含む参加国が温室効果ガス削減目標を示し、対策を継続する仕組みとなった。将来の産業やエネルギー供給をどう変えていくかが各国の課題だった。\n\n12月にはカジノを含む統合型リゾート施設の整備を推進するIR推進法が成立した。観光や地域経済への波及効果と、ギャンブル依存症対策などの社会的な影響をどう管理するかが争点となった。具体的な施設や規制の枠組みはその後の法整備に委ねられた。",
+      "ranked_words": [
+        {
+          "word": "パリ",
+          "rank": 24,
+          "count": 1409,
+          "lift": 8.497756,
+          "source_candidates": [
+            {
+              "date": "2016-05-17",
+              "speaker": "山岸尚之",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/119014006X01020160517/5"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "岸田文雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00720161028/15"
+            },
+            {
+              "date": "2016-02-24",
+              "speaker": "平田仁子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119014305X00320160224/3"
+            }
+          ]
+        },
+        {
+          "word": "削減",
+          "rank": 29,
+          "count": 4679,
+          "lift": 2.444391,
+          "source_candidates": [
+            {
+              "date": "2016-04-01",
+              "speaker": "田島一成",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X02120160401/7"
+            },
+            {
+              "date": "2016-04-26",
+              "speaker": "佐々木毅",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119004577X00820160426/2"
+            },
+            {
+              "date": "2016-04-22",
+              "speaker": "浦野靖人",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119005254X02720160422/30"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 41,
+          "count": 7508,
+          "lift": 1.880959,
+          "source_candidates": [
+            {
+              "date": "2016-11-25",
+              "speaker": "根本勝則",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/119214012X00120161125/3"
+            },
+            {
+              "date": "2016-05-17",
+              "speaker": "山岸尚之",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119014006X01020160517/5"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "岸田文雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00720161028/15"
+            }
+          ]
+        },
+        {
+          "word": "カジノ",
+          "rank": 43,
+          "count": 1992,
+          "lift": 4.247139,
+          "source_candidates": [
+            {
+              "date": "2016-12-12",
+              "speaker": "鳥畑与一",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X01020161212/13"
+            },
+            {
+              "date": "2016-12-13",
+              "speaker": "山本太郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X01120161213/311"
+            },
+            {
+              "date": "2016-12-15",
+              "speaker": "島津幸広",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X01920161215/15"
+            }
+          ]
+        },
+        {
+          "word": "目標",
+          "rank": 52,
+          "count": 6401,
+          "lift": 1.924854,
+          "source_candidates": [
+            {
+              "date": "2016-02-24",
+              "speaker": "勝間靖",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/119014305X00320160224/7"
+            },
+            {
+              "date": "2016-10-19",
+              "speaker": "福山哲郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/119215254X00520161019/8"
+            },
+            {
+              "date": "2016-04-22",
+              "speaker": "明日香壽川",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/119004006X01020160422/8"
+            }
+          ]
+        },
+        {
+          "word": "パリ協定",
+          "rank": 57,
+          "count": 1276,
+          "lift": 5.724503,
+          "source_candidates": [
+            {
+              "date": "2016-05-17",
+              "speaker": "山岸尚之",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/119014006X01020160517/5"
+            },
+            {
+              "date": "2016-10-28",
+              "speaker": "岸田文雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/119205254X00720161028/15"
+            },
+            {
+              "date": "2016-02-24",
+              "speaker": "平田仁子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/119014305X00320160224/3"
+            }
+          ]
+        },
+        {
+          "word": "観光",
+          "rank": 64,
+          "count": 2502,
+          "lift": 2.847301,
+          "source_candidates": [
+            {
+              "date": "2016-12-13",
+              "speaker": "上月良祐",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X01120161213/315"
+            },
+            {
+              "date": "2016-12-02",
+              "speaker": "牧島かれん",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/119204889X00920161202/218"
+            },
+            {
+              "date": "2016-01-28",
+              "speaker": "高階恵美子",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/119015254X00720160128/15"
+            }
+          ]
+        },
+        {
+          "word": "ギャンブル",
+          "rank": 66,
+          "count": 1087,
+          "lift": 6.059293,
+          "source_candidates": [
+            {
+              "date": "2016-12-08",
+              "speaker": "山本太郎",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X00920161208/254"
+            },
+            {
+              "date": "2016-12-12",
+              "speaker": "鳥畑与一",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X01020161212/13"
+            },
+            {
+              "date": "2016-12-13",
+              "speaker": "山本太郎",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/119214889X01120161213/166"
+            }
+          ]
+        },
+        {
+          "word": "発効",
+          "rank": 76,
+          "count": 1393,
+          "lift": 4.116425,
+          "source_candidates": [
+            {
+              "date": "2016-11-25",
+              "speaker": "内田聖子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/119214012X00120161125/5"
+            },
+            {
+              "date": "2016-10-25",
+              "speaker": "福山哲郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/119213950X00320161025/169"
+            },
+            {
+              "date": "2016-10-27",
+              "speaker": "内田聖子",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/119204011X00820161027/43"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・パリ協定の発効",
+          "url": "https://www.env.go.jp/policy/hakusyo/r07/html/hj25020101.html",
+          "kind": "background"
+        },
+        {
+          "label": "観光庁・IR整備法の成立までの経緯",
+          "url": "https://www.mlit.go.jp/kankocho/content/001745823.pdf#page=4",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「パリ」の代表発言候補（2016-05-17 山岸尚之）",
+          "url": "https://kokkai.ndl.go.jp/txt/119014006X01020160517/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「削減」の代表発言候補（2016-04-01 田島一成）",
+          "url": "https://kokkai.ndl.go.jp/txt/119005254X02120160401/7",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "再生",
+      "rank": 16,
+      "count": 4680,
+      "lift": 3.033823,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検証",
+      "rank": 20,
+      "count": 3353,
+      "lift": 3.394051,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "維新",
+      "rank": 21,
+      "count": 1466,
+      "lift": 8.925153,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オリンピック",
+      "rank": 25,
+      "count": 2429,
+      "lift": 4.18355,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合意",
+      "rank": 30,
+      "count": 5270,
+      "lift": 2.2857,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 33,
+      "count": 6438,
+      "lift": 2.06132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リスク",
+      "rank": 35,
+      "count": 3366,
+      "lift": 2.892093,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "貧困",
+      "rank": 36,
+      "count": 1720,
+      "lift": 5.289798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 40,
+      "count": 4152,
+      "lift": 2.466785,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "戦略",
+      "rank": 44,
+      "count": 3689,
+      "lift": 2.604477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "SBS",
+      "rank": 48,
+      "count": 735,
+      "lift": 20.395963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開催",
+      "rank": 49,
+      "count": 3367,
+      "lift": 2.684257,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原発",
+      "rank": 50,
+      "count": 3351,
+      "lift": 2.680057,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大会",
+      "rank": 51,
+      "count": 2091,
+      "lift": 3.788442,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "食品",
+      "rank": 53,
+      "count": 3238,
+      "lift": 2.67154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "塩崎",
+      "rank": 55,
+      "count": 978,
+      "lift": 9.257164,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リニア",
+      "rank": 56,
+      "count": 963,
+      "lift": 9.498963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "被災地",
+      "rank": 58,
+      "count": 2043,
+      "lift": 3.499949,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "熊本県",
+      "rank": 59,
+      "count": 979,
+      "lift": 7.990124,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子ども",
+      "rank": 61,
+      "count": 6975,
+      "lift": 1.776017,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成長",
+      "rank": 65,
+      "count": 4683,
+      "lift": 2.009659,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界",
+      "rank": 68,
+      "count": 8066,
+      "lift": 1.643097,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "稼働",
+      "rank": 70,
+      "count": 1466,
+      "lift": 4.0344,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "甘利",
+      "rank": 71,
+      "count": 997,
+      "lift": 6.229368,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "セキュリティー",
+      "rank": 72,
+      "count": 1588,
+      "lift": 3.698739,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スライド",
+      "rank": 73,
+      "count": 1327,
+      "lift": 4.359209,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 77,
+      "count": 3093,
+      "lift": 2.328075,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "部落差別",
+      "rank": 79,
+      "count": 626,
+      "lift": 13.096419,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "撤廃",
+      "rank": 80,
+      "count": 1938,
+      "lift": 3.096605,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賃金",
+      "rank": 81,
+      "count": 4405,
+      "lift": 1.976326,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "マクロ",
+      "rank": 82,
+      "count": 1259,
+      "lift": 4.529689,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "スポーツ",
+      "rank": 83,
+      "count": 1781,
+      "lift": 3.259389,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "がん",
+      "rank": 84,
+      "count": 1306,
+      "lift": 4.237258,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高齢者",
+      "rank": 87,
+      "count": 3453,
+      "lift": 2.166535,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福島県",
+      "rank": 89,
+      "count": 1281,
+      "lift": 4.230763,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "観光客",
+      "rank": 90,
+      "count": 898,
+      "lift": 6.427883,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "競技",
+      "rank": 91,
+      "count": 1133,
+      "lift": 4.800364,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保育園",
+      "rank": 92,
+      "count": 969,
+      "lift": 5.632237,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "投票",
+      "rank": 94,
+      "count": 2861,
+      "lift": 2.319392,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "懸念",
+      "rank": 95,
+      "count": 3537,
+      "lift": 2.08787,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拠点",
+      "rank": 96,
+      "count": 1819,
+      "lift": 3.035904,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "麻生",
+      "rank": 97,
+      "count": 1448,
+      "lift": 3.626668,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "マクロ経済スライド",
+      "rank": 98,
+      "count": 919,
+      "lift": 5.87809,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "周知",
+      "rank": 99,
+      "count": 2747,
+      "lift": 2.350417,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 56,
+    "remaining": 44
+  }
+}

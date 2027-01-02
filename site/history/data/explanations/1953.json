@@ -1,0 +1,1609 @@
+{
+  "year": 1953,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "水害・冷害と労働・防衛の調整",
+  "summary": "裁定・予算・水害が上位。災害と冷害への対応、公労関係の仲裁、旧軍人恩給、基地とMSA交渉をめぐる論点が重なった。",
+  "period": {
+    "from": "1953-01-01",
+    "until": "1953-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "水害と冷害が重なり、予算と米の確保へ",
+      "body": "1953年には西日本の豪雨などによる水害に加え、低温で稲の生育が悪化する冷害が各地で問題となった。戦後の食料事情が改善しつつあったところへ、自然災害が農地や収穫を直撃した格好である。農民の生活を支えるには農地の復旧と農業金融、肥料などの再確保が必要になる。農林行政の課題は、農家が翌年も生産を続けられるようにすることと、国民の食糧を確保することの両方にあった。\n\n11月7日の参議院本会議では冷害で品質が悪化する米の早期集荷などが取り上げられた。収穫量だけでなく、政府が買い入れる米の等級や価格によって農家の収入が変わるためである。一方で橋梁や河川などの災害復旧にも予算が必要だった。大蔵省による財源の調整と、食糧増産を維持する対策がせめぎ合った。風水害の対応は、この年の財政・農業政策を読み解く鍵になる。\n\nまた硫安など肥料の供給は海外への輸出とも結びついていた。12月2日の衆議院農林委員会では、肥料輸出と翌年度の需給の見通しが取り上げられた。国内で必要な肥料の確保と、貿易を通じた外貨獲得の両立も農業政策の一部だった。",
+      "ranked_words": [
+        {
+          "word": "予算",
+          "rank": 2,
+          "count": 47726,
+          "lift": 1.872679
+        },
+        {
+          "word": "水害",
+          "rank": 3,
+          "count": 5070,
+          "lift": 13.946938,
+          "source_candidates": [
+            {
+              "date": "1953-08-03",
+              "speaker": "村上勇",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101605254X03519530803/74"
+            },
+            {
+              "date": "1953-08-07",
+              "speaker": "矢嶋三義",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X03619530807/7"
+            },
+            {
+              "date": "1953-08-03",
+              "speaker": "村上勇",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/101614556X02319530803/3"
+            }
+          ]
+        },
+        {
+          "word": "冷害",
+          "rank": 8,
+          "count": 3805,
+          "lift": 11.191132,
+          "source_candidates": [
+            {
+              "date": "1953-10-16",
+              "speaker": "加藤高藏",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101604988X03619531016/6"
+            },
+            {
+              "date": "1953-10-26",
+              "speaker": "藤村重任",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101604996X00319531026/2"
+            },
+            {
+              "date": "1953-11-06",
+              "speaker": "高橋進太郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101715261X00419531106/42"
+            }
+          ]
+        },
+        {
+          "word": "輸出",
+          "rank": 11,
+          "count": 12080,
+          "lift": 2.818903
+        },
+        {
+          "word": "災害",
+          "rank": 13,
+          "count": 17715,
+          "lift": 2.215406,
+          "source_candidates": [
+            {
+              "date": "1953-10-19",
+              "speaker": "桑原幹根",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/101614720X00719531019/6"
+            },
+            {
+              "date": "1953-11-04",
+              "speaker": "森永貞一郎",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/101715261X00219531104/7"
+            },
+            {
+              "date": "1953-09-14",
+              "speaker": "矢嶋三義",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/101614556X00119530914/15"
+            }
+          ]
+        },
+        {
+          "word": "食糧",
+          "rank": 15,
+          "count": 8454,
+          "lift": 3.305034,
+          "source_candidates": [
+            {
+              "date": "1953-06-29",
+              "speaker": "中村吉次郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101605262X00119530629/40"
+            },
+            {
+              "date": "1953-07-10",
+              "speaker": "大内力",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101615261X01319530710/37"
+            },
+            {
+              "date": "1953-11-20",
+              "speaker": "香川綾",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101714246X00119531120/8"
+            }
+          ]
+        },
+        {
+          "word": "肥料",
+          "rank": 22,
+          "count": 4406,
+          "lift": 5.313486,
+          "source_candidates": [
+            {
+              "date": "1953-06-25",
+              "speaker": "坂田重蔵",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/101614719X00119530625/19"
+            },
+            {
+              "date": "1953-08-07",
+              "speaker": "足鹿覺",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/101604988X03019530807/3"
+            },
+            {
+              "date": "1953-08-08",
+              "speaker": "足鹿覺",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101614988X03319530808/12"
+            }
+          ]
+        },
+        {
+          "word": "大蔵省",
+          "rank": 23,
+          "count": 11323,
+          "lift": 2.435119
+        },
+        {
+          "word": "復旧",
+          "rank": 24,
+          "count": 7863,
+          "lift": 3.025092,
+          "source_candidates": [
+            {
+              "date": "1953-07-08",
+              "speaker": "古池信三",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/101614793X01119530708/2"
+            },
+            {
+              "date": "1953-11-04",
+              "speaker": "森永貞一郎",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101715261X00219531104/7"
+            },
+            {
+              "date": "1953-12-08",
+              "speaker": "坂木繁",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101804793X00619531208/80"
+            }
+          ]
+        },
+        {
+          "word": "硫安",
+          "rank": 27,
+          "count": 3000,
+          "lift": 7.236451
+        },
+        {
+          "word": "貿易",
+          "rank": 30,
+          "count": 8341,
+          "lift": 2.56243
+        },
+        {
+          "word": "農林",
+          "rank": 39,
+          "count": 11736,
+          "lift": 1.992639,
+          "source_candidates": [
+            {
+              "date": "1953-11-02",
+              "speaker": "金子與重郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101704988X00419531102/39"
+            },
+            {
+              "date": "1953-06-26",
+              "speaker": "松田鐵藏",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101604562X00519530626/5"
+            },
+            {
+              "date": "1953-11-12",
+              "speaker": "増田盛",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101714988X00219531112/9"
+            }
+          ]
+        },
+        {
+          "word": "農民",
+          "rank": 51,
+          "count": 5080,
+          "lift": 2.650821,
+          "source_candidates": [
+            {
+              "date": "1953-06-25",
+              "speaker": "斎藤次夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101614719X00119530625/6"
+            },
+            {
+              "date": "1953-08-05",
+              "speaker": "足鹿覺",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/101604988X02819530805/2"
+            },
+            {
+              "date": "1953-08-08",
+              "speaker": "足鹿覺",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/101614988X03319530808/12"
+            }
+          ]
+        },
+        {
+          "word": "食糧増産",
+          "rank": 53,
+          "count": 1595,
+          "lift": 8.492451,
+          "source_candidates": [
+            {
+              "date": "1953-07-10",
+              "speaker": "大内力",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101615261X01319530710/37"
+            },
+            {
+              "date": "1953-11-02",
+              "speaker": "保利茂",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101704988X00419531102/60"
+            },
+            {
+              "date": "1953-07-09",
+              "speaker": "保利茂",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101605261X01919530709/254"
+            }
+          ]
+        },
+        {
+          "word": "災害復旧",
+          "rank": 69,
+          "count": 2808,
+          "lift": 3.740391,
+          "source_candidates": [
+            {
+              "date": "1953-11-04",
+              "speaker": "森永貞一郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101715261X00219531104/7"
+            },
+            {
+              "date": "1953-12-04",
+              "speaker": "奥田孝",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101814988X00319531204/2"
+            },
+            {
+              "date": "1953-10-30",
+              "speaker": "森永貞一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101705261X00119531030/7"
+            }
+          ]
+        },
+        {
+          "word": "風水害",
+          "rank": 81,
+          "count": 1165,
+          "lift": 9.797772,
+          "source_candidates": [
+            {
+              "date": "1953-11-06",
+              "speaker": "矢嶋三義",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101715254X00519531106/10"
+            },
+            {
+              "date": "1953-11-07",
+              "speaker": "矢嶋三義",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101715254X00619531107/80"
+            },
+            {
+              "date": "1953-10-28",
+              "speaker": "渡部伍良",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101614988X01119531028/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・冷害米の集荷をめぐる報告（11月7日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101715254X00619531107&spkNum=26",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院農林委員会・肥料輸出と需給（12月2日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101804988X00219531202",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「水害」の代表発言候補（1953-08-03 村上勇）",
+          "url": "https://kokkai.ndl.go.jp/txt/101605254X03519530803/74",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「冷害」の代表発言候補（1953-10-16 加藤高藏）",
+          "url": "https://kokkai.ndl.go.jp/txt/101604988X03619531016/6",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "水害": "水害",
+        "冷害": "冷害",
+        "災害": "災害",
+        "農民": "農民",
+        "復旧": "復旧",
+        "肥料": "肥料",
+        "農林": "農林",
+        "食糧": "食糧",
+        "災害復旧": "災害復旧",
+        "予算": "予算",
+        "大蔵省": "大蔵省",
+        "食糧増産": "食糧増産",
+        "風水害": "風水害",
+        "硫安": "硫安",
+        "輸出": "輸出",
+        "貿易": "貿易"
+      }
+    },
+    {
+      "title": "なぜ公共部門では仲裁裁定が争われたのか",
+      "body": "鉄道を運営する国鉄や電電公社などの公共企業体は、社会に不可欠なサービスを維持するため、職員の争議行為が法的に制限されていた。労働者がストライキで交渉を進められない場合、労使双方の意見が対立したときに第三者の仲裁を受ける制度が重要となる。\n\n特徴語1位は裁定、4位は仲裁、21位は仲裁裁定である。公共部門職員の給与や期末手当などをめぐって、労使間の争議を仲裁で解決しても、裁定を実施するための予算がなければ国会での対応が必要になる。11月にはその実施をめぐる議論が行われた。同年には電気事業・石炭鉱業の一定のストを規制する法律も成立した。サービスの維持と、組合を通じて労働条件を改善する権利をどこで調整するかが中心的な問題であった。",
+      "ranked_words": [
+        {
+          "word": "裁定",
+          "rank": 1,
+          "count": 7145,
+          "lift": 9.247812,
+          "source_candidates": [
+            {
+              "date": "1953-11-18",
+              "speaker": "平林剛",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/101714629X00119531118/10"
+            },
+            {
+              "date": "1953-12-05",
+              "speaker": "黒田寿男",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101805261X00419531205/151"
+            },
+            {
+              "date": "1953-11-04",
+              "speaker": "山花秀雄",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101705254X00719531104/8"
+            }
+          ]
+        },
+        {
+          "word": "仲裁",
+          "rank": 4,
+          "count": 4914,
+          "lift": 9.959282,
+          "source_candidates": [
+            {
+              "date": "1953-11-10",
+              "speaker": "鈴木強",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/101714847X00119531110/43"
+            },
+            {
+              "date": "1953-12-05",
+              "speaker": "黒澤幸一",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/101805289X00519531205/11"
+            },
+            {
+              "date": "1953-12-05",
+              "speaker": "黒田寿男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101805261X00419531205/151"
+            }
+          ]
+        },
+        {
+          "word": "給与",
+          "rank": 14,
+          "count": 10345,
+          "lift": 2.887941,
+          "source_candidates": [
+            {
+              "date": "1953-07-20",
+              "speaker": "瀧本忠男",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/101614548X01219530720/2"
+            },
+            {
+              "date": "1953-12-08",
+              "speaker": "村尾重雄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101815254X00619531208/150"
+            },
+            {
+              "date": "1953-07-22",
+              "speaker": "瀧本忠男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101604548X00719530722/3"
+            }
+          ]
+        },
+        {
+          "word": "組合",
+          "rank": 16,
+          "count": 11797,
+          "lift": 2.623067,
+          "source_candidates": [
+            {
+              "date": "1953-09-03",
+              "speaker": "奧井亮三郎",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/101604999X00819530903/4"
+            },
+            {
+              "date": "1953-03-03",
+              "speaker": "荒谷宗二",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/101504629X03719530303/86"
+            },
+            {
+              "date": "1953-03-06",
+              "speaker": "原純夫",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101504629X04019530306/54"
+            }
+          ]
+        },
+        {
+          "word": "スト",
+          "rank": 17,
+          "count": 3690,
+          "lift": 7.880932,
+          "source_candidates": [
+            {
+              "date": "1953-07-22",
+              "speaker": "吉田法晴",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X01519530722/7"
+            },
+            {
+              "date": "1953-08-04",
+              "speaker": "栗山良夫",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X03319530804/5"
+            },
+            {
+              "date": "1953-07-23",
+              "speaker": "神山清喜",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X01619530723/4"
+            }
+          ]
+        },
+        {
+          "word": "仲裁裁定",
+          "rank": 21,
+          "count": 3009,
+          "lift": 9.333359,
+          "source_candidates": [
+            {
+              "date": "1953-12-05",
+              "speaker": "黒澤幸一",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101805289X00519531205/11"
+            },
+            {
+              "date": "1953-12-05",
+              "speaker": "黒田寿男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/101805261X00419531205/151"
+            },
+            {
+              "date": "1953-11-18",
+              "speaker": "平林剛",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101714629X00119531118/10"
+            }
+          ]
+        },
+        {
+          "word": "公社",
+          "rank": 32,
+          "count": 6544,
+          "lift": 2.97372,
+          "source_candidates": [
+            {
+              "date": "1953-02-19",
+              "speaker": "金光昭",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/101514847X01119530219/2"
+            },
+            {
+              "date": "1953-11-26",
+              "speaker": "靱勉",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/101714922X00319531126/2"
+            },
+            {
+              "date": "1953-02-21",
+              "speaker": "金光昭",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/101504847X02019530221/6"
+            }
+          ]
+        },
+        {
+          "word": "争議行為",
+          "rank": 33,
+          "count": 2115,
+          "lift": 10.62044,
+          "source_candidates": [
+            {
+              "date": "1953-07-11",
+              "speaker": "山花秀雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/101605254X02119530711/10"
+            },
+            {
+              "date": "1953-03-07",
+              "speaker": "平井寛一郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101505292X00119530307/27"
+            },
+            {
+              "date": "1953-08-04",
+              "speaker": "栗山良夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X03319530804/5"
+            }
+          ]
+        },
+        {
+          "word": "争議",
+          "rank": 34,
+          "count": 2932,
+          "lift": 6.194375,
+          "source_candidates": [
+            {
+              "date": "1953-03-13",
+              "speaker": "青野武一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101505254X04019530313/53"
+            },
+            {
+              "date": "1953-07-06",
+              "speaker": "野村平爾",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101605292X00219530706/4"
+            },
+            {
+              "date": "1953-07-23",
+              "speaker": "別所安次郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X01619530723/97"
+            }
+          ]
+        },
+        {
+          "word": "ストライキ",
+          "rank": 52,
+          "count": 2187,
+          "lift": 5.514157,
+          "source_candidates": [
+            {
+              "date": "1953-07-24",
+              "speaker": "磯田進",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X01719530724/8"
+            },
+            {
+              "date": "1953-09-10",
+              "speaker": "市川誠",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X00119530910/10"
+            },
+            {
+              "date": "1953-07-23",
+              "speaker": "早川勝",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101615289X01619530723/85"
+            }
+          ]
+        },
+        {
+          "word": "鉄道",
+          "rank": 61,
+          "count": 5828,
+          "lift": 2.35236
+        },
+        {
+          "word": "期末手当",
+          "rank": 90,
+          "count": 1212,
+          "lift": 8.129565,
+          "source_candidates": [
+            {
+              "date": "1953-06-05",
+              "speaker": "友末洋治",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101604548X00219530605/5"
+            },
+            {
+              "date": "1953-11-28",
+              "speaker": "久保等",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101714847X00419531128/59"
+            },
+            {
+              "date": "1953-12-01",
+              "speaker": "久保等",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/101814847X00119531201/57"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・昭和28年労働経済の分析",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1953/dl/07.pdf#page=58",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「裁定」の代表発言候補（1953-11-18 平林剛）",
+          "url": "https://kokkai.ndl.go.jp/txt/101714629X00119531118/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「仲裁」の代表発言候補（1953-11-10 鈴木強）",
+          "url": "https://kokkai.ndl.go.jp/txt/101714847X00119531110/43",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "鉄道": "鉄道",
+        "公社": "公社",
+        "争議行為": "争議行為",
+        "ストライキ": "ストライキ",
+        "仲裁": "仲裁",
+        "裁定": "裁定",
+        "仲裁裁定": "仲裁裁定",
+        "給与": "給与",
+        "期末手当": "期末手当",
+        "争議": "争議",
+        "スト": "スト",
+        "組合": "組合"
+      }
+    },
+    {
+      "title": "独立後に復活した旧軍人の恩給",
+      "body": "終戦後、占領政策によって軍人などの恩給制度は大幅な制限を受けた。独立を回復した日本では、長年の軍務に就いていた旧軍人やその遺族の生活を国がどのように支えるかが改めて問題となった。前年の戦傷病者戦没者遺族等援護法に続き、1953年には恩給法が改正され、旧軍人等の恩給制度が復活した。\n\n軍人の経歴、在職期間、障害や遺族の状況に応じた支給条件を定めることには、国家が負う責任の範囲と財政負担の双方が関係する。戦争によって生じた生活上の困難に対し、戦傷病者や遺族への援護と恩給という異なる制度を組み合わせて対応することが求められた。",
+      "ranked_words": [
+        {
+          "word": "恩給",
+          "rank": 5,
+          "count": 6723,
+          "lift": 5.515584,
+          "source_candidates": [
+            {
+              "date": "1953-03-06",
+              "speaker": "中島忠次",
+              "count": 161,
+              "url": "https://kokkai.ndl.go.jp/txt/101514889X01519530306/16"
+            },
+            {
+              "date": "1953-07-30",
+              "speaker": "小酒井義男",
+              "count": 131,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X02919530730/46"
+            },
+            {
+              "date": "1953-07-16",
+              "speaker": "三橋則雄",
+              "count": 130,
+              "url": "https://kokkai.ndl.go.jp/txt/101614889X01519530716/4"
+            }
+          ]
+        },
+        {
+          "word": "軍人",
+          "rank": 18,
+          "count": 3963,
+          "lift": 6.911454,
+          "source_candidates": [
+            {
+              "date": "1953-03-11",
+              "speaker": "中島忠次",
+              "count": 76,
+              "url": "https://kokkai.ndl.go.jp/txt/101514889X01719530311/12"
+            },
+            {
+              "date": "1953-07-30",
+              "speaker": "小酒井義男",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X02919530730/46"
+            },
+            {
+              "date": "1953-03-03",
+              "speaker": "長谷川保",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/101505254X03619530303/19"
+            }
+          ]
+        },
+        {
+          "word": "恩給法",
+          "rank": 50,
+          "count": 2180,
+          "lift": 5.8133,
+          "source_candidates": [
+            {
+              "date": "1953-03-05",
+              "speaker": "緒方竹虎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101504889X02019530305/11"
+            },
+            {
+              "date": "1953-03-05",
+              "speaker": "江口見登留",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101514889X01419530305/2"
+            },
+            {
+              "date": "1953-07-30",
+              "speaker": "小酒井義男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X02919530730/46"
+            }
+          ]
+        },
+        {
+          "word": "国家",
+          "rank": 55,
+          "count": 10817,
+          "lift": 1.836499,
+          "source_candidates": [
+            {
+              "date": "1953-07-17",
+              "speaker": "我妻榮",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/101604280X00719530717/2"
+            },
+            {
+              "date": "1953-03-03",
+              "speaker": "野澤清人",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101505254X03619530303/3"
+            },
+            {
+              "date": "1953-03-11",
+              "speaker": "黒田明",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/101504918X00119530311/66"
+            }
+          ]
+        },
+        {
+          "word": "援護",
+          "rank": 65,
+          "count": 2557,
+          "lift": 4.212053,
+          "source_candidates": [
+            {
+              "date": "1953-06-22",
+              "speaker": "木村忠二郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/101603933X00319530622/2"
+            },
+            {
+              "date": "1953-02-06",
+              "speaker": "木村忠二郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/101514237X01619530206/2"
+            },
+            {
+              "date": "1953-02-05",
+              "speaker": "木村忠二郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/101503933X00519530205/2"
+            }
+          ]
+        },
+        {
+          "word": "終戦",
+          "rank": 74,
+          "count": 2707,
+          "lift": 3.666925,
+          "source_candidates": [
+            {
+              "date": "1953-03-07",
+              "speaker": "三橋則雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/101504889X02119530307/2"
+            },
+            {
+              "date": "1953-09-25",
+              "speaker": "鈴木忠一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/101605206X03419530925/78"
+            },
+            {
+              "date": "1953-02-19",
+              "speaker": "屋良朝苗",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/101505115X01019530219/2"
+            }
+          ]
+        },
+        {
+          "word": "旧軍人",
+          "rank": 96,
+          "count": 1056,
+          "lift": 9.455414,
+          "source_candidates": [
+            {
+              "date": "1953-07-30",
+              "speaker": "小酒井義男",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X02919530730/46"
+            },
+            {
+              "date": "1953-03-11",
+              "speaker": "中島忠次",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/101514889X01719530311/12"
+            },
+            {
+              "date": "1953-03-05",
+              "speaker": "緒方竹虎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101504889X02019530305/11"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・戦傷病者戦没者遺族等援護法",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hokabunya/senbotsusha/seido04/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「恩給」の代表発言候補（1953-03-06 中島忠次）",
+          "url": "https://kokkai.ndl.go.jp/txt/101514889X01519530306/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「軍人」の代表発言候補（1953-03-11 中島忠次）",
+          "url": "https://kokkai.ndl.go.jp/txt/101514889X01719530311/12",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "終戦": "終戦",
+        "恩給": "恩給",
+        "旧軍人": "旧軍人",
+        "恩給法": "恩給法",
+        "軍人": "軍人",
+        "国家": "国家",
+        "援護": "援護"
+      }
+    },
+    {
+      "title": "MSA援助と基地をめぐる国の選択",
+      "body": "主権回復の翌年、吉田内閣は保安庁の下に置かれた保安隊などの強化を検討していた。米国の相互安全保障法（MSA）に基づく援助を受けるための交渉も進んだ。米国側は日本の防衛能力の強化を求める一方、日本政府は経済復興にかかる費用を考慮しながら、どの程度の防衛負担を受け入れるのかを判断する必要があった。憲法上の戦力や軍隊の解釈も引き続き問われた。\n\n占領終了後も米軍は国内に駐留し、施設の使用が地域住民の生活に関わった。石川県の内灘では米軍の試射場使用をめぐり、土地を利用する住民らが反対運動を起こした。駐留軍による施設利用や接収の問題は、安全保障上の政策と土地・生業を守る住民の要求が衝突する場面だった。次の年にMSA協定が締結され、自衛隊が発足する。",
+      "ranked_words": [
+        {
+          "word": "保安隊",
+          "rank": 6,
+          "count": 4705,
+          "lift": 8.243132,
+          "source_candidates": [
+            {
+              "date": "1953-02-02",
+              "speaker": "松前重義",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/101505254X02419530202/17"
+            },
+            {
+              "date": "1953-07-04",
+              "speaker": "並木芳雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101605254X01719530704/7"
+            },
+            {
+              "date": "1953-07-15",
+              "speaker": "中村英男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101604556X01019530715/23"
+            }
+          ]
+        },
+        {
+          "word": "吉田",
+          "rank": 7,
+          "count": 5793,
+          "lift": 5.944784
+        },
+        {
+          "word": "保安庁",
+          "rank": 9,
+          "count": 3531,
+          "lift": 12.888307,
+          "source_candidates": [
+            {
+              "date": "1953-07-14",
+              "speaker": "中村三之丞",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101605261X02319530714/30"
+            },
+            {
+              "date": "1953-06-24",
+              "speaker": "西尾末廣",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101603968X00619530624/76"
+            },
+            {
+              "date": "1953-12-07",
+              "speaker": "塚田十一郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101814889X00219531207/40"
+            }
+          ]
+        },
+        {
+          "word": "MSA",
+          "rank": 12,
+          "count": 4821,
+          "lift": 6.789094,
+          "source_candidates": [
+            {
+              "date": "1953-08-07",
+              "speaker": "山田節男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X03619530807/95"
+            },
+            {
+              "date": "1953-06-30",
+              "speaker": "木村禧八郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X01619530630/8"
+            },
+            {
+              "date": "1953-06-29",
+              "speaker": "中田吉雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X01519530629/47"
+            }
+          ]
+        },
+        {
+          "word": "駐留軍",
+          "rank": 54,
+          "count": 2157,
+          "lift": 5.488184,
+          "source_candidates": [
+            {
+              "date": "1953-07-23",
+              "speaker": "市川誠",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101605289X01519530723/6"
+            },
+            {
+              "date": "1953-03-09",
+              "speaker": "上條愛一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101514889X01619530309/2"
+            },
+            {
+              "date": "1953-02-20",
+              "speaker": "久保田貫一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/101513968X01319530220/41"
+            }
+          ]
+        },
+        {
+          "word": "援助",
+          "rank": 57,
+          "count": 7412,
+          "lift": 2.120291,
+          "source_candidates": [
+            {
+              "date": "1953-07-04",
+              "speaker": "和田博雄",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/101605254X01719530704/10"
+            },
+            {
+              "date": "1953-06-24",
+              "speaker": "黒田寿男",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/101605261X00919530624/180"
+            },
+            {
+              "date": "1953-06-30",
+              "speaker": "木村禧八郎",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/101615254X01619530630/8"
+            }
+          ]
+        },
+        {
+          "word": "戦力",
+          "rank": 60,
+          "count": 1913,
+          "lift": 6.132687,
+          "source_candidates": [
+            {
+              "date": "1953-01-31",
+              "speaker": "岡本愛祐",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101515254X01919530131/17"
+            },
+            {
+              "date": "1953-07-27",
+              "speaker": "杉原荒太",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/101615261X02519530727/240"
+            },
+            {
+              "date": "1953-02-12",
+              "speaker": "佐藤達夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101504793X01819530212/55"
+            }
+          ]
+        },
+        {
+          "word": "接収",
+          "rank": 62,
+          "count": 1847,
+          "lift": 6.216967,
+          "source_candidates": [
+            {
+              "date": "1953-10-27",
+              "speaker": "窪谷直光",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/101604629X04519531027/2"
+            },
+            {
+              "date": "1953-02-10",
+              "speaker": "結城吉野助",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/101504569X00119530210/6"
+            },
+            {
+              "date": "1953-08-06",
+              "speaker": "花村四郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/101605206X03219530806/131"
+            }
+          ]
+        },
+        {
+          "word": "軍隊",
+          "rank": 70,
+          "count": 2808,
+          "lift": 3.657011,
+          "source_candidates": [
+            {
+              "date": "1953-11-01",
+              "speaker": "岡原昌男",
+              "count": 78,
+              "url": "https://kokkai.ndl.go.jp/txt/101705206X00219531101/4"
+            },
+            {
+              "date": "1953-10-30",
+              "speaker": "岡原昌男",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/101715206X00119531030/9"
+            },
+            {
+              "date": "1953-11-02",
+              "speaker": "岡原昌男",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/101715206X00319531102/35"
+            }
+          ]
+        },
+        {
+          "word": "内灘",
+          "rank": 76,
+          "count": 1035,
+          "lift": 13.491349,
+          "source_candidates": [
+            {
+              "date": "1953-07-03",
+              "speaker": "西田与作",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/101614562X01119530703/15"
+            },
+            {
+              "date": "1953-06-19",
+              "speaker": "岡良一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/101605254X01019530619/15"
+            },
+            {
+              "date": "1953-07-30",
+              "speaker": "神田襄太郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/101613968X02019530730/27"
+            }
+          ]
+        },
+        {
+          "word": "占領",
+          "rank": 83,
+          "count": 1920,
+          "lift": 4.773459,
+          "source_candidates": [
+            {
+              "date": "1953-01-31",
+              "speaker": "松村謙三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101505254X02319530131/3"
+            },
+            {
+              "date": "1953-02-10",
+              "speaker": "山崎巖",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/101505261X02019530210/195"
+            },
+            {
+              "date": "1953-02-03",
+              "speaker": "木村禧八郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/101515254X02119530203/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・高度成長の時代へ 年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「保安隊」の代表発言候補（1953-02-02 松前重義）",
+          "url": "https://kokkai.ndl.go.jp/txt/101505254X02419530202/17",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「保安庁」の代表発言候補（1953-07-14 中村三之丞）",
+          "url": "https://kokkai.ndl.go.jp/txt/101605261X02319530714/30",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "吉田": "吉田",
+        "保安庁": "保安庁",
+        "保安隊": "保安隊",
+        "MSA": "MSA",
+        "援助": "援助",
+        "戦力": "戦力",
+        "軍隊": "軍隊",
+        "占領": "占領",
+        "内灘": "内灘",
+        "駐留軍": "駐留軍",
+        "接収": "接収"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "二十八",
+      "rank": 10,
+      "count": 3191,
+      "lift": 15.368407,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平衡",
+      "rank": 19,
+      "count": 3991,
+      "lift": 6.455535,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資金",
+      "rank": 20,
+      "count": 20651,
+      "lift": 1.898363,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改訂",
+      "rank": 25,
+      "count": 3758,
+      "lift": 6.049586,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 26,
+      "count": 10435,
+      "lift": 2.43165,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増産",
+      "rank": 28,
+      "count": 3769,
+      "lift": 5.282106,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "カルテル",
+      "rank": 29,
+      "count": 2919,
+      "lift": 7.076524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会館",
+      "rank": 31,
+      "count": 2518,
+      "lift": 8.590756,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公庫",
+      "rank": 35,
+      "count": 6376,
+      "lift": 2.888041,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "おつ",
+      "rank": 36,
+      "count": 6287,
+      "lift": 2.892184,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄道会館",
+      "rank": 37,
+      "count": 1755,
+      "lift": 13.254224,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 38,
+      "count": 6692,
+      "lift": 2.684377,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 40,
+      "count": 6378,
+      "lift": 2.71517,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平衡交付金",
+      "rank": 41,
+      "count": 3688,
+      "lift": 4.043661,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解釈",
+      "rank": 42,
+      "count": 9758,
+      "lift": 2.114509,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 43,
+      "count": 8976,
+      "lift": 2.174185,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暫定予算",
+      "rank": 44,
+      "count": 2257,
+      "lift": 6.961207,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "修正",
+      "rank": 45,
+      "count": 7166,
+      "lift": 2.374882,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 46,
+      "count": 4771,
+      "lift": 3.018465,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "朝鮮",
+      "rank": 47,
+      "count": 3897,
+      "lift": 3.393967,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "買い",
+      "rank": 48,
+      "count": 2037,
+      "lift": 6.483758,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "岡崎",
+      "rank": 49,
+      "count": 1749,
+      "lift": 8.099176,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "青年",
+      "rank": 56,
+      "count": 2433,
+      "lift": 4.752236,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "電気",
+      "rank": 58,
+      "count": 6141,
+      "lift": 2.313134,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出血",
+      "rank": 59,
+      "count": 1221,
+      "lift": 13.236443,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経費",
+      "rank": 63,
+      "count": 10405,
+      "lift": 1.822254,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "営団",
+      "rank": 64,
+      "count": 1499,
+      "lift": 8.4103,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自由党",
+      "rank": 66,
+      "count": 4062,
+      "lift": 2.838988,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会社",
+      "rank": 67,
+      "count": 15166,
+      "lift": 1.609258,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "査定",
+      "rank": 68,
+      "count": 3104,
+      "lift": 3.450581,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警察",
+      "rank": 71,
+      "count": 9284,
+      "lift": 1.853896,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金額",
+      "rank": 72,
+      "count": 8115,
+      "lift": 1.939756,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "PBX",
+      "rank": 73,
+      "count": 923,
+      "lift": 19.022699,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ダイヤ",
+      "rank": 75,
+      "count": 1455,
+      "lift": 7.318168,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外貨",
+      "rank": 77,
+      "count": 2697,
+      "lift": 3.578142,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "緒方",
+      "rank": 78,
+      "count": 1414,
+      "lift": 7.347532,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 79,
+      "count": 5709,
+      "lift": 2.189813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年末",
+      "rank": 80,
+      "count": 2311,
+      "lift": 3.986314,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "逮捕状",
+      "rank": 82,
+      "count": 1132,
+      "lift": 10.23975,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通商",
+      "rank": 84,
+      "count": 2773,
+      "lift": 3.367515,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "起債",
+      "rank": 85,
+      "count": 2551,
+      "lift": 3.608067,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国庫",
+      "rank": 86,
+      "count": 4469,
+      "lift": 2.447151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融公庫",
+      "rank": 87,
+      "count": 3436,
+      "lift": 2.854915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "準則",
+      "rank": 88,
+      "count": 1204,
+      "lift": 8.693643,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "銀行",
+      "rank": 89,
+      "count": 8623,
+      "lift": 1.805375,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "青年学級",
+      "rank": 91,
+      "count": 918,
+      "lift": 13.119244,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "損失",
+      "rank": 92,
+      "count": 2942,
+      "lift": 3.014685,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補償",
+      "rank": 93,
+      "count": 6436,
+      "lift": 1.971869,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暫定",
+      "rank": 94,
+      "count": 2922,
+      "lift": 3.010546,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ダイヤモンド",
+      "rank": 95,
+      "count": 981,
+      "lift": 10.838853,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "立法",
+      "rank": 97,
+      "count": 6225,
+      "lift": 1.982893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 98,
+      "count": 7238,
+      "lift": 1.8596,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自治",
+      "rank": 99,
+      "count": 5619,
+      "lift": 2.042523,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "制限",
+      "rank": 100,
+      "count": 7282,
+      "lift": 1.845902,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 46,
+    "remaining": 54
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}

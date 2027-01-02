@@ -1,0 +1,2028 @@
+{
+  "analysis_revision": 6,
+  "source_snapshot": "e1589cfd05f0e8362eb165e3ed94fb95dcd1769f",
+  "source": "preview-site/data/explanations/{year}.json",
+  "coverage": {
+    "from": 1947,
+    "until": "2026-12-30"
+  },
+  "topics": [
+    {
+      "slug": "reconstruction",
+      "title": "戦後復興",
+      "headline": "配給と石炭から、所得倍増へ",
+      "summary": "戦後直後の国会は食糧や燃料をどう確保するかに追われた。統制経済から安定化、さらに成長を目指す議論へ移っていく。",
+      "milestones": [
+        {
+          "theme": "戦後復興",
+          "slug": "reconstruction",
+          "year": 1947,
+          "title": "生活と生産を立て直す",
+          "summary": "配給による食糧の確保と、石炭・鉄鋼を軸にした生産の回復が同時に進められた。",
+          "source_section": "食糧の配給と闇市場、石炭から始める復興",
+          "word": "配給",
+          "rank": 1,
+          "count": 7817,
+          "sources": [
+            {
+              "label": "1947年12月8日の国会会議録",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100115254X06519471208&spkNum=28",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立公文書館・傾斜生産方式",
+              "url": "https://www.archives.go.jp/exhibition/digital/saiken/shousai/2_39.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "戦後復興",
+          "slug": "reconstruction",
+          "year": 1949,
+          "title": "安定化政策の代償",
+          "summary": "緊縮政策の下で行政整理や失業が問題になり、復興を支える制度の見直しが進んだ。",
+          "source_section": "ドッジ・ラインで、復興から経済安定へ",
+          "word": "統制",
+          "rank": 2,
+          "count": 7044,
+          "sources": [
+            {
+              "label": "国会会議録・「統制」の代表発言候補（1949-12-23 今澄勇）",
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X00919491223/11",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立公文書館・ドッジ・ライン",
+              "url": "https://www.archives.go.jp/ayumi/kobetsu/s24_1949_03.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "戦後復興",
+          "slug": "reconstruction",
+          "year": 1955,
+          "title": "自治体の赤字と地方財政",
+          "summary": "自治体の赤字や昭和の大合併をめぐり、復興期の地域行政をどう支えるかが議論された。",
+          "source_section": "自治体の赤字と昭和の大合併",
+          "word": "赤字",
+          "rank": 5,
+          "count": 8952,
+          "sources": [
+            {
+              "label": "衆議院地方行政委員会・赤字団体の状況（6月15日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102204720X02119550615&spkNum=22",
+              "kind": "related_record"
+            },
+            {
+              "label": "衆議院・地方財政再建促進特別措置法",
+              "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/02319551229195.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "戦後復興",
+          "slug": "reconstruction",
+          "year": 1961,
+          "title": "所得倍増の具体化",
+          "summary": "農業、工業、技術者養成などへと政策の関心が広がり、成長目標が具体的な制度に落とし込まれた。",
+          "source_section": "所得倍増計画を実際の政策へ落とし込む",
+          "word": "所得倍増",
+          "rank": 4,
+          "count": 4247,
+          "sources": [
+            {
+              "label": "国会会議録・「所得倍増」の代表発言候補（1961-03-16 高橋亀吉）",
+              "url": "https://kokkai.ndl.go.jp/txt/103815262X00119610316/31",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立公文書館・国民所得倍増計画",
+              "url": "https://www.archives.go.jp/learning/archive_collection_8/collection_5/",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "title": "安全保障・防衛",
+      "headline": "講和から安保法制へ",
+      "summary": "戦後の安全保障は独立の条件から始まり、防衛組織や同盟のあり方、国際活動の範囲が繰り返し争われてきた。",
+      "milestones": [
+        {
+          "theme": "安全保障・防衛",
+          "slug": "security",
+          "year": 1951,
+          "title": "講和の条件",
+          "summary": "独立回復に向けた条約の内容が大きな論点となった。",
+          "source_section": "サンフランシスコで独立への道を開く",
+          "word": "講和",
+          "rank": 1,
+          "count": 9560,
+          "sources": [
+            {
+              "label": "国会会議録・「講和」の代表発言候補（1951-01-29 黒田寿男）",
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X00719510129/36",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立国会図書館・社会党の分裂と講和",
+              "url": "https://www.ndl.go.jp/modern/cha5/description14.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "安全保障・防衛",
+          "slug": "security",
+          "year": 1954,
+          "title": "防衛組織の制度化",
+          "summary": "自衛隊の発足や警察制度の再編をめぐり、国家の安全を担う組織のあり方が問われた。",
+          "source_section": "保安隊から自衛隊へ、防衛の制度が変わる",
+          "word": "保安庁",
+          "rank": 5,
+          "count": 3991,
+          "sources": [
+            {
+              "label": "衆議院外務委員会・MSAと自衛（3月19日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101903968X02019540319&spkNum=61",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立公文書館・MSA協定",
+              "url": "https://www.archives.go.jp/ayumi/kobetsu/s29_1954_01.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "安全保障・防衛",
+          "slug": "security",
+          "year": 1960,
+          "title": "日米安保改定",
+          "summary": "安保条約の改定をめぐり国会と社会の対立が激しくなった。",
+          "source_section": "日米安保改定と事前協議の仕組み",
+          "word": "安保条約",
+          "rank": 5,
+          "count": 3479,
+          "sources": [
+            {
+              "label": "衆議院日米安全保障条約等特別委員会・交換公文（2月19日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=103404961X00219600219",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・日米安全保障条約",
+              "url": "https://www.mofa.go.jp/mofaj/ms/da/page24_001795.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "安全保障・防衛",
+          "slug": "security",
+          "year": 1992,
+          "title": "国際平和協力",
+          "summary": "PKOへの日本の参加を制度化する議論が進んだ。",
+          "source_section": "PKO法成立、カンボジアへ",
+          "word": "PKO",
+          "rank": 1,
+          "count": 4010,
+          "sources": [
+            {
+              "label": "国会会議録・「PKO」の代表発言候補（1992-05-26 佐藤欣子）",
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・PKO政策Q&A",
+              "url": "https://www.mofa.go.jp/mofaj/gaiko/pko/q_a.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "安全保障・防衛",
+          "slug": "security",
+          "year": 2015,
+          "title": "活動範囲をめぐる論争",
+          "summary": "平和安全法制の審議では、自衛権と自衛隊の活動の範囲が中心的な争点となった。",
+          "source_section": "安保法制、憲法と自衛の範囲",
+          "word": "自衛権",
+          "rank": 2,
+          "count": 7709,
+          "sources": [
+            {
+              "label": "衆議院平和安全法制特別委員会（2015年7月1日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118903929X01620150701&spkNum=4",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・安全保障法制の整備",
+              "url": "https://www.mofa.go.jp/mofaj/fp/nsp/page1w_000098.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "title": "公害と環境",
+      "headline": "工業化の被害から環境政策へ",
+      "summary": "高度成長期には健康被害や生活環境の悪化が政治課題になり、その後は個別の被害対策から環境全体を扱う制度へ広がった。",
+      "milestones": [
+        {
+          "theme": "公害と環境",
+          "slug": "environment",
+          "year": 1967,
+          "title": "公害が国会の中心課題になる",
+          "summary": "新潟水俣病などを背景に公害対策基本法が整備され、経済成長と生活への被害の関係が問われた。",
+          "source_section": "公害対策基本法と被害者の救済",
+          "word": "公害",
+          "rank": 1,
+          "count": 8648,
+          "sources": [
+            {
+              "label": "会議録・角屋堅次郎（7月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/txt/105504381X01519670717/95",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境省・昭和49年環境白書（新潟水俣病）",
+              "url": "https://www.env.go.jp/policy/hakusyo/s49/1517.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "公害と環境",
+          "slug": "environment",
+          "year": 1970,
+          "title": "公害国会",
+          "summary": "公害関連法が集中的に整備され、汚染の規制や健康・生活環境の保護が大きな争点になった。",
+          "source_section": "公害国会と経済との調和条項",
+          "word": "汚染",
+          "rank": 2,
+          "count": 7476,
+          "sources": [
+            {
+              "label": "会議録・小野明の質疑（12月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106414207X00619701217",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境省・公害国会と公害対策基本法",
+              "url": "https://www.env.go.jp/policy/hakusyo/h05/9166.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "公害と環境",
+          "slug": "environment",
+          "year": 1971,
+          "title": "行政の仕組みを整える",
+          "summary": "環境庁の発足により、環境行政を担う組織の整備が進んだ。",
+          "source_section": "環境庁の発足と悪臭・海洋汚染",
+          "word": "公害",
+          "rank": 3,
+          "count": 15306,
+          "sources": [
+            {
+              "label": "国会会議録・「公害」の代表発言候補（1971-05-07 細谷治嘉）",
+              "url": "https://kokkai.ndl.go.jp/txt/106514207X00619710507/10",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境省・環境省五十年史（環境庁発足）",
+              "url": "https://www.env.go.jp/content/900532091.pdf#page=1",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "公害と環境",
+          "slug": "environment",
+          "year": 1993,
+          "title": "環境基本法",
+          "summary": "公害対策に加え、環境の保全をより広い政策として扱う枠組みが整った。",
+          "source_section": "環境基本法、地球規模の問題への政策転換",
+          "word": "環境基本法",
+          "rank": 22,
+          "count": 1477,
+          "sources": [
+            {
+              "label": "国会会議録・「環境基本法」の代表発言候補（1993-05-14 山田國廣）",
+              "url": "https://kokkai.ndl.go.jp/txt/112604006X01119930514/218",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境再生保全機構・環境基本法の制定",
+              "url": "https://www.erca.go.jp/yobou/taiki/rekishi/06_04.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "公害と環境",
+          "slug": "environment",
+          "year": 2000,
+          "title": "循環型社会",
+          "summary": "廃棄物や資源利用をめぐる制度が整備され、環境政策は生産・消費の仕組みにも及んだ。",
+          "source_section": "循環型社会、ごみを資源として扱う",
+          "word": "廃棄物",
+          "rank": 9,
+          "count": 4555,
+          "sources": [
+            {
+              "label": "国会会議録・「廃棄物」の代表発言候補（2000-04-18 小林守）",
+              "url": "https://kokkai.ndl.go.jp/txt/114705254X02620000418/28",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境省・循環型社会形成推進基本法の概要",
+              "url": "https://www.env.go.jp/recycle/circul/kihonho/gaiyo.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nuclear",
+      "title": "原子力政策",
+      "headline": "研究開発から事故後の政策へ",
+      "summary": "原子力をめぐる論点は研究開発、エネルギー安全保障、事故への備え、事故後の復興へと広がってきた。",
+      "milestones": [
+        {
+          "theme": "原子力政策",
+          "slug": "nuclear",
+          "year": 1955,
+          "title": "原子力研究の始まり",
+          "summary": "原子力研究をどう進めるかが、産業復興と並んで国会の議論に登場した。",
+          "source_section": "防衛負担をめぐる交渉と原子力研究の始動",
+          "word": "濃縮ウラン",
+          "rank": 98,
+          "count": 863,
+          "sources": [
+            {
+              "label": "参議院外務委員会・原子力平和利用協定交渉（6月14日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102213968X01019550614",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立公文書館・高度成長の時代へ 年表",
+              "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "原子力政策",
+          "slug": "nuclear",
+          "year": 1975,
+          "title": "原子力船むつと安全対策",
+          "summary": "原子力船むつをめぐる問題を通じ、原子力の安全と行政への信頼が議論された。",
+          "source_section": "原子力船むつと環境への信頼",
+          "word": "原子力",
+          "rank": 45,
+          "count": 6356,
+          "sources": [
+            {
+              "label": "国会会議録・「原子力」の代表発言候補（1975-03-14 和田貞夫）",
+              "url": "https://kokkai.ndl.go.jp/txt/107505254X01119750314/39",
+              "kind": "related_record"
+            },
+            {
+              "label": "日本原子力研究開発機構・原子力船むつの開発経緯",
+              "url": "https://atomica.jaea.go.jp/data/detail/dat_detail_07-04-01-01.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "原子力政策",
+          "slug": "nuclear",
+          "year": 1999,
+          "title": "事故と規制",
+          "summary": "原子力事故への対応が、安全を確保する行政のあり方を問う論点となった。",
+          "source_section": "JCO臨界事故と化学物質の管理",
+          "word": "臨界",
+          "rank": 25,
+          "count": 1418,
+          "sources": [
+            {
+              "label": "国会会議録・「臨界」の代表発言候補（1999-11-16 吉井英勝）",
+              "url": "https://kokkai.ndl.go.jp/txt/114605254X00419991116/44",
+              "kind": "related_record"
+            },
+            {
+              "label": "環境放射能・放射線データベース・JCO臨界事故",
+              "url": "https://www.envraddb.go.jp/general/event/e3/",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "原子力政策",
+          "slug": "nuclear",
+          "year": 2011,
+          "title": "福島第一原発事故",
+          "summary": "震災と原発事故により、避難・被災地の再建と原子力の安全が国会の中心課題となった。",
+          "source_section": "福島第一原発、避難する人々",
+          "word": "原発",
+          "rank": 3,
+          "count": 11534,
+          "sources": [
+            {
+              "label": "国会会議録・「原発」の代表発言候補（2011-05-23 石橋克彦）",
+              "url": "https://kokkai.ndl.go.jp/txt/117714281X00420110523/9",
+              "kind": "related_record"
+            },
+            {
+              "label": "防災白書・避難と区域設定",
+              "url": "https://www.bousai.go.jp/kaigirep/hakusho/h23/bousai2011/html/honbun/1b_2h_2s_2.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "原子力政策",
+          "slug": "nuclear",
+          "year": 2012,
+          "title": "事故後の制度の再構築",
+          "summary": "原子力政策の見直しと震災後の復興が継続して議論された。",
+          "source_section": "原子力規制、推進と監督を分ける",
+          "word": "原発",
+          "rank": 7,
+          "count": 6452,
+          "sources": [
+            {
+              "label": "国会会議録・「原発」の代表発言候補（2012-05-29 斎藤やすのり）",
+              "url": "https://kokkai.ndl.go.jp/txt/118005254X02220120529/29",
+              "kind": "related_record"
+            },
+            {
+              "label": "日本原子力研究開発機構・原子力規制委員会",
+              "url": "https://atomica.jaea.go.jp/dic/detail/dic_detail_12.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tax",
+      "title": "税制",
+      "headline": "税制改革から消費税10％へ",
+      "summary": "税の議論は一貫して、誰がどのように負担し、国と地方の財源をどう確保するかという問いを含んでいる。",
+      "milestones": [
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 1950,
+          "title": "シャウプ勧告と地方税",
+          "summary": "戦後の税制を再設計する過程で、地方税と付加価値に関する議論が突出した。",
+          "source_section": "シャウプ勧告で、地方税を一から設計する",
+          "word": "付加価値税",
+          "rank": 7,
+          "count": 4119,
+          "sources": [
+            {
+              "label": "国会会議録・「付加価値税」の代表発言候補（1950-04-13 奥野誠亮）",
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02019500413/89",
+              "kind": "related_record"
+            },
+            {
+              "label": "福井県史・シャウプ勧告と地方税制",
+              "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T6/T6-3-01-02-02-05.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 1987,
+          "title": "売上税の挫折",
+          "summary": "税負担の再編を目指した売上税構想が政治的な反発を受けた。",
+          "source_section": "売上税はなぜ廃案になったのか",
+          "word": "売り上げ税",
+          "rank": 1,
+          "count": 3626,
+          "sources": [
+            {
+              "label": "衆議院本会議（1987年8月18日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110905254X00919870818&spkNum=1",
+              "kind": "related_record"
+            },
+            {
+              "label": "全国知事会・地方財政の歩み",
+              "url": "https://www.nga.gr.jp/item/material/files/group/2/1_honkai_50nen.pdf#page=60",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 1988,
+          "title": "消費税法の成立",
+          "summary": "間接税を含む税体系の改革が、政治への信頼をめぐる問題と並んで大きな論点になった。",
+          "source_section": "売上税の挫折から消費税法へ",
+          "word": "税制改革",
+          "rank": 4,
+          "count": 3101,
+          "sources": [
+            {
+              "label": "国会会議録・「税制改革」の代表発言候補（1988-11-21 福間知之）",
+              "url": "https://kokkai.ndl.go.jp/txt/111315254X01019881121/21",
+              "kind": "related_record"
+            },
+            {
+              "label": "政府税制調査会・税制の沿革",
+              "url": "https://www.cao.go.jp/zei-cho/history/1996-2009/etc/2000/zeicho.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 1989,
+          "title": "消費税の導入",
+          "summary": "新しい税への反発と政権の動揺が重なり、国会の特徴語では消費税が1位となった。",
+          "source_section": "消費税3％の開始と廃止法案",
+          "word": "消費税",
+          "rank": 1,
+          "count": 12831,
+          "sources": [
+            {
+              "label": "国会会議録・「消費税」の代表発言候補（1989-11-08 及川一夫）",
+              "url": "https://kokkai.ndl.go.jp/txt/111615254X00619891108/16",
+              "kind": "related_record"
+            },
+            {
+              "label": "財務省・平成元年度から平成12年度の税制改正",
+              "url": "https://www.mof.go.jp/pri/publication/policy_history/series/h1-12/4_1_4.pdf#page=4",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 2012,
+          "title": "社会保障と税の一体改革",
+          "summary": "社会保障の財源と税率引上げをめぐる議論が国会の中心を占めた。",
+          "source_section": "消費税、社会保障を誰が支えるか",
+          "word": "消費税",
+          "rank": 1,
+          "count": 10839,
+          "sources": [
+            {
+              "label": "衆議院社会保障と税の一体改革特別委員会（2012年6月25日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118004401X02120120625",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・社会保障と税の一体改革の経緯",
+              "url": "https://www.mhlw.go.jp/content/12600000/001449644.pdf#page=13",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "税制",
+          "slug": "tax",
+          "year": 2019,
+          "title": "税率10％と家計負担",
+          "summary": "税率引上げと保育など生活に関わる制度が並行して議論された。",
+          "source_section": "消費税10％と幼児教育の無償化",
+          "word": "消費税",
+          "rank": 53,
+          "count": 3655,
+          "sources": [
+            {
+              "label": "国会会議録｜2019年3月12日衆議院本会議",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=119805254X01120190312",
+              "kind": "related_record"
+            },
+            {
+              "label": "財務省｜消費税に関する法律等の経緯",
+              "url": "https://www.mof.go.jp/tax_policy/summary/consumption/consumption_tax/law/index.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "childcare",
+      "title": "少子化・子育て",
+      "headline": "働く親の制度から子ども政策へ",
+      "summary": "子育ての問題は家庭や職場の制度から、虐待防止、保育、子どもの権利、社会全体の支援へと議論の幅を広げてきた。",
+      "milestones": [
+        {
+          "theme": "少子化・子育て",
+          "slug": "childcare",
+          "year": 1991,
+          "title": "育児を支える制度",
+          "summary": "育児に関する制度が、働く人の生活を守る政策の一部として議論された。",
+          "source_section": "育児休業、出産しても仕事を続けるために",
+          "word": "育児休業",
+          "rank": 20,
+          "count": 2236,
+          "sources": [
+            {
+              "label": "国会会議録・「育児休業」の代表発言候補（1991-12-16 岩崎純三）",
+              "url": "https://kokkai.ndl.go.jp/txt/112204889X00219911216/2",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生省・平成8年版厚生白書",
+              "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1996/dl/05.pdf#page=43",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "少子化・子育て",
+          "slug": "childcare",
+          "year": 2012,
+          "title": "保育と認定こども園",
+          "summary": "仕事と育児を両立できる環境を整えるため、保育や認定こども園の制度が見直された。",
+          "source_section": "保育と認定こども園、働きながら育てる環境",
+          "word": "保育",
+          "rank": 19,
+          "count": 2710,
+          "sources": [
+            {
+              "label": "国会会議録・「保育」の代表発言候補（2012-07-11 小宮山洋子）",
+              "url": "https://kokkai.ndl.go.jp/txt/118015254X01920120711/2",
+              "kind": "related_record"
+            },
+            {
+              "label": "こども家庭庁・子ども・子育て支援制度の概要",
+              "url": "https://www.cfa.go.jp/policies/kokoseido/outline",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "少子化・子育て",
+          "slug": "childcare",
+          "year": 2019,
+          "title": "虐待防止と子どもの権利",
+          "summary": "児童虐待や児童相談所での対応が、国会で大きな関心を集めた。",
+          "source_section": "子どもの命を守る仕組み",
+          "word": "虐待",
+          "rank": 2,
+          "count": 4726,
+          "sources": [
+            {
+              "label": "国会会議録｜2019年6月5日参議院本会議（発言17）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=119815254X02320190605&spkNum=4",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省｜令和元年法律第46号の公布通知",
+              "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc4361&dataType=1&pageNo=1",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "少子化・子育て",
+          "slug": "childcare",
+          "year": 2022,
+          "title": "子ども政策の司令塔",
+          "summary": "こども家庭庁の創設をめぐり、子どもに関する行政をどうまとめるかが論点となった。",
+          "source_section": "子ども政策の責任をどこに置くか",
+          "word": "子ども",
+          "rank": 1,
+          "count": 21002,
+          "sources": [
+            {
+              "label": "国会会議録・「子ども」の代表発言候補（2022-06-07 清原慶子）",
+              "url": "https://kokkai.ndl.go.jp/txt/120814889X02020220607/3",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省資料・こども家庭庁の設立準備",
+              "url": "https://www.mhlw.go.jp/content/10802000/001162191.pdf#page=56",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "少子化・子育て",
+          "slug": "childcare",
+          "year": 2024,
+          "title": "子育てと家計",
+          "summary": "子どもや資金の負担をめぐる政策が、食料価格や賃上げの議論と並んだ。",
+          "source_section": "子どもと家族のかたち",
+          "word": "子ども",
+          "rank": 2,
+          "count": 16753,
+          "sources": [
+            {
+              "label": "国会会議録・「子ども」の代表発言候補（2024-04-09 秋田喜代美）",
+              "url": "https://kokkai.ndl.go.jp/txt/121305367X01020240409/8",
+              "kind": "related_record"
+            },
+            {
+              "label": "衆議院・民法改正と親権の概要",
+              "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/shiryo/doukou214houmu.pdf/%24File/doukou214houmu.pdf",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pension",
+      "title": "年金制度",
+      "headline": "制度をつくる時代から、信頼を守る時代へ",
+      "summary": "年金をめぐる議論は、制度の整備から給付と負担の調整、記録への信頼、社会保障財源の確保へと展開している。",
+      "milestones": [
+        {
+          "theme": "年金制度",
+          "slug": "pension",
+          "year": 1958,
+          "title": "国民年金への道",
+          "summary": "国民皆保険とあわせて国民年金制度の整備が議論された。",
+          "source_section": "最低賃金の立法論争と国民皆保険",
+          "word": "国民年金制度",
+          "rank": 84,
+          "count": 604,
+          "sources": [
+            {
+              "label": "国会会議録・「国民年金制度」の代表発言候補（1958-10-01 滝井義高）",
+              "url": "https://kokkai.ndl.go.jp/txt/103005254X00319581001/19",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・最低賃金制度の変遷",
+              "url": "https://www.mhlw.go.jp/shingi/2005/01/s0107-2d.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "年金制度",
+          "slug": "pension",
+          "year": 1985,
+          "title": "基礎年金の整備",
+          "summary": "基礎年金の創設と、年金制度の再編が国会の主要な議題となった。",
+          "source_section": "ばらばらだった年金制度に共通の土台を",
+          "word": "年金",
+          "rank": 1,
+          "count": 13466,
+          "sources": [
+            {
+              "label": "国会会議録・「年金」の代表発言候補（1985-04-24 木村睦男）",
+              "url": "https://kokkai.ndl.go.jp/txt/110215254X01419850424/42",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・公的年金制度の歴史",
+              "url": "https://www.mhlw.go.jp/stf/nenkin_shikumi_005.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "年金制度",
+          "slug": "pension",
+          "year": 2004,
+          "title": "給付と負担",
+          "summary": "年金制度の持続性と世代間の負担をめぐって改革が議論された。",
+          "source_section": "年金改革、負担の上限と給付の調整",
+          "word": "年金",
+          "rank": 2,
+          "count": 11831,
+          "sources": [
+            {
+              "label": "衆議院本会議（2004年4月1日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?current=-1&minId=115905254X01920040401",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・2004年年金制度改正",
+              "url": "https://www.mhlw.go.jp/nenkinkenshou/manga/07.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "年金制度",
+          "slug": "pension",
+          "year": 2007,
+          "title": "記録問題",
+          "summary": "年金記録をめぐる問題から、制度そのものに対する国民の信頼が問われた。",
+          "source_section": "5,095万件の年金記録、払ったはずの保険料",
+          "word": "社会保険庁",
+          "rank": 2,
+          "count": 3530,
+          "sources": [
+            {
+              "label": "参議院文教科学委員会（2007年5月22日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116615104X01320070522",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・年金記録問題への取組み",
+              "url": "https://www.mhlw.go.jp/stf/nenkin_shikumi_016.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "年金制度",
+          "slug": "pension",
+          "year": 2012,
+          "title": "社会保障財源",
+          "summary": "社会保障と税の一体改革で、社会保障を将来どう支えるかが大きな争点となった。",
+          "source_section": "消費税、社会保障を誰が支えるか",
+          "word": "社会保障",
+          "rank": 2,
+          "count": 9985,
+          "sources": [
+            {
+              "label": "衆議院社会保障と税の一体改革特別委員会（2012年6月25日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118004401X02120120625",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・社会保障と税の一体改革の経緯",
+              "url": "https://www.mhlw.go.jp/content/12600000/001449644.pdf#page=13",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "disaster",
+      "title": "災害と復興",
+      "headline": "水害から大震災、地域の再建へ",
+      "summary": "災害の議論には、被害直後の救援だけでなく、治水、耐震、防災体制、住まい、地域の再建といった長期間の課題が刻まれている。",
+      "milestones": [
+        {
+          "theme": "災害と復興",
+          "slug": "disaster",
+          "year": 1953,
+          "title": "水害・冷害",
+          "summary": "災害と冷害に対する予算や救済策が議論された。",
+          "source_section": "水害と冷害が重なり、予算と米の確保へ",
+          "word": "水害",
+          "rank": 3,
+          "count": 5070,
+          "sources": [
+            {
+              "label": "参議院本会議・冷害米の集荷をめぐる報告（11月7日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101715254X00619531107&spkNum=26",
+              "kind": "related_record"
+            }
+          ]
+        },
+        {
+          "theme": "災害と復興",
+          "slug": "disaster",
+          "year": 1959,
+          "title": "伊勢湾台風",
+          "summary": "大規模な風水害への対処と、生活・地域を守る施策が国会の関心を集めた。",
+          "source_section": "伊勢湾台風、救援から災害復旧へ",
+          "word": "災害",
+          "rank": 1,
+          "count": 20574,
+          "sources": [
+            {
+              "label": "国会会議録・「災害」の代表発言候補（1959-10-28 下平正一）",
+              "url": "https://kokkai.ndl.go.jp/txt/103305254X00319591028/21",
+              "kind": "related_record"
+            },
+            {
+              "label": "国土交通省・昭和34年伊勢湾台風",
+              "url": "https://www.ktr.mlit.go.jp/tonesui/tonesui00025.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "災害と復興",
+          "slug": "disaster",
+          "year": 1995,
+          "title": "阪神・淡路大震災",
+          "summary": "都市の災害への備え、救援と生活再建、防災体制の見直しが課題となった。",
+          "source_section": "震災の教訓、危機管理と耐震",
+          "word": "防災",
+          "rank": 19,
+          "count": 4582,
+          "sources": [
+            {
+              "label": "国会会議録・「防災」の代表発言候補（1995-06-05 村山富市）",
+              "url": "https://kokkai.ndl.go.jp/txt/113215254X02719950605/17",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・阪神淡路大震災以降の防災体制",
+              "url": "https://www.bousai.go.jp/jishin/epcf/epcf1/03-04.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "災害と復興",
+          "slug": "disaster",
+          "year": 2011,
+          "title": "東日本大震災",
+          "summary": "震災と原発事故の後、被災地の生活再建と復興が国会を大きく占めた。",
+          "source_section": "復興基本法、応急対応から長期の地域再建へ",
+          "word": "復興",
+          "rank": 1,
+          "count": 21051,
+          "sources": [
+            {
+              "label": "国会会議録・「復興」の代表発言候補（2011-11-24 石田祝稔）",
+              "url": "https://kokkai.ndl.go.jp/txt/117905254X01120111124/37",
+              "kind": "related_record"
+            },
+            {
+              "label": "国土交通省・震災復興基本法",
+              "url": "https://www.mlit.go.jp/toshi/content/001469725.pdf#page=52",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "災害と復興",
+          "slug": "disaster",
+          "year": 2024,
+          "title": "能登半島地震",
+          "summary": "地域の復興と自然災害への対応が、他の政策課題と並んで議論された。",
+          "source_section": "能登半島地震と長引く生活再建",
+          "word": "能登",
+          "rank": 6,
+          "count": 2451,
+          "sources": [
+            {
+              "label": "国会会議録・「能登」の代表発言候補（2024-02-02 岡田直樹）",
+              "url": "https://kokkai.ndl.go.jp/txt/121315254X00420240202/22",
+              "kind": "related_record"
+            },
+            {
+              "label": "政府防災情報・令和6年能登半島地震の概要",
+              "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t2_1s_01_00.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "title": "感染症と医療",
+      "headline": "皆保険への道から感染症危機へ",
+      "summary": "医療制度の議論は、医療を受けられる仕組みの整備、費用と高齢化、感染症危機への対応へとつながっている。",
+      "milestones": [
+        {
+          "theme": "感染症と医療",
+          "slug": "health",
+          "year": 1951,
+          "title": "結核予防",
+          "summary": "占領期の制度整備と並んで、結核の予防や医療が議論された。",
+          "source_section": "結核の予防と治療を、社会保障の一部に",
+          "word": "結核",
+          "rank": 25,
+          "count": 3199,
+          "sources": [
+            {
+              "label": "衆議院厚生委員会・結核予防法案の提案説明（3月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101004237X01219510317&spkNum=20",
+              "kind": "related_record"
+            }
+          ]
+        },
+        {
+          "theme": "感染症と医療",
+          "slug": "health",
+          "year": 1958,
+          "title": "国民皆保険への道",
+          "summary": "医療保険の整備が、最低賃金や教育などの生活政策とともに進められた。",
+          "source_section": "最低賃金の立法論争と国民皆保険",
+          "word": "国民健康保険",
+          "rank": 72,
+          "count": 1216,
+          "sources": [
+            {
+              "label": "国会会議録・「国民健康保険」の代表発言候補（1958-12-17 牛丸義留）",
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X00219581217/2",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・最低賃金制度の変遷",
+              "url": "https://www.mhlw.go.jp/shingi/2005/01/s0107-2d.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "感染症と医療",
+          "slug": "health",
+          "year": 1982,
+          "title": "老人保健と負担",
+          "summary": "高齢者医療の制度が、財政再建という課題と並んで見直された。",
+          "source_section": "高齢者の医療費を誰が支払うのか",
+          "word": "老人保健",
+          "rank": 60,
+          "count": 1215,
+          "sources": [
+            {
+              "label": "国会会議録・「老人保健」の代表発言候補（1982-04-26 西野嘉一郎）",
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01119820426/11",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・厚生労働白書（老人医療費と老人保健法）",
+              "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/11/dl/01-02.pdf#page=26",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "感染症と医療",
+          "slug": "health",
+          "year": 2020,
+          "title": "新型コロナウイルス",
+          "summary": "感染防止と生活維持の両立が問われ、感染症関連の用語が上位を占めた。",
+          "source_section": "未知の感染症と緊急事態宣言",
+          "word": "感染症",
+          "rank": 2,
+          "count": 7481,
+          "sources": [
+            {
+              "label": "国会会議録・「感染症」の代表発言候補（2020-03-13 長浜博行）",
+              "url": "https://kokkai.ndl.go.jp/txt/120114889X00420200313/49",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣官房・緊急事態宣言と基本的対処方針",
+              "url": "https://www.cas.go.jp/jp/seisaku/ful/shimon4.pdf#page=3",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "感染症と医療",
+          "slug": "health",
+          "year": 2021,
+          "title": "ワクチン接種",
+          "summary": "接種体制や感染対策の継続が国会の主要な議題となった。",
+          "source_section": "ワクチンが届くまで、届いてから",
+          "word": "ワクチン",
+          "rank": 3,
+          "count": 12386,
+          "sources": [
+            {
+              "label": "国会会議録・「ワクチン」の代表発言候補（2021-02-26 古屋範子）",
+              "url": "https://kokkai.ndl.go.jp/txt/120405272X00220210226/6",
+              "kind": "related_record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "technology",
+      "title": "技術の変化",
+      "headline": "通信事業からデジタル・AI社会へ",
+      "summary": "技術は産業育成だけでなく、行政、通信、個人情報、制度の信頼といった社会の基本的な仕組みを変えてきた。",
+      "milestones": [
+        {
+          "theme": "技術の変化",
+          "slug": "technology",
+          "year": 1984,
+          "title": "電気通信の制度改革",
+          "summary": "通信事業の民営化をめぐり、独占から競争への転換が議論された。",
+          "source_section": "電電公社と通信市場の開放",
+          "word": "電電",
+          "rank": 3,
+          "count": 3114,
+          "sources": [
+            {
+              "label": "国会会議録・「電電」の代表発言候補（1984-12-04 片山甚市）",
+              "url": "https://kokkai.ndl.go.jp/txt/110214816X00219841204/2",
+              "kind": "related_record"
+            },
+            {
+              "label": "衆議院・日本電信電話株式会社法（12月25日）",
+              "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/10219841225085.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "技術の変化",
+          "slug": "technology",
+          "year": 2000,
+          "title": "IT革命",
+          "summary": "情報通信の制度が新しい社会の基盤として扱われるようになった。",
+          "source_section": "IT革命、ネット社会を制度から支える",
+          "word": "IT",
+          "rank": 4,
+          "count": 5405,
+          "sources": [
+            {
+              "label": "国会会議録・「IT」の代表発言候補（2000-11-10 高橋千秋）",
+              "url": "https://kokkai.ndl.go.jp/txt/115015254X00820001110/27",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立国会図書館・IT基本法以降の情報政策",
+              "url": "https://dl.ndl.go.jp/view/prepareDownload?contentNo=1&itemId=info%3Andljp%2Fpid%2F9104301#page=12",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "技術の変化",
+          "slug": "technology",
+          "year": 2021,
+          "title": "行政のデジタル化",
+          "summary": "感染症対策と並行してデジタル庁の整備が進んだ。",
+          "source_section": "デジタル庁と行政の弱点",
+          "word": "デジタル",
+          "rank": 4,
+          "count": 8877,
+          "sources": [
+            {
+              "label": "国会会議録・「デジタル」の代表発言候補（2021-04-14 柴田巧）",
+              "url": "https://kokkai.ndl.go.jp/txt/120415254X01520210414/18",
+              "kind": "related_record"
+            },
+            {
+              "label": "デジタル庁設立1年の活動報告",
+              "url": "https://www.digital.go.jp/policies/report-202109-202208",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "技術の変化",
+          "slug": "technology",
+          "year": 2025,
+          "title": "AIと半導体",
+          "summary": "AI法や半導体産業をめぐり技術と産業政策が議論された。",
+          "source_section": "AIを育て、利用する国の仕組み",
+          "word": "AI",
+          "rank": 1,
+          "count": 7875,
+          "sources": [
+            {
+              "label": "国会会議録・「AI」の代表発言候補（2025-05-22 村上明子）",
+              "url": "https://kokkai.ndl.go.jp/txt/121714889X01620250522/3",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・AI法",
+              "url": "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "技術の変化",
+          "slug": "technology",
+          "year": 2026,
+          "title": "技術基盤と投資",
+          "summary": "AIに関する投資や供給をめぐる議論が国会に現れた。",
+          "source_section": "AIを使う社会から、作る基盤への投資",
+          "word": "AI",
+          "rank": 2,
+          "count": 8896,
+          "sources": [
+            {
+              "label": "国会会議録・「AI」の代表発言候補（2026-06-12 安達悠司）",
+              "url": "https://kokkai.ndl.go.jp/txt/122115254X02120260612/29",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・初の人工知能基本計画",
+              "url": "https://www.cao.go.jp/press/new_wave/20260206.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labor",
+      "title": "雇用と賃金",
+      "headline": "労働組合から賃上げ・多様な働き方へ",
+      "summary": "労働をめぐる議論には、集団的な労使関係、働く条件の保護、雇用の変化、生活費を支える賃金の問題が重なっている。",
+      "milestones": [
+        {
+          "theme": "雇用と賃金",
+          "slug": "labor",
+          "year": 1953,
+          "title": "労使関係と仲裁",
+          "summary": "公共部門の労働関係や賃金をめぐり、裁定・仲裁が大きな論点となった。",
+          "source_section": "なぜ公共部門では仲裁裁定が争われたのか",
+          "word": "裁定",
+          "rank": 1,
+          "count": 7145,
+          "sources": [
+            {
+              "label": "国会会議録・「裁定」の代表発言候補（1953-11-18 平林剛）",
+              "url": "https://kokkai.ndl.go.jp/txt/101714629X00119531118/10",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・昭和28年労働経済の分析",
+              "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1953/dl/07.pdf#page=58",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "雇用と賃金",
+          "slug": "labor",
+          "year": 1958,
+          "title": "雇用条件の整備",
+          "summary": "最低賃金制度と労働組合、生活を守る制度が議論された。",
+          "source_section": "最低賃金の立法論争と国民皆保険",
+          "word": "最低賃金",
+          "rank": 7,
+          "count": 2161,
+          "sources": [
+            {
+              "label": "国会会議録・「最低賃金」の代表発言候補（1958-02-21 藤田藤太郎）",
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01019580221/10",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・最低賃金制度の変遷",
+              "url": "https://www.mhlw.go.jp/shingi/2005/01/s0107-2d.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "雇用と賃金",
+          "slug": "labor",
+          "year": 1974,
+          "title": "石油危機後の雇用と生活",
+          "summary": "物価高と不況の下、労働・雇用を支える制度が検討された。",
+          "source_section": "賃金の目減りと雇用保険",
+          "word": "春闘",
+          "rank": 47,
+          "count": 1335,
+          "sources": [
+            {
+              "label": "国会会議録・「春闘」の代表発言候補（1974-01-28 赤松勇）",
+              "url": "https://kokkai.ndl.go.jp/txt/107205261X00719740128/289",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・昭和49年労働経済の分析",
+              "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1974/dl/05.pdf#page=10",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "雇用と賃金",
+          "slug": "labor",
+          "year": 2015,
+          "title": "派遣労働の制度",
+          "summary": "労働者派遣など、雇用の仕組みの見直しが議論された。",
+          "source_section": "派遣労働者、働き続けるためのルール",
+          "word": "派遣労働者",
+          "rank": 10,
+          "count": 3590,
+          "sources": [
+            {
+              "label": "国会会議録・「派遣労働者」の代表発言候補（2015-09-08 津田弥太郎）",
+              "url": "https://kokkai.ndl.go.jp/txt/118914260X03320150908/160",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・改正派遣法の期間制限",
+              "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11650000-Shokugyouanteikyokuhakenyukiroudoutaisakubu/0000097166.pdf#page=2",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "雇用と賃金",
+          "slug": "labor",
+          "year": 2025,
+          "title": "賃上げ",
+          "summary": "暮らしの負担と産業の変化を背景に、賃上げが特徴語上位に現れた。",
+          "source_section": "米価上昇と家計の負担",
+          "word": "賃上げ",
+          "rank": 3,
+          "count": 4294,
+          "sources": [
+            {
+              "label": "国会会議録・「賃上げ」の代表発言候補（2025-02-25 渡辺努）",
+              "url": "https://kokkai.ndl.go.jp/txt/121705262X00120250225/4",
+              "kind": "related_record"
+            },
+            {
+              "label": "農林水産省・不測時における食料供給の確保",
+              "url": "https://www.maff.go.jp/j/wpaper/w_maff/r7/r7_h/trend/part2/t1_06.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "title": "教育",
+      "headline": "学校・教科書・教育行政の改革",
+      "summary": "教育の議論には、教育の機会、教室のあり方、教育行政の独立性と責任、社会に出た後の学びが繰り返し現れる。",
+      "milestones": [
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 1956,
+          "title": "教育委員会制度",
+          "summary": "教育行政を誰が担い、政治との関係をどう整理するかが争点となった。",
+          "source_section": "選挙で選ぶ教育委員から、任命制へ",
+          "word": "教育委員会",
+          "rank": 4,
+          "count": 5498,
+          "sources": [
+            {
+              "label": "参議院本会議・地方教育行政法案討論（6月2日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102415254X05919560602",
+              "kind": "related_record"
+            },
+            {
+              "label": "法政大学大原社会問題研究所・地方教育行政法",
+              "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9001912",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 1958,
+          "title": "勤務評定",
+          "summary": "教員の勤務評定をめぐり、教育現場と行政の対立が大きくなった。",
+          "source_section": "勤務評定と道徳教育、教員を誰が評価するのか",
+          "word": "勤務評定",
+          "rank": 2,
+          "count": 2461,
+          "sources": [
+            {
+              "label": "国会会議録・「勤務評定」の代表発言候補（1958-04-22 川村継義）",
+              "url": "https://kokkai.ndl.go.jp/txt/102804720X03019580422/18",
+              "kind": "related_record"
+            },
+            {
+              "label": "近畿大学機関リポジトリ・昭和30年代の勤務評定制度",
+              "url": "https://kindai.repo.nii.ac.jp/record/11310/files/AA12126544-20100731-0019.pdf#page=9",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 1963,
+          "title": "教科書無償給付",
+          "summary": "教育を受ける負担と教科書の無償給付が議論された。",
+          "source_section": "教科書無償給付、購入と採択の制度を整える",
+          "word": "教科書",
+          "rank": 4,
+          "count": 3823,
+          "sources": [
+            {
+              "label": "衆議院文教委員会・教科書無償措置法案（12月13日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104505077X00219631213",
+              "kind": "related_record"
+            },
+            {
+              "label": "法政大学大原社会問題研究所・教科書無償措置法",
+              "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9002330",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 1969,
+          "title": "大学紛争",
+          "summary": "大学の自治や制度のあり方が国会の関心を集めた。",
+          "source_section": "大学紛争と学ぶ場所の自治",
+          "word": "大学",
+          "rank": 1,
+          "count": 14518,
+          "sources": [
+            {
+              "label": "会議録・大坪保雄の法案審査報告（7月29日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106105254X06919690729&spkNum=2",
+              "kind": "related_record"
+            },
+            {
+              "label": "文部科学省・学制百年史（学生運動）",
+              "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317449.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 2006,
+          "title": "教育基本法",
+          "summary": "教育の理念と学校制度のあり方をめぐる議論が進んだ。",
+          "source_section": "教育基本法、戦後教育の理念を問い直す",
+          "word": "教育基本法",
+          "rank": 2,
+          "count": 4924,
+          "sources": [
+            {
+              "label": "衆議院教育基本法特別委員会（2006年6月2日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116404048X00820060602",
+              "kind": "related_record"
+            },
+            {
+              "label": "文部科学省・教育基本法改正の経緯",
+              "url": "https://www.mext.go.jp/b_menu/kihon/about/06121913/004.pdf#page=1",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "教育",
+          "slug": "education",
+          "year": 2014,
+          "title": "教育行政の責任",
+          "summary": "教育委員会と首長、教育長の権限・責任が主な論点となった。",
+          "source_section": "教育委員会の責任、首長と学校をどう結ぶか",
+          "word": "教育委員会",
+          "rank": 2,
+          "count": 7364,
+          "sources": [
+            {
+              "label": "参議院文教科学委員会（2014年6月3日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=118615104X01620140603",
+              "kind": "related_record"
+            },
+            {
+              "label": "文部科学省・地方教育行政法改正の概要",
+              "url": "https://www.mext.go.jp/component/b_menu/other/__icsFiles/afieldfile/2014/06/30/1349283_01.pdf#page=1",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "diplomacy",
+      "title": "外交",
+      "headline": "独立と国交から国際協力へ",
+      "summary": "戦後外交の議論は、講和、近隣諸国との関係、国際秩序の変化、日本が担う役割を通じてたどることができる。",
+      "milestones": [
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 1951,
+          "title": "講和条約",
+          "summary": "独立回復に向けて国際社会との関係を定める条約が論じられた。",
+          "source_section": "サンフランシスコで独立への道を開く",
+          "word": "講和",
+          "rank": 1,
+          "count": 9560,
+          "sources": [
+            {
+              "label": "国会会議録・「講和」の代表発言候補（1951-01-29 黒田寿男）",
+              "url": "https://kokkai.ndl.go.jp/txt/101005254X00719510129/36",
+              "kind": "related_record"
+            },
+            {
+              "label": "国立国会図書館・社会党の分裂と講和",
+              "url": "https://www.ndl.go.jp/modern/cha5/description14.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 1956,
+          "title": "日ソ国交回復",
+          "summary": "ソ連との関係正常化が政治・外交上の大きな課題となった。",
+          "source_section": "日ソ国交回復、ただし平和条約は未締結",
+          "word": "日ソ",
+          "rank": 7,
+          "count": 3306,
+          "sources": [
+            {
+              "label": "衆議院外務委員会・フィリピン賠償協定の批准（5月18日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102403968X04519560518&spkNum=11",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣官房・北方領土問題と日ソ共同宣言",
+              "url": "https://www.cas.go.jp/jp/ryodo/taiou/hoppou/hoppou02-01.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 1965,
+          "title": "日韓国交正常化",
+          "summary": "韓国との関係を正常化する枠組みが国会で議論された。",
+          "source_section": "日韓基本条約、長い交渉を経て国交正常化",
+          "word": "日韓",
+          "rank": 1,
+          "count": 3930,
+          "sources": [
+            {
+              "label": "衆議院日韓条約等特別委員会・漁業協定と李ライン（10月26日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105004967X00319651026",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・日韓請求権協定の内容",
+              "url": "https://www.mofa.go.jp/mofaj/press/danwa/page4_005119.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 1972,
+          "title": "日中国交正常化",
+          "summary": "中国との国交正常化に伴い、外交関係の再編が議論された。",
+          "source_section": "中国との国交正常化",
+          "word": "日中国交",
+          "rank": 40,
+          "count": 830,
+          "sources": [
+            {
+              "label": "国会会議録・「日中国交」の代表発言候補（1972-10-28 大平正芳）",
+              "url": "https://kokkai.ndl.go.jp/txt/107005254X00219721028/5",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・外交青書1973年版（日中国交正常化）",
+              "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1973/s48-2-1-1-2.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 1992,
+          "title": "国際平和協力",
+          "summary": "PKO参加をめぐり、日本の国際社会での役割が議論された。",
+          "source_section": "PKO法成立、カンボジアへ",
+          "word": "PKO",
+          "rank": 1,
+          "count": 4010,
+          "sources": [
+            {
+              "label": "国会会議録・「PKO」の代表発言候補（1992-05-26 佐藤欣子）",
+              "url": "https://kokkai.ndl.go.jp/txt/112314307X00119920526/96",
+              "kind": "related_record"
+            },
+            {
+              "label": "外務省・PKO政策Q&A",
+              "url": "https://www.mofa.go.jp/mofaj/gaiko/pko/q_a.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "外交",
+          "slug": "diplomacy",
+          "year": 2022,
+          "title": "ウクライナ情勢",
+          "summary": "国際情勢の変化が安全保障や国内の暮らしにも影響し、国会の関心を集めた。",
+          "source_section": "海の向こうの戦争と身近な物価",
+          "word": "ウクライナ",
+          "rank": 2,
+          "count": 9677,
+          "sources": [
+            {
+              "label": "衆議院本会議・5月25日 岸田首相答弁",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=120805254X02920220525&spkNum=0",
+              "kind": "related_record"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rights",
+      "title": "人権と福祉",
+      "headline": "生活の制度、生命倫理、保護の仕組み",
+      "summary": "人権と福祉をめぐる国会の議論は、法制度の整備から、被害への救済、障害や孤立を抱える人への支援まで広がってきた。",
+      "milestones": [
+        {
+          "theme": "人権と福祉",
+          "slug": "rights",
+          "year": 1947,
+          "title": "新憲法と制度の改革",
+          "summary": "民法による家制度の見直しと、働く人の権利を定める制度改革が進んだ。",
+          "source_section": "家制度を改め、労働する人の権利を定める",
+          "word": "民法",
+          "rank": 43,
+          "count": 1906,
+          "sources": [
+            {
+              "label": "参議院本会議・民法改正案の審議（11月19日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100115254X05319471119",
+              "kind": "related_record"
+            },
+            {
+              "label": "法務省・民法の改正",
+              "url": "https://www.moj.go.jp/MINJI/minji36-02.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "人権と福祉",
+          "slug": "rights",
+          "year": 1996,
+          "title": "薬害エイズと責任",
+          "summary": "薬害エイズをめぐる和解や行政の責任が国会で問われた。",
+          "source_section": "薬害エイズ、患者に対する国の責任",
+          "word": "エイズ",
+          "rank": 4,
+          "count": 4575,
+          "sources": [
+            {
+              "label": "菅厚相答弁・参議院厚生委員会（1996年6月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113614237X02019960617",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・薬害HIV事件と和解",
+              "url": "https://www.mhlw.go.jp/content/001651220.pdf#page=9",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "人権と福祉",
+          "slug": "rights",
+          "year": 1997,
+          "title": "臓器移植と生命倫理",
+          "summary": "脳死と臓器移植をめぐり、本人の意思をどう守るかが問われた。",
+          "source_section": "脳死と臓器移植、本人の意思をどう守るか",
+          "word": "脳死",
+          "rank": 3,
+          "count": 5387,
+          "sources": [
+            {
+              "label": "衆議院厚生委員会（1997年3月25日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=114004237X00819970325&spkNum=0",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・臓器移植",
+              "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/zouki_ishoku/index.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "人権と福祉",
+          "slug": "rights",
+          "year": 2005,
+          "title": "障害福祉",
+          "summary": "障害者自立支援法や介護保険などをめぐり、福祉の制度が見直された。",
+          "source_section": "障害者自立支援法、利用者の負担をめぐる議論",
+          "word": "障害者",
+          "rank": 5,
+          "count": 6781,
+          "sources": [
+            {
+              "label": "国会会議録・「障害者」の代表発言候補（2005-07-22 平田健二）",
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03220050722/5",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・障害者自立支援法案の概要",
+              "url": "https://www.mhlw.go.jp/shingi/2005/02/s0209-8g.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "人権と福祉",
+          "slug": "rights",
+          "year": 2023,
+          "title": "孤独・孤立への政策",
+          "summary": "孤独・孤立への対策と、社会的なつながりを支える制度が議論された。",
+          "source_section": "人とのつながりと子育て支援",
+          "word": "孤独",
+          "rank": 8,
+          "count": 2460,
+          "sources": [
+            {
+              "label": "国会会議録・「孤独」の代表発言候補（2023-04-18 小倉將信）",
+              "url": "https://kokkai.ndl.go.jp/txt/121105254X02020230418/19",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣官房・孤独・孤立対策推進法",
+              "url": "https://www.cas.go.jp/jp/seisaku/suisinhou/suisinhou.html",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women",
+      "title": "女性と社会",
+      "headline": "家族制度から雇用・社会参加へ",
+      "summary": "女性と社会の関係をめぐる議論は、家族や国籍の制度から雇用、育児、社会参加の仕組みに広がっている。",
+      "milestones": [
+        {
+          "theme": "女性と社会",
+          "slug": "women",
+          "year": 1947,
+          "title": "家制度の改革",
+          "summary": "新憲法施行とともに家制度の見直しが進められた。",
+          "source_section": "家制度を改め、労働する人の権利を定める",
+          "word": "婚姻",
+          "rank": 46,
+          "count": 1113,
+          "sources": [
+            {
+              "label": "参議院本会議・民法改正案の審議（11月19日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=100115254X05319471119",
+              "kind": "related_record"
+            },
+            {
+              "label": "法務省・民法の改正",
+              "url": "https://www.moj.go.jp/MINJI/minji36-02.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "女性と社会",
+          "slug": "women",
+          "year": 1984,
+          "title": "国籍制度",
+          "summary": "国籍に関する制度の平等が議論された。",
+          "source_section": "母が日本人なら子も日本国籍を取れる",
+          "word": "国籍",
+          "rank": 6,
+          "count": 2808,
+          "sources": [
+            {
+              "label": "会議録・父系血統主義と重国籍（5月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110115206X00819840517&spkNum=88",
+              "kind": "related_record"
+            },
+            {
+              "label": "名古屋大学・法令データベース（国籍法及び戸籍法改正）",
+              "url": "https://jahis.law.nagoya-u.ac.jp/lawdb/l/359a0045",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "女性と社会",
+          "slug": "women",
+          "year": 1985,
+          "title": "雇用機会均等",
+          "summary": "男女雇用機会均等法をめぐり働く女性の権利が論点となった。",
+          "source_section": "女性も同じように働く機会を",
+          "word": "女子",
+          "rank": 17,
+          "count": 2544,
+          "sources": [
+            {
+              "label": "会議録・男女雇用機会均等法案（5月17日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110205254X02819850517&spkNum=8",
+              "kind": "related_record"
+            },
+            {
+              "label": "厚生労働省・男女雇用機会均等法の変遷",
+              "url": "https://www.check-roudou.mhlw.go.jp/study/roudousya_joseisuishin.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "女性と社会",
+          "slug": "women",
+          "year": 1999,
+          "title": "男女共同参画",
+          "summary": "男女共同参画に関する制度が整備された。",
+          "source_section": "男女共同参画、食料と社会の長期課題",
+          "word": "男女共同参画",
+          "rank": 38,
+          "count": 1912,
+          "sources": [
+            {
+              "label": "国会会議録・「男女共同参画」の代表発言候補（1999-06-03 松本惟子）",
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03519990603/19",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・男女共同参画社会基本法の経緯",
+              "url": "https://www.gender.go.jp/international/int_kaigi/int_women_kaigi/beijing/1-5.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "女性と社会",
+          "slug": "women",
+          "year": 2000,
+          "title": "女性と社会制度",
+          "summary": "女性に関わる議論が特徴語上位に現れた。",
+          "source_section": "女性の参画、生命倫理と移動の自由",
+          "word": "女性",
+          "rank": 3,
+          "count": 7788,
+          "sources": [
+            {
+              "label": "国会会議録・「女性」の代表発言候補（2000-02-23 岩本美砂子）",
+              "url": "https://kokkai.ndl.go.jp/txt/114714046X00220000223/3",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・男女共同参画基本計画",
+              "url": "https://www.gender.go.jp/kaigi/danjo_kaigi/siryo/pdf/ka16-3.pdf#page=1",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economy",
+      "title": "景気と金融危機",
+      "headline": "石油危機、バブル崩壊、世界金融危機",
+      "summary": "景気の変化は、物価、土地、金融、雇用、財政など国会の議題をまとめて変えた。その時代ごとに何が争点となったかをたどる。",
+      "milestones": [
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 1974,
+          "title": "石油危機と狂乱物価",
+          "summary": "物価や価格の上昇、不況への対応が国会を占めた。",
+          "source_section": "石油危機と狂乱物価",
+          "word": "物価",
+          "rank": 2,
+          "count": 16961,
+          "sources": [
+            {
+              "label": "国会会議録・「物価」の代表発言候補（1974-01-24 郡祐一）",
+              "url": "https://kokkai.ndl.go.jp/txt/107215254X00719740124/26",
+              "kind": "related_record"
+            },
+            {
+              "label": "資源エネルギー庁・石油危機と需給対策",
+              "url": "https://www.enecho.meti.go.jp/about/whitepaper/2018html/1-1-4.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 1990,
+          "title": "地価高騰",
+          "summary": "土地への融資規制など、土地をめぐる政策が主要な議題となった。",
+          "source_section": "土地への資金流入を止める",
+          "word": "土地",
+          "rank": 1,
+          "count": 14200,
+          "sources": [
+            {
+              "label": "国会会議録・「土地」の代表発言候補（1990-05-28 長谷川徳之輔）",
+              "url": "https://kokkai.ndl.go.jp/txt/111814330X00419900528/25",
+              "kind": "related_record"
+            },
+            {
+              "label": "国土交通省・土地政策の経緯",
+              "url": "https://www.mlit.go.jp/common/000017310.pdf#page=6",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 1996,
+          "title": "住専処理",
+          "summary": "不良債権の処理と公的資金の扱いが焦点となった。",
+          "source_section": "住専問題、6850億円を誰が負担するのか",
+          "word": "住専",
+          "rank": 1,
+          "count": 13519,
+          "sources": [
+            {
+              "label": "衆議院本会議（1996年6月6日）",
+              "url": "https://kokkai.ndl.go.jp/simple/detail?minId=113605254X03319960606&spkNum=0",
+              "kind": "related_record"
+            },
+            {
+              "label": "会計検査院・住専の公的資金投入に関する検査",
+              "url": "https://report.jbaudit.go.jp/org/h08/1996-h08-0473-0.htm",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 1998,
+          "title": "銀行の破綻と金融再生",
+          "summary": "金融機関の破綻・貸し渋りへの対処が大きな課題となった。",
+          "source_section": "銀行をどう救い、誰が損失を負担するか",
+          "word": "金融",
+          "rank": 1,
+          "count": 23440,
+          "sources": [
+            {
+              "label": "国会会議録・「金融」の代表発言候補（1998-09-04 菅直人）",
+              "url": "https://kokkai.ndl.go.jp/txt/114305254X00819980904/7",
+              "kind": "related_record"
+            },
+            {
+              "label": "金融庁・不良債権関連年表",
+              "url": "https://www.fsa.go.jp/frtc/seika/discussion/2014/02.pdf#page=23",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 2008,
+          "title": "世界金融危機",
+          "summary": "道路財源をめぐる議論と並行して、秋以降は金融危機への対応が必要になった。",
+          "source_section": "金融危機、世界の不安が国内の雇用へ",
+          "word": "金融危機",
+          "rank": 89,
+          "count": 682,
+          "sources": [
+            {
+              "label": "国会会議録・「金融危機」の代表発言候補（2008-10-28 石井啓一）",
+              "url": "https://kokkai.ndl.go.jp/txt/117005254X00820081028/15",
+              "kind": "related_record"
+            },
+            {
+              "label": "内閣府・金融危機時の緊急保証制度",
+              "url": "https://www5.cao.go.jp/keizai3/2015/1228nk/footnote/n15_fn2_1_12.html",
+              "kind": "background"
+            }
+          ]
+        },
+        {
+          "theme": "景気と金融危機",
+          "slug": "economy",
+          "year": 2009,
+          "title": "雇用と経済対策",
+          "summary": "金融危機による雇用への影響と、生活を支える定額給付金が議論された。",
+          "source_section": "金融危機で失われた仕事と定額給付金",
+          "word": "雇用",
+          "rank": 8,
+          "count": 8448,
+          "sources": [
+            {
+              "label": "国会会議録・「雇用」の代表発言候補（2009-01-21 古賀伸明）",
+              "url": "https://kokkai.ndl.go.jp/txt/117115261X00420090121/7",
+              "kind": "related_record"
+            },
+            {
+              "label": "参議院・第171回国会の概観と補正予算",
+              "url": "https://www.sangiin.go.jp/japanese/gianjoho/old_gaiyo/171/1711101.pdf#page=2",
+              "kind": "background"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

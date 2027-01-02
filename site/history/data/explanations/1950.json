@@ -1,0 +1,1596 @@
+{
+  "year": 1950,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "シャウプ勧告と朝鮮半島情勢",
+  "summary": "付加・付加価値などの税制語が突出。シャウプ勧告による地方税改革と電力再編、朝鮮戦争を受けた警察予備隊の創設が重なる。",
+  "period": {
+    "from": "1950-01-01",
+    "until": "1950-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "シャウプ勧告で、地方税を一から設計する",
+      "body": "1949年のシャウプ税制勧告を受け、1950年には国と地方の税制が大きく改められた。地方自治を実質的なものとするためには、自治体が仕事に必要な財源を自ら確保できなければならない。そこで、地方税法によって住民税や固定資産税などの仕組みが整えられ、家屋・土地・償却資産といった資産をどのように評価し、課税するかが国会の関心を集めた。自治体ごとの税率をどう定めるか、標準税率をどの程度にするかという問題も生じた。\n\n特徴語1位は付加、3位は付加価値、7位は付加価値税である。当時は地方の事業税に代わる税として、企業が生み出す付加価値を対象とする都道府県税が制度化された。しかし実施は延期され、後に廃止された。後年の消費税とは異なる、地方の事業に課税する構想であった。国税の所得税を含めて戦後の税法を見直した年だからこそ、課税に関する専門語が多数上位に現れた。\n\n税収が豊かな自治体と乏しい自治体の格差を調整するため、国から財源不足を補う交付金として平衡交付金を配分する制度も導入された。地方財政を安定させるために、独自の地方税と国の財源保障を組み合わせる考え方が形になった。",
+      "ranked_words": [
+        {
+          "word": "付加",
+          "rank": 1,
+          "count": 6359,
+          "lift": 23.935074,
+          "source_candidates": [
+            {
+              "date": "1950-04-13",
+              "speaker": "奥野誠亮",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02019500413/89"
+            },
+            {
+              "date": "1950-03-27",
+              "speaker": "荻田保",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02319500327/38"
+            },
+            {
+              "date": "1950-03-30",
+              "speaker": "井藤半彌",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02519500330/4"
+            }
+          ]
+        },
+        {
+          "word": "付加価値",
+          "rank": 3,
+          "count": 5328,
+          "lift": 22.722567,
+          "source_candidates": [
+            {
+              "date": "1950-04-13",
+              "speaker": "奥野誠亮",
+              "count": 72,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02019500413/89"
+            },
+            {
+              "date": "1950-03-27",
+              "speaker": "荻田保",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02319500327/38"
+            },
+            {
+              "date": "1950-03-30",
+              "speaker": "井藤半彌",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02519500330/4"
+            }
+          ]
+        },
+        {
+          "word": "地方",
+          "rank": 4,
+          "count": 32644,
+          "lift": 2.296265
+        },
+        {
+          "word": "付加価値税",
+          "rank": 7,
+          "count": 4119,
+          "lift": 28.016378,
+          "source_candidates": [
+            {
+              "date": "1950-04-13",
+              "speaker": "奥野誠亮",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02019500413/89"
+            },
+            {
+              "date": "1950-03-30",
+              "speaker": "井藤半彌",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02519500330/4"
+            },
+            {
+              "date": "1950-04-11",
+              "speaker": "内山徳治",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100704733X00219500411/58"
+            }
+          ]
+        },
+        {
+          "word": "平衡交付金",
+          "rank": 14,
+          "count": 5221,
+          "lift": 7.618989,
+          "source_candidates": [
+            {
+              "date": "1950-02-11",
+              "speaker": "藤田武夫",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100705262X00219500211/44"
+            },
+            {
+              "date": "1950-02-16",
+              "speaker": "鈴木俊一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X01219500216/3"
+            },
+            {
+              "date": "1950-04-27",
+              "speaker": "奥野誠亮",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X03019500427/9"
+            }
+          ]
+        },
+        {
+          "word": "地方財政",
+          "rank": 18,
+          "count": 7689,
+          "lift": 4.274913,
+          "source_candidates": [
+            {
+              "date": "1950-12-07",
+              "speaker": "岡本愛祐",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/100915254X00819501207/31"
+            },
+            {
+              "date": "1950-05-01",
+              "speaker": "岡本愛祐",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X04919500501/73"
+            },
+            {
+              "date": "1950-04-25",
+              "speaker": "本多市郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100704889X02019500425/11"
+            }
+          ]
+        },
+        {
+          "word": "地方税",
+          "rank": 19,
+          "count": 4488,
+          "lift": 6.288622,
+          "source_candidates": [
+            {
+              "date": "1950-03-30",
+              "speaker": "本多市郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100715261X02519500330/2"
+            },
+            {
+              "date": "1950-04-20",
+              "speaker": "塚田十一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X03919500420/25"
+            },
+            {
+              "date": "1950-03-30",
+              "speaker": "井藤半彌",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02519500330/4"
+            }
+          ]
+        },
+        {
+          "word": "交付金",
+          "rank": 22,
+          "count": 6668,
+          "lift": 3.816997
+        },
+        {
+          "word": "地方税法",
+          "rank": 23,
+          "count": 2800,
+          "lift": 12.316646,
+          "source_candidates": [
+            {
+              "date": "1950-07-31",
+              "speaker": "木村禧八郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100815254X01219500731/13"
+            },
+            {
+              "date": "1950-07-20",
+              "speaker": "西田徳長",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/100804720X00819500720/46"
+            },
+            {
+              "date": "1950-05-02",
+              "speaker": "岡本愛祐",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X04519500502/88"
+            }
+          ]
+        },
+        {
+          "word": "勧告",
+          "rank": 26,
+          "count": 7923,
+          "lift": 3.091446
+        },
+        {
+          "word": "固定資産税",
+          "rank": 42,
+          "count": 3037,
+          "lift": 5.285148,
+          "source_candidates": [
+            {
+              "date": "1950-04-18",
+              "speaker": "奧野誠亮",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02519500418/132"
+            },
+            {
+              "date": "1950-07-13",
+              "speaker": "岡野清豪",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100804720X00119500713/24"
+            },
+            {
+              "date": "1950-07-15",
+              "speaker": "岡野清豪",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100814720X00219500715/2"
+            }
+          ]
+        },
+        {
+          "word": "税率",
+          "rank": 44,
+          "count": 4909,
+          "lift": 3.209955,
+          "source_candidates": [
+            {
+              "date": "1950-12-05",
+              "speaker": "平田敬一郎",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100914629X00819501205/81"
+            },
+            {
+              "date": "1950-03-31",
+              "speaker": "荻田保",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X01319500331/4"
+            },
+            {
+              "date": "1950-03-28",
+              "speaker": "奧野誠亮",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/100714720X02419500328/183"
+            }
+          ]
+        },
+        {
+          "word": "課税",
+          "rank": 47,
+          "count": 7077,
+          "lift": 2.487224
+        },
+        {
+          "word": "税法",
+          "rank": 52,
+          "count": 3105,
+          "lift": 4.39627
+        },
+        {
+          "word": "事業税",
+          "rank": 67,
+          "count": 1836,
+          "lift": 6.898075,
+          "source_candidates": [
+            {
+              "date": "1950-07-24",
+              "speaker": "鈴木俊一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100814720X00819500724/2"
+            },
+            {
+              "date": "1950-07-13",
+              "speaker": "岡野清豪",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100804720X00119500713/24"
+            },
+            {
+              "date": "1950-07-15",
+              "speaker": "岡野清豪",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100814720X00219500715/2"
+            }
+          ]
+        },
+        {
+          "word": "シヤウプ",
+          "rank": 74,
+          "count": 2379,
+          "lift": 4.620847
+        },
+        {
+          "word": "所得税",
+          "rank": 89,
+          "count": 3614,
+          "lift": 2.892718
+        },
+        {
+          "word": "家屋",
+          "rank": 91,
+          "count": 1766,
+          "lift": 5.517155
+        },
+        {
+          "word": "償却資産",
+          "rank": 93,
+          "count": 995,
+          "lift": 14.026562
+        },
+        {
+          "word": "標準税率",
+          "rank": 94,
+          "count": 915,
+          "lift": 15.37269
+        }
+      ],
+      "sources": [
+        {
+          "label": "福井県史・シャウプ勧告と地方税制",
+          "url": "https://www.library-archives.pref.fukui.lg.jp/fukui/07/kenshi/T6/T6-3-01-02-02-05.htm",
+          "kind": "background"
+        },
+        {
+          "label": "財務省・戦後税制史",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/16_01.pdf#page=194",
+          "kind": "background"
+        },
+        {
+          "label": "財務省財務総合政策研究所・シャウプ勧告と地方財政",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/16_01.pdf#page=186",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「付加」の代表発言候補（1950-04-13 奥野誠亮）",
+          "url": "https://kokkai.ndl.go.jp/txt/100704720X02019500413/89",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "シヤウプ": "シャウプ",
+        "勧告": "勧告",
+        "地方": "地方",
+        "地方税法": "地方税法",
+        "固定資産税": "固定資産税",
+        "家屋": "家屋",
+        "償却資産": "償却資産",
+        "課税": "課税",
+        "税率": "税率",
+        "標準税率": "標準税率",
+        "付加": "付加",
+        "付加価値": "付加価値",
+        "付加価値税": "付加価値税",
+        "事業税": "事業税",
+        "所得税": "所得税",
+        "税法": "税法",
+        "平衡交付金": "平衡交付金",
+        "交付金": "交付金",
+        "地方財政": "地方財政",
+        "地方税": "地方税"
+      }
+    },
+    {
+      "title": "援助資金の使い道と電力再編",
+      "body": "経済安定政策の下では、米国から援助された物資を国内で売却して得た見返り資金が復興に利用された。産業設備の整備や債務償還にいくら使うかは、政府の資金配分を左右する。戦後の公団への依存を減らしながら、限られた公共事業費をどの部門に振り向けるかという問題があった。\n\n産業発展の前提となる電力も不足していた。戦時中に発電・送電を担った日本発送電（日発）と地域別の配電会社を再編する方針が進む。電気事業の合理的な運営には、発電所から送電・配電までをどのように組み合わせるかが重要だった。火力発電の石炭確保も必要である。1950年末の電気事業再編成令を経て、翌年には地域別の9電力会社による供給体制が始まった。",
+      "ranked_words": [
+        {
+          "word": "見返り資金",
+          "rank": 2,
+          "count": 6658,
+          "lift": 14.329785,
+          "source_candidates": [
+            {
+              "date": "1950-10-13",
+              "speaker": "内田常雄",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100814629X00419501013/32"
+            },
+            {
+              "date": "1950-02-10",
+              "speaker": "内田常雄",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100714629X01119500210/9"
+            },
+            {
+              "date": "1950-03-25",
+              "speaker": "河田賢治",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X03019500325/21"
+            }
+          ]
+        },
+        {
+          "word": "資金",
+          "rank": 8,
+          "count": 22769,
+          "lift": 2.534817,
+          "source_candidates": [
+            {
+              "date": "1950-02-10",
+              "speaker": "内田常雄",
+              "count": 127,
+              "url": "https://kokkai.ndl.go.jp/txt/100714629X01119500210/9"
+            },
+            {
+              "date": "1950-10-13",
+              "speaker": "内田常雄",
+              "count": 80,
+              "url": "https://kokkai.ndl.go.jp/txt/100814629X00419501013/32"
+            },
+            {
+              "date": "1950-03-06",
+              "speaker": "西原直廉",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/100715261X00819500306/3"
+            }
+          ]
+        },
+        {
+          "word": "公団",
+          "rank": 13,
+          "count": 10377,
+          "lift": 3.803529,
+          "source_candidates": [
+            {
+              "date": "1950-09-25",
+              "speaker": "木村武",
+              "count": 128,
+              "url": "https://kokkai.ndl.go.jp/txt/100814889X00319500925/55"
+            },
+            {
+              "date": "1950-07-19",
+              "speaker": "木村武",
+              "count": 108,
+              "url": "https://kokkai.ndl.go.jp/txt/100814103X00219500719/18"
+            },
+            {
+              "date": "1950-03-25",
+              "speaker": "木村武",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/100704629X04019500325/8"
+            }
+          ]
+        },
+        {
+          "word": "債務償還",
+          "rank": 40,
+          "count": 1258,
+          "lift": 31.543648,
+          "source_candidates": [
+            {
+              "date": "1950-02-15",
+              "speaker": "関口啓太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100715261X00519500215/80"
+            },
+            {
+              "date": "1950-02-10",
+              "speaker": "内田常雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100714629X01119500210/9"
+            },
+            {
+              "date": "1950-02-17",
+              "speaker": "池田勇人",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X01919500217/38"
+            }
+          ]
+        },
+        {
+          "word": "配電",
+          "rank": 49,
+          "count": 1673,
+          "lift": 11.910315,
+          "source_candidates": [
+            {
+              "date": "1950-02-17",
+              "speaker": "始関伊平",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X00319500217/88"
+            },
+            {
+              "date": "1950-04-24",
+              "speaker": "小室恒夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X01719500424/40"
+            },
+            {
+              "date": "1950-02-27",
+              "speaker": "大山松次郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X00519500227/6"
+            }
+          ]
+        },
+        {
+          "word": "公共事業費",
+          "rank": 51,
+          "count": 2020,
+          "lift": 7.610595,
+          "source_candidates": [
+            {
+              "date": "1950-03-02",
+              "speaker": "川端佳夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/100704103X00619500302/3"
+            },
+            {
+              "date": "1950-12-01",
+              "speaker": "古茂田甲午郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100915261X00419501201/58"
+            },
+            {
+              "date": "1950-02-07",
+              "speaker": "内田常雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/100714149X00319500207/31"
+            }
+          ]
+        },
+        {
+          "word": "電力",
+          "rank": 56,
+          "count": 5631,
+          "lift": 2.650724,
+          "source_candidates": [
+            {
+              "date": "1950-08-02",
+              "speaker": "小室恒夫",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/100814853X00219500802/2"
+            },
+            {
+              "date": "1950-03-08",
+              "speaker": "高橋正一",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X00819500308/2"
+            },
+            {
+              "date": "1950-03-22",
+              "speaker": "中川哲郎",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X01119500322/6"
+            }
+          ]
+        },
+        {
+          "word": "電気事業",
+          "rank": 63,
+          "count": 1650,
+          "lift": 9.097552,
+          "source_candidates": [
+            {
+              "date": "1950-08-02",
+              "speaker": "小室恒夫",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/100814853X00219500802/2"
+            },
+            {
+              "date": "1950-04-22",
+              "speaker": "佐々木良作",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X04419500422/6"
+            },
+            {
+              "date": "1950-04-24",
+              "speaker": "小室恒夫",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X01719500424/40"
+            }
+          ]
+        },
+        {
+          "word": "日発",
+          "rank": 80,
+          "count": 1829,
+          "lift": 5.845346,
+          "source_candidates": [
+            {
+              "date": "1950-11-13",
+              "speaker": "松永安左衞門",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100804267X01419501113/272"
+            },
+            {
+              "date": "1950-04-24",
+              "speaker": "小室恒夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/100714853X01719500424/40"
+            },
+            {
+              "date": "1950-11-20",
+              "speaker": "横田甚太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/100804267X01819501120/29"
+            }
+          ]
+        },
+        {
+          "word": "石炭",
+          "rank": 85,
+          "count": 5527,
+          "lift": 2.288234,
+          "source_candidates": [
+            {
+              "date": "1950-04-26",
+              "speaker": "今澄勇",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X04219500426/20"
+            },
+            {
+              "date": "1950-04-25",
+              "speaker": "有田喜一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100704793X03619500425/27"
+            },
+            {
+              "date": "1950-05-02",
+              "speaker": "吉田法晴",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X05019500502/162"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・戦後復興と経済政策",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/independence.html",
+          "kind": "background"
+        },
+        {
+          "label": "電力中央研究所関係資料・電気事業再編",
+          "url": "https://www.timr.or.jp/library/docs/kuranonaka/lib079.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「見返り資金」の代表発言候補（1950-10-13 内田常雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/100814629X00419501013/32",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「資金」の代表発言候補（1950-02-10 内田常雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/100714629X01119500210/9",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "見返り資金": "見返り資金",
+        "債務償還": "債務償還",
+        "資金": "資金",
+        "公団": "公団",
+        "公共事業費": "公共事業費",
+        "電力": "電力",
+        "日発": "日発",
+        "配電": "配電",
+        "電気事業": "電気事業",
+        "石炭": "石炭"
+      }
+    },
+    {
+      "title": "朝鮮戦争が、講和と警備の条件を変える",
+      "body": "終戦後も日本は占領下にあり、他国との講和によって独立を回復することが外交上の課題だった。1950年6月の朝鮮戦争勃発で情勢が急変し、朝鮮事変を受けて日本は米軍の補給拠点ともなった。司令部の指示を受け、吉田内閣は8月に警察予備隊を設置した。戦後憲法の下でどのような実力組織を認めるのかという問題が、講和後の安全保障と結びつく。\n\n国会では警察予備隊を法律で設けず政令で発足させたことについて、芦田均らが問題を指摘した。共産党などの政治勢力との関係を含め、国内政治にも冷戦の影響が及んでいた。軍需物資の調達は日本の工業生産を押し上げ、対外関係の変化と経済復興が同時に進んだ。",
+      "ranked_words": [
+        {
+          "word": "講和",
+          "rank": 12,
+          "count": 4723,
+          "lift": 11.406686,
+          "source_candidates": [
+            {
+              "date": "1950-03-09",
+              "speaker": "横田喜三郎",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/100713968X00619500309/3"
+            },
+            {
+              "date": "1950-07-15",
+              "speaker": "鈴木茂三郎",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/100805254X00419500715/17"
+            },
+            {
+              "date": "1950-01-25",
+              "speaker": "野坂參三",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X01219500125/26"
+            }
+          ]
+        },
+        {
+          "word": "吉田",
+          "rank": 27,
+          "count": 4168,
+          "lift": 5.015408,
+          "source_candidates": [
+            {
+              "date": "1950-05-01",
+              "speaker": "聽濤克巳",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X04619500501/9"
+            },
+            {
+              "date": "1950-04-03",
+              "speaker": "小川友三",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X03719500403/23"
+            },
+            {
+              "date": "1950-07-17",
+              "speaker": "細川嘉六",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100815254X00519500717/7"
+            }
+          ]
+        },
+        {
+          "word": "共産党",
+          "rank": 28,
+          "count": 3467,
+          "lift": 6.228992,
+          "source_candidates": [
+            {
+              "date": "1950-02-11",
+              "speaker": "佐々木盛雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X01819500211/15"
+            },
+            {
+              "date": "1950-05-01",
+              "speaker": "中野重治",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X04919500501/31"
+            },
+            {
+              "date": "1950-07-30",
+              "speaker": "羽仁五郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/100815254X01119500730/32"
+            }
+          ]
+        },
+        {
+          "word": "司令部",
+          "rank": 29,
+          "count": 2652,
+          "lift": 9.420373,
+          "source_candidates": [
+            {
+              "date": "1950-04-25",
+              "speaker": "鎌田逸郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100714793X02219500425/2"
+            },
+            {
+              "date": "1950-01-31",
+              "speaker": "森幸太郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/100705261X00419500131/38"
+            },
+            {
+              "date": "1950-02-18",
+              "speaker": "宮幡靖",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/100705270X00219500218/143"
+            }
+          ]
+        },
+        {
+          "word": "予備",
+          "rank": 36,
+          "count": 3781,
+          "lift": 4.655661,
+          "source_candidates": [
+            {
+              "date": "1950-08-14",
+              "speaker": "岡崎勝男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/100814889X00119500814/2"
+            },
+            {
+              "date": "1950-08-25",
+              "speaker": "大橋武夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/100804720X01619500825/44"
+            },
+            {
+              "date": "1950-12-08",
+              "speaker": "大橋武夫",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/100915206X00619501208/8"
+            }
+          ]
+        },
+        {
+          "word": "終戦",
+          "rank": 37,
+          "count": 3267,
+          "lift": 5.414228,
+          "source_candidates": [
+            {
+              "date": "1950-03-02",
+              "speaker": "川端佳夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/100704103X00619500302/3"
+            },
+            {
+              "date": "1950-03-27",
+              "speaker": "北澤直吉",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/100705261X03119500327/6"
+            },
+            {
+              "date": "1950-03-31",
+              "speaker": "河井彌八",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100715254X03519500331/51"
+            }
+          ]
+        },
+        {
+          "word": "朝鮮",
+          "rank": 59,
+          "count": 3544,
+          "lift": 3.705192,
+          "source_candidates": [
+            {
+              "date": "1950-11-17",
+              "speaker": "草葉隆圓",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100813968X00319501117/2"
+            },
+            {
+              "date": "1950-02-15",
+              "speaker": "光田健輔",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100704237X00519500215/65"
+            },
+            {
+              "date": "1950-10-04",
+              "speaker": "太田一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100803968X00619501004/22"
+            }
+          ]
+        },
+        {
+          "word": "事変",
+          "rank": 78,
+          "count": 1326,
+          "lift": 9.706775,
+          "source_candidates": [
+            {
+              "date": "1950-10-20",
+              "speaker": "一萬田尚登",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/100804073X00919501020/3"
+            },
+            {
+              "date": "1950-07-29",
+              "speaker": "一萬田尚登",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100804073X00619500729/2"
+            },
+            {
+              "date": "1950-09-07",
+              "speaker": "渡邊喜久造",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/100814793X00119500907/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・警察予備隊の創設",
+          "url": "https://www.ndl.go.jp/modern/cha5/description13.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・警察予備隊",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s25_1950_02.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・独立以後の日本",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/independence.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「講和」の代表発言候補（1950-03-09 横田喜三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/100713968X00619500309/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「吉田」の代表発言候補（1950-05-01 聽濤克巳）",
+          "url": "https://kokkai.ndl.go.jp/txt/100705254X04619500501/9",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "終戦": "終戦",
+        "講和": "講和",
+        "朝鮮": "朝鮮",
+        "事変": "事変",
+        "司令部": "司令部",
+        "吉田": "吉田",
+        "予備": "予備",
+        "共産党": "共産党"
+      }
+    },
+    {
+      "title": "地方自治と公務員の人事制度を整える",
+      "body": "国と自治体の財源を分けるだけでは、地方自治は運営できない。地方財政委員会が財源配分などを担う一方、自治体の職員の採用・昇進・給与・服務をどう規律するかも課題になった。戦前の官吏制度を改めた国家公務員制度では、人事院が給与勧告などを行うようになっていた。\n\n1950年には地方公務員法が制定され、都道府県などに人事委員会を置く仕組みが整備された。公務員に必要な政治的中立性や勤務条件を守りながら、首長と議会が地域の行政を担えるようにする。憲法が保障した自治を、日々の行政組織の運営に落とし込む段階だった。",
+      "ranked_words": [
+        {
+          "word": "人事院",
+          "rank": 33,
+          "count": 5324,
+          "lift": 3.517756,
+          "source_candidates": [
+            {
+              "date": "1950-12-16",
+              "speaker": "淺井清",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/101014548X00419501216/3"
+            },
+            {
+              "date": "1950-07-20",
+              "speaker": "重盛壽治",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/100814548X00319500720/31"
+            },
+            {
+              "date": "1950-07-19",
+              "speaker": "土橋一吉",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/100804548X00119500719/49"
+            }
+          ]
+        },
+        {
+          "word": "地方自治",
+          "rank": 48,
+          "count": 2907,
+          "lift": 5.114469,
+          "source_candidates": [
+            {
+              "date": "1950-04-25",
+              "speaker": "本多市郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100704889X02019500425/11"
+            },
+            {
+              "date": "1950-04-26",
+              "speaker": "本多市郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100704939X00119500426/2"
+            },
+            {
+              "date": "1950-04-25",
+              "speaker": "小野哲",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100714712X00119500425/2"
+            }
+          ]
+        },
+        {
+          "word": "地方財政委員会",
+          "rank": 75,
+          "count": 3180,
+          "lift": 3.457151,
+          "source_candidates": [
+            {
+              "date": "1950-04-18",
+              "speaker": "奧野誠亮",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/100704720X02519500418/132"
+            },
+            {
+              "date": "1950-04-25",
+              "speaker": "荻田保",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100714712X00119500425/6"
+            },
+            {
+              "date": "1950-07-27",
+              "speaker": "鈴木俊一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/100814720X01119500727/195"
+            }
+          ]
+        },
+        {
+          "word": "官吏",
+          "rank": 76,
+          "count": 2031,
+          "lift": 5.283048,
+          "source_candidates": [
+            {
+              "date": "1950-08-31",
+              "speaker": "高橋衛",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/100814660X00119500831/2"
+            },
+            {
+              "date": "1950-12-01",
+              "speaker": "岡三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/100905261X00619501201/42"
+            },
+            {
+              "date": "1950-03-25",
+              "speaker": "成田知巳",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100705254X03019500325/7"
+            }
+          ]
+        },
+        {
+          "word": "人事委員会",
+          "rank": 81,
+          "count": 1456,
+          "lift": 7.983938,
+          "source_candidates": [
+            {
+              "date": "1950-11-24",
+              "speaker": "鈴木俊一",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/100904720X00119501124/4"
+            },
+            {
+              "date": "1950-11-30",
+              "speaker": "鈴木俊一",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/100914702X00119501130/4"
+            },
+            {
+              "date": "1950-12-01",
+              "speaker": "鈴木俊一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/100914720X00419501201/4"
+            }
+          ]
+        },
+        {
+          "word": "地方公務員法",
+          "rank": 88,
+          "count": 1300,
+          "lift": 8.91154,
+          "source_candidates": [
+            {
+              "date": "1950-12-01",
+              "speaker": "鈴木俊一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/100914720X00419501201/4"
+            },
+            {
+              "date": "1950-12-05",
+              "speaker": "松澤兼人",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/100904720X00919501205/145"
+            },
+            {
+              "date": "1950-12-05",
+              "speaker": "中原健次",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/100905254X00919501205/74"
+            }
+          ]
+        },
+        {
+          "word": "自治",
+          "rank": 98,
+          "count": 5113,
+          "lift": 2.235946,
+          "source_candidates": [
+            {
+              "date": "1950-04-25",
+              "speaker": "本多市郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100704889X02019500425/11"
+            },
+            {
+              "date": "1950-04-26",
+              "speaker": "本多市郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/100704939X00119500426/2"
+            },
+            {
+              "date": "1950-04-25",
+              "speaker": "小野哲",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/100714712X00119500425/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会会議録・「人事院」の代表発言候補（1950-12-16 淺井清）",
+          "url": "https://kokkai.ndl.go.jp/txt/101014548X00419501216/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「地方自治」の代表発言候補（1950-04-25 本多市郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/100704889X02019500425/11",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "地方自治": "地方自治",
+        "地方財政委員会": "地方財政委員会",
+        "官吏": "官吏",
+        "人事院": "人事院",
+        "地方公務員法": "地方公務員法",
+        "人事委員会": "人事委員会",
+        "自治": "自治"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "平衡",
+      "rank": 5,
+      "count": 6053,
+      "lift": 13.145692,
+      "source_candidates": [
+        {
+          "date": "1950-02-11",
+          "speaker": "藤田武夫",
+          "count": 33,
+          "url": "https://kokkai.ndl.go.jp/txt/100705262X00219500211/44"
+        },
+        {
+          "date": "1950-02-16",
+          "speaker": "鈴木俊一",
+          "count": 26,
+          "url": "https://kokkai.ndl.go.jp/txt/100714720X01219500216/3"
+        },
+        {
+          "date": "1950-12-01",
+          "speaker": "蜷川虎三",
+          "count": 22,
+          "url": "https://kokkai.ndl.go.jp/txt/100915261X00419501201/83"
+        }
+      ]
+    },
+    {
+      "word": "收",
+      "rank": 6,
+      "count": 17756,
+      "lift": 3.189896,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "請願",
+      "rank": 9,
+      "count": 7492,
+      "lift": 6.104638,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "統制",
+      "rank": 10,
+      "count": 6615,
+      "lift": 6.690704,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "証人",
+      "rank": 11,
+      "count": 6386,
+      "lift": 6.933189,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "価値",
+      "rank": 15,
+      "count": 6462,
+      "lift": 5.599315,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "食糧",
+      "rank": 16,
+      "count": 8480,
+      "lift": 4.001884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政委員会",
+      "rank": 17,
+      "count": 3757,
+      "lift": 12.579068,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 20,
+      "count": 10148,
+      "lift": 2.850797,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "予算",
+      "rank": 21,
+      "count": 34826,
+      "lift": 1.634734,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "肥料",
+      "rank": 24,
+      "count": 4135,
+      "lift": 5.984012,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "裁定",
+      "rank": 25,
+      "count": 4092,
+      "lift": 5.977528,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "協同組合",
+      "rank": 30,
+      "count": 3633,
+      "lift": 5.793929,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "証言",
+      "rank": 31,
+      "count": 3771,
+      "lift": 5.13157,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "徴税",
+      "rank": 32,
+      "count": 2293,
+      "lift": 10.317378,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "復旧",
+      "rank": 34,
+      "count": 6524,
+      "lift": 3.002147,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "預金",
+      "rank": 35,
+      "count": 5091,
+      "lift": 3.643524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "配給",
+      "rank": 38,
+      "count": 4245,
+      "lift": 4.070905,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "徳田",
+      "rank": 39,
+      "count": 1544,
+      "lift": 19.902677,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "割り当て",
+      "rank": 41,
+      "count": 3475,
+      "lift": 4.587483,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外資",
+      "rank": 43,
+      "count": 2405,
+      "lift": 6.892273,
+      "source_candidates": [
+        {
+          "date": "1950-04-20",
+          "speaker": "賀屋正雄",
+          "count": 99,
+          "url": "https://kokkai.ndl.go.jp/txt/100704073X01819500420/3"
+        },
+        {
+          "date": "1950-12-05",
+          "speaker": "賀屋正雄",
+          "count": 34,
+          "url": "https://kokkai.ndl.go.jp/txt/100904073X00419501205/2"
+        },
+        {
+          "date": "1950-04-26",
+          "speaker": "青木孝義",
+          "count": 33,
+          "url": "https://kokkai.ndl.go.jp/txt/100704073X02119500426/18"
+        }
+      ]
+    },
+    {
+      "word": "希望",
+      "rank": 45,
+      "count": 8012,
+      "lift": 2.332681,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "電気",
+      "rank": 46,
+      "count": 6035,
+      "lift": 2.741651,
+      "source_candidates": [
+        {
+          "date": "1950-08-02",
+          "speaker": "小室恒夫",
+          "count": 78,
+          "url": "https://kokkai.ndl.go.jp/txt/100814853X00219500802/2"
+        },
+        {
+          "date": "1950-04-22",
+          "speaker": "佐々木良作",
+          "count": 46,
+          "url": "https://kokkai.ndl.go.jp/txt/100715254X04419500422/6"
+        },
+        {
+          "date": "1950-04-24",
+          "speaker": "小室恒夫",
+          "count": 36,
+          "url": "https://kokkai.ndl.go.jp/txt/100714853X01719500424/40"
+        }
+      ]
+    },
+    {
+      "word": "再評価",
+      "rank": 50,
+      "count": 2080,
+      "lift": 7.87932,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 53,
+      "count": 4280,
+      "lift": 3.250394,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補給金",
+      "rank": 54,
+      "count": 1903,
+      "lift": 7.96105,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資産",
+      "rank": 55,
+      "count": 5301,
+      "lift": 2.755111,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農村",
+      "rank": 57,
+      "count": 4279,
+      "lift": 3.186901,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "銀行",
+      "rank": 58,
+      "count": 8440,
+      "lift": 2.131263,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税務署",
+      "rank": 60,
+      "count": 2376,
+      "lift": 5.636554,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "反動",
+      "rank": 61,
+      "count": 1387,
+      "lift": 12.878581,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "災害復旧",
+      "rank": 62,
+      "count": 2796,
+      "lift": 4.49379,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税金",
+      "rank": 64,
+      "count": 5521,
+      "lift": 2.566849,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 65,
+      "count": 5382,
+      "lift": 2.581789,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改訂",
+      "rank": 66,
+      "count": 2507,
+      "lift": 4.704483,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自由党",
+      "rank": 68,
+      "count": 3795,
+      "lift": 3.189629,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "標準",
+      "rank": 69,
+      "count": 3708,
+      "lift": 3.230526,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "買い",
+      "rank": 70,
+      "count": 1815,
+      "lift": 6.886499,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "陳情",
+      "rank": 71,
+      "count": 3107,
+      "lift": 3.727602,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "固定資産",
+      "rank": 72,
+      "count": 1485,
+      "lift": 8.833899,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "收入り",
+      "rank": 73,
+      "count": 4926,
+      "lift": 2.58102,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増産",
+      "rank": 77,
+      "count": 2522,
+      "lift": 4.138849,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増田",
+      "rank": 79,
+      "count": 1243,
+      "lift": 10.866545,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物資",
+      "rank": 82,
+      "count": 3404,
+      "lift": 3.132352,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 83,
+      "count": 4839,
+      "lift": 2.457984,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賛成",
+      "rank": 84,
+      "count": 7830,
+      "lift": 1.959527,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国税",
+      "rank": 86,
+      "count": 2619,
+      "lift": 3.751971,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "申告",
+      "rank": 87,
+      "count": 2566,
+      "lift": 3.819713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林",
+      "rank": 90,
+      "count": 9007,
+      "lift": 1.830829,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉱害",
+      "rank": 92,
+      "count": 2291,
+      "lift": 4.108358,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "修正",
+      "rank": 95,
+      "count": 5495,
+      "lift": 2.176751,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "総裁",
+      "rank": 96,
+      "count": 5115,
+      "lift": 2.248736,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出席者",
+      "rank": 97,
+      "count": 1063,
+      "lift": 10.690865,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "将校",
+      "rank": 99,
+      "count": 903,
+      "lift": 14.818814,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "償還",
+      "rank": 100,
+      "count": 3042,
+      "lift": 3.023742,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 45,
+    "remaining": 55
+  },
+  "editorial_revision": "expanded-20261231-v1"
+}

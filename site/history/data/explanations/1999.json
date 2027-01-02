@@ -1,0 +1,1903 @@
+{
+  "year": 1999,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "周辺事態と国旗国歌、情報社会と地方自治",
+  "summary": "周辺事態・国歌・国旗・傍受が上位。安全保障と学校、通信の秘密、地方分権、男女共同参画、環境・原子力事故への対応が議論された。",
+  "period": {
+    "from": "1999-01-01",
+    "until": "1999-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "周辺事態法、日本の周辺で起きる危機への協力",
+      "body": "1997年に改定された日米防衛協力のための指針（ガイドライン）を実施するには、その内容を国内法で定める必要があった。日本への直接の武力攻撃がなくても、日本の平和と安全に重大な影響を及ぼす周辺事態で米国などとどう協力するかが争点になった。\n\n5月に周辺事態安全確保法が成立し、米軍に対する後方地域支援などの枠組みが整えられた。活動内容と憲法上の武力行使の制約との関係や、地方自治体などへの協力要請が議論された。日米安保条約の下で、国内と周辺地域の安全保障をどう位置づけるかという議論だった。",
+      "ranked_words": [
+        {
+          "word": "周辺事態",
+          "rank": 1,
+          "count": 5432,
+          "lift": 13.796184,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "小渕恵三",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/25"
+            },
+            {
+              "date": "1999-03-12",
+              "speaker": "畑英次郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X01419990312/27"
+            },
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            }
+          ]
+        },
+        {
+          "word": "周辺",
+          "rank": 6,
+          "count": 8391,
+          "lift": 4.238775,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "小渕恵三",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/25"
+            },
+            {
+              "date": "1999-03-12",
+              "speaker": "畑英次郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X01419990312/27"
+            },
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            }
+          ]
+        },
+        {
+          "word": "後方",
+          "rank": 12,
+          "count": 2518,
+          "lift": 16.140128,
+          "source_candidates": [
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            },
+            {
+              "date": "1999-04-21",
+              "speaker": "松島悠佐",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114504964X00119990421/8"
+            },
+            {
+              "date": "1999-04-23",
+              "speaker": "米田建三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114504963X01119990423/20"
+            }
+          ]
+        },
+        {
+          "word": "事態",
+          "rank": 13,
+          "count": 12310,
+          "lift": 2.282285,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "小渕恵三",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/25"
+            },
+            {
+              "date": "1999-03-12",
+              "speaker": "畑英次郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X01419990312/27"
+            },
+            {
+              "date": "1999-04-21",
+              "speaker": "松島悠佐",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114504964X00119990421/8"
+            }
+          ]
+        },
+        {
+          "word": "後方地域",
+          "rank": 16,
+          "count": 1619,
+          "lift": 25.932205,
+          "source_candidates": [
+            {
+              "date": "1999-04-23",
+              "speaker": "米田建三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114504963X01119990423/20"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "森英樹",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114514963X00619990513/5"
+            },
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            }
+          ]
+        },
+        {
+          "word": "ガイドライン",
+          "rank": 32,
+          "count": 4097,
+          "lift": 3.180879,
+          "source_candidates": [
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            },
+            {
+              "date": "1999-04-07",
+              "speaker": "笹森清",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114504963X00619990407/4"
+            },
+            {
+              "date": "1999-04-21",
+              "speaker": "佐久間一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114504964X00119990421/95"
+            }
+          ]
+        },
+        {
+          "word": "武力",
+          "rank": 37,
+          "count": 3433,
+          "lift": 3.173742,
+          "source_candidates": [
+            {
+              "date": "1999-04-07",
+              "speaker": "小沢隆一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/114504963X00619990407/8"
+            },
+            {
+              "date": "1999-05-20",
+              "speaker": "小池晃",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114514963X00919990520/199"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "森英樹",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114514963X00619990513/53"
+            }
+          ]
+        },
+        {
+          "word": "後方地域支援",
+          "rank": 52,
+          "count": 927,
+          "lift": 12.857696,
+          "source_candidates": [
+            {
+              "date": "1999-03-04",
+              "speaker": "小林武",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/60"
+            },
+            {
+              "date": "1999-04-21",
+              "speaker": "前田哲男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114504964X00119990421/101"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "森英樹",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114514963X00619990513/5"
+            }
+          ]
+        },
+        {
+          "word": "周辺事態安全確保法",
+          "rank": 79,
+          "count": 626,
+          "lift": 11.840984,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "小渕恵三",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/28"
+            },
+            {
+              "date": "1999-05-18",
+              "speaker": "岡本行夫",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/114514964X00119990518/96"
+            },
+            {
+              "date": "1999-05-24",
+              "speaker": "井上吉夫",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02219990524/25"
+            }
+          ]
+        },
+        {
+          "word": "日米安保条約",
+          "rank": 90,
+          "count": 1125,
+          "lift": 4.468338,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "日笠勝之",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/18"
+            },
+            {
+              "date": "1999-05-11",
+              "speaker": "小渕恵三",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/114514963X00419990511/225"
+            },
+            {
+              "date": "1999-02-18",
+              "speaker": "高村正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/114505261X01619990218/184"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・周辺事態法と新ガイドライン",
+          "url": "https://dl.ndl.go.jp/view/download/digidepo_998450_po_200605.pdf?contentNo=1#page=25",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「周辺事態」の代表発言候補（1999-04-28 小渕恵三）",
+          "url": "https://kokkai.ndl.go.jp/txt/114515254X01719990428/25",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「周辺」の代表発言候補（1999-03-12 畑英次郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/114505254X01419990312/27",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日の丸・君が代と学校",
+      "body": "学校の式典などで用いられてきた日の丸と君が代には、長い利用の歴史がある一方、第二次世界大戦期の記憶や思想・信条の自由との関係から、法的な位置づけには議論があった。小渕内閣は国旗・国歌を法律で明確にしようとした。\n\n7月21日の衆議院連合審査会では、学校現場における内心の自由と、国民一人ひとりの歴史的経験や受け止め方の違いが取り上げられた。8月9日に国旗及び国歌に関する法律が成立し、日の丸を国旗、君が代を国歌とした。法定化と、学校などで個人にどのような対応を求めるかは、その後も論争を残した。",
+      "ranked_words": [
+        {
+          "word": "国歌",
+          "rank": 2,
+          "count": 3774,
+          "lift": 35.306395,
+          "source_candidates": [
+            {
+              "date": "1999-08-03",
+              "speaker": "高橋史朗",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/114514299X00519990803/124"
+            },
+            {
+              "date": "1999-07-16",
+              "speaker": "米村幸政",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114504889X01219990716/88"
+            },
+            {
+              "date": "1999-06-29",
+              "speaker": "伊藤英成",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X04119990629/19"
+            }
+          ]
+        },
+        {
+          "word": "国旗",
+          "rank": 3,
+          "count": 3985,
+          "lift": 28.394672,
+          "source_candidates": [
+            {
+              "date": "1999-08-03",
+              "speaker": "高橋史朗",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/114514299X00519990803/124"
+            },
+            {
+              "date": "1999-06-29",
+              "speaker": "伊藤英成",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X04119990629/19"
+            },
+            {
+              "date": "1999-07-16",
+              "speaker": "米村幸政",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/114504889X01219990716/88"
+            }
+          ]
+        },
+        {
+          "word": "君が代",
+          "rank": 5,
+          "count": 2822,
+          "lift": 39.171366,
+          "source_candidates": [
+            {
+              "date": "1999-08-05",
+              "speaker": "中山清治",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114514299X00619990805/73"
+            },
+            {
+              "date": "1999-07-28",
+              "speaker": "広中和歌子",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X04019990728/11"
+            },
+            {
+              "date": "1999-07-08",
+              "speaker": "山住正己",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114504914X00119990708/89"
+            }
+          ]
+        },
+        {
+          "word": "小渕",
+          "rank": 8,
+          "count": 2881,
+          "lift": 14.584142,
+          "source_candidates": [
+            {
+              "date": "1999-08-11",
+              "speaker": "中野寛成",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X05219990811/10"
+            },
+            {
+              "date": "1999-08-12",
+              "speaker": "市田忠義",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X04519990812/45"
+            },
+            {
+              "date": "1999-11-02",
+              "speaker": "鳩山由紀夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114605254X00219991102/3"
+            }
+          ]
+        },
+        {
+          "word": "日の丸",
+          "rank": 9,
+          "count": 2273,
+          "lift": 26.312872,
+          "source_candidates": [
+            {
+              "date": "1999-07-08",
+              "speaker": "上杉聰",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/114504914X00119990708/4"
+            },
+            {
+              "date": "1999-07-16",
+              "speaker": "吹浦忠正",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/114504889X01219990716/4"
+            },
+            {
+              "date": "1999-07-28",
+              "speaker": "広中和歌子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X04019990728/11"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・国旗及び国歌に関する法律",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000085821",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院内閣・文教委員会連合審査会（1999年7月21日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=114504946X00119990721&spkNum=175",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国歌」の代表発言候補（1999-08-03 高橋史朗）",
+          "url": "https://kokkai.ndl.go.jp/txt/114514299X00519990803/124",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国旗」の代表発言候補（1999-06-29 伊藤英成）",
+          "url": "https://kokkai.ndl.go.jp/txt/114505254X04119990629/19",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "通信傍受と住民情報、プライバシーをどう守るか",
+      "body": "組織的な犯罪への捜査手法として、一定の犯罪について裁判官の令状を得て通信傍受を行う法律が8月に成立した。通信を利用した犯罪への対応が求められたが、対象の通信や捜査手続をどこまで限定するか、プライバシーや通信の秘密を守れるかが争点となった。\n\nまた、住民基本台帳法改正で自治体間を結ぶネットワークの構築が決まった。氏名、住所などの本人確認情報と住民票コードを用いて行政手続を効率化する仕組みである。情報の利用範囲と安全管理が問われた。情報通信技術を行政や捜査に利用できるようになるほど、その権限をどこまで認めるかの議論が重要になった。",
+      "ranked_words": [
+        {
+          "word": "傍受",
+          "rank": 4,
+          "count": 4481,
+          "lift": 20.391705,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "高田昭正",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X00919990428/94"
+            },
+            {
+              "date": "1999-06-09",
+              "speaker": "小川敏夫",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02719990609/5"
+            },
+            {
+              "date": "1999-07-22",
+              "speaker": "安冨潔",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/125"
+            }
+          ]
+        },
+        {
+          "word": "通信",
+          "rank": 20,
+          "count": 7225,
+          "lift": 2.806806,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "高田昭正",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X00919990428/94"
+            },
+            {
+              "date": "1999-07-22",
+              "speaker": "安冨潔",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/125"
+            },
+            {
+              "date": "1999-06-09",
+              "speaker": "陣内孝雄",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02719990609/7"
+            }
+          ]
+        },
+        {
+          "word": "犯罪",
+          "rank": 24,
+          "count": 6492,
+          "lift": 2.770459,
+          "source_candidates": [
+            {
+              "date": "1999-07-22",
+              "speaker": "安冨潔",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/125"
+            },
+            {
+              "date": "1999-05-25",
+              "speaker": "山田齊",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X01619990525/6"
+            },
+            {
+              "date": "1999-04-28",
+              "speaker": "新倉修",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X00919990428/10"
+            }
+          ]
+        },
+        {
+          "word": "住民基本台帳",
+          "rank": 31,
+          "count": 1487,
+          "lift": 11.413303,
+          "source_candidates": [
+            {
+              "date": "1999-04-13",
+              "speaker": "桝屋敬悟",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02219990413/15"
+            },
+            {
+              "date": "1999-06-28",
+              "speaker": "魚住裕一郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X03119990628/8"
+            },
+            {
+              "date": "1999-07-27",
+              "speaker": "堀部政男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01519990727/81"
+            }
+          ]
+        },
+        {
+          "word": "住民票",
+          "rank": 48,
+          "count": 1234,
+          "lift": 8.357219,
+          "source_candidates": [
+            {
+              "date": "1999-05-06",
+              "speaker": "石村耕治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01419990506/8"
+            },
+            {
+              "date": "1999-04-13",
+              "speaker": "野田毅",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01119990413/2"
+            },
+            {
+              "date": "1999-07-08",
+              "speaker": "野田毅",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01319990708/5"
+            }
+          ]
+        },
+        {
+          "word": "令状",
+          "rank": 49,
+          "count": 1184,
+          "lift": 8.712126,
+          "source_candidates": [
+            {
+              "date": "1999-06-09",
+              "speaker": "小川敏夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02719990609/5"
+            },
+            {
+              "date": "1999-07-22",
+              "speaker": "村井敏邦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/9"
+            },
+            {
+              "date": "1999-05-25",
+              "speaker": "白取祐司",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X01619990525/10"
+            }
+          ]
+        },
+        {
+          "word": "通信傍受",
+          "rank": 62,
+          "count": 1211,
+          "lift": 6.359688,
+          "source_candidates": [
+            {
+              "date": "1999-04-28",
+              "speaker": "高田昭正",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/114505206X00919990428/94"
+            },
+            {
+              "date": "1999-07-22",
+              "speaker": "安冨潔",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/125"
+            },
+            {
+              "date": "1999-07-27",
+              "speaker": "森下俊三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02219990727/7"
+            }
+          ]
+        },
+        {
+          "word": "コード",
+          "rank": 65,
+          "count": 957,
+          "lift": 8.956039,
+          "source_candidates": [
+            {
+              "date": "1999-05-06",
+              "speaker": "石村耕治",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01419990506/8"
+            },
+            {
+              "date": "1999-07-27",
+              "speaker": "内野正幸",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01519990727/83"
+            },
+            {
+              "date": "1999-04-13",
+              "speaker": "野田毅",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01119990413/2"
+            }
+          ]
+        },
+        {
+          "word": "本人確認情報",
+          "rank": 70,
+          "count": 680,
+          "lift": 12.791263,
+          "source_candidates": [
+            {
+              "date": "1999-04-13",
+              "speaker": "野田毅",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01119990413/2"
+            },
+            {
+              "date": "1999-07-08",
+              "speaker": "野田毅",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01319990708/5"
+            },
+            {
+              "date": "1999-04-13",
+              "speaker": "野田毅",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02219990413/9"
+            }
+          ]
+        },
+        {
+          "word": "ネットワーク",
+          "rank": 73,
+          "count": 2479,
+          "lift": 2.719606,
+          "source_candidates": [
+            {
+              "date": "1999-07-27",
+              "speaker": "安田浩",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01519990727/85"
+            },
+            {
+              "date": "1999-08-05",
+              "speaker": "青木信之",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01819990805/129"
+            },
+            {
+              "date": "1999-07-27",
+              "speaker": "高橋徹",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114515206X02219990727/135"
+            }
+          ]
+        },
+        {
+          "word": "住民",
+          "rank": 76,
+          "count": 6534,
+          "lift": 1.725545,
+          "source_candidates": [
+            {
+              "date": "1999-06-01",
+              "speaker": "星野芳昭",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114504127X00719990601/4"
+            },
+            {
+              "date": "1999-08-03",
+              "speaker": "梶原拓",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01719990803/9"
+            },
+            {
+              "date": "1999-11-16",
+              "speaker": "千保一夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114605206X00519991116/4"
+            }
+          ]
+        },
+        {
+          "word": "住民票コード",
+          "rank": 88,
+          "count": 658,
+          "lift": 9.313159,
+          "source_candidates": [
+            {
+              "date": "1999-05-06",
+              "speaker": "石村耕治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01419990506/8"
+            },
+            {
+              "date": "1999-04-13",
+              "speaker": "野田毅",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01119990413/2"
+            },
+            {
+              "date": "1999-07-08",
+              "speaker": "野田毅",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01319990708/5"
+            }
+          ]
+        },
+        {
+          "word": "プライバシー",
+          "rank": 91,
+          "count": 1434,
+          "lift": 3.549399,
+          "source_candidates": [
+            {
+              "date": "1999-05-06",
+              "speaker": "石村耕治",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01419990506/8"
+            },
+            {
+              "date": "1999-07-27",
+              "speaker": "照屋寛徳",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114514700X01519990727/159"
+            },
+            {
+              "date": "1999-04-20",
+              "speaker": "春名直章",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114504720X01219990420/98"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・平成12年警察白書（通信傍受法）",
+          "url": "https://www.npa.go.jp/hakusyo/h12/h120102.html",
+          "kind": "background"
+        },
+        {
+          "label": "東京都議会・住民基本台帳法改正の経緯",
+          "url": "https://www.gikai.metro.tokyo.lg.jp/record/general-affairs/2002-09.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「傍受」の代表発言候補（1999-04-28 高田昭正）",
+          "url": "https://kokkai.ndl.go.jp/txt/114505206X00919990428/94",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「通信」の代表発言候補（1999-07-22 安冨潔）",
+          "url": "https://kokkai.ndl.go.jp/txt/114515206X02119990722/125",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "地方分権、国の下部機関から自治体へ",
+      "body": "1995年の地方分権推進法を出発点とする改革が、7月の地方分権一括法の成立に結びついた。475本の関係法律を改正し、知事や市町村長に国の事務を処理させる機関委任事務制度を廃止することが決まった。\n\n従来の事務は主に自治事務と法定受託事務に整理され、国の包括的な指揮監督に代わる関与の仕組みが設けられた。同じ年には中央省庁再編や独立行政法人の制度整備も進んだ。どの仕事を国が直接行い、どの仕事を地域や別の機関に委ねるかという行政の再設計が進んだ。",
+      "ranked_words": [
+        {
+          "word": "地方分権",
+          "rank": 10,
+          "count": 4431,
+          "lift": 6.627064,
+          "source_candidates": [
+            {
+              "date": "1999-07-01",
+              "speaker": "諸井虔",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/114514269X00819990701/2"
+            },
+            {
+              "date": "1999-05-28",
+              "speaker": "諸井虔",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X00719990528/2"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "畠山健治郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02919990513/35"
+            }
+          ]
+        },
+        {
+          "word": "省庁",
+          "rank": 17,
+          "count": 8293,
+          "lift": 2.624472,
+          "source_candidates": [
+            {
+              "date": "1999-07-07",
+              "speaker": "山上晃",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/114514269X01019990707/291"
+            },
+            {
+              "date": "1999-06-07",
+              "speaker": "西尾勝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114504279X00119990607/2"
+            },
+            {
+              "date": "1999-03-31",
+              "speaker": "久山慎一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/114504582X00219990331/4"
+            }
+          ]
+        },
+        {
+          "word": "中央省庁",
+          "rank": 21,
+          "count": 2114,
+          "lift": 10.657363,
+          "source_candidates": [
+            {
+              "date": "1999-07-07",
+              "speaker": "山上晃",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114514269X01019990707/291"
+            },
+            {
+              "date": "1999-06-09",
+              "speaker": "芳賀滋彌",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X01319990609/397"
+            },
+            {
+              "date": "1999-05-18",
+              "speaker": "小渕恵三",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03119990518/15"
+            }
+          ]
+        },
+        {
+          "word": "独立行政法人",
+          "rank": 45,
+          "count": 3870,
+          "lift": 2.651926,
+          "source_candidates": [
+            {
+              "date": "1999-11-17",
+              "speaker": "西田司",
+              "count": 116,
+              "url": "https://kokkai.ndl.go.jp/txt/114604278X00219991117/1"
+            },
+            {
+              "date": "1999-12-02",
+              "speaker": "続訓弘",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/114614269X00219991202/3"
+            },
+            {
+              "date": "1999-11-25",
+              "speaker": "伊藤宗一郎",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/114605254X00619991125/10"
+            }
+          ]
+        },
+        {
+          "word": "法定受託事務",
+          "rank": 63,
+          "count": 852,
+          "lift": 11.144374,
+          "source_candidates": [
+            {
+              "date": "1999-05-31",
+              "speaker": "佐藤茂樹",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X00819990531/44"
+            },
+            {
+              "date": "1999-06-09",
+              "speaker": "渡名喜庸安",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X01319990609/486"
+            },
+            {
+              "date": "1999-07-07",
+              "speaker": "阿部泰隆",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114514269X01019990707/373"
+            }
+          ]
+        },
+        {
+          "word": "自治事務",
+          "rank": 68,
+          "count": 921,
+          "lift": 7.844752,
+          "source_candidates": [
+            {
+              "date": "1999-06-09",
+              "speaker": "渡名喜庸安",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X01319990609/486"
+            },
+            {
+              "date": "1999-06-14",
+              "speaker": "峰崎直樹",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02919990614/4"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "伊藤英成",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02919990513/20"
+            }
+          ]
+        },
+        {
+          "word": "受託",
+          "rank": 86,
+          "count": 1119,
+          "lift": 4.649678,
+          "source_candidates": [
+            {
+              "date": "1999-05-31",
+              "speaker": "佐藤茂樹",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X00819990531/44"
+            },
+            {
+              "date": "1999-06-09",
+              "speaker": "渡名喜庸安",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114504278X01319990609/486"
+            },
+            {
+              "date": "1999-07-07",
+              "speaker": "阿部泰隆",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114514269X01019990707/373"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・第一次分権改革",
+          "url": "https://www.cao.go.jp/bunken-suishin/doc/kaigi06shiryou07.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「地方分権」の代表発言候補（1999-07-01 諸井虔）",
+          "url": "https://kokkai.ndl.go.jp/txt/114514269X00819990701/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「省庁」の代表発言候補（1999-07-07 山上晃）",
+          "url": "https://kokkai.ndl.go.jp/txt/114514269X01019990707/291",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "男女共同参画、食料と社会の長期課題",
+      "body": "働くことや政治・地域活動への女性の参加が広がる一方、職場での機会の格差や、家庭内での役割分担が残っていた。6月に男女共同参画社会基本法が成立し、男女が対等に社会活動へ参加するための基本理念と国・自治体の責務が定められた。\n\n7月には食料・農業・農村基本法が制定された。食料の安定供給、農業の持続性や農村の役割、食料自給率の目標が政策の柱となった。働き方や食の供給をめぐる問題が、個別の雇用政策や生産政策を超えて長期的な社会の枠組みとして位置づけられた。\n\nさらに労働者派遣法改正で、派遣の対象業務が禁止業務を除き原則自由化された。企業の人材需要と働き方の多様化に対応する一方、派遣労働者の雇用の安定をどう確保するかが課題となった。",
+      "ranked_words": [
+        {
+          "word": "基本法",
+          "rank": 11,
+          "count": 6100,
+          "lift": 4.283098,
+          "source_candidates": [
+            {
+              "date": "1999-05-26",
+              "speaker": "佐伯尚美",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/114505021X00119990526/74"
+            },
+            {
+              "date": "1999-05-07",
+              "speaker": "木村太郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02719990507/49"
+            },
+            {
+              "date": "1999-05-25",
+              "speaker": "太田原高昭",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114505007X01619990525/126"
+            }
+          ]
+        },
+        {
+          "word": "雇用",
+          "rank": 14,
+          "count": 10013,
+          "lift": 2.5109,
+          "source_candidates": [
+            {
+              "date": "1999-07-13",
+              "speaker": "矢島恒夫",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X04519990713/28"
+            },
+            {
+              "date": "1999-04-15",
+              "speaker": "中桐伸五",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02319990415/13"
+            },
+            {
+              "date": "1999-05-20",
+              "speaker": "鹿野達史",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114515285X00819990520/11"
+            }
+          ]
+        },
+        {
+          "word": "男女",
+          "rank": 18,
+          "count": 3364,
+          "lift": 5.813949,
+          "source_candidates": [
+            {
+              "date": "1999-06-03",
+              "speaker": "松本惟子",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03519990603/19"
+            },
+            {
+              "date": "1999-04-12",
+              "speaker": "狩野安",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01219990412/4"
+            },
+            {
+              "date": "1999-05-13",
+              "speaker": "小宮山洋子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114514601X00819990513/8"
+            }
+          ]
+        },
+        {
+          "word": "食料",
+          "rank": 22,
+          "count": 3618,
+          "lift": 4.585895,
+          "source_candidates": [
+            {
+              "date": "1999-05-07",
+              "speaker": "前島秀行",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02719990507/63"
+            },
+            {
+              "date": "1999-05-26",
+              "speaker": "桧垣徳太郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/114505021X00119990526/68"
+            },
+            {
+              "date": "1999-07-06",
+              "speaker": "小林節夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/114515021X00119990706/68"
+            }
+          ]
+        },
+        {
+          "word": "女性",
+          "rank": 23,
+          "count": 5894,
+          "lift": 2.973021,
+          "source_candidates": [
+            {
+              "date": "1999-11-10",
+              "speaker": "大森礼子",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/114614046X00119991110/8"
+            },
+            {
+              "date": "1999-04-19",
+              "speaker": "釜本邦茂",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/114514046X00319990419/118"
+            },
+            {
+              "date": "1999-11-19",
+              "speaker": "藤原房子",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/114614046X00219991119/6"
+            }
+          ]
+        },
+        {
+          "word": "参画",
+          "rank": 29,
+          "count": 2747,
+          "lift": 5.133111,
+          "source_candidates": [
+            {
+              "date": "1999-06-03",
+              "speaker": "松本惟子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03519990603/19"
+            },
+            {
+              "date": "1999-12-03",
+              "speaker": "長峯基",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114614046X00319991203/5"
+            },
+            {
+              "date": "1999-04-12",
+              "speaker": "狩野安",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01219990412/4"
+            }
+          ]
+        },
+        {
+          "word": "男女共同参画",
+          "rank": 38,
+          "count": 1912,
+          "lift": 5.367063,
+          "source_candidates": [
+            {
+              "date": "1999-06-03",
+              "speaker": "松本惟子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03519990603/19"
+            },
+            {
+              "date": "1999-04-12",
+              "speaker": "狩野安",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01219990412/4"
+            },
+            {
+              "date": "1999-12-03",
+              "speaker": "長峯基",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114614046X00319991203/5"
+            }
+          ]
+        },
+        {
+          "word": "農業",
+          "rank": 54,
+          "count": 11344,
+          "lift": 1.631253,
+          "source_candidates": [
+            {
+              "date": "1999-05-07",
+              "speaker": "前島秀行",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02719990507/63"
+            },
+            {
+              "date": "1999-05-26",
+              "speaker": "桧垣徳太郎",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/114505021X00119990526/68"
+            },
+            {
+              "date": "1999-06-04",
+              "speaker": "和田洋子",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02519990604/15"
+            }
+          ]
+        },
+        {
+          "word": "共同参画社会",
+          "rank": 56,
+          "count": 1067,
+          "lift": 9.169973,
+          "source_candidates": [
+            {
+              "date": "1999-04-12",
+              "speaker": "狩野安",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X01219990412/4"
+            },
+            {
+              "date": "1999-06-03",
+              "speaker": "野中広務",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X03519990603/17"
+            },
+            {
+              "date": "1999-04-27",
+              "speaker": "野中広務",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/114514601X00719990427/57"
+            }
+          ]
+        },
+        {
+          "word": "自給率",
+          "rank": 57,
+          "count": 2207,
+          "lift": 3.58508,
+          "source_candidates": [
+            {
+              "date": "1999-06-04",
+              "speaker": "岩本荘太",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/114515254X02519990604/38"
+            },
+            {
+              "date": "1999-07-06",
+              "speaker": "小林節夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114515021X00119990706/68"
+            },
+            {
+              "date": "1999-05-07",
+              "speaker": "中林よし子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02719990507/60"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・男女共同参画社会基本法の経緯",
+          "url": "https://www.gender.go.jp/international/int_kaigi/int_women_kaigi/beijing/1-5.html",
+          "kind": "background"
+        },
+        {
+          "label": "農林水産省・食料・農業・農村基本法",
+          "url": "https://www.maff.go.jp/j/wpaper/w_maff/r1/r1_h/trend/part1/pdf/c0_1_01.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・労働者派遣法の改正経緯",
+          "url": "https://www.mhlw.go.jp/stf/shingi/2r9852000002m113-att/siryou05.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「基本法」の代表発言候補（1999-05-26 佐伯尚美）",
+          "url": "https://kokkai.ndl.go.jp/txt/114505021X00119990526/74",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「雇用」の代表発言候補（1999-07-13 矢島恒夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/114505254X04519990713/28",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "JCO臨界事故と化学物質の管理",
+      "body": "9月30日、茨城県東海村でJCO臨界事故が発生した。作業員や周辺住民などが被ばくし、原子力施設の安全管理と住民への情報提供、国と自治体の緊急対応の不備が問題となった。12月に原子力災害対策特別措置法が成立した。\n\nまた、ごみ焼却などに伴うダイオキシン類については特別措置法が成立し、環境基準や排出規制の整備が進んだ。化学物質の排出・移動を事業者が把握し届け出るPRTR制度も導入された。被害が起きた後の対応だけでなく、危険な物質の存在と移動をあらかじめ把握することが重視された。",
+      "ranked_words": [
+        {
+          "word": "ダイオキシン",
+          "rank": 19,
+          "count": 2551,
+          "lift": 8.602196,
+          "source_candidates": [
+            {
+              "date": "1999-03-04",
+              "speaker": "青山貞一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/124"
+            },
+            {
+              "date": "1999-07-06",
+              "speaker": "松谷蒼一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114514314X02219990706/226"
+            },
+            {
+              "date": "1999-07-09",
+              "speaker": "松谷蒼一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114504006X00919990709/2"
+            }
+          ]
+        },
+        {
+          "word": "臨界",
+          "rank": 25,
+          "count": 1418,
+          "lift": 22.428302,
+          "source_candidates": [
+            {
+              "date": "1999-11-16",
+              "speaker": "吉井英勝",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/114605254X00419991116/44"
+            },
+            {
+              "date": "1999-10-20",
+              "speaker": "西山登紀子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/114514062X00119991020/279"
+            },
+            {
+              "date": "1999-12-02",
+              "speaker": "西山登紀子",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/114614062X00319991202/244"
+            }
+          ]
+        },
+        {
+          "word": "物質",
+          "rank": 30,
+          "count": 3539,
+          "lift": 3.84085,
+          "source_candidates": [
+            {
+              "date": "1999-05-14",
+              "speaker": "山下次樹",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/114504461X01219990514/8"
+            },
+            {
+              "date": "1999-03-30",
+              "speaker": "田端正広",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02019990330/16"
+            },
+            {
+              "date": "1999-06-10",
+              "speaker": "井形昭弘",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/114514314X02019990610/6"
+            }
+          ]
+        },
+        {
+          "word": "化学物質",
+          "rank": 33,
+          "count": 1805,
+          "lift": 7.818127,
+          "source_candidates": [
+            {
+              "date": "1999-05-14",
+              "speaker": "山下次樹",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114504461X01219990514/8"
+            },
+            {
+              "date": "1999-03-30",
+              "speaker": "田端正広",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02019990330/16"
+            },
+            {
+              "date": "1999-06-10",
+              "speaker": "井形昭弘",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114514314X02019990610/6"
+            }
+          ]
+        },
+        {
+          "word": "PRTR",
+          "rank": 36,
+          "count": 1017,
+          "lift": 20.621936,
+          "source_candidates": [
+            {
+              "date": "1999-06-10",
+              "speaker": "井形昭弘",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/114514314X02019990610/6"
+            },
+            {
+              "date": "1999-03-30",
+              "speaker": "佐藤謙一郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02019990330/12"
+            },
+            {
+              "date": "1999-05-14",
+              "speaker": "山下次樹",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114504461X01219990514/8"
+            }
+          ]
+        },
+        {
+          "word": "原子力",
+          "rank": 40,
+          "count": 6148,
+          "lift": 2.14735,
+          "source_candidates": [
+            {
+              "date": "1999-11-16",
+              "speaker": "中曽根弘文",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/114603911X00219991116/2"
+            },
+            {
+              "date": "1999-11-16",
+              "speaker": "中曽根弘文",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/114605254X00419991116/32"
+            },
+            {
+              "date": "1999-12-01",
+              "speaker": "中曽根弘文",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/114615254X00919991201/14"
+            }
+          ]
+        },
+        {
+          "word": "化学",
+          "rank": 61,
+          "count": 2061,
+          "lift": 3.595389,
+          "source_candidates": [
+            {
+              "date": "1999-05-14",
+              "speaker": "山下次樹",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/114504461X01219990514/8"
+            },
+            {
+              "date": "1999-06-10",
+              "speaker": "井形昭弘",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/114514314X02019990610/6"
+            },
+            {
+              "date": "1999-03-30",
+              "speaker": "田端正広",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/114505254X02019990330/16"
+            }
+          ]
+        },
+        {
+          "word": "JCO",
+          "rank": 84,
+          "count": 878,
+          "lift": 6.277986,
+          "source_candidates": [
+            {
+              "date": "1999-11-25",
+              "speaker": "西山登紀子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/114614062X00219991125/77"
+            },
+            {
+              "date": "1999-10-19",
+              "speaker": "松沢成文",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/114503911X01419991019/82"
+            },
+            {
+              "date": "1999-10-26",
+              "speaker": "間宮馨",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/114514103X00719991026/143"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境放射能・放射線データベース・JCO臨界事故",
+          "url": "https://www.envraddb.go.jp/general/event/e3/",
+          "kind": "background"
+        },
+        {
+          "label": "日本原子力研究開発機構・原子力災害対策特別措置法",
+          "url": "https://atomica.jaea.go.jp/data/detail/dat_detail_10-07-01-09.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・ダイオキシン類対策特別措置法",
+          "url": "https://www.env.go.jp/press/1841.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・化学物質管理に関する資料",
+          "url": "https://www.env.go.jp/chemi/prtr/about/about-6.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ダイオキシン」の代表発言候補（1999-03-04 青山貞一）",
+          "url": "https://kokkai.ndl.go.jp/txt/114515262X00119990304/124",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「臨界」の代表発言候補（1999-11-16 吉井英勝）",
+          "url": "https://kokkai.ndl.go.jp/txt/114605254X00419991116/44",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "世紀",
+      "rank": 7,
+      "count": 5423,
+      "lift": 5.985502,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "システム",
+      "rank": 15,
+      "count": 8109,
+      "lift": 2.842844,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "盗聴",
+      "rank": 26,
+      "count": 1481,
+      "lift": 18.577516,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "司法",
+      "rank": 27,
+      "count": 4716,
+      "lift": 3.106423,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改革",
+      "rank": 28,
+      "count": 12350,
+      "lift": 1.874233,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人権",
+      "rank": 34,
+      "count": 5275,
+      "lift": 2.627975,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "オウム",
+      "rank": 35,
+      "count": 1918,
+      "lift": 6.711395,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "司法制度",
+      "rank": 39,
+      "count": 1469,
+      "lift": 7.521958,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中小企業",
+      "rank": 41,
+      "count": 10593,
+      "lift": 1.742105,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公開",
+      "rank": 42,
+      "count": 4261,
+      "lift": 2.595897,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リストラ",
+      "rank": 43,
+      "count": 1968,
+      "lift": 4.792256,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 44,
+      "count": 4070,
+      "lift": 2.593647,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法制",
+      "rank": 46,
+      "count": 4103,
+      "lift": 2.549615,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "首都",
+      "rank": 47,
+      "count": 1819,
+      "lift": 4.962243,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海岸",
+      "rank": 50,
+      "count": 1857,
+      "lift": 4.574574,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "景気",
+      "rank": 51,
+      "count": 4880,
+      "lift": 2.248151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再生",
+      "rank": 53,
+      "count": 4366,
+      "lift": 2.36659,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公述人",
+      "rank": 55,
+      "count": 2020,
+      "lift": 4.0163,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "貯蔵",
+      "rank": 58,
+      "count": 1502,
+      "lift": 5.070272,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行使",
+      "rank": 59,
+      "count": 3817,
+      "lift": 2.381788,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "コソボ",
+      "rank": 60,
+      "count": 850,
+      "lift": 11.743307,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "後見",
+      "rank": 64,
+      "count": 918,
+      "lift": 9.644366,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "立会人",
+      "rank": 66,
+      "count": 785,
+      "lift": 12.430481,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北東",
+      "rank": 67,
+      "count": 882,
+      "lift": 9.82763,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合意",
+      "rank": 69,
+      "count": 5281,
+      "lift": 1.920436,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "NATO",
+      "rank": 71,
+      "count": 1024,
+      "lift": 6.291269,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自自",
+      "rank": 72,
+      "count": 915,
+      "lift": 7.329154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北東公庫",
+      "rank": 74,
+      "count": 608,
+      "lift": 14.601981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "船舶検査",
+      "rank": 75,
+      "count": 921,
+      "lift": 6.78569,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "関与",
+      "rank": 77,
+      "count": 2623,
+      "lift": 2.544907,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "苫東",
+      "rank": 78,
+      "count": 600,
+      "lift": 13.455201,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "賃貸住宅",
+      "rank": 80,
+      "count": 1112,
+      "lift": 4.779963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商工ローン",
+      "rank": 81,
+      "count": 592,
+      "lift": 12.271602,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用対策",
+      "rank": 82,
+      "count": 1197,
+      "lift": 4.371768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "WTO",
+      "rank": 83,
+      "count": 1855,
+      "lift": 2.998341,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政改革",
+      "rank": 85,
+      "count": 2194,
+      "lift": 2.673687,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "創出",
+      "rank": 87,
+      "count": 1883,
+      "lift": 2.942377,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "後見人",
+      "rank": 89,
+      "count": 839,
+      "lift": 6.355775,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "次期",
+      "rank": 92,
+      "count": 1070,
+      "lift": 4.701365,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "空爆",
+      "rank": 93,
+      "count": 755,
+      "lift": 7.205558,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "借家",
+      "rank": 94,
+      "count": 769,
+      "lift": 6.948052,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再編",
+      "rank": 95,
+      "count": 1672,
+      "lift": 3.084234,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "監督庁",
+      "rank": 96,
+      "count": 1189,
+      "lift": 4.111631,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ユーゴ",
+      "rank": 97,
+      "count": 592,
+      "lift": 10.580798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "介護保険",
+      "rank": 98,
+      "count": 2055,
+      "lift": 2.66654,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険料",
+      "rank": 99,
+      "count": 3171,
+      "lift": 2.116921,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "情報通信",
+      "rank": 100,
+      "count": 1455,
+      "lift": 3.395181,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 53,
+    "remaining": 47
+  }
+}

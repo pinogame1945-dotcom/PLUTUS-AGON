@@ -1,0 +1,1762 @@
+{
+  "year": 1979,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "元号法と第二次石油危機、消費税構想の挫折",
+  "summary": "元号が1位、日商・岩井・石油・一般消費税が上位。年の表記から家計、航空機取引、国際人権まで政治の論点は広がった。",
+  "period": {
+    "from": "1979-01-01",
+    "until": "1979-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "昭和の次の元号をどう定めるか",
+      "body": "元号が日付の表記として当たり前に使われていた一方、戦後の皇室典範には改元に関する規定がなく、昭和の次の元号をどのように決めるのかという問題があった。元号が特徴語1位、天皇が9位、西暦が15位、改元が24位に入った1979年は、日常生活の暦そのものが国会の争点となった年である。\n\n6月に元号法が成立した。内容は元号を政令で定め、皇位の継承があった場合に限って改めるという二項である。従来の慣習を法制化する意義を訴える立場と、象徴天皇制の下での国民の年の表記の自由や西暦の利用を重視する立場があり、元号の使用を国民に義務づけるかどうかも論点だった。実際にこの法律に基づく最初の改元が行われるのは10年後、1989年のことである。",
+      "ranked_words": [
+        {
+          "word": "元号",
+          "rank": 1,
+          "count": 6877,
+          "lift": 109.149286,
+          "source_candidates": [
+            {
+              "date": "1979-05-26",
+              "speaker": "堀健三",
+              "count": 79,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/14"
+            },
+            {
+              "date": "1979-03-16",
+              "speaker": "新井彬之",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X01519790316/12"
+            },
+            {
+              "date": "1979-04-13",
+              "speaker": "林修三",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00619790413/65"
+            }
+          ]
+        },
+        {
+          "word": "天皇",
+          "rank": 9,
+          "count": 2560,
+          "lift": 8.61943,
+          "source_candidates": [
+            {
+              "date": "1979-05-26",
+              "speaker": "長谷川正安",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/8"
+            },
+            {
+              "date": "1979-04-17",
+              "speaker": "上田卓三",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00719790417/52"
+            },
+            {
+              "date": "1979-04-13",
+              "speaker": "坂本太郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00619790413/61"
+            }
+          ]
+        },
+        {
+          "word": "西暦",
+          "rank": 15,
+          "count": 1121,
+          "lift": 19.199217,
+          "source_candidates": [
+            {
+              "date": "1979-04-13",
+              "speaker": "坂本太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00619790413/61"
+            },
+            {
+              "date": "1979-05-22",
+              "speaker": "山崎敏夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X00819790522/149"
+            },
+            {
+              "date": "1979-03-16",
+              "speaker": "新井彬之",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X01519790316/12"
+            }
+          ]
+        },
+        {
+          "word": "改元",
+          "rank": 24,
+          "count": 722,
+          "lift": 20.348677,
+          "source_candidates": [
+            {
+              "date": "1979-05-26",
+              "speaker": "村尾次郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/43"
+            },
+            {
+              "date": "1979-04-10",
+              "speaker": "清水汪",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00419790410/209"
+            },
+            {
+              "date": "1979-05-31",
+              "speaker": "清水汪",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01319790531/108"
+            }
+          ]
+        },
+        {
+          "word": "慣習",
+          "rank": 44,
+          "count": 843,
+          "lift": 7.43237,
+          "source_candidates": [
+            {
+              "date": "1979-05-26",
+              "speaker": "堀健三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/14"
+            },
+            {
+              "date": "1979-04-17",
+              "speaker": "中川秀直",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X00719790417/302"
+            },
+            {
+              "date": "1979-05-25",
+              "speaker": "向井長年",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01019790525/15"
+            }
+          ]
+        },
+        {
+          "word": "法制",
+          "rank": 47,
+          "count": 2875,
+          "lift": 2.349839,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "柴田睦夫",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X01519790316/21"
+            },
+            {
+              "date": "1979-05-26",
+              "speaker": "堀健三",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/14"
+            },
+            {
+              "date": "1979-04-24",
+              "speaker": "柴田睦夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X02019790424/15"
+            }
+          ]
+        },
+        {
+          "word": "象徴",
+          "rank": 86,
+          "count": 766,
+          "lift": 4.952405,
+          "source_candidates": [
+            {
+              "date": "1979-05-26",
+              "speaker": "小野祖教",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/5"
+            },
+            {
+              "date": "1979-05-08",
+              "speaker": "野田哲",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X00719790508/87"
+            },
+            {
+              "date": "1979-05-25",
+              "speaker": "高柳信一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108714889X01019790525/43"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・あの日の公文書（元号法）",
+          "url": "https://www.archives.go.jp/naj_news/16/anohi.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・三原朝雄国務大臣の元号法案説明（3月20日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/108704889X00219790320/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「元号」の代表発言候補（1979-05-26 堀健三）",
+          "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「天皇」の代表発言候補（1979-05-26 長谷川正安）",
+          "url": "https://kokkai.ndl.go.jp/txt/108714889X01119790526/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "5％の一般消費税と家計の負担",
+      "body": "第一次石油危機以来、税収の伸びが鈍り、赤字国債に頼る財政が続いていた。大平内閣は、財政収支を改善するため幅広い取引に課税する一般消費税を構想した。この語が特徴語8位、消費税も45位に入る。\n\n3月6日の衆議院大蔵委員会で大平正芳首相は翌1980年度から導入する意向を示し、伊藤公介議員が標準家庭の負担を質問した。政府委員の高橋元は税率5％を前提に、1976年の家計調査を用いた試算で年間約5万7千円と答えた。家計にとって増税は抽象的な財政論よりも、日々の買い物がいくら高くなるかという問題だった。秋の衆議院選挙などを経て導入構想は実現せず、赤字財政の問題は次の行政改革へ持ち越された。",
+      "ranked_words": [
+        {
+          "word": "大平",
+          "rank": 5,
+          "count": 2667,
+          "lift": 15.593425,
+          "source_candidates": [
+            {
+              "date": "1979-01-30",
+              "speaker": "秋山長造",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/7"
+            },
+            {
+              "date": "1979-05-22",
+              "speaker": "川崎寛治",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X02719790522/50"
+            },
+            {
+              "date": "1979-11-29",
+              "speaker": "加藤六月",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109005254X00319791129/8"
+            }
+          ]
+        },
+        {
+          "word": "一般消費税",
+          "rank": 8,
+          "count": 2280,
+          "lift": 11.126047,
+          "source_candidates": [
+            {
+              "date": "1979-02-10",
+              "speaker": "水平豊彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108705262X00119790210/60"
+            },
+            {
+              "date": "1979-02-28",
+              "speaker": "谷山治雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X00719790228/6"
+            },
+            {
+              "date": "1979-03-06",
+              "speaker": "坂口力",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X00919790306/32"
+            }
+          ]
+        },
+        {
+          "word": "国債",
+          "rank": 17,
+          "count": 4274,
+          "lift": 2.955808,
+          "source_candidates": [
+            {
+              "date": "1979-04-11",
+              "speaker": "山内隆博",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/108714629X01319790411/4"
+            },
+            {
+              "date": "1979-03-20",
+              "speaker": "菊一岩夫",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X01419790320/6"
+            },
+            {
+              "date": "1979-04-26",
+              "speaker": "矢追秀彦",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/108714629X01519790426/158"
+            }
+          ]
+        },
+        {
+          "word": "消費税",
+          "rank": 45,
+          "count": 3079,
+          "lift": 2.283289,
+          "source_candidates": [
+            {
+              "date": "1979-02-10",
+              "speaker": "水平豊彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108705262X00119790210/60"
+            },
+            {
+              "date": "1979-06-06",
+              "speaker": "木下和夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108714646X00119790606/31"
+            },
+            {
+              "date": "1979-02-28",
+              "speaker": "谷山治雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X00719790228/6"
+            }
+          ]
+        },
+        {
+          "word": "大平内閣",
+          "rank": 55,
+          "count": 663,
+          "lift": 9.148213,
+          "source_candidates": [
+            {
+              "date": "1979-11-29",
+              "speaker": "加藤六月",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109005254X00319791129/8"
+            },
+            {
+              "date": "1979-01-31",
+              "speaker": "向井長年",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00519790131/19"
+            },
+            {
+              "date": "1979-05-24",
+              "speaker": "中川秀直",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108704889X01319790524/143"
+            }
+          ]
+        },
+        {
+          "word": "財政収支",
+          "rank": 67,
+          "count": 584,
+          "lift": 9.666503,
+          "source_candidates": [
+            {
+              "date": "1979-04-24",
+              "speaker": "吉野良彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108714629X01419790424/31"
+            },
+            {
+              "date": "1979-03-14",
+              "speaker": "安田純治",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X01219790314/182"
+            },
+            {
+              "date": "1979-02-10",
+              "speaker": "水野正一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108705262X00119790210/47"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院・立法と調査（消費税の導入経緯）",
+          "url": "https://www.sangiin.go.jp/japanese/annai/chousa/rippou_chousa/backnumber/2013pdf/20130701032.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・大平首相と家計負担試算（3月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=108704629X00919790306",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「大平」の代表発言候補（1979-01-30 秋山長造）",
+          "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「一般消費税」の代表発言候補（1979-02-10 水平豊彦）",
+          "url": "https://kokkai.ndl.go.jp/txt/108705262X00119790210/60",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "イラン革命と再び直面した石油不足",
+      "body": "1973年の石油危機で日本は物価高に苦しみ、ようやく経済が安定を取り戻そうとしていた。そこにイラン革命が起き、産油国からの供給が不安定になって原油価格が急騰した。石油が4位、イランが12位、物価が19位、灯油が26位に入る。産油国の政情は日本の家庭の暖房費や企業の生産費に直結していた。\n\n国会ではOPECの価格政策や石油の需給、国内価格の値上げをどう抑えるかが論じられた。省エネルギーや石油使用量の節約は、供給途絶に備えるだけでなく、輸入代金の増大を抑える政策でもあった。第二次石油危機は、翌年の石油代替エネルギー政策の本格化につながっていく。",
+      "ranked_words": [
+        {
+          "word": "石油",
+          "rank": 4,
+          "count": 7025,
+          "lift": 3.792699,
+          "source_candidates": [
+            {
+              "date": "1979-03-20",
+              "speaker": "八城政基",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/108715262X00119790320/26"
+            },
+            {
+              "date": "1979-08-15",
+              "speaker": "永山時雄",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/108703830X01619790815/8"
+            },
+            {
+              "date": "1979-06-05",
+              "speaker": "生田豊朗",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01119790605/3"
+            }
+          ]
+        },
+        {
+          "word": "イラン",
+          "rank": 12,
+          "count": 2060,
+          "lift": 7.771069,
+          "source_candidates": [
+            {
+              "date": "1979-03-20",
+              "speaker": "八城政基",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108715262X00119790320/26"
+            },
+            {
+              "date": "1979-05-23",
+              "speaker": "新欣樹",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X01419790523/108"
+            },
+            {
+              "date": "1979-02-28",
+              "speaker": "園田直",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108703968X00319790228/247"
+            }
+          ]
+        },
+        {
+          "word": "値上げ",
+          "rank": 14,
+          "count": 4516,
+          "lift": 3.006862,
+          "source_candidates": [
+            {
+              "date": "1979-03-01",
+              "speaker": "佐藤観樹",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X01119790301/10"
+            },
+            {
+              "date": "1979-05-23",
+              "speaker": "勝又武一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01419790523/31"
+            },
+            {
+              "date": "1979-12-03",
+              "speaker": "安井吉典",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109005261X00119791203/178"
+            }
+          ]
+        },
+        {
+          "word": "物価",
+          "rank": 19,
+          "count": 6020,
+          "lift": 2.152493,
+          "source_candidates": [
+            {
+              "date": "1979-05-23",
+              "speaker": "小坂徳三郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01419790523/34"
+            },
+            {
+              "date": "1979-02-14",
+              "speaker": "小坂徳三郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108715061X00219790214/3"
+            },
+            {
+              "date": "1979-02-15",
+              "speaker": "小坂徳三郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108705063X00219790215/2"
+            }
+          ]
+        },
+        {
+          "word": "省エネルギー",
+          "rank": 25,
+          "count": 1204,
+          "lift": 7.263822,
+          "source_candidates": [
+            {
+              "date": "1979-05-09",
+              "speaker": "鎌田勲",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108704461X01419790509/10"
+            },
+            {
+              "date": "1979-05-08",
+              "speaker": "天谷直弘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108704461X01319790508/36"
+            },
+            {
+              "date": "1979-06-05",
+              "speaker": "生田豊朗",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01119790605/3"
+            }
+          ]
+        },
+        {
+          "word": "灯油",
+          "rank": 26,
+          "count": 1130,
+          "lift": 7.136657,
+          "source_candidates": [
+            {
+              "date": "1979-05-29",
+              "speaker": "神谷和男",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108705063X00519790529/49"
+            },
+            {
+              "date": "1979-05-31",
+              "speaker": "天谷直弘",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01019790531/139"
+            },
+            {
+              "date": "1979-11-28",
+              "speaker": "安武洋子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109014103X00119791128/297"
+            }
+          ]
+        },
+        {
+          "word": "節約",
+          "rank": 31,
+          "count": 1655,
+          "lift": 4.082511,
+          "source_candidates": [
+            {
+              "date": "1979-03-22",
+              "speaker": "天谷直弘",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X00419790322/6"
+            },
+            {
+              "date": "1979-06-01",
+              "speaker": "江崎真澄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108704461X01819790601/157"
+            },
+            {
+              "date": "1979-05-30",
+              "speaker": "江崎真澄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01519790530/25"
+            }
+          ]
+        },
+        {
+          "word": "原油",
+          "rank": 36,
+          "count": 1554,
+          "lift": 3.951885,
+          "source_candidates": [
+            {
+              "date": "1979-08-15",
+              "speaker": "永山時雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108703830X01619790815/8"
+            },
+            {
+              "date": "1979-03-20",
+              "speaker": "八城政基",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108715262X00119790320/26"
+            },
+            {
+              "date": "1979-06-05",
+              "speaker": "川上正道",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01119790605/5"
+            }
+          ]
+        },
+        {
+          "word": "エネルギー",
+          "rank": 46,
+          "count": 4294,
+          "lift": 1.959734,
+          "source_candidates": [
+            {
+              "date": "1979-05-09",
+              "speaker": "鎌田勲",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/108704461X01419790509/10"
+            },
+            {
+              "date": "1979-06-05",
+              "speaker": "川上正道",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01119790605/5"
+            },
+            {
+              "date": "1979-04-24",
+              "speaker": "江崎真澄",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/108704461X01019790424/111"
+            }
+          ]
+        },
+        {
+          "word": "価格",
+          "rank": 52,
+          "count": 9298,
+          "lift": 1.532036,
+          "source_candidates": [
+            {
+              "date": "1979-03-19",
+              "speaker": "杉山克己",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/108705042X00119790319/2"
+            },
+            {
+              "date": "1979-04-26",
+              "speaker": "杉山克己",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X01019790426/43"
+            },
+            {
+              "date": "1979-07-12",
+              "speaker": "小野重和",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X02019790712/2"
+            }
+          ]
+        },
+        {
+          "word": "需給",
+          "rank": 64,
+          "count": 2781,
+          "lift": 2.214565,
+          "source_candidates": [
+            {
+              "date": "1979-03-19",
+              "speaker": "杉山克己",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108705042X00119790319/2"
+            },
+            {
+              "date": "1979-07-11",
+              "speaker": "国井守正",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X01919790711/2"
+            },
+            {
+              "date": "1979-11-29",
+              "speaker": "二瓶博",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109015007X00119791129/12"
+            }
+          ]
+        },
+        {
+          "word": "OPEC",
+          "rank": 70,
+          "count": 774,
+          "lift": 5.938556,
+          "source_candidates": [
+            {
+              "date": "1979-08-15",
+              "speaker": "永山時雄",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108703830X01619790815/8"
+            },
+            {
+              "date": "1979-05-23",
+              "speaker": "箕輪哲",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X01419790523/106"
+            },
+            {
+              "date": "1979-06-05",
+              "speaker": "川上正道",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108714461X01119790605/5"
+            }
+          ]
+        },
+        {
+          "word": "輸入",
+          "rank": 72,
+          "count": 5241,
+          "lift": 1.667632,
+          "source_candidates": [
+            {
+              "date": "1979-05-25",
+              "speaker": "磯邊律男",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108704629X02319790525/23"
+            },
+            {
+              "date": "1979-03-22",
+              "speaker": "津川武一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108705007X00619790322/102"
+            },
+            {
+              "date": "1979-03-19",
+              "speaker": "杉山克己",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108705042X00119790319/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "資源エネルギー庁・エネルギー白書2016（第二次石油危機）",
+          "url": "https://www.enecho.meti.go.jp/about/whitepaper/2016html/1-1-1.html",
+          "kind": "background"
+        },
+        {
+          "label": "法政大学大原社会問題研究所・第二次石油ショック",
+          "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9003154",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「石油」の代表発言候補（1979-03-20 八城政基）",
+          "url": "https://kokkai.ndl.go.jp/txt/108715262X00119790320/26",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「イラン」の代表発言候補（1979-05-23 新欣樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/108705007X01419790523/108",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日商岩井と航空機取引をめぐる疑惑",
+      "body": "特徴語の2位が日商、3位が岩井、6位が日商岩井だった。1976年のロッキード事件の記憶が残る中、米国のダグラスやグラマンなどの航空機取引をめぐっても、販売活動に伴う資金の流れが問題視された。航空機の売り込みには外国メーカーと国内の商社・代理店が関わるため、金銭が誰に渡り、機種選定や契約に影響したかが追及された。\n\n国会では代理店を介した取引や検察の捜査、疑惑の解明を巡る議論が続いた。検察側は後年の国会で、米国の証券取引委員会への報告書から金の流れを捜査し、不正経理が判明したと説明している。商社の名がランキングに並んだ背景にあるのは、政治と商取引の透明性への関心だった。",
+      "ranked_words": [
+        {
+          "word": "日商",
+          "rank": 2,
+          "count": 2813,
+          "lift": 45.179744,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "伊藤榮樹",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/7"
+            },
+            {
+              "date": "1979-04-25",
+              "speaker": "伊藤榮樹",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00319790425/4"
+            },
+            {
+              "date": "1979-03-05",
+              "speaker": "正森成二",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X01919790305/386"
+            }
+          ]
+        },
+        {
+          "word": "岩井",
+          "rank": 3,
+          "count": 2086,
+          "lift": 48.996301,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "伊藤榮樹",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/7"
+            },
+            {
+              "date": "1979-04-25",
+              "speaker": "伊藤榮樹",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00319790425/4"
+            },
+            {
+              "date": "1979-04-10",
+              "speaker": "原茂",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108704103X00519790410/54"
+            }
+          ]
+        },
+        {
+          "word": "日商岩井",
+          "rank": 6,
+          "count": 2047,
+          "lift": 28.26421,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "伊藤榮樹",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/7"
+            },
+            {
+              "date": "1979-04-25",
+              "speaker": "伊藤榮樹",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00319790425/4"
+            },
+            {
+              "date": "1979-03-14",
+              "speaker": "伊藤榮樹",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108715261X00719790314/152"
+            }
+          ]
+        },
+        {
+          "word": "ダグラス",
+          "rank": 27,
+          "count": 849,
+          "lift": 11.460892,
+          "source_candidates": [
+            {
+              "date": "1979-03-05",
+              "speaker": "正森成二",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X01919790305/386"
+            },
+            {
+              "date": "1979-03-17",
+              "speaker": "黒柳明",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108715261X01019790317/358"
+            },
+            {
+              "date": "1979-02-09",
+              "speaker": "羽田野忠文",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00919790209/13"
+            }
+          ]
+        },
+        {
+          "word": "航空機",
+          "rank": 34,
+          "count": 2159,
+          "lift": 3.131314,
+          "source_candidates": [
+            {
+              "date": "1979-03-05",
+              "speaker": "知野虎雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X01919790305/9"
+            },
+            {
+              "date": "1979-05-31",
+              "speaker": "松本操",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108704199X00919790531/72"
+            },
+            {
+              "date": "1979-03-16",
+              "speaker": "永田亮一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/5"
+            }
+          ]
+        },
+        {
+          "word": "捜査",
+          "rank": 38,
+          "count": 3741,
+          "lift": 2.145656,
+          "source_candidates": [
+            {
+              "date": "1979-06-05",
+              "speaker": "西宮弘",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108705206X01819790605/7"
+            },
+            {
+              "date": "1979-05-30",
+              "speaker": "伊藤榮樹",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00719790530/2"
+            },
+            {
+              "date": "1979-05-25",
+              "speaker": "伊藤榮樹",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108714268X00419790525/3"
+            }
+          ]
+        },
+        {
+          "word": "グラマン",
+          "rank": 42,
+          "count": 1079,
+          "lift": 5.401935,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "永田亮一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/5"
+            },
+            {
+              "date": "1979-05-24",
+              "speaker": "松野頼三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00619790524/22"
+            },
+            {
+              "date": "1979-02-09",
+              "speaker": "羽田野忠文",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00919790209/13"
+            }
+          ]
+        },
+        {
+          "word": "代理店",
+          "rank": 65,
+          "count": 814,
+          "lift": 5.928114,
+          "source_candidates": [
+            {
+              "date": "1979-02-27",
+              "speaker": "池田克也",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108705270X00119790227/71"
+            },
+            {
+              "date": "1979-02-28",
+              "speaker": "野口忠夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108714103X00219790228/13"
+            },
+            {
+              "date": "1979-02-06",
+              "speaker": "倉部行雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00619790206/185"
+            }
+          ]
+        },
+        {
+          "word": "解明",
+          "rank": 69,
+          "count": 1682,
+          "lift": 2.908996,
+          "source_candidates": [
+            {
+              "date": "1979-02-09",
+              "speaker": "羽田野忠文",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00919790209/13"
+            },
+            {
+              "date": "1979-02-01",
+              "speaker": "大出俊",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00219790201/80"
+            },
+            {
+              "date": "1979-02-06",
+              "speaker": "坂井弘一",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00619790206/194"
+            }
+          ]
+        },
+        {
+          "word": "疑惑",
+          "rank": 73,
+          "count": 1560,
+          "lift": 2.869235,
+          "source_candidates": [
+            {
+              "date": "1979-02-03",
+              "speaker": "不破哲三",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X00419790203/271"
+            },
+            {
+              "date": "1979-04-03",
+              "speaker": "久保亘",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01119790403/4"
+            },
+            {
+              "date": "1979-06-04",
+              "speaker": "原茂",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108704103X01319790604/213"
+            }
+          ]
+        },
+        {
+          "word": "売り込み",
+          "rank": 80,
+          "count": 501,
+          "lift": 9.552431,
+          "source_candidates": [
+            {
+              "date": "1979-03-01",
+              "speaker": "長田武彦",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/108714629X00519790301/11"
+            },
+            {
+              "date": "1979-05-30",
+              "speaker": "伊藤榮樹",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/108704268X00719790530/2"
+            },
+            {
+              "date": "1979-02-22",
+              "speaker": "橋本敦",
+              "count": 4,
+              "url": "https://kokkai.ndl.go.jp/txt/108715206X00419790222/88"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・検察による日商岩井事件の説明（1981年5月14日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=109414629X02019810514&spkNum=44",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「日商」の代表発言候補（1979-03-16 伊藤榮樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/108704268X00219790316/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「岩井」の代表発言候補（1979-04-25 伊藤榮樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/108704268X00319790425/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "国際人権規約の批准",
+      "body": "規約が13位、人権規約が40位。日本は1979年、国際人権規約を批准した。経済的・社会的・文化的権利と、市民的・政治的権利を保障する二つの規約で、国際社会の中で教育や労働、自由や平等に関する権利をどのように国内法と調整していくのかが課題となった。国家間の通商だけでなく、個人の権利に関する国際ルールも日本の制度に取り込まれていく時期だった。",
+      "ranked_words": [
+        {
+          "word": "規約",
+          "rank": 13,
+          "count": 1859,
+          "lift": 8.676137,
+          "source_candidates": [
+            {
+              "date": "1979-05-31",
+              "speaker": "宮崎繁樹",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/108713968X01419790531/5"
+            },
+            {
+              "date": "1979-05-07",
+              "speaker": "和島岩吉",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/108703968X00919790507/4"
+            },
+            {
+              "date": "1979-05-08",
+              "speaker": "園田直",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108713968X01019790508/182"
+            }
+          ]
+        },
+        {
+          "word": "人権規約",
+          "rank": 40,
+          "count": 739,
+          "lift": 9.541722,
+          "source_candidates": [
+            {
+              "date": "1979-05-31",
+              "speaker": "宮崎繁樹",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108713968X01419790531/5"
+            },
+            {
+              "date": "1979-05-07",
+              "speaker": "和島岩吉",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108703968X00919790507/4"
+            },
+            {
+              "date": "1979-05-08",
+              "speaker": "渡部一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108703968X01019790508/37"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・国際人権規約",
+          "url": "https://www.mofa.go.jp/Mofaj/Gaiko/kiyaku/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「規約」の代表発言候補（1979-05-31 宮崎繁樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/108713968X01419790531/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「人権規約」の代表発言候補（1979-05-07 和島岩吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/108703968X00919790507/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "放送大学と田園都市構想",
+      "body": "放送大学は特徴語7位で、この年に放送大学学園法案が国会に提出された。テレビやラジオを通じて大学教育の機会を広げようとした構想だったが、この年は成立に至らなかった。\n\nまた、43位の田園都市構想、59位の田園都市には、大平正芳首相の長期的な国づくりへの関心が表れている。都市への人口集中が進む中で、農村との交流を促し、人々が地域に定住して生活できる環境をどのように整えるかという政策構想である。消費税の導入をめぐる激しい議論と並び、教育や地域社会の将来に向けた構想も進められていた。",
+      "ranked_words": [
+        {
+          "word": "大平",
+          "rank": 5,
+          "count": 2667,
+          "lift": 15.593425,
+          "source_candidates": [
+            {
+              "date": "1979-01-30",
+              "speaker": "秋山長造",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/7"
+            },
+            {
+              "date": "1979-05-22",
+              "speaker": "川崎寛治",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X02719790522/50"
+            },
+            {
+              "date": "1979-11-29",
+              "speaker": "加藤六月",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109005254X00319791129/8"
+            }
+          ]
+        },
+        {
+          "word": "放送大学",
+          "rank": 7,
+          "count": 2577,
+          "lift": 10.60878,
+          "source_candidates": [
+            {
+              "date": "1979-04-11",
+              "speaker": "粕谷照美",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01219790411/6"
+            },
+            {
+              "date": "1979-05-09",
+              "speaker": "飯島宗一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108705077X00919790509/4"
+            },
+            {
+              "date": "1979-06-01",
+              "speaker": "佐野文一郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108705077X01219790601/103"
+            }
+          ]
+        },
+        {
+          "word": "田園都市構想",
+          "rank": 43,
+          "count": 649,
+          "lift": 12.052508,
+          "source_candidates": [
+            {
+              "date": "1979-02-27",
+              "speaker": "上村千一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108704209X00319790227/177"
+            },
+            {
+              "date": "1979-01-30",
+              "speaker": "安田隆明",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/16"
+            },
+            {
+              "date": "1979-02-20",
+              "speaker": "細谷治嘉",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108705261X01519790220/374"
+            }
+          ]
+        },
+        {
+          "word": "田園都市",
+          "rank": 59,
+          "count": 863,
+          "lift": 6.015221,
+          "source_candidates": [
+            {
+              "date": "1979-03-16",
+              "speaker": "志苫裕",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00919790316/23"
+            },
+            {
+              "date": "1979-03-20",
+              "speaker": "澁谷直藏",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108704720X00619790320/33"
+            },
+            {
+              "date": "1979-01-30",
+              "speaker": "安田隆明",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/16"
+            }
+          ]
+        },
+        {
+          "word": "構想",
+          "rank": 74,
+          "count": 3070,
+          "lift": 1.999633,
+          "source_candidates": [
+            {
+              "date": "1979-02-27",
+              "speaker": "上村千一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108704209X00319790227/177"
+            },
+            {
+              "date": "1979-02-14",
+              "speaker": "吉原米治",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108704149X00219790214/48"
+            },
+            {
+              "date": "1979-03-16",
+              "speaker": "大平正芳",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X00919790316/24"
+            }
+          ]
+        },
+        {
+          "word": "大学",
+          "rank": 92,
+          "count": 5629,
+          "lift": 1.571005,
+          "source_candidates": [
+            {
+              "date": "1979-04-11",
+              "speaker": "粕谷照美",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/108715254X01219790411/6"
+            },
+            {
+              "date": "1979-05-09",
+              "speaker": "清水司",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/108705077X00919790509/10"
+            },
+            {
+              "date": "1979-03-15",
+              "speaker": "中西績介",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/108705254X01419790315/17"
+            }
+          ]
+        },
+        {
+          "word": "定住",
+          "rank": 100,
+          "count": 795,
+          "lift": 4.164289,
+          "source_candidates": [
+            {
+              "date": "1979-03-01",
+              "speaker": "福島量一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108714149X00319790301/109"
+            },
+            {
+              "date": "1979-02-14",
+              "speaker": "吉原米治",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108704149X00219790214/48"
+            },
+            {
+              "date": "1979-12-18",
+              "speaker": "村角泰",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109013968X00119791218/95"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "土屋基規・1979年における教育改革案・調査報告等",
+          "url": "https://www.jstage.jst.go.jp/article/kyoiku1932/47/1/47_1_50/_pdf/-char/ja",
+          "kind": "background"
+        },
+        {
+          "label": "大平正芳記念財団・9つの研究グループ報告書",
+          "url": "https://ohira.org/9grupe/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「大平」の代表発言候補（1979-01-30 秋山長造）",
+          "url": "https://kokkai.ndl.go.jp/txt/108715254X00419790130/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「放送大学」の代表発言候補（1979-04-11 粕谷照美）",
+          "url": "https://kokkai.ndl.go.jp/txt/108715254X01219790411/6",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "海部",
+      "rank": 10,
+      "count": 1943,
+      "lift": 12.802065,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タバコ",
+      "rank": 11,
+      "count": 3486,
+      "lift": 5.078523,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公団",
+      "rank": 16,
+      "count": 5370,
+      "lift": 2.569993,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用",
+      "rank": 18,
+      "count": 6687,
+      "lift": 2.203357,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "松野",
+      "rank": 20,
+      "count": 1154,
+      "lift": 10.020185,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "産地",
+      "rank": 21,
+      "count": 1648,
+      "lift": 5.432812,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税理士",
+      "rank": 22,
+      "count": 1232,
+      "lift": 7.80608,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "島田",
+      "rank": 23,
+      "count": 873,
+      "lift": 13.488784,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "不況",
+      "rank": 28,
+      "count": 2488,
+      "lift": 2.980094,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "KDD",
+      "rank": 29,
+      "count": 1109,
+      "lift": 6.695398,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定価",
+      "rank": 30,
+      "count": 868,
+      "lift": 9.747054,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "カーン",
+      "rank": 32,
+      "count": 576,
+      "lift": 23.950535,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定年",
+      "rank": 33,
+      "count": 1417,
+      "lift": 4.582915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再処理",
+      "rank": 35,
+      "count": 1351,
+      "lift": 4.568166,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ドル",
+      "rank": 37,
+      "count": 4270,
+      "lift": 2.062448,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "支給開始年齢",
+      "rank": 39,
+      "count": 794,
+      "lift": 8.73891,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指導",
+      "rank": 41,
+      "count": 9696,
+      "lift": 1.545768,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "メモ",
+      "rank": 48,
+      "count": 1044,
+      "lift": 5.22237,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄建公団",
+      "rank": 49,
+      "count": 746,
+      "lift": 8.338068,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 50,
+      "count": 5324,
+      "lift": 1.795866,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宅地",
+      "rank": 51,
+      "count": 1949,
+      "lift": 2.930736,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "納付金",
+      "rank": 53,
+      "count": 1115,
+      "lift": 4.686254,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "卸売り物価",
+      "rank": 54,
+      "count": 947,
+      "lift": 5.591325,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 56,
+      "count": 4082,
+      "lift": 1.934804,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学園",
+      "rank": 57,
+      "count": 1099,
+      "lift": 4.551856,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄建",
+      "rank": 58,
+      "count": 808,
+      "lift": 6.584455,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事故",
+      "rank": 60,
+      "count": 6198,
+      "lift": 1.663792,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "医薬品",
+      "rank": 61,
+      "count": 1356,
+      "lift": 3.60511,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専売",
+      "rank": 62,
+      "count": 1213,
+      "lift": 3.932139,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "決着",
+      "rank": 63,
+      "count": 1102,
+      "lift": 4.270341,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年号",
+      "rank": 66,
+      "count": 560,
+      "lift": 10.619329,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "卸売り",
+      "rank": 68,
+      "count": 1102,
+      "lift": 4.14,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消防",
+      "rank": 71,
+      "count": 1954,
+      "lift": 2.542304,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "一元",
+      "rank": 75,
+      "count": 512,
+      "lift": 10.007893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "執行官",
+      "rank": 76,
+      "count": 766,
+      "lift": 5.380786,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消化",
+      "rank": 77,
+      "count": 1195,
+      "lift": 3.432473,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "副作用",
+      "rank": 78,
+      "count": 731,
+      "lift": 5.630319,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "捜査当局",
+      "rank": 79,
+      "count": 650,
+      "lift": 6.357328,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労使",
+      "rank": 81,
+      "count": 2186,
+      "lift": 2.268894,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ボーイング",
+      "rank": 82,
+      "count": 578,
+      "lift": 7.373726,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "一世",
+      "rank": 83,
+      "count": 486,
+      "lift": 9.741317,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "郵政",
+      "rank": 84,
+      "count": 3770,
+      "lift": 1.803449,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ショック",
+      "rank": 85,
+      "count": 1048,
+      "lift": 3.651676,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見通し",
+      "rank": 87,
+      "count": 4554,
+      "lift": 1.686863,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 88,
+      "count": 4696,
+      "lift": 1.66507,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消費者物価",
+      "rank": 89,
+      "count": 986,
+      "lift": 3.712661,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "IEA",
+      "rank": 90,
+      "count": 512,
+      "lift": 7.924903,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定年制",
+      "rank": 91,
+      "count": 793,
+      "lift": 4.4836,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "トンネル",
+      "rank": 93,
+      "count": 1010,
+      "lift": 3.557545,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "対処",
+      "rank": 94,
+      "count": 3975,
+      "lift": 1.729592,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "転作",
+      "rank": 95,
+      "count": 870,
+      "lift": 4.059504,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行政指導",
+      "rank": 96,
+      "count": 1489,
+      "lift": 2.615613,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用問題",
+      "rank": 97,
+      "count": 684,
+      "lift": 5.006293,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 98,
+      "count": 2641,
+      "lift": 1.965304,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改定",
+      "rank": 99,
+      "count": 2827,
+      "lift": 1.912585,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 45,
+    "remaining": 55
+  }
+}

@@ -1,0 +1,1778 @@
+{
+  "year": 2005,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "郵政民営化の攻防、介護・障害福祉と企業制度",
+  "summary": "民営化・郵便局・サービス・郵政民営化が上位。郵政解散と総選挙、介護保険の見直し、障害者自立支援法、会社法、石綿被害対策が進んだ。",
+  "period": {
+    "from": "2005-01-01",
+    "until": "2005-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "郵政解散、民営化の是非を問う総選挙",
+      "body": "2003年に郵政公社が担っていた事業をさらに民営化することは、小泉内閣の構造改革の中心だった。郵便貯金などで集めた巨額の資金の流れを変え、民間の金融機関との公平な競争を促すことが目的とされた。\n\nしかし与党内にも反対があり、8月8日に参議院で郵政民営化法案が否決されると、小泉首相は衆議院を解散した。9月11日の総選挙で自民党は296議席を獲得した。再提出された郵政民営化関連法は10月に成立した。法案への反対票を投じた前職議員の公認を見送ったことも大きな政治的変化だった。特徴語上位を郵政関係の語が独占した年である。",
+      "ranked_words": [
+        {
+          "word": "民営化",
+          "rank": 1,
+          "count": 13267,
+          "lift": 14.525191,
+          "source_candidates": [
+            {
+              "date": "2005-07-29",
+              "speaker": "榊原英資",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/6"
+            },
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/5"
+            },
+            {
+              "date": "2005-07-04",
+              "speaker": "安田浩一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02320050704/8"
+            }
+          ]
+        },
+        {
+          "word": "郵政民営化",
+          "rank": 4,
+          "count": 4191,
+          "lift": 18.993688,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "竹中平蔵",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/2"
+            },
+            {
+              "date": "2005-07-05",
+              "speaker": "二階俊博",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03420050705/3"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02720050526/6"
+            }
+          ]
+        },
+        {
+          "word": "改革",
+          "rank": 6,
+          "count": 15087,
+          "lift": 2.636219,
+          "source_candidates": [
+            {
+              "date": "2005-09-28",
+              "speaker": "武部勤",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/116305254X00420050928/9"
+            },
+            {
+              "date": "2005-01-24",
+              "speaker": "武部勤",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X00220050124/14"
+            },
+            {
+              "date": "2005-09-29",
+              "speaker": "片山虎之助",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/116315254X00320050929/8"
+            }
+          ]
+        },
+        {
+          "word": "郵政",
+          "rank": 7,
+          "count": 8732,
+          "lift": 3.690692,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/8"
+            },
+            {
+              "date": "2005-07-04",
+              "speaker": "石井晴夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02320050704/4"
+            },
+            {
+              "date": "2005-06-17",
+              "speaker": "生方幸夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03220050617/6"
+            }
+          ]
+        },
+        {
+          "word": "小泉",
+          "rank": 8,
+          "count": 4434,
+          "lift": 7.392173,
+          "source_candidates": [
+            {
+              "date": "2005-07-11",
+              "speaker": "広野ただし",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03020050711/6"
+            },
+            {
+              "date": "2005-01-24",
+              "speaker": "岡田克也",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X00220050124/3"
+            },
+            {
+              "date": "2005-01-25",
+              "speaker": "江田五月",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X00220050125/2"
+            }
+          ]
+        },
+        {
+          "word": "公社",
+          "rank": 17,
+          "count": 5647,
+          "lift": 3.552975,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/8"
+            },
+            {
+              "date": "2005-08-05",
+              "speaker": "弘友和夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01520050805/180"
+            },
+            {
+              "date": "2005-06-16",
+              "speaker": "菰田義憲",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X01620050616/8"
+            }
+          ]
+        },
+        {
+          "word": "民間",
+          "rank": 19,
+          "count": 12283,
+          "lift": 2.011912,
+          "source_candidates": [
+            {
+              "date": "2005-07-29",
+              "speaker": "深尾光洋",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/85"
+            },
+            {
+              "date": "2005-08-05",
+              "speaker": "小泉純一郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01520050805/113"
+            },
+            {
+              "date": "2005-06-03",
+              "speaker": "小泉純一郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00720050603/20"
+            }
+          ]
+        },
+        {
+          "word": "民営化法",
+          "rank": 33,
+          "count": 1156,
+          "lift": 14.408052,
+          "source_candidates": [
+            {
+              "date": "2005-06-17",
+              "speaker": "生方幸夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03220050617/6"
+            },
+            {
+              "date": "2005-07-13",
+              "speaker": "竹中平蔵",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/2"
+            },
+            {
+              "date": "2005-05-20",
+              "speaker": "筒井信隆",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116204024X02620050520/4"
+            }
+          ]
+        },
+        {
+          "word": "郵政公社",
+          "rank": 48,
+          "count": 1252,
+          "lift": 7.812354,
+          "source_candidates": [
+            {
+              "date": "2005-06-02",
+              "speaker": "横光克彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116205261X02220050602/279"
+            },
+            {
+              "date": "2005-07-29",
+              "speaker": "深尾光洋",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/85"
+            },
+            {
+              "date": "2005-06-15",
+              "speaker": "横光克彦",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X01520050615/362"
+            }
+          ]
+        },
+        {
+          "word": "郵政民営化法",
+          "rank": 55,
+          "count": 829,
+          "lift": 14.759593,
+          "source_candidates": [
+            {
+              "date": "2005-06-17",
+              "speaker": "生方幸夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03220050617/6"
+            },
+            {
+              "date": "2005-07-13",
+              "speaker": "竹中平蔵",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/2"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02720050526/6"
+            }
+          ]
+        },
+        {
+          "word": "民営化法案",
+          "rank": 62,
+          "count": 773,
+          "lift": 14.849537,
+          "source_candidates": [
+            {
+              "date": "2005-06-17",
+              "speaker": "生方幸夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03220050617/6"
+            },
+            {
+              "date": "2005-05-20",
+              "speaker": "筒井信隆",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116204024X02620050520/4"
+            },
+            {
+              "date": "2005-06-16",
+              "speaker": "菰田義憲",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X01620050616/8"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院・第163回国会概観",
+          "url": "https://www.sangiin.go.jp/japanese/gianjoho/old_gaiyo/163/1630000.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「民営化」の代表発言候補（2005-07-29 榊原英資）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「郵政民営化」の代表発言候補（2005-07-13 竹中平蔵）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "郵便局は地域の生活インフラでもある",
+      "body": "郵政改革の大きな争点は、全国の郵便局が担っていた郵便、郵便貯金（郵貯）、簡保を、民営化後もどこまで利用できるかだった。とりわけ過疎地では、金融機関や店が少なく、局の存続そのものが重要な生活問題だった。\n\n9月30日の衆議院予算委員会では、郵便局が限定された業務だけで民間企業として経営を成り立たせられるのか、他の金融事業者との競争をどう公平にするのかが論じられた。法律では日本郵政を持株会社とし、郵便事業会社、郵便局会社、郵便貯金銀行、郵便保険会社を設ける方式が定められた。2007年の民営化に向け、全国のサービスと事業の自立を両立する準備が始まった。",
+      "ranked_words": [
+        {
+          "word": "郵便局",
+          "rank": 2,
+          "count": 7299,
+          "lift": 10.675442,
+          "source_candidates": [
+            {
+              "date": "2005-08-01",
+              "speaker": "坂下尚登",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01120050801/326"
+            },
+            {
+              "date": "2005-07-29",
+              "speaker": "松島貞治",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/87"
+            },
+            {
+              "date": "2005-07-26",
+              "speaker": "山下三郎",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X00920050726/118"
+            }
+          ]
+        },
+        {
+          "word": "サービス",
+          "rank": 3,
+          "count": 11942,
+          "lift": 4.416821,
+          "source_candidates": [
+            {
+              "date": "2005-06-07",
+              "speaker": "中西正司",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8"
+            },
+            {
+              "date": "2005-04-12",
+              "speaker": "池田省三",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/79"
+            },
+            {
+              "date": "2005-10-13",
+              "speaker": "円より子",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116314260X00420051013/286"
+            }
+          ]
+        },
+        {
+          "word": "郵便",
+          "rank": 12,
+          "count": 5193,
+          "lift": 4.131248,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/5"
+            },
+            {
+              "date": "2005-10-06",
+              "speaker": "竹中平蔵",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116305254X00520051006/6"
+            },
+            {
+              "date": "2005-10-12",
+              "speaker": "竹中平蔵",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116315254X00520051012/9"
+            }
+          ]
+        },
+        {
+          "word": "郵貯",
+          "rank": 16,
+          "count": 2338,
+          "lift": 11.391056,
+          "source_candidates": [
+            {
+              "date": "2005-07-25",
+              "speaker": "中川雅治",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X00820050725/31"
+            },
+            {
+              "date": "2005-07-29",
+              "speaker": "深尾光洋",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/85"
+            },
+            {
+              "date": "2005-06-29",
+              "speaker": "堀江康熙",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02020050629/562"
+            }
+          ]
+        },
+        {
+          "word": "貯金",
+          "rank": 23,
+          "count": 3509,
+          "lift": 4.33661,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/5"
+            },
+            {
+              "date": "2005-08-01",
+              "speaker": "竹中平蔵",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01120050801/213"
+            },
+            {
+              "date": "2005-07-04",
+              "speaker": "福田誠",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02320050704/2"
+            }
+          ]
+        },
+        {
+          "word": "銀行",
+          "rank": 35,
+          "count": 7058,
+          "lift": 2.048868,
+          "source_candidates": [
+            {
+              "date": "2005-03-11",
+              "speaker": "馬淵澄夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116204376X01020050311/6"
+            },
+            {
+              "date": "2005-10-21",
+              "speaker": "大久保勉",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/116315254X00820051021/5"
+            },
+            {
+              "date": "2005-02-03",
+              "speaker": "中塚一宏",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116205261X00520050203/111"
+            }
+          ]
+        },
+        {
+          "word": "簡保",
+          "rank": 37,
+          "count": 1417,
+          "lift": 7.995476,
+          "source_candidates": [
+            {
+              "date": "2005-07-29",
+              "speaker": "深尾光洋",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01020050729/85"
+            },
+            {
+              "date": "2005-07-01",
+              "speaker": "松原聡",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02220050701/268"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "田村正勝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00920050607/4"
+            }
+          ]
+        },
+        {
+          "word": "郵便貯金",
+          "rank": 40,
+          "count": 2104,
+          "lift": 4.489523,
+          "source_candidates": [
+            {
+              "date": "2005-07-04",
+              "speaker": "福田誠",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02320050704/2"
+            },
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/5"
+            },
+            {
+              "date": "2005-07-01",
+              "speaker": "前田晃伸",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X02220050701/264"
+            }
+          ]
+        },
+        {
+          "word": "過疎地",
+          "rank": 42,
+          "count": 1052,
+          "lift": 11.949138,
+          "source_candidates": [
+            {
+              "date": "2005-06-03",
+              "speaker": "桝屋敬悟",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00720050603/43"
+            },
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/8"
+            },
+            {
+              "date": "2005-08-01",
+              "speaker": "松村龍二",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/116215259X01120050801/30"
+            }
+          ]
+        },
+        {
+          "word": "郵便貯金銀行",
+          "rank": 47,
+          "count": 896,
+          "lift": 14.995019,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "小泉純一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/5"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "小泉純一郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02720050526/19"
+            },
+            {
+              "date": "2005-06-09",
+              "speaker": "伊藤達也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X01120050609/104"
+            }
+          ]
+        },
+        {
+          "word": "郵便事業",
+          "rank": 59,
+          "count": 1140,
+          "lift": 7.329246,
+          "source_candidates": [
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02720050526/6"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00220050526/2"
+            },
+            {
+              "date": "2005-06-01",
+              "speaker": "竹中平蔵",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00620050601/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院予算委員会（2005年9月30日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116305261X00220050930",
+          "kind": "related_record"
+        },
+        {
+          "label": "日本郵政・民営化の流れ",
+          "url": "https://www.japanpost.jp/group/about/milestone/privatization/index03/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「郵便局」の代表発言候補（2005-08-01 坂下尚登）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215259X01120050801/326",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「サービス」の代表発言候補（2005-06-07 中西正司）",
+          "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "介護保険、要介護になる前の支援",
+      "body": "2000年に導入された介護保険では、利用者が増える中で給付の伸びや、軽度の要介護者の状態を改善する仕組みが問題となった。高齢者ができる限り住み慣れた地域で生活できるよう、6月に介護保険法などが改正された。\n\n新たな予防給付と介護予防事業、地域包括支援センターなどが導入され、介護が必要になることや状態の悪化を防ぐ支援体制が整えられた。施設の居住費・食費などの負担も見直された。介護が必要になった後のサービスだけでなく、早い段階での支援を社会全体でどう支えるかが重要となった。",
+      "ranked_words": [
+        {
+          "word": "介護",
+          "rank": 9,
+          "count": 7359,
+          "lift": 3.972712,
+          "source_candidates": [
+            {
+              "date": "2005-04-12",
+              "speaker": "木村隆次",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/10"
+            },
+            {
+              "date": "2005-04-20",
+              "speaker": "澤本義博",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01720050420/308"
+            },
+            {
+              "date": "2005-06-13",
+              "speaker": "安岡厚子",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X02420050613/12"
+            }
+          ]
+        },
+        {
+          "word": "予防",
+          "rank": 21,
+          "count": 3877,
+          "lift": 4.178031,
+          "source_candidates": [
+            {
+              "date": "2005-02-24",
+              "speaker": "本橋豊",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X00120050224/10"
+            },
+            {
+              "date": "2005-04-01",
+              "speaker": "五島正規",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01220050401/77"
+            },
+            {
+              "date": "2005-04-20",
+              "speaker": "大原啓志",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01720050420/312"
+            }
+          ]
+        },
+        {
+          "word": "介護予防",
+          "rank": 29,
+          "count": 1273,
+          "lift": 14.697866,
+          "source_candidates": [
+            {
+              "date": "2005-04-20",
+              "speaker": "大原啓志",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01720050420/312"
+            },
+            {
+              "date": "2005-06-13",
+              "speaker": "大川弥生",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X02420050613/8"
+            },
+            {
+              "date": "2005-04-01",
+              "speaker": "五島正規",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01220050401/77"
+            }
+          ]
+        },
+        {
+          "word": "介護保険",
+          "rank": 32,
+          "count": 2761,
+          "lift": 4.25798,
+          "source_candidates": [
+            {
+              "date": "2005-04-12",
+              "speaker": "池田省三",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/79"
+            },
+            {
+              "date": "2005-07-01",
+              "speaker": "中村秀一",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X03120050701/81"
+            },
+            {
+              "date": "2005-06-13",
+              "speaker": "増子忠道",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X02420050613/10"
+            }
+          ]
+        },
+        {
+          "word": "要介護",
+          "rank": 43,
+          "count": 1198,
+          "lift": 8.999006,
+          "source_candidates": [
+            {
+              "date": "2005-05-19",
+              "speaker": "足立信也",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X02120050519/46"
+            },
+            {
+              "date": "2005-04-12",
+              "speaker": "中田清",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/71"
+            },
+            {
+              "date": "2005-04-15",
+              "speaker": "中村秀一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01620050415/76"
+            }
+          ]
+        },
+        {
+          "word": "給付",
+          "rank": 50,
+          "count": 4284,
+          "lift": 2.400581,
+          "source_candidates": [
+            {
+              "date": "2005-04-12",
+              "speaker": "服部万里子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/77"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "伊藤周平",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X02220050607/13"
+            },
+            {
+              "date": "2005-07-08",
+              "speaker": "山本孝史",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116224980X00620050708/4"
+            }
+          ]
+        },
+        {
+          "word": "予防給付",
+          "rank": 67,
+          "count": 790,
+          "lift": 12.775405,
+          "source_candidates": [
+            {
+              "date": "2005-04-01",
+              "speaker": "中村秀一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01220050401/61"
+            },
+            {
+              "date": "2005-04-12",
+              "speaker": "中田清",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/71"
+            },
+            {
+              "date": "2005-03-18",
+              "speaker": "園田康博",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X00820050318/30"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・介護保険法改正の概要",
+          "url": "https://www.mhlw.go.jp/shingi/2005/09/s0921-11n.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「介護」の代表発言候補（2005-04-12 木村隆次）",
+          "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「予防」の代表発言候補（2005-02-24 本橋豊）",
+          "url": "https://kokkai.ndl.go.jp/txt/116214260X00120050224/10",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "障害者自立支援法、利用者の負担をめぐる議論",
+      "body": "障害福祉サービスは、身体・知的・精神など障害の種別によって利用制度や自治体の取扱いが異なっていた。10月に障害者自立支援法が成立し、福祉サービスの一元化、就労や地域での生活への支援などが進められた。\n\nそれまでの支援費制度からの転換では、原則1割の利用者負担と、所得に応じた負担上限などが設けられた。しかし多くのサービスを必要とする重度の障害者の負担が増えることへの懸念が強かった。自立を支援する制度の費用を本人、家族、市町村や国がどう負担するかが大きな争点となった。",
+      "ranked_words": [
+        {
+          "word": "障害者",
+          "rank": 5,
+          "count": 6781,
+          "lift": 5.69199,
+          "source_candidates": [
+            {
+              "date": "2005-07-22",
+              "speaker": "平田健二",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03220050722/5"
+            },
+            {
+              "date": "2005-10-12",
+              "speaker": "塩見洋介",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/116314260X00320051012/9"
+            },
+            {
+              "date": "2005-07-15",
+              "speaker": "園田康博",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X03520050715/18"
+            }
+          ]
+        },
+        {
+          "word": "自立",
+          "rank": 24,
+          "count": 3554,
+          "lift": 4.270824,
+          "source_candidates": [
+            {
+              "date": "2005-06-07",
+              "speaker": "中西正司",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8"
+            },
+            {
+              "date": "2005-10-12",
+              "speaker": "伊藤建雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116314260X00320051012/5"
+            },
+            {
+              "date": "2005-04-26",
+              "speaker": "中根康浩",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02220050426/36"
+            }
+          ]
+        },
+        {
+          "word": "重度",
+          "rank": 53,
+          "count": 1336,
+          "lift": 6.633674,
+          "source_candidates": [
+            {
+              "date": "2005-06-07",
+              "speaker": "中西正司",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8"
+            },
+            {
+              "date": "2005-10-12",
+              "speaker": "橋本操",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116314260X00320051012/7"
+            },
+            {
+              "date": "2005-10-21",
+              "speaker": "園田康博",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116304260X00520051021/151"
+            }
+          ]
+        },
+        {
+          "word": "支援費",
+          "rank": 61,
+          "count": 1004,
+          "lift": 8.920564,
+          "source_candidates": [
+            {
+              "date": "2005-10-26",
+              "speaker": "園田康博",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/116304260X00720051026/59"
+            },
+            {
+              "date": "2005-04-26",
+              "speaker": "中根康浩",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02220050426/36"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "中西正司",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8"
+            }
+          ]
+        },
+        {
+          "word": "障害",
+          "rank": 64,
+          "count": 3711,
+          "lift": 2.394301,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "石毛えい子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X03420050713/66"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "佐藤順恒",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/12"
+            },
+            {
+              "date": "2005-05-19",
+              "speaker": "竹中ナミ",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X02420050519/10"
+            }
+          ]
+        },
+        {
+          "word": "市町村",
+          "rank": 84,
+          "count": 7317,
+          "lift": 1.68489,
+          "source_candidates": [
+            {
+              "date": "2005-04-12",
+              "speaker": "山本文男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01520050412/2"
+            },
+            {
+              "date": "2005-03-30",
+              "speaker": "渡辺俊介",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X00920050330/4"
+            },
+            {
+              "date": "2005-04-20",
+              "speaker": "大原啓志",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X01720050420/312"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・障害者自立支援法案の概要",
+          "url": "https://www.mhlw.go.jp/shingi/2005/02/s0209-8g.html",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・障害者自立支援法",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/jiritsukaiseihou/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「障害者」の代表発言候補（2005-07-22 平田健二）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215254X03220050722/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「自立」の代表発言候補（2005-06-07 中西正司）",
+          "url": "https://kokkai.ndl.go.jp/txt/116204260X02520050607/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "会社法と企業活動の自由",
+      "body": "企業の設立や組織再編を柔軟にするため、6月に新しい会社法が成立した。商法などに分かれていた会社に関する規定を整理し、株式会社の最低資本金制度を廃止、有限会社の制度も見直した。取締役などの機関設計の選択肢も広げられた。\n\n設立時の資本面の負担が軽くなることは、新しい事業を始める人にとって重要である。一方、会社と取引する債権者や株主の保護、経営者の責任の明確化も必要になる。合併や株式取得などによる経営の再編が進む中、競争を促すことと企業活動への信頼を維持することが問われた。",
+      "ranked_words": [
+        {
+          "word": "会社法",
+          "rank": 13,
+          "count": 2005,
+          "lift": 16.47181,
+          "source_candidates": [
+            {
+              "date": "2005-06-07",
+              "speaker": "神田秀樹",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X02120050607/5"
+            },
+            {
+              "date": "2005-04-20",
+              "speaker": "上村達男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01420050420/4"
+            },
+            {
+              "date": "2005-05-13",
+              "speaker": "岩國哲人",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01720050513/141"
+            }
+          ]
+        },
+        {
+          "word": "会社",
+          "rank": 15,
+          "count": 13995,
+          "lift": 2.066309,
+          "source_candidates": [
+            {
+              "date": "2005-05-18",
+              "speaker": "富岡由紀夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X02220050518/16"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "太田洋",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X02120050607/9"
+            },
+            {
+              "date": "2005-06-28",
+              "speaker": "千葉景子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X02620050628/47"
+            }
+          ]
+        },
+        {
+          "word": "株主",
+          "rank": 30,
+          "count": 2508,
+          "lift": 4.809371,
+          "source_candidates": [
+            {
+              "date": "2005-04-20",
+              "speaker": "浜辺陽一郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01420050420/8"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "益田哲生",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X02120050607/7"
+            },
+            {
+              "date": "2005-05-18",
+              "speaker": "富岡由紀夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X02220050518/16"
+            }
+          ]
+        },
+        {
+          "word": "株式会社",
+          "rank": 44,
+          "count": 3127,
+          "lift": 3.043669,
+          "source_candidates": [
+            {
+              "date": "2005-07-13",
+              "speaker": "竹中平蔵",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X03120050713/2"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X02720050526/6"
+            },
+            {
+              "date": "2005-05-26",
+              "speaker": "竹中平蔵",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/116205259X00220050526/2"
+            }
+          ]
+        },
+        {
+          "word": "株式",
+          "rank": 70,
+          "count": 2489,
+          "lift": 2.993283,
+          "source_candidates": [
+            {
+              "date": "2005-05-13",
+              "speaker": "平岡秀夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01720050513/216"
+            },
+            {
+              "date": "2005-03-22",
+              "speaker": "吉川満",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/116215261X01420050322/4"
+            },
+            {
+              "date": "2005-10-18",
+              "speaker": "富田茂之",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/116304601X00420051018/107"
+            }
+          ]
+        },
+        {
+          "word": "経営",
+          "rank": 85,
+          "count": 9404,
+          "lift": 1.567325,
+          "source_candidates": [
+            {
+              "date": "2005-04-27",
+              "speaker": "岩永浩美",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X01920050427/25"
+            },
+            {
+              "date": "2005-03-15",
+              "speaker": "清家孝",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116204080X00520050315/7"
+            },
+            {
+              "date": "2005-05-17",
+              "speaker": "生源寺眞一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/116215007X01520050517/7"
+            }
+          ]
+        },
+        {
+          "word": "有限会社",
+          "rank": 88,
+          "count": 685,
+          "lift": 10.881097,
+          "source_candidates": [
+            {
+              "date": "2005-05-13",
+              "speaker": "佐々木秀典",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01720050513/4"
+            },
+            {
+              "date": "2005-06-07",
+              "speaker": "成宮治",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X02120050607/64"
+            },
+            {
+              "date": "2005-04-20",
+              "speaker": "谷口隆義",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/116205225X00120050420/45"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "法務省・新会社法の主な変更点",
+          "url": "https://www.moj.go.jp/content/000058411.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「会社法」の代表発言候補（2005-06-07 神田秀樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215206X02120050607/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「会社」の代表発言候補（2005-05-18 富岡由紀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215254X02220050518/16",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "石綿被害と、受刑者の処遇を変える法律",
+      "body": "建材などに広く使われてきたアスベスト（石綿）は、曝露してから長い時間が経って健康被害が生じることがある。6月、クボタの旧神崎工場の従業員や周辺住民の被害が社会問題化した。労働者だけでなく周辺で暮らしてきた人の救済が課題となり、翌年の石綿健康被害救済法につながった。\n\n司法分野では、名古屋刑務所の事案を受けた改革が進み、5月に刑事施設及び受刑者の処遇等に関する法律が成立した。受刑者の権利義務と職員の権限、社会復帰のための処遇を明確にした。人身取引の被害防止に向けた刑法改正も行われた。これまで見過ごされていた被害や権利に、制度として応えることが求められた。",
+      "ranked_words": [
+        {
+          "word": "人身",
+          "rank": 14,
+          "count": 1892,
+          "lift": 18.956854,
+          "source_candidates": [
+            {
+              "date": "2005-04-08",
+              "speaker": "林久美子",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116215254X01520050408/5"
+            },
+            {
+              "date": "2005-04-19",
+              "speaker": "武藤かおり",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X01320050419/8"
+            },
+            {
+              "date": "2005-04-14",
+              "speaker": "千葉景子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X01220050414/83"
+            }
+          ]
+        },
+        {
+          "word": "アスベスト",
+          "rank": 18,
+          "count": 2100,
+          "lift": 10.625864,
+          "source_candidates": [
+            {
+              "date": "2005-10-19",
+              "speaker": "五島正規",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/116304260X00420051019/71"
+            },
+            {
+              "date": "2005-07-20",
+              "speaker": "五島正規",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/116204260X03520050720/48"
+            },
+            {
+              "date": "2005-08-03",
+              "speaker": "岸本卓巳",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/116214260X03420050803/9"
+            }
+          ]
+        },
+        {
+          "word": "受刑者",
+          "rank": 22,
+          "count": 1798,
+          "lift": 11.715191,
+          "source_candidates": [
+            {
+              "date": "2005-05-10",
+              "speaker": "山本譲司",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/116215206X01720050510/60"
+            },
+            {
+              "date": "2005-03-29",
+              "speaker": "辻惠",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116205254X01520050329/37"
+            },
+            {
+              "date": "2005-04-05",
+              "speaker": "林道義",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/116205206X01020050405/7"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・アスベスト被害と救済の動向",
+          "url": "https://www.env.go.jp/council/content/i_04/900421809.pdf#page=8",
+          "kind": "background"
+        },
+        {
+          "label": "法務省・監獄法改正の経緯",
+          "url": "https://www.moj.go.jp/content/000058412.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "参議院法務委員会（2005年4月14日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=116215206X01220050414",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「人身」の代表発言候補（2005-04-08 林久美子）",
+          "url": "https://kokkai.ndl.go.jp/txt/116215254X01520050408/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「アスベスト」の代表発言候補（2005-10-19 五島正規）",
+          "url": "https://kokkai.ndl.go.jp/txt/116304260X00420051019/71",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "京都議定書と日中関係",
+      "body": "2月に京都議定書が発効し、温室効果ガスの排出削減が国際的な約束として具体化した。一方、中国との間では歴史認識をめぐる問題が続き、4月の日中外相会談で歴史共同研究の実施が提案された。経済交流の拡大と歴史認識の対立が並行する中、外交では対話を続ける枠組みづくりが必要とされた。",
+      "ranked_words": [
+        {
+          "word": "中国",
+          "rank": 10,
+          "count": 8859,
+          "lift": 2.816035,
+          "source_candidates": [
+            {
+              "date": "2005-10-26",
+              "speaker": "朱建栄",
+              "count": 89,
+              "url": "https://kokkai.ndl.go.jp/txt/116314308X00120051026/7"
+            },
+            {
+              "date": "2005-02-09",
+              "speaker": "孔健",
+              "count": 87,
+              "url": "https://kokkai.ndl.go.jp/txt/116214308X00120050209/7"
+            },
+            {
+              "date": "2005-02-16",
+              "speaker": "高原明生",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/116214308X00220050216/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・京都議定書の発効",
+          "url": "https://www.env.go.jp/council/content/i_05/900425198.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・日中歴史共同研究",
+          "url": "https://www.mofa.go.jp/mofaj/area/china/rekishi_kk.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「中国」の代表発言候補（2005-10-26 朱建栄）",
+          "url": "https://kokkai.ndl.go.jp/txt/116314308X00120051026/7",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "竹中",
+      "rank": 11,
+      "count": 2525,
+      "lift": 12.378424,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人身取り引き",
+      "rank": 20,
+      "count": 1434,
+      "lift": 23.158256,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定率",
+      "rank": 25,
+      "count": 1679,
+      "lift": 11.571151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 26,
+      "count": 5639,
+      "lift": 2.761878,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "民主党",
+      "rank": 27,
+      "count": 5339,
+      "lift": 2.802092,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "犯罪",
+      "rank": 28,
+      "count": 5422,
+      "lift": 2.630873,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "イラク",
+      "rank": 31,
+      "count": 3530,
+      "lift": 3.443132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再生",
+      "rank": 34,
+      "count": 4342,
+      "lift": 2.69335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "利用者",
+      "rank": 36,
+      "count": 3064,
+      "lift": 3.342445,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険会社",
+      "rank": 38,
+      "count": 1527,
+      "lift": 7.028753,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "代理店",
+      "rank": 39,
+      "count": 1323,
+      "lift": 8.660963,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "尾辻",
+      "rank": 41,
+      "count": 981,
+      "lift": 13.910588,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ホーム",
+      "rank": 45,
+      "count": 1558,
+      "lift": 5.88808,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "議定書",
+      "rank": 46,
+      "count": 1840,
+      "lift": 4.786348,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 49,
+      "count": 3636,
+      "lift": 2.640619,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ミサイル",
+      "rank": 51,
+      "count": 2523,
+      "lift": 3.401805,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会保険庁",
+      "rank": 52,
+      "count": 1397,
+      "lift": 6.288873,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "刑務所",
+      "rank": 54,
+      "count": 1746,
+      "lift": 4.745934,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ネットワーク",
+      "rank": 56,
+      "count": 2548,
+      "lift": 3.205488,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "談合",
+      "rank": 57,
+      "count": 1376,
+      "lift": 5.863257,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "被害者",
+      "rank": 58,
+      "count": 3705,
+      "lift": 2.475024,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "システム",
+      "rank": 60,
+      "count": 5226,
+      "lift": 2.066766,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "石綿",
+      "rank": 63,
+      "count": 1100,
+      "lift": 7.463141,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "LLP",
+      "rank": 65,
+      "count": 618,
+      "lift": 24.137031,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "テロ",
+      "rank": 66,
+      "count": 2754,
+      "lift": 2.854458,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国民投票",
+      "rank": 68,
+      "count": 1477,
+      "lift": 4.809484,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "流れ",
+      "rank": 69,
+      "count": 2821,
+      "lift": 2.76787,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定率減税",
+      "rank": 71,
+      "count": 1132,
+      "lift": 6.532978,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "東アジア",
+      "rank": 72,
+      "count": 1168,
+      "lift": 6.123425,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子供達",
+      "rank": 73,
+      "count": 3275,
+      "lift": 2.470549,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地域再生",
+      "rank": 74,
+      "count": 1225,
+      "lift": 5.682462,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地震",
+      "rank": 75,
+      "count": 3546,
+      "lift": 2.356304,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "偽造",
+      "rank": 76,
+      "count": 957,
+      "lift": 8.025764,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税源",
+      "rank": 77,
+      "count": 1248,
+      "lift": 5.3103,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "在宅",
+      "rank": 78,
+      "count": 1464,
+      "lift": 4.425175,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "移譲",
+      "rank": 79,
+      "count": 1513,
+      "lift": 4.152116,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リスク",
+      "rank": 80,
+      "count": 3012,
+      "lift": 2.473977,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "敵対的",
+      "rank": 81,
+      "count": 582,
+      "lift": 19.038084,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地域貢献",
+      "rank": 82,
+      "count": 581,
+      "lift": 18.968424,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "業務",
+      "rank": 83,
+      "count": 7471,
+      "lift": 1.692745,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生田",
+      "rank": 86,
+      "count": 620,
+      "lift": 13.95095,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年金",
+      "rank": 87,
+      "count": 5838,
+      "lift": 1.789439,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "京都",
+      "rank": 89,
+      "count": 1818,
+      "lift": 3.250493,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保険料",
+      "rank": 90,
+      "count": 3001,
+      "lift": 2.28918,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防衛策",
+      "rank": 91,
+      "count": 502,
+      "lift": 18.794489,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "食育",
+      "rank": 92,
+      "count": 1004,
+      "lift": 5.445429,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融サービス",
+      "rank": 93,
+      "count": 685,
+      "lift": 9.486303,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会社法案",
+      "rank": 94,
+      "count": 603,
+      "lift": 12.074139,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "グループホーム",
+      "rank": 95,
+      "count": 781,
+      "lift": 7.602769,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行刑",
+      "rank": 96,
+      "count": 765,
+      "lift": 7.84473,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "郵便保険会社",
+      "rank": 97,
+      "count": 590,
+      "lift": 12.566848,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税源移譲",
+      "rank": 98,
+      "count": 1046,
+      "lift": 5.103464,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "拉致",
+      "rank": 99,
+      "count": 2198,
+      "lift": 2.657737,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アジア",
+      "rank": 100,
+      "count": 4254,
+      "lift": 1.918074,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 46,
+    "remaining": 54
+  }
+}

@@ -1,0 +1,1898 @@
+{
+  "year": 1986,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "円高不況と国鉄分割民営化、介護の新たな制度",
+  "summary": "円高・国鉄・老人・フィリピン・内需が上位。輸出依存から内需へ、国鉄の改革、老人保健、アジア外交と民間資金による開発が進んだ。",
+  "period": {
+    "from": "1986-01-01",
+    "until": "1986-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "プラザ合意の翌年、円高に揺れる企業",
+      "body": "前年9月のプラザ合意の後、為替相場は急激な円高に向かった。ドルで代金を受け取る輸出企業の円換算売上が減り、輸出に依存する地域の工場や中小企業は経営に苦しんだ。この年は円高が特徴語1位、内需が5位、内需拡大が9位に入る。日本経済には輸出だけに頼らず国内で需要を生むことが求められた。\n\n4月に前川春雄を座長とする研究会が報告書を提出した。対外不均衡の改善に向け、内需中心の経済構造への転換を提言した。5月の東京サミットを控え、日本の貿易黒字が外交にも影響していた。円高で原材料や輸入品が安くなっても、その差益が消費者に還元されるかは別の問題だった。輸出企業の支援と物価・暮らしへの利益の還元をどう組み合わせるかが問われた。",
+      "ranked_words": [
+        {
+          "word": "円高",
+          "rank": 1,
+          "count": 8950,
+          "lift": 13.891808,
+          "source_candidates": [
+            {
+              "date": "1986-10-31",
+              "speaker": "福間知之",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00819861031/4"
+            },
+            {
+              "date": "1986-05-14",
+              "speaker": "田中直毅",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110403968X01319860514/2"
+            },
+            {
+              "date": "1986-02-14",
+              "speaker": "松永嘉夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110405262X00119860214/79"
+            }
+          ]
+        },
+        {
+          "word": "内需",
+          "rank": 5,
+          "count": 4242,
+          "lift": 12.318731,
+          "source_candidates": [
+            {
+              "date": "1986-02-15",
+              "speaker": "岸本重陳",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110405262X00219860215/72"
+            },
+            {
+              "date": "1986-02-12",
+              "speaker": "大木正吾",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110413948X00119860212/53"
+            },
+            {
+              "date": "1986-10-21",
+              "speaker": "二見伸明",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110704461X00219861021/103"
+            }
+          ]
+        },
+        {
+          "word": "内需拡大",
+          "rank": 9,
+          "count": 2223,
+          "lift": 8.425596,
+          "source_candidates": [
+            {
+              "date": "1986-02-15",
+              "speaker": "岸本重陳",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110405262X00219860215/72"
+            },
+            {
+              "date": "1986-04-08",
+              "speaker": "浜西鉄雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110405063X00519860408/62"
+            },
+            {
+              "date": "1986-10-21",
+              "speaker": "二見伸明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110704461X00219861021/103"
+            }
+          ]
+        },
+        {
+          "word": "研究",
+          "rank": 12,
+          "count": 13311,
+          "lift": 1.81714,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "服部学",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/110413928X00719860509/35"
+            },
+            {
+              "date": "1986-11-06",
+              "speaker": "今堀和友",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/110703911X00319861106/2"
+            },
+            {
+              "date": "1986-03-06",
+              "speaker": "矢橋有彦",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/110403911X00219860306/6"
+            }
+          ]
+        },
+        {
+          "word": "差益",
+          "rank": 14,
+          "count": 1838,
+          "lift": 8.396992,
+          "source_candidates": [
+            {
+              "date": "1986-05-14",
+              "speaker": "工藤晃",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110404461X01719860514/236"
+            },
+            {
+              "date": "1986-11-05",
+              "speaker": "正森成二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110705261X00419861105/87"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "緒方克陽",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110704461X00319861029/46"
+            }
+          ]
+        },
+        {
+          "word": "還元",
+          "rank": 25,
+          "count": 2051,
+          "lift": 4.288958,
+          "source_candidates": [
+            {
+              "date": "1986-03-07",
+              "speaker": "佐藤誼",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110405274X00219860307/379"
+            },
+            {
+              "date": "1986-03-06",
+              "speaker": "藤田スミ",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110405063X00419860306/196"
+            },
+            {
+              "date": "1986-04-10",
+              "speaker": "武部文",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110405063X00619860410/83"
+            }
+          ]
+        },
+        {
+          "word": "黒字",
+          "rank": 30,
+          "count": 2183,
+          "lift": 3.834727,
+          "source_candidates": [
+            {
+              "date": "1986-05-14",
+              "speaker": "田中直毅",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110403968X01319860514/2"
+            },
+            {
+              "date": "1986-03-06",
+              "speaker": "赤羽隆夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110405063X00419860306/174"
+            },
+            {
+              "date": "1986-02-21",
+              "speaker": "平泉渉",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01419860221/197"
+            }
+          ]
+        },
+        {
+          "word": "サミット",
+          "rank": 33,
+          "count": 2309,
+          "lift": 3.590701,
+          "source_candidates": [
+            {
+              "date": "1986-02-22",
+              "speaker": "安倍晋太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01519860222/154"
+            },
+            {
+              "date": "1986-04-23",
+              "speaker": "野田哲",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110415254X01219860423/7"
+            },
+            {
+              "date": "1986-05-19",
+              "speaker": "安倍晋太郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110403818X00519860519/68"
+            }
+          ]
+        },
+        {
+          "word": "転換",
+          "rank": 57,
+          "count": 3253,
+          "lift": 2.290288,
+          "source_candidates": [
+            {
+              "date": "1986-03-07",
+              "speaker": "木下博生",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110405274X00219860307/98"
+            },
+            {
+              "date": "1986-02-12",
+              "speaker": "広海正光",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110404461X00219860212/95"
+            },
+            {
+              "date": "1986-04-08",
+              "speaker": "木下博生",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110404461X00919860408/21"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "経済企画庁・昭和61年年次経済報告",
+          "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je86/wp-je86-00106.html",
+          "kind": "background"
+        },
+        {
+          "label": "日本銀行金融研究所・1980年代における金融政策運営",
+          "url": "https://www.imes.boj.or.jp/research/papers/japanese/kk34-2-3.pdf#page=86",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「円高」の代表発言候補（1986-10-31 福間知之）",
+          "url": "https://kokkai.ndl.go.jp/txt/110715254X00819861031/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「内需」の代表発言候補（1986-02-15 岸本重陳）",
+          "url": "https://kokkai.ndl.go.jp/txt/110405262X00219860215/72",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "累積欠損13兆円、国鉄を七つの会社へ",
+      "body": "国鉄が2位、分割が7位、鉄道が11位となった。1949年に公共企業体として発足した国鉄は、全国の輸送を担ってきた。しかし自動車や航空機の発達で輸送需要が移り、赤字が積み重なった。1986年5月9日の衆議院本会議で三塚博運輸相は、1985年度末の累積欠損額が13兆9千億円に達する見込みだと説明した。\n\n11月28日に国鉄改革関連8法が成立し、1987年4月に六つの旅客会社と一つの貨物会社などへ事業を承継することが決まった。長期債務や資産の一部は国鉄清算事業団で処理することになり、職員の余剰人員と再就職も重大な問題だった。国鉄職員の仕事がどうなるか、赤字路線をどのように運営するか、誰が残った債務を負うか。民営化という言葉の背後に、国民生活を支えてきた組織を解体するための難しい調整があった。",
+      "ranked_words": [
+        {
+          "word": "国鉄",
+          "rank": 2,
+          "count": 14037,
+          "lift": 4.267745,
+          "source_candidates": [
+            {
+              "date": "1986-09-25",
+              "speaker": "遠藤和良",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/16"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "赤桐操",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00719861029/8"
+            },
+            {
+              "date": "1986-05-07",
+              "speaker": "小柳勇",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/110415254X01419860507/5"
+            }
+          ]
+        },
+        {
+          "word": "分割",
+          "rank": 7,
+          "count": 2985,
+          "lift": 6.704279,
+          "source_candidates": [
+            {
+              "date": "1986-10-16",
+              "speaker": "村尾質",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/110704972X00119861016/70"
+            },
+            {
+              "date": "1986-10-17",
+              "speaker": "高野邦彦",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110704972X00219861017/56"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "赤桐操",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00719861029/8"
+            }
+          ]
+        },
+        {
+          "word": "鉄道",
+          "rank": 11,
+          "count": 5079,
+          "lift": 2.961317,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/25"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "橋本龍太郎",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/5"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "橋本龍太郎",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00719861029/2"
+            }
+          ]
+        },
+        {
+          "word": "旅客",
+          "rank": 27,
+          "count": 1741,
+          "lift": 5.058666,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/25"
+            },
+            {
+              "date": "1986-05-21",
+              "speaker": "三塚博",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110403830X01619860521/2"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "橋本龍太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/5"
+            }
+          ]
+        },
+        {
+          "word": "余剰",
+          "rank": 29,
+          "count": 1360,
+          "lift": 6.756286,
+          "source_candidates": [
+            {
+              "date": "1986-11-14",
+              "speaker": "山口孝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110714972X00119861114/47"
+            },
+            {
+              "date": "1986-05-15",
+              "speaker": "小柳勇",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110413830X01219860515/103"
+            },
+            {
+              "date": "1986-05-20",
+              "speaker": "安恒良一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110413830X01319860520/513"
+            }
+          ]
+        },
+        {
+          "word": "民営",
+          "rank": 31,
+          "count": 1382,
+          "lift": 6.360626,
+          "source_candidates": [
+            {
+              "date": "1986-10-17",
+              "speaker": "高野邦彦",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110704972X00219861017/56"
+            },
+            {
+              "date": "1986-05-13",
+              "speaker": "山下八洲夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02819860513/16"
+            },
+            {
+              "date": "1986-02-20",
+              "speaker": "田並胤明",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404816X00219860220/43"
+            }
+          ]
+        },
+        {
+          "word": "長期債務",
+          "rank": 32,
+          "count": 1115,
+          "lift": 8.835113,
+          "source_candidates": [
+            {
+              "date": "1986-10-07",
+              "speaker": "嶋崎譲",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110704971X00319861007/134"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "村上弘",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/33"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "赤桐操",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00719861029/8"
+            }
+          ]
+        },
+        {
+          "word": "清算",
+          "rank": 34,
+          "count": 1506,
+          "lift": 5.516448,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/25"
+            },
+            {
+              "date": "1986-05-21",
+              "speaker": "三塚博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110403830X01619860521/2"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "橋本龍太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/5"
+            }
+          ]
+        },
+        {
+          "word": "国鉄改革",
+          "rank": 37,
+          "count": 1028,
+          "lift": 9.008727,
+          "source_candidates": [
+            {
+              "date": "1986-09-25",
+              "speaker": "関谷勝嗣",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/41"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "西中清",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/44"
+            },
+            {
+              "date": "1986-10-29",
+              "speaker": "鶴岡洋",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X00719861029/15"
+            }
+          ]
+        },
+        {
+          "word": "余剰人員",
+          "rank": 38,
+          "count": 1199,
+          "lift": 7.003491,
+          "source_candidates": [
+            {
+              "date": "1986-11-14",
+              "speaker": "山口孝",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110714972X00119861114/47"
+            },
+            {
+              "date": "1986-05-15",
+              "speaker": "小柳勇",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110413830X01219860515/103"
+            },
+            {
+              "date": "1986-05-20",
+              "speaker": "安恒良一",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110413830X01319860520/513"
+            }
+          ]
+        },
+        {
+          "word": "旅客会社",
+          "rank": 43,
+          "count": 775,
+          "lift": 12.737276,
+          "source_candidates": [
+            {
+              "date": "1986-11-21",
+              "speaker": "橋本龍太郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110714971X00619861121/57"
+            },
+            {
+              "date": "1986-02-19",
+              "speaker": "多賀谷真稔",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01219860219/167"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "西中清",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/44"
+            }
+          ]
+        },
+        {
+          "word": "会社",
+          "rank": 47,
+          "count": 10302,
+          "lift": 1.573186,
+          "source_candidates": [
+            {
+              "date": "1986-02-19",
+              "speaker": "多賀谷真稔",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01219860219/167"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "河村勝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/49"
+            },
+            {
+              "date": "1986-11-12",
+              "speaker": "江島淳",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110714971X00319861112/259"
+            }
+          ]
+        },
+        {
+          "word": "赤字",
+          "rank": 68,
+          "count": 4901,
+          "lift": 1.849016,
+          "source_candidates": [
+            {
+              "date": "1986-10-23",
+              "speaker": "堀昌雄",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/110704971X01019861023/84"
+            },
+            {
+              "date": "1986-02-15",
+              "speaker": "石弘光",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110405262X00219860215/70"
+            },
+            {
+              "date": "1986-03-07",
+              "speaker": "水野勝",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110404629X00819860307/153"
+            }
+          ]
+        },
+        {
+          "word": "清算事業団",
+          "rank": 70,
+          "count": 1325,
+          "lift": 3.975128,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/25"
+            },
+            {
+              "date": "1986-05-21",
+              "speaker": "三塚博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110403830X01619860521/2"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "橋本龍太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/5"
+            }
+          ]
+        },
+        {
+          "word": "債務",
+          "rank": 71,
+          "count": 2907,
+          "lift": 2.297794,
+          "source_candidates": [
+            {
+              "date": "1986-10-20",
+              "speaker": "佐藤太勝",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110704971X00719861020/310"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "河村勝",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/49"
+            },
+            {
+              "date": "1986-05-20",
+              "speaker": "棚橋泰",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110413830X01319860520/241"
+            }
+          ]
+        },
+        {
+          "word": "事業団",
+          "rank": 85,
+          "count": 3084,
+          "lift": 2.103716,
+          "source_candidates": [
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/25"
+            },
+            {
+              "date": "1986-05-21",
+              "speaker": "三塚博",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110403830X01619860521/2"
+            },
+            {
+              "date": "1986-09-25",
+              "speaker": "橋本龍太郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/5"
+            }
+          ]
+        },
+        {
+          "word": "国鉄職員",
+          "rank": 93,
+          "count": 538,
+          "lift": 9.576439,
+          "source_candidates": [
+            {
+              "date": "1986-04-01",
+              "speaker": "小林恒人",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X01619860401/26"
+            },
+            {
+              "date": "1986-05-06",
+              "speaker": "左近正男",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02519860506/5"
+            },
+            {
+              "date": "1986-10-21",
+              "speaker": "東中光雄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110704971X00819861021/381"
+            }
+          ]
+        },
+        {
+          "word": "貨物会社",
+          "rank": 96,
+          "count": 554,
+          "lift": 8.501434,
+          "source_candidates": [
+            {
+              "date": "1986-10-09",
+              "speaker": "石田幸四郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110704971X00519861009/114"
+            },
+            {
+              "date": "1986-11-12",
+              "speaker": "江島淳",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110714971X00319861112/259"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "三塚博",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X02719860509/51"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・三塚博運輸相（5月9日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/110405254X02719860509/25",
+          "kind": "related_record"
+        },
+        {
+          "label": "国土交通省・昭和61年度運輸白書（国鉄改革関連法）",
+          "url": "https://www.mlit.go.jp/hakusyo/transport/shouwa61/ind000202/001.html",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・昭和62年度運輸白書（国鉄改革の経緯）",
+          "url": "https://www.mlit.go.jp/hakusyo/transport/shouwa62/ind000202/001.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「国鉄」の代表発言候補（1986-09-25 遠藤和良）",
+          "url": "https://kokkai.ndl.go.jp/txt/110705254X00519860925/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「分割」の代表発言候補（1986-10-16 村尾質）",
+          "url": "https://kokkai.ndl.go.jp/txt/110704972X00119861016/70",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "病院と自宅の間に介護を担う施設を",
+      "body": "老人が3位、保健が16位、老人保健が17位。1983年に老人保健制度が始まってからも、高齢者の医療費と、病気の治療が終わっても自宅に帰ることが困難な人への対応は課題として残った。高齢者が長期間入院すれば、病院は介護や生活の支援まで担うことになった。\n\n1986年の老人保健法改正で、家庭復帰を目指すリハビリテーションなどを提供する老人保健施設が制度化された。同時に老人医療費の保険者間の分担や患者の一部負担も見直された。病院での治療と、自宅での生活をつなぐ場をつくる発想は、その後の介護保険制度へつながっていく。費用だけでなく、年を取った人がどこでどのように生活するかという問題が国会で扱われた。",
+      "ranked_words": [
+        {
+          "word": "老人",
+          "rank": 3,
+          "count": 6205,
+          "lift": 9.210703,
+          "source_candidates": [
+            {
+              "date": "1986-11-06",
+              "speaker": "今堀和友",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/110703911X00319861106/2"
+            },
+            {
+              "date": "1986-12-15",
+              "speaker": "見坊和雄",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/7"
+            },
+            {
+              "date": "1986-10-30",
+              "speaker": "中田成慶",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/110704410X00619861030/356"
+            }
+          ]
+        },
+        {
+          "word": "保健",
+          "rank": 16,
+          "count": 2915,
+          "lift": 4.221284,
+          "source_candidates": [
+            {
+              "date": "1986-12-15",
+              "speaker": "前川哲夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/11"
+            },
+            {
+              "date": "1986-05-08",
+              "speaker": "吉田清彦",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110404410X01619860508/10"
+            },
+            {
+              "date": "1986-10-17",
+              "speaker": "沼川洋一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00619861017/27"
+            }
+          ]
+        },
+        {
+          "word": "老人保健",
+          "rank": 17,
+          "count": 1915,
+          "lift": 6.784166,
+          "source_candidates": [
+            {
+              "date": "1986-12-15",
+              "speaker": "前川哲夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/11"
+            },
+            {
+              "date": "1986-05-08",
+              "speaker": "吉田清彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110404410X01619860508/10"
+            },
+            {
+              "date": "1986-10-17",
+              "speaker": "浦井洋",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00619861017/38"
+            }
+          ]
+        },
+        {
+          "word": "老人保健施設",
+          "rank": 46,
+          "count": 892,
+          "lift": 9.014454,
+          "source_candidates": [
+            {
+              "date": "1986-05-15",
+              "speaker": "黒木武弘",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110404410X01819860515/59"
+            },
+            {
+              "date": "1986-10-23",
+              "speaker": "黒木武弘",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110704410X00419861023/140"
+            },
+            {
+              "date": "1986-12-15",
+              "speaker": "吉田清彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/13"
+            }
+          ]
+        },
+        {
+          "word": "老人保健法",
+          "rank": 62,
+          "count": 951,
+          "lift": 6.220513,
+          "source_candidates": [
+            {
+              "date": "1986-12-15",
+              "speaker": "前川哲夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/11"
+            },
+            {
+              "date": "1986-10-17",
+              "speaker": "浦井洋",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110705254X00619861017/38"
+            },
+            {
+              "date": "1986-10-30",
+              "speaker": "中田成慶",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110704410X00619861030/356"
+            }
+          ]
+        },
+        {
+          "word": "老人医療費",
+          "rank": 63,
+          "count": 765,
+          "lift": 8.600605,
+          "source_candidates": [
+            {
+              "date": "1986-11-26",
+              "speaker": "斎藤十朗",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X01019861126/10"
+            },
+            {
+              "date": "1986-04-11",
+              "speaker": "今井勇",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X01919860411/30"
+            },
+            {
+              "date": "1986-04-17",
+              "speaker": "今井勇",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404410X01319860417/260"
+            }
+          ]
+        },
+        {
+          "word": "医療費",
+          "rank": 99,
+          "count": 2013,
+          "lift": 2.389641,
+          "source_candidates": [
+            {
+              "date": "1986-12-19",
+              "speaker": "佐藤昭夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110715254X01319861219/22"
+            },
+            {
+              "date": "1986-10-09",
+              "speaker": "河野正",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110704410X00219861009/41"
+            },
+            {
+              "date": "1986-10-23",
+              "speaker": "黒木武弘",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110704410X00419861023/12"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立社会保障・人口問題研究所・医療保険制度史（1986年改正）",
+          "url": "https://www.ipss.go.jp/publication/j/shiryou/no.13/data/kaidai/03.html",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・老人保健法等改正の施行通知",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta3956&dataType=1&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「老人」の代表発言候補（1986-11-06 今堀和友）",
+          "url": "https://kokkai.ndl.go.jp/txt/110703911X00319861106/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「保健」の代表発言候補（1986-12-15 前川哲夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/110714410X00719861215/11",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "フィリピンの政変と日本の援助",
+      "body": "フィリピンが4位、マルコスが8位に入った。長期政権を担ったマルコス大統領の統治に対し、国内で民主化を求める動きが広がり、1986年2月にコラソン・アキノ政権が成立した。日本にとってフィリピンはアジアにおける重要な貿易・経済協力相手国であり、政権交代は外交上の大きな出来事だった。\n\n国会では新しいフィリピン政府との関係や、経済再建のための援助、円借款、従来の協力事業に関する問題が論じられた。政権が交代した国に対して、経済協力をどのような基準で続けるか。日本の対外援助政策が問われる局面でもあった。",
+      "ranked_words": [
+        {
+          "word": "フィリピン",
+          "rank": 4,
+          "count": 4357,
+          "lift": 12.138941,
+          "source_candidates": [
+            {
+              "date": "1986-02-24",
+              "speaker": "安倍晋太郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01619860224/157"
+            },
+            {
+              "date": "1986-02-26",
+              "speaker": "安倍晋太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01819860226/5"
+            },
+            {
+              "date": "1986-02-26",
+              "speaker": "小林進",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110403968X00419860226/26"
+            }
+          ]
+        },
+        {
+          "word": "マルコス",
+          "rank": 8,
+          "count": 1478,
+          "lift": 25.961802,
+          "source_candidates": [
+            {
+              "date": "1986-04-01",
+              "speaker": "上田耕一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110415261X01919860401/430"
+            },
+            {
+              "date": "1986-03-27",
+              "speaker": "田英夫",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110414816X00519860327/247"
+            },
+            {
+              "date": "1986-04-23",
+              "speaker": "久保亘",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110413945X00219860423/16"
+            }
+          ]
+        },
+        {
+          "word": "援助",
+          "rank": 39,
+          "count": 5085,
+          "lift": 2.087982,
+          "source_candidates": [
+            {
+              "date": "1986-11-21",
+              "speaker": "松井謙",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/110713939X00319861121/4"
+            },
+            {
+              "date": "1986-04-09",
+              "speaker": "安倍晋太郎",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/110403968X00719860409/3"
+            },
+            {
+              "date": "1986-02-14",
+              "speaker": "和田教美",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/110413947X00119860214/4"
+            }
+          ]
+        },
+        {
+          "word": "フィリピン政府",
+          "rank": 45,
+          "count": 622,
+          "lift": 19.444924,
+          "source_candidates": [
+            {
+              "date": "1986-04-24",
+              "speaker": "安倍晋太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110414609X00219860424/324"
+            },
+            {
+              "date": "1986-05-13",
+              "speaker": "安倍晋太郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404609X00319860513/268"
+            },
+            {
+              "date": "1986-03-27",
+              "speaker": "井上一成",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/110404889X00619860327/29"
+            }
+          ]
+        },
+        {
+          "word": "円借款",
+          "rank": 54,
+          "count": 759,
+          "lift": 9.692999,
+          "source_candidates": [
+            {
+              "date": "1986-10-08",
+              "speaker": "菅野剛",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110713939X00119861008/19"
+            },
+            {
+              "date": "1986-05-09",
+              "speaker": "藤田公郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110403968X01219860509/90"
+            },
+            {
+              "date": "1986-05-13",
+              "speaker": "小和田恒",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404609X00319860513/27"
+            }
+          ]
+        },
+        {
+          "word": "借款",
+          "rank": 59,
+          "count": 1081,
+          "lift": 5.491078,
+          "source_candidates": [
+            {
+              "date": "1986-03-20",
+              "speaker": "市川正一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/110414461X00319860320/163"
+            },
+            {
+              "date": "1986-05-13",
+              "speaker": "藤田公郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110404609X00319860513/182"
+            },
+            {
+              "date": "1986-05-16",
+              "speaker": "上田耕一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110414609X00319860516/240"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・旧フィリピン国別援助計画（政権交代の背景）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/seisaku/enjyo/phil_chu.html",
+          "kind": "background"
+        },
+        {
+          "label": "安倍晋太郎外相談話（2月26日、世界と日本）",
+          "url": "https://worldjpn.net/documents/texts/JPSEA/19860226.S1J.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「フィリピン」の代表発言候補（1986-02-24 安倍晋太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/110405261X01619860224/157",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「マルコス」の代表発言候補（1986-04-01 上田耕一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/110415261X01919860401/430",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "民間資金で東京湾を横断する",
+      "body": "東京湾が10位、横断道路が13位、民活が20位。東京湾を挟んだ川崎と木更津を道路で結ぶ計画は、湾岸の移動時間を短縮する大規模な公共事業だった。しかし財政事情が厳しい中で、建設に必要な資金を政府だけで負担するのではなく、民間活力を活用する政策が進められた。\n\n4月23日の参議院連合審査会で政府委員の角谷正彦は、10年間で1兆1500億円を見込んだ施設を民間会社に建設させるという計画を説明した。東京湾横断道路の建設に関する特別措置法が5月に公布された。資金を集める方法や政府保証などが問題となったこのプロジェクトは、後の東京湾アクアラインへとつながった。",
+      "ranked_words": [
+        {
+          "word": "東京湾",
+          "rank": 10,
+          "count": 1710,
+          "lift": 11.678717,
+          "source_candidates": [
+            {
+              "date": "1986-02-25",
+              "speaker": "上野建一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X00919860225/14"
+            },
+            {
+              "date": "1986-04-24",
+              "speaker": "田尻宗昭",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/110414149X01119860424/9"
+            },
+            {
+              "date": "1986-03-27",
+              "speaker": "竹田四郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110414629X00619860327/275"
+            }
+          ]
+        },
+        {
+          "word": "横断道路",
+          "rank": 13,
+          "count": 1155,
+          "lift": 24.479717,
+          "source_candidates": [
+            {
+              "date": "1986-04-24",
+              "speaker": "上田耕一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110414149X01119860424/63"
+            },
+            {
+              "date": "1986-02-25",
+              "speaker": "江藤隆美",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X00919860225/12"
+            },
+            {
+              "date": "1986-04-14",
+              "speaker": "中島武敏",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404149X01119860414/7"
+            }
+          ]
+        },
+        {
+          "word": "民活",
+          "rank": 20,
+          "count": 1518,
+          "lift": 8.386785,
+          "source_candidates": [
+            {
+              "date": "1986-04-11",
+              "speaker": "山花貞夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110404149X01019860411/6"
+            },
+            {
+              "date": "1986-02-25",
+              "speaker": "岡田利春",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01719860225/148"
+            },
+            {
+              "date": "1986-04-23",
+              "speaker": "江藤隆美",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/110414153X00119860423/23"
+            }
+          ]
+        },
+        {
+          "word": "財政",
+          "rank": 23,
+          "count": 16134,
+          "lift": 1.522883,
+          "source_candidates": [
+            {
+              "date": "1986-05-14",
+              "speaker": "水野正一",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/110414629X01219860514/5"
+            },
+            {
+              "date": "1986-02-15",
+              "speaker": "石弘光",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/110405262X00219860215/70"
+            },
+            {
+              "date": "1986-02-26",
+              "speaker": "香西泰",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/110415261X00519860226/37"
+            }
+          ]
+        },
+        {
+          "word": "横断",
+          "rank": 24,
+          "count": 1550,
+          "lift": 6.021997,
+          "source_candidates": [
+            {
+              "date": "1986-02-25",
+              "speaker": "上野建一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X00919860225/14"
+            },
+            {
+              "date": "1986-04-24",
+              "speaker": "上田耕一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110414149X01119860424/63"
+            },
+            {
+              "date": "1986-04-10",
+              "speaker": "岩井聰",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110404149X00919860410/2"
+            }
+          ]
+        },
+        {
+          "word": "東京湾横断道路",
+          "rank": 40,
+          "count": 756,
+          "lift": 15.21144,
+          "source_candidates": [
+            {
+              "date": "1986-04-24",
+              "speaker": "上田耕一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/110414149X01119860424/63"
+            },
+            {
+              "date": "1986-02-25",
+              "speaker": "江藤隆美",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X00919860225/12"
+            },
+            {
+              "date": "1986-03-28",
+              "speaker": "江藤隆美",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110404149X00619860328/268"
+            }
+          ]
+        },
+        {
+          "word": "プロジェクト",
+          "rank": 44,
+          "count": 2452,
+          "lift": 2.977607,
+          "source_candidates": [
+            {
+              "date": "1986-02-18",
+              "speaker": "神崎武法",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110405261X01119860218/140"
+            },
+            {
+              "date": "1986-04-09",
+              "speaker": "福川伸次",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/110404461X01019860409/151"
+            },
+            {
+              "date": "1986-04-03",
+              "speaker": "伏見康治",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/110413928X00319860403/52"
+            }
+          ]
+        },
+        {
+          "word": "財政事情",
+          "rank": 53,
+          "count": 1290,
+          "lift": 4.640914,
+          "source_candidates": [
+            {
+              "date": "1986-01-27",
+              "speaker": "竹下登",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110405254X00219860127/15"
+            },
+            {
+              "date": "1986-01-27",
+              "speaker": "竹下登",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110415254X00219860127/7"
+            },
+            {
+              "date": "1986-03-20",
+              "speaker": "保田博",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/110414629X00419860320/18"
+            }
+          ]
+        },
+        {
+          "word": "民間",
+          "rank": 58,
+          "count": 9253,
+          "lift": 1.568517,
+          "source_candidates": [
+            {
+              "date": "1986-05-14",
+              "speaker": "関谷俊作",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/110405007X01719860514/49"
+            },
+            {
+              "date": "1986-04-09",
+              "speaker": "山崎平八郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110405007X01019860409/224"
+            },
+            {
+              "date": "1986-05-08",
+              "speaker": "羽田孜",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/110415007X00819860508/6"
+            }
+          ]
+        },
+        {
+          "word": "民間活力",
+          "rank": 76,
+          "count": 851,
+          "lift": 6.192442,
+          "source_candidates": [
+            {
+              "date": "1986-02-26",
+              "speaker": "香西泰",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/110415261X00519860226/37"
+            },
+            {
+              "date": "1986-03-06",
+              "speaker": "赤羽隆夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110405063X00419860306/43"
+            },
+            {
+              "date": "1986-04-15",
+              "speaker": "水田稔",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/110404461X01119860415/8"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・東京湾横断道路の建設に関する特別措置法（5月7日）",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/houritsu/10419860507045.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・角谷正彦政府委員（4月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/110414153X00119860423/50",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「東京湾」の代表発言候補（1986-02-25 上野建一）",
+          "url": "https://kokkai.ndl.go.jp/txt/110405254X00919860225/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「横断道路」の代表発言候補（1986-04-24 上田耕一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/110414149X01119860424/63",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "外国弁護士と国際化",
+      "body": "経済取引の国際化が進むと、外国の法律に関する専門知識を国内で利用したいという需要も大きくなった。弁護士が18位、外国法が60位に入った1986年、日本では外国の資格を持つ弁護士が一定の範囲で外国法に関する業務を行う外国法事務弁護士の制度を定める法律が成立した。日本の司法制度との調和と、国際的な取引に必要な法律サービスへのアクセスをどう両立するかが議論された。",
+      "ranked_words": [
+        {
+          "word": "弁護士",
+          "rank": 18,
+          "count": 3503,
+          "lift": 3.404823,
+          "source_candidates": [
+            {
+              "date": "1986-05-13",
+              "speaker": "糠澤和夫",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/110415206X01019860513/7"
+            },
+            {
+              "date": "1986-04-18",
+              "speaker": "竹内桃太郎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/110405206X00819860418/2"
+            },
+            {
+              "date": "1986-04-11",
+              "speaker": "鈴木省吾",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/110405206X00519860411/2"
+            }
+          ]
+        },
+        {
+          "word": "外国法",
+          "rank": 60,
+          "count": 827,
+          "lift": 8.004332,
+          "source_candidates": [
+            {
+              "date": "1986-04-11",
+              "speaker": "鈴木省吾",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110405206X00519860411/2"
+            },
+            {
+              "date": "1986-04-24",
+              "speaker": "鈴木省吾",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110415206X00819860424/19"
+            },
+            {
+              "date": "1986-04-18",
+              "speaker": "但木敬一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/110405206X00819860418/113"
+            }
+          ]
+        },
+        {
+          "word": "国際化",
+          "rank": 79,
+          "count": 1254,
+          "lift": 3.801973,
+          "source_candidates": [
+            {
+              "date": "1986-11-26",
+              "speaker": "天谷直弘",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/110714330X00319861126/2"
+            },
+            {
+              "date": "1986-11-05",
+              "speaker": "永井道雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110714330X00219861105/37"
+            },
+            {
+              "date": "1986-12-10",
+              "speaker": "川名英子",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/110714330X00419861210/6"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・外国弁護士制度（5月13日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=110415206X01019860513&spkNum=0",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「弁護士」の代表発言候補（1986-05-13 糠澤和夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/110415206X01019860513/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「外国法」の代表発言候補（1986-04-11 鈴木省吾）",
+          "url": "https://kokkai.ndl.go.jp/txt/110405206X00519860411/2",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "中曽根",
+      "rank": 6,
+      "count": 3167,
+      "lift": 8.601142,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "SDI",
+      "rank": 15,
+      "count": 2953,
+      "lift": 4.424697,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "安全保障会議",
+      "rank": 19,
+      "count": 1180,
+      "lift": 14.114126,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "委任事務",
+      "rank": 21,
+      "count": 1050,
+      "lift": 14.178037,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税調",
+      "rank": 22,
+      "count": 1713,
+      "lift": 6.040482,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補助率",
+      "rank": 26,
+      "count": 1795,
+      "lift": 4.902339,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 28,
+      "count": 3851,
+      "lift": 2.593813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "摩擦",
+      "rank": 35,
+      "count": 1518,
+      "lift": 5.414542,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国保",
+      "rank": 36,
+      "count": 1563,
+      "lift": 5.145536,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "種子",
+      "rank": 41,
+      "count": 1027,
+      "lift": 8.20121,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "監理委員会",
+      "rank": 42,
+      "count": 1454,
+      "lift": 4.907692,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売却",
+      "rank": 48,
+      "count": 1811,
+      "lift": 3.579881,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "監理",
+      "rank": 49,
+      "count": 1608,
+      "lift": 3.91746,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補助金",
+      "rank": 50,
+      "count": 4536,
+      "lift": 2.015627,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "案分",
+      "rank": 51,
+      "count": 743,
+      "lift": 10.732062,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本国有鉄道",
+      "rank": 52,
+      "count": 1223,
+      "lift": 4.9429,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "カット",
+      "rank": 55,
+      "count": 1384,
+      "lift": 4.278434,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "撚糸",
+      "rank": 56,
+      "count": 605,
+      "lift": 15.018915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "案分率",
+      "rank": 61,
+      "count": 688,
+      "lift": 11.0282,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "米ソ",
+      "rank": 64,
+      "count": 1115,
+      "lift": 5.022399,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "年寄り",
+      "rank": 65,
+      "count": 1232,
+      "lift": 4.484057,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行革審",
+      "rank": 66,
+      "count": 1641,
+      "lift": 3.434432,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政再建",
+      "rank": 67,
+      "count": 1711,
+      "lift": 3.241126,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "引き下げ",
+      "rank": 69,
+      "count": 2080,
+      "lift": 2.790192,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事業転換",
+      "rank": 72,
+      "count": 737,
+      "lift": 7.869367,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "レート",
+      "rank": 73,
+      "count": 875,
+      "lift": 6.090527,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "技術",
+      "rank": 74,
+      "count": 7640,
+      "lift": 1.591422,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "緊急事態",
+      "rank": 75,
+      "count": 1095,
+      "lift": 4.622196,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "リビア",
+      "rank": 77,
+      "count": 521,
+      "lift": 14.515417,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "データベース",
+      "rank": 78,
+      "count": 1067,
+      "lift": 4.653388,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 80,
+      "count": 5624,
+      "lift": 1.702166,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "レーガン",
+      "rank": 81,
+      "count": 1191,
+      "lift": 3.951154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "間接税",
+      "rank": 82,
+      "count": 1292,
+      "lift": 3.658754,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用",
+      "rank": 83,
+      "count": 5722,
+      "lift": 1.684045,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新幹線",
+      "rank": 84,
+      "count": 1911,
+      "lift": 2.720271,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国防",
+      "rank": 86,
+      "count": 1776,
+      "lift": 2.79543,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "孤児",
+      "rank": 87,
+      "count": 638,
+      "lift": 8.046034,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄道事業",
+      "rank": 88,
+      "count": 524,
+      "lift": 11.040239,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "苛め",
+      "rank": 89,
+      "count": 1110,
+      "lift": 3.883084,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "豊田",
+      "rank": 90,
+      "count": 630,
+      "lift": 7.576939,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人工",
+      "rank": 91,
+      "count": 743,
+      "lift": 5.888743,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機関委任事務",
+      "rank": 92,
+      "count": 796,
+      "lift": 5.392005,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "産業構造",
+      "rank": 94,
+      "count": 1061,
+      "lift": 3.810691,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望退職",
+      "rank": 95,
+      "count": 490,
+      "lift": 10.574915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税制",
+      "rank": 97,
+      "count": 3946,
+      "lift": 1.808629,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再建",
+      "rank": 98,
+      "count": 3405,
+      "lift": 1.901945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "扶養",
+      "rank": 100,
+      "count": 696,
+      "lift": 5.782715,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 53,
+    "remaining": 47
+  }
+}

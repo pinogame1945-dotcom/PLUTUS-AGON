@@ -1,0 +1,1578 @@
+{
+  "year": 1958,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "勤務評定、警察と国民皆保険への道",
+  "summary": "岸・勤務評定・組合が上位。教育現場の対立、警職法改正案、最低賃金・皆保険、賠償外交と初期の公害規制を追う。",
+  "period": {
+    "from": "1958-01-01",
+    "until": "1958-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "勤務評定と道徳教育、教員を誰が評価するのか",
+      "body": "1956年の教育委員任命制への移行に続き、岸内閣の下で教員の勤務評定が全国的に問題となった。地方公務員としての教員の勤務実績を評価する仕組みを導入する動きに対し、教員組合側は、校長による評定が教育内容への介入や組合活動の抑制につながりかねないとして反対した。各地で勤評をめぐる闘争が展開され、文部省と地方教育委員会の方針、管理職の権限や職員団体との交渉の範囲が問われた。\n\n同時に1958年には小中学校に道徳の時間が設置された。戦後教育で道徳を教育活動全体の中で扱ってきたところから、一定の時間を設けて指導を行う方式に変えたのである。道徳教育の充実を望む意見と、国が特定の価値観を教育現場へ強く及ぼすことへの懸念が対立した。教師の働き方と授業内容の両面で、教育に対する行政の権限が争われた。",
+      "ranked_words": [
+        {
+          "word": "岸",
+          "rank": 1,
+          "count": 5277,
+          "lift": 18.030646
+        },
+        {
+          "word": "勤務評定",
+          "rank": 2,
+          "count": 2461,
+          "lift": 20.717345,
+          "source_candidates": [
+            {
+              "date": "1958-04-22",
+              "speaker": "川村継義",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102804720X03019580422/18"
+            },
+            {
+              "date": "1958-07-01",
+              "speaker": "川村継義",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102904720X00519580701/5"
+            },
+            {
+              "date": "1958-09-25",
+              "speaker": "櫻井奎夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102905077X00919580925/53"
+            }
+          ]
+        },
+        {
+          "word": "組合",
+          "rank": 3,
+          "count": 9455,
+          "lift": 2.572307,
+          "source_candidates": [
+            {
+              "date": "1958-02-18",
+              "speaker": "山本三郎",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/102814149X00519580218/7"
+            },
+            {
+              "date": "1958-03-25",
+              "speaker": "渡部伍良",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/102815007X02119580325/78"
+            },
+            {
+              "date": "1958-09-25",
+              "speaker": "小笠原二三男",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/102914629X00319580925/73"
+            }
+          ]
+        },
+        {
+          "word": "道徳",
+          "rank": 19,
+          "count": 1504,
+          "lift": 6.708222,
+          "source_candidates": [
+            {
+              "date": "1958-03-29",
+              "speaker": "梅根悟",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/102815077X01219580329/13"
+            },
+            {
+              "date": "1958-03-28",
+              "speaker": "松永忠二",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01719580328/7"
+            },
+            {
+              "date": "1958-04-15",
+              "speaker": "高田なほ子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102815077X01719580415/39"
+            }
+          ]
+        },
+        {
+          "word": "勤評",
+          "rank": 20,
+          "count": 1003,
+          "lift": 13.476437,
+          "source_candidates": [
+            {
+              "date": "1958-12-18",
+              "speaker": "辻原弘市",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/103105254X00519581218/53"
+            },
+            {
+              "date": "1958-12-19",
+              "speaker": "坂本昭",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X00419581219/18"
+            },
+            {
+              "date": "1958-10-28",
+              "speaker": "中野文門",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103015077X00619581028/4"
+            }
+          ]
+        },
+        {
+          "word": "道徳教育",
+          "rank": 28,
+          "count": 946,
+          "lift": 11.17421,
+          "source_candidates": [
+            {
+              "date": "1958-03-29",
+              "speaker": "村上俊亮",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/102815077X01219580329/15"
+            },
+            {
+              "date": "1958-03-14",
+              "speaker": "高田なほ子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102815261X01119580314/65"
+            },
+            {
+              "date": "1958-03-28",
+              "speaker": "松永忠二",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01719580328/7"
+            }
+          ]
+        },
+        {
+          "word": "校長",
+          "rank": 51,
+          "count": 1586,
+          "lift": 3.9021,
+          "source_candidates": [
+            {
+              "date": "1958-06-25",
+              "speaker": "湯山勇",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102915254X00719580625/10"
+            },
+            {
+              "date": "1958-07-04",
+              "speaker": "松永忠二",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102915254X01019580704/19"
+            },
+            {
+              "date": "1958-06-27",
+              "speaker": "西村力弥",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102905254X00819580627/7"
+            }
+          ]
+        },
+        {
+          "word": "管理職",
+          "rank": 57,
+          "count": 1131,
+          "lift": 5.333616
+        },
+        {
+          "word": "文部省",
+          "rank": 68,
+          "count": 5103,
+          "lift": 1.837109,
+          "source_candidates": [
+            {
+              "date": "1958-09-25",
+              "speaker": "辻原弘市",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102905077X00919580925/49"
+            },
+            {
+              "date": "1958-03-20",
+              "speaker": "市川房枝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102815270X00119580320/103"
+            },
+            {
+              "date": "1958-10-28",
+              "speaker": "高田なほ子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/103015077X00619581028/70"
+            }
+          ]
+        },
+        {
+          "word": "闘争",
+          "rank": 70,
+          "count": 1243,
+          "lift": 4.230279
+        },
+        {
+          "word": "評定",
+          "rank": 82,
+          "count": 582,
+          "lift": 10.784453,
+          "source_candidates": [
+            {
+              "date": "1958-04-22",
+              "speaker": "川村継義",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102804720X03019580422/18"
+            },
+            {
+              "date": "1958-09-25",
+              "speaker": "櫻井奎夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102905077X00919580925/56"
+            },
+            {
+              "date": "1958-07-01",
+              "speaker": "川村継義",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102904720X00519580701/5"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "近畿大学機関リポジトリ・昭和30年代の勤務評定制度",
+          "url": "https://kindai.repo.nii.ac.jp/record/11310/files/AA12126544-20100731-0019.pdf#page=9",
+          "kind": "background"
+        },
+        {
+          "label": "文部科学省・戦後の道徳教育の経緯",
+          "url": "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1318318.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「勤務評定」の代表発言候補（1958-04-22 川村継義）",
+          "url": "https://kokkai.ndl.go.jp/txt/102804720X03019580422/18",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「組合」の代表発言候補（1958-02-18 山本三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102814149X00519580218/7",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "岸": "岸",
+        "勤務評定": "勤務評定",
+        "組合": "組合",
+        "校長": "校長",
+        "評定": "評定",
+        "勤評": "勤評",
+        "闘争": "闘争",
+        "文部省": "文部省",
+        "管理職": "管理職",
+        "道徳": "道徳",
+        "道徳教育": "道徳教育"
+      }
+    },
+    {
+      "title": "警職法改正案をめぐる国会と社会の対立",
+      "body": "警察官による職務質問や立入りなどの職務の範囲を定めた警察官職務執行法、いわゆる警職法は、占領下の1948年に制定された法律だった。1958年秋、岸内閣は警察官の職務上の権限を拡充する改正案を提出した。政府は犯罪予防や秩序維持の観点から法律を見直す必要があるとしたが、野党や労働団体は、警察の権限拡大が政治活動や市民の自由を制約することを懸念して反対運動を行った。\n\n与党による会期延長に対して野党が登院を拒否するなど国会運営も混乱した。10月17日の衆議院本会議では改正案をめぐる批判が行われた。反対運動の広がりを受け、法案は成立しなかった。この対立構造は2年後の日米安保改定をめぐる政治的対立にもつながっていく。",
+      "ranked_words": [
+        {
+          "word": "警察官",
+          "rank": 8,
+          "count": 3432,
+          "lift": 3.949886,
+          "source_candidates": [
+            {
+              "date": "1958-10-17",
+              "speaker": "猪俣浩三",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/103005254X01019581017/4"
+            },
+            {
+              "date": "1958-11-03",
+              "speaker": "高見順",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/103004733X00119581103/62"
+            },
+            {
+              "date": "1958-10-24",
+              "speaker": "青木正",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/103004720X00719581024/148"
+            }
+          ]
+        },
+        {
+          "word": "運動",
+          "rank": 31,
+          "count": 4751,
+          "lift": 2.193601
+        },
+        {
+          "word": "警察",
+          "rank": 40,
+          "count": 7311,
+          "lift": 1.790232,
+          "source_candidates": [
+            {
+              "date": "1958-02-11",
+              "speaker": "坂井時忠",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102804720X00319580211/48"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "石井榮三",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102814720X00519580218/8"
+            },
+            {
+              "date": "1958-03-07",
+              "speaker": "川村継義",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102804720X01319580307/101"
+            }
+          ]
+        },
+        {
+          "word": "警職法",
+          "rank": 91,
+          "count": 714,
+          "lift": 6.95658,
+          "source_candidates": [
+            {
+              "date": "1958-11-03",
+              "speaker": "中河幹子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103004733X00119581103/58"
+            },
+            {
+              "date": "1958-10-17",
+              "speaker": "山村新治郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103005254X01019581017/17"
+            },
+            {
+              "date": "1958-10-20",
+              "speaker": "松澤兼人",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/103015254X00719581020/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立国会図書館・岸内閣と警職法",
+          "url": "https://www.ndl.go.jp/modern/cha6/description10.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「警察官」の代表発言候補（1958-10-17 猪俣浩三）",
+          "url": "https://kokkai.ndl.go.jp/txt/103005254X01019581017/4",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "警職法": "警職法",
+        "警察官": "警察官",
+        "警察": "警察",
+        "運動": "運動"
+      }
+    },
+    {
+      "title": "売春防止法の全面施行と補導制度",
+      "body": "1956年に公布された売春防止法は段階的に施行され、1958年4月に全面施行を迎えた。売春を助長する周旋・場所提供などの行為を取り締まるとともに、困窮や搾取の下にいる女性の保護更生をどのように保障するかが問題となった。\n\n2月18日の衆議院法務委員会では婦人補導院法案などが審議され、補導処分の目的、施設における処遇などが論点となった。補導により社会復帰を支えるという制度設計には、自由の制限と人権保障の問題も伴った。街の風俗を取り締まる政策と、女性が生活を立て直せるように支援する政策がどのような関係にあるべきかが問われたのである。",
+      "ranked_words": [
+        {
+          "word": "補導",
+          "rank": 5,
+          "count": 1988,
+          "lift": 11.82392,
+          "source_candidates": [
+            {
+              "date": "1958-02-18",
+              "speaker": "竹内壽平",
+              "count": 69,
+              "url": "https://kokkai.ndl.go.jp/txt/102805206X00519580218/86"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "竹内壽平",
+              "count": 68,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00719580218/80"
+            },
+            {
+              "date": "1958-06-07",
+              "speaker": "渡部善信",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00119580607/9"
+            }
+          ]
+        },
+        {
+          "word": "売春",
+          "rank": 13,
+          "count": 1786,
+          "lift": 7.120563,
+          "source_candidates": [
+            {
+              "date": "1958-02-25",
+              "speaker": "齋藤良治",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00919580225/9"
+            },
+            {
+              "date": "1958-06-07",
+              "speaker": "原文兵衛",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00119580607/5"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "唐澤俊樹",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102805206X00519580218/84"
+            }
+          ]
+        },
+        {
+          "word": "補導処分",
+          "rank": 30,
+          "count": 664,
+          "lift": 24.426905,
+          "source_candidates": [
+            {
+              "date": "1958-02-18",
+              "speaker": "竹内壽平",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/102805206X00519580218/86"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "竹内壽平",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00719580218/80"
+            },
+            {
+              "date": "1958-03-17",
+              "speaker": "棚橋小虎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X01719580317/2"
+            }
+          ]
+        },
+        {
+          "word": "売春防止法",
+          "rank": 71,
+          "count": 659,
+          "lift": 9.93782,
+          "source_candidates": [
+            {
+              "date": "1958-02-18",
+              "speaker": "唐澤俊樹",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102805206X00519580218/84"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "竹内壽平",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102815206X00719580218/75"
+            },
+            {
+              "date": "1958-03-19",
+              "speaker": "青山正一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01519580319/25"
+            }
+          ]
+        },
+        {
+          "word": "風俗",
+          "rank": 79,
+          "count": 882,
+          "lift": 5.802258,
+          "source_candidates": [
+            {
+              "date": "1958-10-02",
+              "speaker": "青木正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103014720X00219581002/7"
+            },
+            {
+              "date": "1958-10-29",
+              "speaker": "青木正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103004720X01019581029/2"
+            },
+            {
+              "date": "1958-12-16",
+              "speaker": "青木正",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103104720X00119581216/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国会会議録・「補導」の代表発言候補（1958-02-18 竹内壽平）",
+          "url": "https://kokkai.ndl.go.jp/txt/102805206X00519580218/86",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立国会図書館・売春防止法の全面施行に備える行政措置",
+          "url": "https://ndlsearch.ndl.go.jp/rnavi/db/cabinet/s30_33/bib01285",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "売春防止法": "売春防止法",
+        "売春": "売春",
+        "補導処分": "補導処分",
+        "補導": "補導",
+        "風俗": "風俗"
+      }
+    },
+    {
+      "title": "最低賃金の立法論争と国民皆保険",
+      "body": "工業化によって雇用が拡大しても、事業所の規模や業種、地域によって労働者の賃金には大きな差があった。1958年には最低賃金制度の法案が審議され、全国一律の最低額を求める立場と、業界・地域ごとの経営実態を考慮して段階的に導入する立場が対立した。こうした労働問題への対応を制度化する法案の成立は翌1959年となった。一方、職業訓練法は1958年に制定され、技能を身につけることによって就業の機会を広げる仕組みが整備された。\n\n医療では、結核など長期療養が必要な疾病への対応も重要で、市町村によって加入の仕組みが異なり、健康保険に入れない者がまだ存在していた。新しい国民健康保険法が制定され、全国の市町村が国保事業を実施することとなった。保険財政や被保険者の負担を調整し、1961年の国民皆保険につながる。国民年金制度も検討され、病気や老後に対する保障が、働く人だけでなく自営業者・農民にも広がろうとしていた。",
+      "ranked_words": [
+        {
+          "word": "最低賃金",
+          "rank": 7,
+          "count": 2161,
+          "lift": 6.901757,
+          "source_candidates": [
+            {
+              "date": "1958-02-21",
+              "speaker": "藤田藤太郎",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01019580221/10"
+            },
+            {
+              "date": "1958-02-18",
+              "speaker": "石田博英",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X00919580218/32"
+            },
+            {
+              "date": "1958-02-20",
+              "speaker": "石田博英",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/102804410X01019580220/2"
+            }
+          ]
+        },
+        {
+          "word": "労働",
+          "rank": 15,
+          "count": 8208,
+          "lift": 1.978232,
+          "source_candidates": [
+            {
+              "date": "1958-04-25",
+              "speaker": "阿具根登",
+              "count": 69,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X02819580425/10"
+            },
+            {
+              "date": "1958-04-09",
+              "speaker": "山花秀雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X02719580409/30"
+            },
+            {
+              "date": "1958-04-21",
+              "speaker": "樋口弘其",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/102814410X02719580421/15"
+            }
+          ]
+        },
+        {
+          "word": "健康保険",
+          "rank": 54,
+          "count": 1639,
+          "lift": 3.717055,
+          "source_candidates": [
+            {
+              "date": "1958-03-05",
+              "speaker": "滝井義高",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102804410X01719580305/135"
+            },
+            {
+              "date": "1958-04-09",
+              "speaker": "滝井義高",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102804410X03519580409/106"
+            },
+            {
+              "date": "1958-10-29",
+              "speaker": "近藤文二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/103004423X00119581029/16"
+            }
+          ]
+        },
+        {
+          "word": "保険",
+          "rank": 58,
+          "count": 5607,
+          "lift": 1.828447,
+          "source_candidates": [
+            {
+              "date": "1958-03-04",
+              "speaker": "松尾泰一郎",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/102814461X00619580304/83"
+            },
+            {
+              "date": "1958-04-09",
+              "speaker": "川上為治",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/102814461X01719580409/3"
+            },
+            {
+              "date": "1958-03-25",
+              "speaker": "深瀬晃",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/102804461X02119580325/14"
+            }
+          ]
+        },
+        {
+          "word": "職業訓練",
+          "rank": 59,
+          "count": 1430,
+          "lift": 4.090857,
+          "source_candidates": [
+            {
+              "date": "1958-04-03",
+              "speaker": "澁谷直藏",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/102814410X01919580403/119"
+            },
+            {
+              "date": "1958-02-14",
+              "speaker": "松永正男",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/102805272X00219580214/4"
+            },
+            {
+              "date": "1958-02-06",
+              "speaker": "松永正男",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/102804410X00219580206/7"
+            }
+          ]
+        },
+        {
+          "word": "農民",
+          "rank": 61,
+          "count": 3484,
+          "lift": 2.212416
+        },
+        {
+          "word": "労働問題",
+          "rank": 62,
+          "count": 1022,
+          "lift": 5.812331,
+          "source_candidates": [
+            {
+              "date": "1958-04-21",
+              "speaker": "樋口弘其",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102814410X02719580421/15"
+            },
+            {
+              "date": "1958-04-08",
+              "speaker": "江幡清",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102804410X03419580408/6"
+            },
+            {
+              "date": "1958-04-09",
+              "speaker": "山花秀雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X02719580409/30"
+            }
+          ]
+        },
+        {
+          "word": "結核",
+          "rank": 67,
+          "count": 1530,
+          "lift": 3.613223,
+          "source_candidates": [
+            {
+              "date": "1958-04-25",
+              "speaker": "坂本昭",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/102814410X03019580425/3"
+            },
+            {
+              "date": "1958-04-24",
+              "speaker": "山中貞則",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X03519580424/26"
+            },
+            {
+              "date": "1958-06-26",
+              "speaker": "滝井義高",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/102904410X00419580626/14"
+            }
+          ]
+        },
+        {
+          "word": "国民健康保険",
+          "rank": 72,
+          "count": 1216,
+          "lift": 4.239409,
+          "source_candidates": [
+            {
+              "date": "1958-12-17",
+              "speaker": "牛丸義留",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/103114410X00219581217/2"
+            },
+            {
+              "date": "1958-12-23",
+              "speaker": "久保等",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/103115254X00619581223/29"
+            },
+            {
+              "date": "1958-03-24",
+              "speaker": "石原幹市郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102815254X01619580324/5"
+            }
+          ]
+        },
+        {
+          "word": "国民年金制度",
+          "rank": 84,
+          "count": 604,
+          "lift": 9.703558,
+          "source_candidates": [
+            {
+              "date": "1958-10-01",
+              "speaker": "滝井義高",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103005254X00319581001/19"
+            },
+            {
+              "date": "1958-03-05",
+              "speaker": "中川俊思",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102804889X00919580305/96"
+            },
+            {
+              "date": "1958-10-21",
+              "speaker": "山下義信",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/103014410X00419581021/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・最低賃金制度の変遷",
+          "url": "https://www.mhlw.go.jp/shingi/2005/01/s0107-2d.html",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・国民健康保険法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=2&lawId=0000050795",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館 日本法令索引・最低賃金法",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000051255",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「最低賃金」の代表発言候補（1958-02-21 藤田藤太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102815254X01019580221/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「労働」の代表発言候補（1958-04-25 阿具根登）",
+          "url": "https://kokkai.ndl.go.jp/txt/102815254X02819580425/10",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "労働": "労働",
+        "最低賃金": "最低賃金",
+        "労働問題": "労働問題",
+        "職業訓練": "職業訓練",
+        "結核": "結核",
+        "健康保険": "健康保険",
+        "国民健康保険": "国民健康保険",
+        "保険": "保険",
+        "国民年金制度": "国民年金制度",
+        "農民": "農民"
+      }
+    },
+    {
+      "title": "インドネシアとの賠償と輸出産業",
+      "body": "国内の産業は輸出拡大に向けて動いていたが、外貨の不足や貿易相手国との関係に制約されていた。繊維製品や生糸などは重要な輸出品であり、貿易を通じて原材料・食料などの輸入に必要な外貨を得ることが課題だった。\n\n他方、戦争中に占領した東南アジア諸国との関係正常化には戦後処理が欠かせない。1958年にはインドネシアとの平和条約・賠償協定が署名・発効し、同国の復興・開発に日本の製品や役務を供与することとなった。経済協力に関する協定も交わされ、戦後処理と産業の海外展開が結びついていく。中国大陸との関係では長崎国旗事件などを受けて中共との貿易が中断し、対外経済が外交に左右されることも示された。",
+      "ranked_words": [
+        {
+          "word": "貿易",
+          "rank": 4,
+          "count": 7241,
+          "lift": 2.730482,
+          "source_candidates": [
+            {
+              "date": "1958-03-13",
+              "speaker": "松尾泰一郎",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102814461X00919580313/15"
+            },
+            {
+              "date": "1958-07-02",
+              "speaker": "白水実",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/102904461X00719580702/12"
+            },
+            {
+              "date": "1958-06-23",
+              "speaker": "黒田寿男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/102905261X00219580623/18"
+            }
+          ]
+        },
+        {
+          "word": "輸出",
+          "rank": 6,
+          "count": 8095,
+          "lift": 2.294949,
+          "source_candidates": [
+            {
+              "date": "1958-10-30",
+              "speaker": "中野正一",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/103015007X01119581030/50"
+            },
+            {
+              "date": "1958-03-12",
+              "speaker": "神野正雄",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/102815262X00219580312/13"
+            },
+            {
+              "date": "1958-06-27",
+              "speaker": "小室恒夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102904513X00119580627/2"
+            }
+          ]
+        },
+        {
+          "word": "東南アジア",
+          "rank": 26,
+          "count": 1953,
+          "lift": 4.236976,
+          "source_candidates": [
+            {
+              "date": "1958-07-07",
+              "speaker": "岩間正男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102914629X00919580707/88"
+            },
+            {
+              "date": "1958-10-08",
+              "speaker": "三木武夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/103004461X00319581008/11"
+            },
+            {
+              "date": "1958-01-30",
+              "speaker": "植原悦二郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X00519580130/7"
+            }
+          ]
+        },
+        {
+          "word": "外貨",
+          "rank": 33,
+          "count": 2205,
+          "lift": 3.571187,
+          "source_candidates": [
+            {
+              "date": "1958-02-24",
+              "speaker": "伊原隆",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/102805262X00119580224/65"
+            },
+            {
+              "date": "1958-02-28",
+              "speaker": "松尾泰一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102804461X01119580228/9"
+            },
+            {
+              "date": "1958-03-12",
+              "speaker": "神野正雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102815262X00219580312/13"
+            }
+          ]
+        },
+        {
+          "word": "生糸",
+          "rank": 35,
+          "count": 1596,
+          "lift": 4.722964
+        },
+        {
+          "word": "繊維",
+          "rank": 39,
+          "count": 2195,
+          "lift": 3.389664,
+          "source_candidates": [
+            {
+              "date": "1958-10-22",
+              "speaker": "滝田実",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/103014461X00319581022/8"
+            },
+            {
+              "date": "1958-07-31",
+              "speaker": "小室恒夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102904461X01119580731/3"
+            },
+            {
+              "date": "1958-06-27",
+              "speaker": "小室恒夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102904513X00119580627/2"
+            }
+          ]
+        },
+        {
+          "word": "賠償",
+          "rank": 42,
+          "count": 2779,
+          "lift": 2.752845,
+          "source_candidates": [
+            {
+              "date": "1958-02-22",
+              "speaker": "井手以誠",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102805261X01119580222/70"
+            },
+            {
+              "date": "1958-03-14",
+              "speaker": "田中稔男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102803968X01319580314/186"
+            },
+            {
+              "date": "1958-10-23",
+              "speaker": "石野久男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/103004629X00519581023/37"
+            }
+          ]
+        },
+        {
+          "word": "インドネシア",
+          "rank": 44,
+          "count": 1605,
+          "lift": 4.189445,
+          "source_candidates": [
+            {
+              "date": "1958-02-14",
+              "speaker": "田中稔男",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102805266X00219580214/181"
+            },
+            {
+              "date": "1958-03-05",
+              "speaker": "白幡友敬",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102803968X00919580305/30"
+            },
+            {
+              "date": "1958-03-14",
+              "speaker": "田中稔男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102803968X01319580314/186"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 56,
+          "count": 7770,
+          "lift": 1.655187,
+          "source_candidates": [
+            {
+              "date": "1958-10-30",
+              "speaker": "中野正一",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/103015007X01119581030/50"
+            },
+            {
+              "date": "1958-10-07",
+              "speaker": "赤松勇",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/103005254X00519581007/10"
+            },
+            {
+              "date": "1958-11-01",
+              "speaker": "岡良一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/103003968X01219581101/192"
+            }
+          ]
+        },
+        {
+          "word": "中共",
+          "rank": 100,
+          "count": 2606,
+          "lift": 2.218815,
+          "source_candidates": [
+            {
+              "date": "1958-07-03",
+              "speaker": "佐藤尚武",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102913968X00319580703/54"
+            },
+            {
+              "date": "1958-10-01",
+              "speaker": "青木一男",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/103015254X00319581001/11"
+            },
+            {
+              "date": "1958-04-17",
+              "speaker": "土居明夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102814889X02919580417/141"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・高度成長の時代へ 年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「貿易」の代表発言候補（1958-03-13 松尾泰一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102814461X00919580313/15",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「輸出」の代表発言候補（1958-10-30 中野正一）",
+          "url": "https://kokkai.ndl.go.jp/txt/103015007X01119581030/50",
+          "kind": "related_record"
+        },
+        {
+          "label": "外務省・インドネシアとの賠償交渉",
+          "url": "https://www.mofa.go.jp/mofaj/ms/da/pagew_000001_01577.html",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "輸出": "輸出",
+        "繊維": "繊維",
+        "生糸": "生糸",
+        "貿易": "貿易",
+        "外貨": "外貨",
+        "東南アジア": "東南アジア",
+        "インドネシア": "インドネシア",
+        "賠償": "賠償",
+        "協定": "協定",
+        "中共": "中共"
+      }
+    },
+    {
+      "title": "工場排水と水質、公害対策の出発点",
+      "body": "製造業の拡大は地域住民や漁業者と新たな摩擦を生んだ。1958年、江戸川沿いの製紙工場の排水による漁業被害をめぐる事件が起こり、漁業者らの強い反発を受けた。問題は個別の業者間の紛争にとどまらず、国が公共用水域の水質をどのように守るかという制度の問題になった。\n\n7月8日の衆議院内閣委員会の記録には公共水域の汚濁防止と水産資源保護を目的とする法律の議論が現れる。12月には公共用水域の水質の保全に関する法律と工場排水等の規制に関する法律が制定された。規制対象区域を指定して排水の基準を定める方式で、工業の発展と住民の生活・漁業を両立するための初期の公害規制となった。",
+      "ranked_words": [
+        {
+          "word": "工場",
+          "rank": 22,
+          "count": 5462,
+          "lift": 2.197791
+        },
+        {
+          "word": "水質",
+          "rank": 29,
+          "count": 2087,
+          "lift": 3.806048
+        },
+        {
+          "word": "業者",
+          "rank": 46,
+          "count": 4396,
+          "lift": 2.106094
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院内閣委員会・水質汚濁防止をめぐる法案（7月8日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102904889X00619580708",
+          "kind": "related_record"
+        },
+        {
+          "label": "法政大学大原社会問題研究所・江戸川の製紙工場排水事件",
+          "url": "https://oisr-org.ws.hosei.ac.jp/research/dglb/explanation/exp_detail/?exp_id=4-012-9002013",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "工場": "工場",
+        "業者": "業者",
+        "水質": "水質"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "農林",
+      "rank": 9,
+      "count": 9580,
+      "lift": 1.995573,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "斡旋",
+      "rank": 10,
+      "count": 3296,
+      "lift": 3.788838,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "飛行機",
+      "rank": 11,
+      "count": 3073,
+      "lift": 3.936753,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 12,
+      "count": 6970,
+      "lift": 2.208435,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "恩給",
+      "rank": 14,
+      "count": 3379,
+      "lift": 3.265606,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 16,
+      "count": 5872,
+      "lift": 2.295872,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解釈",
+      "rank": 17,
+      "count": 7548,
+      "lift": 2.00272,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 18,
+      "count": 5057,
+      "lift": 2.384587,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地滑り",
+      "rank": 21,
+      "count": 1250,
+      "lift": 8.714584,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 23,
+      "count": 4786,
+      "lift": 2.339082,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 24,
+      "count": 4574,
+      "lift": 2.372292,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公庫",
+      "rank": 25,
+      "count": 4348,
+      "lift": 2.392947,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "箇年計画",
+      "rank": 27,
+      "count": 3706,
+      "lift": 2.544285,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "砂糖",
+      "rank": 32,
+      "count": 1835,
+      "lift": 4.24068,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経済基盤",
+      "rank": 34,
+      "count": 795,
+      "lift": 14.749996,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ぼた山",
+      "rank": 36,
+      "count": 933,
+      "lift": 10.123285,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "管理職手当",
+      "rank": 37,
+      "count": 878,
+      "lift": 10.998887,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機種",
+      "rank": 38,
+      "count": 1221,
+      "lift": 6.369225,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "放送",
+      "rank": 41,
+      "count": 5691,
+      "lift": 1.950802,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉱業権",
+      "rank": 43,
+      "count": 1367,
+      "lift": 5.043567,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "周",
+      "rank": 45,
+      "count": 706,
+      "lift": 14.288827,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "振興",
+      "rank": 47,
+      "count": 6244,
+      "lift": 1.80141,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "短期大学",
+      "rank": 48,
+      "count": 878,
+      "lift": 8.199143,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専科大学",
+      "rank": 49,
+      "count": 910,
+      "lift": 7.72937,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "藤山",
+      "rank": 50,
+      "count": 1011,
+      "lift": 6.543066,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解決",
+      "rank": 52,
+      "count": 9416,
+      "lift": 1.584872,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "格好",
+      "rank": 53,
+      "count": 1869,
+      "lift": 3.337791,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "映画",
+      "rank": 55,
+      "count": 1443,
+      "lift": 4.130544,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 60,
+      "count": 6222,
+      "lift": 1.759633,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "立川",
+      "rank": 63,
+      "count": 810,
+      "lift": 8.033046,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公社",
+      "rank": 64,
+      "count": 3793,
+      "lift": 2.082511,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態勢",
+      "rank": 65,
+      "count": 2009,
+      "lift": 2.948244,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "手当",
+      "rank": 66,
+      "count": 2940,
+      "lift": 2.335429,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本的",
+      "rank": 69,
+      "count": 3492,
+      "lift": 2.113953,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "文部",
+      "rank": 73,
+      "count": 3171,
+      "lift": 2.157579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国防",
+      "rank": 74,
+      "count": 2032,
+      "lift": 2.732945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "乾繭",
+      "rank": 75,
+      "count": 698,
+      "lift": 8.253504,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "請託",
+      "rank": 76,
+      "count": 698,
+      "lift": 8.251889,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収賄罪",
+      "rank": 77,
+      "count": 725,
+      "lift": 7.756407,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ゴム",
+      "rank": 78,
+      "count": 795,
+      "lift": 6.737145,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "棚上げ",
+      "rank": 80,
+      "count": 921,
+      "lift": 5.447681,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働協会",
+      "rank": 81,
+      "count": 564,
+      "lift": 11.531969,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "担保権",
+      "rank": 83,
+      "count": 768,
+      "lift": 6.74778,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "許可",
+      "rank": 85,
+      "count": 5035,
+      "lift": 1.75789,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "夏秋蚕",
+      "rank": 86,
+      "count": 480,
+      "lift": 15.305081,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "秋蚕",
+      "rank": 87,
+      "count": 506,
+      "lift": 13.479127,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "定員",
+      "rank": 88,
+      "count": 3500,
+      "lift": 1.997648,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "監督",
+      "rank": 89,
+      "count": 4763,
+      "lift": 1.782558,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "副総裁",
+      "rank": 90,
+      "count": 1083,
+      "lift": 4.276093,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社会教育",
+      "rank": 92,
+      "count": 1075,
+      "lift": 4.233956,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "三十四",
+      "rank": 93,
+      "count": 876,
+      "lift": 5.275434,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 94,
+      "count": 3471,
+      "lift": 1.981675,
+      "source_candidates": [
+        {
+          "date": "1958-04-17",
+          "speaker": "土居明夫",
+          "count": 34,
+          "url": "https://kokkai.ndl.go.jp/txt/102814889X02919580417/141"
+        },
+        {
+          "date": "1958-04-23",
+          "speaker": "奧原日出男",
+          "count": 34,
+          "url": "https://kokkai.ndl.go.jp/txt/102805007X03019580423/2"
+        },
+        {
+          "date": "1958-06-09",
+          "speaker": "新關欽哉",
+          "count": 25,
+          "url": "https://kokkai.ndl.go.jp/txt/102813968X00219580609/30"
+        }
+      ]
+    },
+    {
+      "word": "労働運動",
+      "rank": 95,
+      "count": 886,
+      "lift": 5.160783,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "内定",
+      "rank": 96,
+      "count": 704,
+      "lift": 6.94129,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 97,
+      "count": 6232,
+      "lift": 1.623654,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "選挙",
+      "rank": 98,
+      "count": 6569,
+      "lift": 1.597682,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 99,
+      "count": 5638,
+      "lift": 1.662621,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 43,
+    "remaining": 57
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}

@@ -1,0 +1,1747 @@
+{
+  "year": 1991,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "湾岸戦争、証券不祥事と生活を守る法律",
+  "summary": "湾岸・国連・補填が上位。国際貢献の議論と証券市場への不信、地価・借地借家制度、育児や環境対策が重なった。",
+  "period": {
+    "from": "1991-01-01",
+    "until": "1991-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "湾岸戦争と日本の国際貢献",
+      "body": "湾岸戦争によって前年のイラクによるクウェート侵攻に端を発した危機は戦争へと発展した。日本は多国籍軍などへの計約130億ドルの資金拠出を行ったが、その規模に比して人的な貢献が乏しいとの批判を受けた。国内では追加の負担をどう賄うか、憲法の下でどのような協力が可能かが争われた。\n\n戦争の停戦後、日本は自衛隊の掃海艇を派遣した。さらに国連平和維持活動への参加を可能にする法整備が課題となった。PKOをめぐる議論は、日本の外交が金銭的な支援だけで評価されるのか、人的協力をどこまで引き受けるのかという問題でもあった。",
+      "ranked_words": [
+        {
+          "word": "湾岸",
+          "rank": 1,
+          "count": 5235,
+          "lift": 33.667126,
+          "source_candidates": [
+            {
+              "date": "1991-01-29",
+              "speaker": "岩崎純三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X00719910129/8"
+            },
+            {
+              "date": "1991-02-18",
+              "speaker": "伊藤憲一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/2"
+            },
+            {
+              "date": "1991-03-01",
+              "speaker": "片上公人",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01119910301/17"
+            }
+          ]
+        },
+        {
+          "word": "国連",
+          "rank": 2,
+          "count": 10207,
+          "lift": 5.686113,
+          "source_candidates": [
+            {
+              "date": "1991-02-26",
+              "speaker": "筒井信隆",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01419910226/8"
+            },
+            {
+              "date": "1991-11-27",
+              "speaker": "小澤克介",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00819911127/155"
+            },
+            {
+              "date": "1991-11-19",
+              "speaker": "小澤克介",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00419911119/212"
+            }
+          ]
+        },
+        {
+          "word": "平和",
+          "rank": 6,
+          "count": 10429,
+          "lift": 3.817836,
+          "source_candidates": [
+            {
+              "date": "1991-01-28",
+              "speaker": "加藤六月",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X00719910128/12"
+            },
+            {
+              "date": "1991-12-04",
+              "speaker": "野田哲",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112215254X00519911204/6"
+            },
+            {
+              "date": "1991-11-26",
+              "speaker": "木村京子",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00719911126/182"
+            }
+          ]
+        },
+        {
+          "word": "クウェート",
+          "rank": 11,
+          "count": 2060,
+          "lift": 25.699907,
+          "source_candidates": [
+            {
+              "date": "1991-02-28",
+              "speaker": "橋本龍太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112004629X00819910228/31"
+            },
+            {
+              "date": "1991-02-18",
+              "speaker": "佐藤誠三郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/54"
+            },
+            {
+              "date": "1991-03-01",
+              "speaker": "山田勇",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01119910301/37"
+            }
+          ]
+        },
+        {
+          "word": "平和維持",
+          "rank": 14,
+          "count": 1605,
+          "lift": 21.725751,
+          "source_candidates": [
+            {
+              "date": "1991-11-22",
+              "speaker": "山内敏弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112204307X00119911122/5"
+            },
+            {
+              "date": "1991-09-26",
+              "speaker": "東中光雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112104306X00419910926/142"
+            },
+            {
+              "date": "1991-12-04",
+              "speaker": "野田哲",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112215254X00519911204/26"
+            }
+          ]
+        },
+        {
+          "word": "PKO",
+          "rank": 16,
+          "count": 3145,
+          "lift": 5.848667,
+          "source_candidates": [
+            {
+              "date": "1991-11-26",
+              "speaker": "菊地清明",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00719911126/250"
+            },
+            {
+              "date": "1991-12-02",
+              "speaker": "山田英介",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00919911202/107"
+            },
+            {
+              "date": "1991-09-24",
+              "speaker": "和田一仁",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X01119910924/25"
+            }
+          ]
+        },
+        {
+          "word": "貢献",
+          "rank": 17,
+          "count": 3764,
+          "lift": 4.311398,
+          "source_candidates": [
+            {
+              "date": "1991-04-12",
+              "speaker": "功刀達朗",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112013939X00319910412/11"
+            },
+            {
+              "date": "1991-04-02",
+              "speaker": "前田哲男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112015262X00119910402/4"
+            },
+            {
+              "date": "1991-09-20",
+              "speaker": "西岡秀三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112113939X00319910920/18"
+            }
+          ]
+        },
+        {
+          "word": "湾岸戦争",
+          "rank": 19,
+          "count": 1735,
+          "lift": 12.690375,
+          "source_candidates": [
+            {
+              "date": "1991-02-18",
+              "speaker": "伊藤憲一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/2"
+            },
+            {
+              "date": "1991-01-29",
+              "speaker": "赤桐操",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X00719910129/2"
+            },
+            {
+              "date": "1991-02-26",
+              "speaker": "森本晃司",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01419910226/14"
+            }
+          ]
+        },
+        {
+          "word": "イラク",
+          "rank": 25,
+          "count": 3681,
+          "lift": 4.09499,
+          "source_candidates": [
+            {
+              "date": "1991-02-18",
+              "speaker": "佐藤誠三郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/54"
+            },
+            {
+              "date": "1991-01-29",
+              "speaker": "岩崎純三",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X00719910129/8"
+            },
+            {
+              "date": "1991-04-12",
+              "speaker": "清水学",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112013939X00319910412/9"
+            }
+          ]
+        },
+        {
+          "word": "自衛隊",
+          "rank": 29,
+          "count": 6515,
+          "lift": 2.485567,
+          "source_candidates": [
+            {
+              "date": "1991-11-22",
+              "speaker": "山内敏弘",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112204307X00119911122/5"
+            },
+            {
+              "date": "1991-04-26",
+              "speaker": "太田淳夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X02219910426/12"
+            },
+            {
+              "date": "1991-04-25",
+              "speaker": "山口那津男",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02619910425/40"
+            }
+          ]
+        },
+        {
+          "word": "戦争",
+          "rank": 30,
+          "count": 5501,
+          "lift": 2.748572,
+          "source_candidates": [
+            {
+              "date": "1991-02-18",
+              "speaker": "伊藤憲一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/2"
+            },
+            {
+              "date": "1991-02-25",
+              "speaker": "正森成二",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01319910225/21"
+            },
+            {
+              "date": "1991-01-18",
+              "speaker": "土井たか子",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X00519910118/14"
+            }
+          ]
+        },
+        {
+          "word": "停戦",
+          "rank": 42,
+          "count": 1235,
+          "lift": 10.732034,
+          "source_candidates": [
+            {
+              "date": "1991-12-02",
+              "speaker": "山田英介",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112204306X00919911202/107"
+            },
+            {
+              "date": "1991-09-26",
+              "speaker": "山田英介",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112104306X00419910926/41"
+            },
+            {
+              "date": "1991-02-22",
+              "speaker": "松原脩雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01219910222/5"
+            }
+          ]
+        },
+        {
+          "word": "掃海艇",
+          "rank": 56,
+          "count": 721,
+          "lift": 20.622436,
+          "source_candidates": [
+            {
+              "date": "1991-04-26",
+              "speaker": "高井和伸",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X02219910426/18"
+            },
+            {
+              "date": "1991-04-25",
+              "speaker": "船田元",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02619910425/32"
+            },
+            {
+              "date": "1991-03-25",
+              "speaker": "片山虎之助",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/112015261X01019910325/209"
+            }
+          ]
+        },
+        {
+          "word": "多国籍軍",
+          "rank": 57,
+          "count": 1369,
+          "lift": 5.987902,
+          "source_candidates": [
+            {
+              "date": "1991-03-01",
+              "speaker": "大木浩",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01119910301/12"
+            },
+            {
+              "date": "1991-01-18",
+              "speaker": "佐藤三吾",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X00519910118/15"
+            },
+            {
+              "date": "1991-02-18",
+              "speaker": "伊藤憲一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112005262X00219910218/14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・日本外交21世紀の歩み",
+          "url": "https://www.mofa.go.jp/files/101126679.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "防衛研究所・湾岸戦争と日本",
+          "url": "https://www.nids.mod.go.jp/event/proceedings/symposium/pdf/2008/j_09.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「湾岸」の代表発言候補（1991-01-29 岩崎純三）",
+          "url": "https://kokkai.ndl.go.jp/txt/112015254X00719910129/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国連」の代表発言候補（1991-02-26 筒井信隆）",
+          "url": "https://kokkai.ndl.go.jp/txt/112005254X01419910226/8",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "損失補填、株で損をした人と補填された人",
+      "body": "資産価格の下落によって投資で損をする人が増える中、大手証券会社が一部の大口顧客に対して損失補填を行っていた問題が発覚した。一般の投資家は自ら損失を負担するのに、特別な顧客の損だけが埋め合わせられる。野村証券などの行為と監督官庁の責任に注目が集まった。\n\n海部首相は8月の所信表明演説で、市場の信頼を損なった証券不祥事への対応と法改正に言及した。事後的な補填や一任取引に対する規制が強化される。証券市場を拡大してきた日本で、市場参加者に同じルールが適用されるのかが問われた。",
+      "ranked_words": [
+        {
+          "word": "補填",
+          "rank": 3,
+          "count": 5374,
+          "lift": 10.603957,
+          "source_candidates": [
+            {
+              "date": "1991-08-08",
+              "speaker": "戸田菊雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3"
+            },
+            {
+              "date": "1991-09-20",
+              "speaker": "東祥三",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X01019910920/21"
+            },
+            {
+              "date": "1991-08-09",
+              "speaker": "橋本龍太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00319910809/11"
+            }
+          ]
+        },
+        {
+          "word": "損失補填",
+          "rank": 7,
+          "count": 2731,
+          "lift": 43.356795,
+          "source_candidates": [
+            {
+              "date": "1991-08-08",
+              "speaker": "戸田菊雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3"
+            },
+            {
+              "date": "1991-08-09",
+              "speaker": "橋本龍太郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00319910809/11"
+            },
+            {
+              "date": "1991-08-08",
+              "speaker": "橋本龍太郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00219910808/14"
+            }
+          ]
+        },
+        {
+          "word": "証券",
+          "rank": 8,
+          "count": 4882,
+          "lift": 7.985516,
+          "source_candidates": [
+            {
+              "date": "1991-08-08",
+              "speaker": "戸田菊雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3"
+            },
+            {
+              "date": "1991-09-30",
+              "speaker": "北村哲男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00819910930/12"
+            },
+            {
+              "date": "1991-09-20",
+              "speaker": "辻第一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X01019910920/25"
+            }
+          ]
+        },
+        {
+          "word": "証券会社",
+          "rank": 10,
+          "count": 2642,
+          "lift": 14.906828,
+          "source_candidates": [
+            {
+              "date": "1991-08-08",
+              "speaker": "戸田菊雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3"
+            },
+            {
+              "date": "1991-09-30",
+              "speaker": "池田治",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00819910930/27"
+            },
+            {
+              "date": "1991-03-01",
+              "speaker": "松野允彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112004640X00119910301/4"
+            }
+          ]
+        },
+        {
+          "word": "損失",
+          "rank": 12,
+          "count": 3771,
+          "lift": 6.219612,
+          "source_candidates": [
+            {
+              "date": "1991-08-08",
+              "speaker": "戸田菊雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3"
+            },
+            {
+              "date": "1991-08-09",
+              "speaker": "橋本龍太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00319910809/11"
+            },
+            {
+              "date": "1991-08-08",
+              "speaker": "橋本龍太郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112115254X00219910808/14"
+            }
+          ]
+        },
+        {
+          "word": "野村",
+          "rank": 39,
+          "count": 1174,
+          "lift": 13.083879,
+          "source_candidates": [
+            {
+              "date": "1991-08-21",
+              "speaker": "仙谷由人",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112105261X00219910821/318"
+            },
+            {
+              "date": "1991-08-22",
+              "speaker": "草川昭三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112105261X00319910822/68"
+            },
+            {
+              "date": "1991-08-29",
+              "speaker": "田渕節也",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/112104540X00419910829/21"
+            }
+          ]
+        },
+        {
+          "word": "海部",
+          "rank": 43,
+          "count": 1378,
+          "lift": 8.15152,
+          "source_candidates": [
+            {
+              "date": "1991-04-11",
+              "speaker": "平井卓志",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01719910411/2"
+            },
+            {
+              "date": "1991-08-07",
+              "speaker": "田邊誠",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00219910807/9"
+            },
+            {
+              "date": "1991-01-29",
+              "speaker": "大内啓伍",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X00819910129/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・1991年外交青書（海部首相演説）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1991/h03-shiryou-1.htm",
+          "kind": "background"
+        },
+        {
+          "label": "経済企画庁・1992年度経済白書",
+          "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je92/wp-je92-00306.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「補填」の代表発言候補（1991-08-08 戸田菊雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/112105254X00319910808/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「損失補填」の代表発言候補（1991-08-09 橋本龍太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/112115254X00319910809/11",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "選挙制度改革と海部政権の終わり",
+      "body": "リクルート事件以来の政治不信を受け、海部内閣は8月に衆議院の選挙制度を小選挙区制と比例代表制の組合せへ変更する法案などを国会に提出した。同じ党の候補者間で資金獲得や選挙運動を競い合う構造を変える狙いがあった。\n\nしかし改革に対して各党や議員の利害は一致せず、法案は成立しなかった。11月に宮澤喜一が首相に就任する。政治改革が政権の命運を左右する状況は、1993年の政権交代まで続いていく。",
+      "ranked_words": [
+        {
+          "word": "選挙区",
+          "rank": 15,
+          "count": 3489,
+          "lift": 5.153307,
+          "source_candidates": [
+            {
+              "date": "1991-09-24",
+              "speaker": "田中宗孝",
+              "count": 208,
+              "url": "https://kokkai.ndl.go.jp/txt/112104575X00619910924/4"
+            },
+            {
+              "date": "1991-09-20",
+              "speaker": "田中宗孝",
+              "count": 186,
+              "url": "https://kokkai.ndl.go.jp/txt/112104575X00519910920/6"
+            },
+            {
+              "date": "1991-09-12",
+              "speaker": "木島日出夫",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00819910912/34"
+            }
+          ]
+        },
+        {
+          "word": "海部",
+          "rank": 43,
+          "count": 1378,
+          "lift": 8.15152,
+          "source_candidates": [
+            {
+              "date": "1991-04-11",
+              "speaker": "平井卓志",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01719910411/2"
+            },
+            {
+              "date": "1991-08-07",
+              "speaker": "田邊誠",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00219910807/9"
+            },
+            {
+              "date": "1991-01-29",
+              "speaker": "大内啓伍",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X00819910129/9"
+            }
+          ]
+        },
+        {
+          "word": "選挙制度",
+          "rank": 58,
+          "count": 1610,
+          "lift": 4.898683,
+          "source_candidates": [
+            {
+              "date": "1991-03-13",
+              "speaker": "佐藤功",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112004219X00519910313/2"
+            },
+            {
+              "date": "1991-04-24",
+              "speaker": "中野寛成",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112004219X00919910424/8"
+            },
+            {
+              "date": "1991-09-20",
+              "speaker": "堀江湛",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112104575X00519910920/4"
+            }
+          ]
+        },
+        {
+          "word": "選挙区制",
+          "rank": 68,
+          "count": 1084,
+          "lift": 6.551005,
+          "source_candidates": [
+            {
+              "date": "1991-09-12",
+              "speaker": "木島日出夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00819910912/34"
+            },
+            {
+              "date": "1991-09-10",
+              "speaker": "矢追秀彦",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00619910910/16"
+            },
+            {
+              "date": "1991-09-11",
+              "speaker": "井上義久",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112105254X00719910911/19"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "政治改革と選挙制度の経緯",
+          "url": "https://www.jstage.jst.go.jp/article/takahogaku/41/0/41_93/_pdf/-char/ja",
+          "kind": "background"
+        },
+        {
+          "label": "首相官邸・歴代内閣",
+          "url": "https://www.kantei.go.jp/jp/rekidainaikaku/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「選挙区」の代表発言候補（1991-09-24 田中宗孝）",
+          "url": "https://kokkai.ndl.go.jp/txt/112104575X00619910924/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「海部」の代表発言候補（1991-04-11 平井卓志）",
+          "url": "https://kokkai.ndl.go.jp/txt/112015254X01719910411/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "借地借家法と地価税、住まいに関わる改革",
+      "body": "地価の上昇で住宅を購入しにくくなる一方、土地所有者には貸した土地を将来取り戻せないという懸念があった。従来の借地法・借家法は借り手の生活を保護していたが、新規の土地供給や建替えの障害とも指摘された。\n\n成立した借地借家法は、契約更新を拒む際の正当事由制度を維持しつつ、一定期間で契約が終了する定期借地権を新設した。土地を買わずに家を建てる選択肢を広げる試みだった。また地価税の創設も決まり、土地の保有に対する負担を見直すことになった。家賃と借家人の生活を守りながら市場に土地を供給するという調整が続いた。",
+      "ranked_words": [
+        {
+          "word": "土地",
+          "rank": 4,
+          "count": 14703,
+          "lift": 2.988316,
+          "source_candidates": [
+            {
+              "date": "1991-09-26",
+              "speaker": "岩田規久男",
+              "count": 80,
+              "url": "https://kokkai.ndl.go.jp/txt/112104854X00219910926/7"
+            },
+            {
+              "date": "1991-04-19",
+              "speaker": "橋本龍太郎",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X02019910419/20"
+            },
+            {
+              "date": "1991-03-12",
+              "speaker": "吉井英勝",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01819910312/45"
+            }
+          ]
+        },
+        {
+          "word": "借地",
+          "rank": 5,
+          "count": 3114,
+          "lift": 33.289699,
+          "source_candidates": [
+            {
+              "date": "1991-09-10",
+              "speaker": "木島日出夫",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/112105206X00419910910/150"
+            },
+            {
+              "date": "1991-09-04",
+              "speaker": "荒木新五",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/67"
+            },
+            {
+              "date": "1991-04-23",
+              "speaker": "木島日出夫",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/44"
+            }
+          ]
+        },
+        {
+          "word": "地価",
+          "rank": 9,
+          "count": 4552,
+          "lift": 8.105863,
+          "source_candidates": [
+            {
+              "date": "1991-09-26",
+              "speaker": "田中啓一",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/112104854X00219910926/9"
+            },
+            {
+              "date": "1991-06-25",
+              "speaker": "宮尾尊弘",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112014330X00119910625/30"
+            },
+            {
+              "date": "1991-03-12",
+              "speaker": "吉井英勝",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01819910312/45"
+            }
+          ]
+        },
+        {
+          "word": "借地権",
+          "rank": 22,
+          "count": 1435,
+          "lift": 18.661715,
+          "source_candidates": [
+            {
+              "date": "1991-09-04",
+              "speaker": "荒木新五",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/67"
+            },
+            {
+              "date": "1991-09-17",
+              "speaker": "清水湛",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112115206X00319910917/130"
+            },
+            {
+              "date": "1991-09-24",
+              "speaker": "星野英一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/112115221X00119910924/69"
+            }
+          ]
+        },
+        {
+          "word": "正当事由",
+          "rank": 32,
+          "count": 1091,
+          "lift": 23.756685,
+          "source_candidates": [
+            {
+              "date": "1991-09-04",
+              "speaker": "荒木新五",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/67"
+            },
+            {
+              "date": "1991-09-06",
+              "speaker": "清水湛",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112105206X00319910906/37"
+            },
+            {
+              "date": "1991-09-06",
+              "speaker": "薮仲義彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112104149X00119910906/130"
+            }
+          ]
+        },
+        {
+          "word": "借家",
+          "rank": 35,
+          "count": 1220,
+          "lift": 15.398062,
+          "source_candidates": [
+            {
+              "date": "1991-09-04",
+              "speaker": "木島日出夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/114"
+            },
+            {
+              "date": "1991-09-24",
+              "speaker": "飯塚孝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112115221X00119910924/3"
+            },
+            {
+              "date": "1991-04-23",
+              "speaker": "東祥三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/39"
+            }
+          ]
+        },
+        {
+          "word": "家賃",
+          "rank": 46,
+          "count": 2086,
+          "lift": 4.350171,
+          "source_candidates": [
+            {
+              "date": "1991-04-25",
+              "speaker": "楓健年",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/112004149X01019910425/7"
+            },
+            {
+              "date": "1991-04-26",
+              "speaker": "畑中達敏",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/112014149X00919910426/11"
+            },
+            {
+              "date": "1991-12-17",
+              "speaker": "上田耕一郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112214149X00219911217/79"
+            }
+          ]
+        },
+        {
+          "word": "地価税",
+          "rank": 51,
+          "count": 1488,
+          "lift": 6.005407,
+          "source_candidates": [
+            {
+              "date": "1991-04-19",
+              "speaker": "三上隆雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X02019910419/18"
+            },
+            {
+              "date": "1991-03-12",
+              "speaker": "伊藤英成",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X01819910312/49"
+            },
+            {
+              "date": "1991-04-25",
+              "speaker": "平田米男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112004854X00719910425/180"
+            }
+          ]
+        },
+        {
+          "word": "借家法",
+          "rank": 53,
+          "count": 794,
+          "lift": 18.244032,
+          "source_candidates": [
+            {
+              "date": "1991-04-09",
+              "speaker": "薮仲義彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112004149X00719910409/194"
+            },
+            {
+              "date": "1991-09-04",
+              "speaker": "吉峯啓晴",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/4"
+            },
+            {
+              "date": "1991-04-26",
+              "speaker": "清水湛",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112005206X01119910426/57"
+            }
+          ]
+        },
+        {
+          "word": "住宅",
+          "rank": 65,
+          "count": 7279,
+          "lift": 1.760633,
+          "source_candidates": [
+            {
+              "date": "1991-04-25",
+              "speaker": "大塚雄司",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/112004149X01019910425/76"
+            },
+            {
+              "date": "1991-09-25",
+              "speaker": "鈴木徳彦",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/112114330X00219910925/112"
+            },
+            {
+              "date": "1991-02-20",
+              "speaker": "薮仲義彦",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/112004149X00319910220/207"
+            }
+          ]
+        },
+        {
+          "word": "事由",
+          "rank": 74,
+          "count": 1430,
+          "lift": 4.208188,
+          "source_candidates": [
+            {
+              "date": "1991-09-04",
+              "speaker": "荒木新五",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/67"
+            },
+            {
+              "date": "1991-09-06",
+              "speaker": "清水湛",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/112105206X00319910906/37"
+            },
+            {
+              "date": "1991-09-06",
+              "speaker": "薮仲義彦",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/112104149X00119910906/130"
+            }
+          ]
+        },
+        {
+          "word": "借家人",
+          "rank": 100,
+          "count": 555,
+          "lift": 12.073326,
+          "source_candidates": [
+            {
+              "date": "1991-09-10",
+              "speaker": "木島日出夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/112105206X00419910910/150"
+            },
+            {
+              "date": "1991-04-23",
+              "speaker": "木島日出夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/44"
+            },
+            {
+              "date": "1991-09-04",
+              "speaker": "吉峯啓晴",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112105221X00119910904/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国土交通省・土地政策の変遷（借地借家法）",
+          "url": "https://www.mlit.go.jp/common/001237700.pdf#page=46",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・地価税等の経緯",
+          "url": "https://www.mlit.go.jp/common/000017310.pdf#page=6",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「土地」の代表発言候補（1991-09-26 岩田規久男）",
+          "url": "https://kokkai.ndl.go.jp/txt/112104854X00219910926/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「借地」の代表発言候補（1991-09-10 木島日出夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/112105206X00419910910/150",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "育児休業、出産しても仕事を続けるために",
+      "body": "女性の就業が広がる中で、子どもが生まれた後に仕事を続ける制度が不十分だった。5月に育児休業法が成立し、原則として1歳未満の子を育てる労働者が事業主に申し出て休業できる仕組みが設けられた。翌年4月に施行されることとなった。\n\n子育てを担う労働者が職場を離れた後に復帰できるのか、事業主が休業中の業務をどう調整するのかも重要だった。この年のランキングで育児休業が20位に浮かぶのは、労働者の家庭生活が会社や個人の努力に委ねられる領域から、法律で整えるべき社会的課題へと移っていたことを示す。",
+      "ranked_words": [
+        {
+          "word": "育児休業",
+          "rank": 20,
+          "count": 2236,
+          "lift": 7.823354,
+          "source_candidates": [
+            {
+              "date": "1991-12-16",
+              "speaker": "岩崎純三",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112204889X00219911216/2"
+            },
+            {
+              "date": "1991-12-17",
+              "speaker": "岩崎純三",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112214889X00219911217/2"
+            },
+            {
+              "date": "1991-04-12",
+              "speaker": "糸久八重子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/112015254X01819910412/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生省・平成8年版厚生白書",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei/1996/dl/05.pdf#page=43",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「育児休業」の代表発言候補（1991-12-16 岩崎純三）",
+          "url": "https://kokkai.ndl.go.jp/txt/112204889X00219911216/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "廃棄物と暴力団、社会の新しい規制",
+      "body": "大量生産・大量消費によってごみが増え、最終処分場の不足や不適正な処理が問題となった。廃棄物処理法の改正では、排出抑制・再生利用と適正処理の仕組みが強化された。経済活動の後に残る廃棄物にも責任を持つ制度が求められていた。\n\nまた暴力団対策法が制定され、指定暴力団による不当な要求行為を規制する枠組みが整えられた。従来の個々の犯罪への刑事処分に加え、組織による継続的な不当要求を抑える行政的な手段が設けられた。成長の陰にあった社会的な負担や被害への対応が進んだ。",
+      "ranked_words": [
+        {
+          "word": "暴力団",
+          "rank": 13,
+          "count": 2729,
+          "lift": 7.737356,
+          "source_candidates": [
+            {
+              "date": "1991-10-18",
+              "speaker": "國松孝次",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/112114767X00119911018/2"
+            },
+            {
+              "date": "1991-04-18",
+              "speaker": "吹田愰",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/112004720X01019910418/212"
+            },
+            {
+              "date": "1991-04-25",
+              "speaker": "吹田愰",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/112014720X00919910425/347"
+            }
+          ]
+        },
+        {
+          "word": "廃棄物",
+          "rank": 18,
+          "count": 3722,
+          "lift": 4.198255,
+          "source_candidates": [
+            {
+              "date": "1991-04-23",
+              "speaker": "下条進一郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/50"
+            },
+            {
+              "date": "1991-09-10",
+              "speaker": "下条進一郎",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/112104237X00519910910/29"
+            },
+            {
+              "date": "1991-09-24",
+              "speaker": "下条進一郎",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/112114237X00719910924/95"
+            }
+          ]
+        },
+        {
+          "word": "廃棄物処理",
+          "rank": 94,
+          "count": 1009,
+          "lift": 5.05164,
+          "source_candidates": [
+            {
+              "date": "1991-04-23",
+              "speaker": "下条進一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/50"
+            },
+            {
+              "date": "1991-09-10",
+              "speaker": "下条進一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112104237X00519910910/29"
+            },
+            {
+              "date": "1991-09-24",
+              "speaker": "下条進一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112114237X00719910924/95"
+            }
+          ]
+        },
+        {
+          "word": "ごみ",
+          "rank": 97,
+          "count": 1271,
+          "lift": 3.863747,
+          "source_candidates": [
+            {
+              "date": "1991-02-22",
+              "speaker": "寺崎昭久",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/112014330X00119910222/14"
+            },
+            {
+              "date": "1991-02-07",
+              "speaker": "二見伸明",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112005261X00819910207/159"
+            },
+            {
+              "date": "1991-04-16",
+              "speaker": "沓脱タケ子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/112014473X00119910416/109"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・廃棄物処理法関係",
+          "url": "https://www.env.go.jp/recycle/waste/laws.html",
+          "kind": "background"
+        },
+        {
+          "label": "警察庁・平成15年警察白書",
+          "url": "https://www.npa.go.jp/hakusyo/h15/html/E1202000.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「暴力団」の代表発言候補（1991-10-18 國松孝次）",
+          "url": "https://kokkai.ndl.go.jp/txt/112114767X00119911018/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「廃棄物」の代表発言候補（1991-04-23 下条進一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/112005254X02519910423/50",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "雲仙普賢岳、長期化する火山災害",
+      "body": "前年から噴火を続けていた雲仙普賢岳では、6月3日に大規模な火砕流が発生し、死者・行方不明者43人の被害が生じた。火山活動が長引くと、避難が一時的な措置では済まず、立入りが制限された地域の住民や農家の生計をどう支えるかが課題となる。\n\n災害対策基本法に基づく警戒区域の設定と住民の生活支援が進められた。人命の保護と長期間の生活再建の両面が国会でも問われた。",
+      "ranked_words": [
+        {
+          "word": "雲仙",
+          "rank": 88,
+          "count": 809,
+          "lift": 7.307199,
+          "source_candidates": [
+            {
+              "date": "1991-11-05",
+              "speaker": "木暮山人",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/112214339X00119911105/13"
+            },
+            {
+              "date": "1991-08-22",
+              "speaker": "石川嘉延",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/112104342X00119910822/2"
+            },
+            {
+              "date": "1991-09-26",
+              "speaker": "清水勇",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/112104339X00519910926/1"
+            }
+          ]
+        },
+        {
+          "word": "火山",
+          "rank": 93,
+          "count": 1009,
+          "lift": 5.064629,
+          "source_candidates": [
+            {
+              "date": "1991-09-26",
+              "speaker": "青山俊樹",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/112103911X00119910926/214"
+            },
+            {
+              "date": "1991-06-27",
+              "speaker": "鎌田要人",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/112014103X00919910627/155"
+            },
+            {
+              "date": "1991-05-23",
+              "speaker": "小長俊二",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/112003830X01219910523/128"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・雲仙普賢岳噴火の災害教訓報告書",
+          "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1990_unzen_funka/index.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「雲仙」の代表発言候補（1991-11-05 木暮山人）",
+          "url": "https://kokkai.ndl.go.jp/txt/112214339X00119911105/13",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「火山」の代表発言候補（1991-09-26 青山俊樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/112103911X00119910926/214",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "国際",
+      "rank": 21,
+      "count": 11496,
+      "lift": 2.005106,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "武器",
+      "rank": 23,
+      "count": 3047,
+      "lift": 5.031563,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "武力",
+      "rank": 24,
+      "count": 3545,
+      "lift": 4.271154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 26,
+      "count": 4562,
+      "lift": 3.374447,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "元年",
+      "rank": 27,
+      "count": 2148,
+      "lift": 7.83916,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平成元年",
+      "rank": 28,
+      "count": 1864,
+      "lift": 8.813459,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球",
+      "rank": 31,
+      "count": 3003,
+      "lift": 4.364945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "看護",
+      "rank": 33,
+      "count": 2111,
+      "lift": 6.339678,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "協力",
+      "rank": 34,
+      "count": 11529,
+      "lift": 1.848383,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "駐車場",
+      "rank": 36,
+      "count": 1620,
+      "lift": 8.759577,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "派遣",
+      "rank": 37,
+      "count": 5178,
+      "lift": 2.50179,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "老人",
+      "rank": 38,
+      "count": 2660,
+      "lift": 4.050469,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大店",
+      "rank": 40,
+      "count": 1360,
+      "lift": 9.515375,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "JR",
+      "rank": 41,
+      "count": 2361,
+      "lift": 4.440172,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平",
+      "rank": 44,
+      "count": 1373,
+      "lift": 7.977366,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大統領",
+      "rank": 45,
+      "count": 2801,
+      "lift": 3.394634,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "競馬",
+      "rank": 47,
+      "count": 1463,
+      "lift": 6.582386,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "基金",
+      "rank": 48,
+      "count": 3741,
+      "lift": 2.682709,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉄道",
+      "rank": 49,
+      "count": 4044,
+      "lift": 2.55577,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "武力行使",
+      "rank": 50,
+      "count": 1522,
+      "lift": 6.071132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商業",
+      "rank": 52,
+      "count": 1935,
+      "lift": 4.383557,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "戦費",
+      "rank": 54,
+      "count": 695,
+      "lift": 24.440216,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "新幹線",
+      "rank": 55,
+      "count": 2293,
+      "lift": 3.592946,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行使",
+      "rank": 59,
+      "count": 3279,
+      "lift": 2.649779,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ドル",
+      "rank": 60,
+      "count": 4612,
+      "lift": 2.183882,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学位",
+      "rank": 61,
+      "count": 786,
+      "lift": 14.051893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中東",
+      "rank": 62,
+      "count": 1630,
+      "lift": 4.535472,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界",
+      "rank": 63,
+      "count": 7874,
+      "lift": 1.749154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "信楽",
+      "rank": 64,
+      "count": 756,
+      "lift": 14.426415,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "湾岸危機",
+      "rank": 66,
+      "count": 776,
+      "lift": 11.923021,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "緊急援助",
+      "rank": 67,
+      "count": 754,
+      "lift": 12.444706,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "決議",
+      "rank": 69,
+      "count": 5444,
+      "lift": 1.929105,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ラウンド",
+      "rank": 70,
+      "count": 1215,
+      "lift": 5.500163,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球環境",
+      "rank": 71,
+      "count": 1393,
+      "lift": 4.531155,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "土地政策",
+      "rank": 72,
+      "count": 860,
+      "lift": 8.404469,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平和回復",
+      "rank": 73,
+      "count": 797,
+      "lift": 9.481984,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公園",
+      "rank": 75,
+      "count": 1601,
+      "lift": 3.760865,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "看護婦",
+      "rank": 76,
+      "count": 1898,
+      "lift": 3.195375,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保全",
+      "rank": 77,
+      "count": 3161,
+      "lift": 2.315674,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成元",
+      "rank": 78,
+      "count": 1368,
+      "lift": 4.212446,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ゴルバチョフ",
+      "rank": 79,
+      "count": 1401,
+      "lift": 4.110427,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "都市",
+      "rank": 80,
+      "count": 5570,
+      "lift": 1.810992,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "参加",
+      "rank": 81,
+      "count": 4519,
+      "lift": 1.951018,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人道的",
+      "rank": 82,
+      "count": 882,
+      "lift": 6.930491,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "固定資産税",
+      "rank": 83,
+      "count": 1602,
+      "lift": 3.532294,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商店街",
+      "rank": 84,
+      "count": 1054,
+      "lift": 5.40094,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "PKF",
+      "rank": 85,
+      "count": 1002,
+      "lift": 5.659467,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出店",
+      "rank": 86,
+      "count": 733,
+      "lift": 8.76836,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "取り引き",
+      "rank": 87,
+      "count": 4226,
+      "lift": 1.959636,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商業集積",
+      "rank": 89,
+      "count": 614,
+      "lift": 11.815715,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日ソ",
+      "rank": 90,
+      "count": 1488,
+      "lift": 3.575198,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大店法",
+      "rank": 91,
+      "count": 843,
+      "lift": 6.694485,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国土",
+      "rank": 92,
+      "count": 3365,
+      "lift": 2.137161,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ウルグアイ",
+      "rank": 95,
+      "count": 1109,
+      "lift": 4.476713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "平成元",
+      "rank": 96,
+      "count": 1362,
+      "lift": 3.642889,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機雷",
+      "rank": 98,
+      "count": 804,
+      "lift": 6.474798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国際社会",
+      "rank": 99,
+      "count": 1898,
+      "lift": 2.81739,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 43,
+    "remaining": 57
+  }
+}

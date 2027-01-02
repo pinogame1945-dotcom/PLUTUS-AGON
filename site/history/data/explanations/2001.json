@@ -1,0 +1,1710 @@
+{
+  "year": 2001,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "小泉構造改革、米国同時多発テロと司法・人権",
+  "summary": "改革・テロ・不良債権・小泉が上位。構造改革と国際安全保障、外務省の不祥事、司法制度や食品安全・社会保障の転換が議論された。",
+  "period": {
+    "from": "2001-01-01",
+    "until": "2001-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "小泉内閣、痛みを伴う構造改革",
+      "body": "4月、森喜朗内閣に代わって小泉内閣が発足した。バブル崩壊後の経済停滞から脱却するため、従来の景気刺激に加えて、銀行の不良債権の最終処理、公共部門の見直しなどを進める方針を示した。6月には経済財政運営の基本方針、いわゆる骨太の方針が閣議決定された。\n\n5月29日の参議院経済産業委員会では、構造改革の過程で生じる痛みを誰が負担するのかが取り上げられた。銀行の債権処理は経済を立て直すための政策だが、借り手の企業や従業員には倒産や失業の不安がある。雇用対策をどう組み合わせるかが重要な争点となった。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 1,
+          "count": 19300,
+          "lift": 3.407124,
+          "source_candidates": [
+            {
+              "date": "2001-01-31",
+              "speaker": "森喜朗",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X00120010131/14"
+            },
+            {
+              "date": "2001-01-31",
+              "speaker": "森喜朗",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X00120010131/11"
+            },
+            {
+              "date": "2001-10-31",
+              "speaker": "小川敏夫",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00720011031/27"
+            }
+          ]
+        },
+        {
+          "word": "不良債権",
+          "rank": 3,
+          "count": 5799,
+          "lift": 8.742076,
+          "source_candidates": [
+            {
+              "date": "2001-11-30",
+              "speaker": "長妻昭",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X02120011130/30"
+            },
+            {
+              "date": "2001-05-25",
+              "speaker": "塩川鉄也",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X03220010525/45"
+            },
+            {
+              "date": "2001-12-05",
+              "speaker": "高月昭年",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/115314370X01420011205/5"
+            }
+          ]
+        },
+        {
+          "word": "小泉",
+          "rank": 4,
+          "count": 4789,
+          "lift": 8.061404,
+          "source_candidates": [
+            {
+              "date": "2001-05-10",
+              "speaker": "勝木健司",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X02220010510/2"
+            },
+            {
+              "date": "2001-05-10",
+              "speaker": "土井たか子",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X02920010510/12"
+            },
+            {
+              "date": "2001-05-09",
+              "speaker": "鳩山由紀夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X02820010509/3"
+            }
+          ]
+        },
+        {
+          "word": "構造改革",
+          "rank": 6,
+          "count": 5130,
+          "lift": 6.564041,
+          "source_candidates": [
+            {
+              "date": "2001-05-11",
+              "speaker": "小泉純一郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X02320010511/17"
+            },
+            {
+              "date": "2001-11-09",
+              "speaker": "達増拓也",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X01520011109/29"
+            },
+            {
+              "date": "2001-05-10",
+              "speaker": "竹山裕",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X02220010510/7"
+            }
+          ]
+        },
+        {
+          "word": "構造",
+          "rank": 9,
+          "count": 8306,
+          "lift": 2.725507,
+          "source_candidates": [
+            {
+              "date": "2001-05-11",
+              "speaker": "小泉純一郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X02320010511/17"
+            },
+            {
+              "date": "2001-11-09",
+              "speaker": "達増拓也",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X01520011109/29"
+            },
+            {
+              "date": "2001-05-10",
+              "speaker": "竹山裕",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X02220010510/7"
+            }
+          ]
+        },
+        {
+          "word": "雇用",
+          "rank": 17,
+          "count": 7828,
+          "lift": 2.231126,
+          "source_candidates": [
+            {
+              "date": "2001-03-15",
+              "speaker": "木島日出夫",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X01320010315/40"
+            },
+            {
+              "date": "2001-10-01",
+              "speaker": "北橋健治",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00220011001/10"
+            },
+            {
+              "date": "2001-05-25",
+              "speaker": "小泉純一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X03220010525/46"
+            }
+          ]
+        },
+        {
+          "word": "銀行",
+          "rank": 19,
+          "count": 7416,
+          "lift": 2.157639,
+          "source_candidates": [
+            {
+              "date": "2001-11-13",
+              "speaker": "池尾和人",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/115314370X00920011113/3"
+            },
+            {
+              "date": "2001-10-19",
+              "speaker": "佐々木憲昭",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00820011019/11"
+            },
+            {
+              "date": "2001-10-22",
+              "speaker": "大塚耕平",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00520011022/4"
+            }
+          ]
+        },
+        {
+          "word": "債権",
+          "rank": 22,
+          "count": 2876,
+          "lift": 3.831067,
+          "source_candidates": [
+            {
+              "date": "2001-06-05",
+              "speaker": "木島日出夫",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115105206X01520010605/41"
+            },
+            {
+              "date": "2001-11-06",
+              "speaker": "多比羅誠",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115304080X00220011106/48"
+            },
+            {
+              "date": "2001-03-27",
+              "speaker": "大門実紀史",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115114370X00520010327/211"
+            }
+          ]
+        },
+        {
+          "word": "痛み",
+          "rank": 47,
+          "count": 1134,
+          "lift": 7.351522,
+          "source_candidates": [
+            {
+              "date": "2001-09-14",
+              "speaker": "横光克彦",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/115205261X00220010914/171"
+            },
+            {
+              "date": "2001-10-18",
+              "speaker": "今井澄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/115314260X00320011018/4"
+            },
+            {
+              "date": "2001-11-20",
+              "speaker": "佐藤公治",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115304260X00920011120/112"
+            }
+          ]
+        },
+        {
+          "word": "雇用対策",
+          "rank": 54,
+          "count": 1326,
+          "lift": 5.595302,
+          "source_candidates": [
+            {
+              "date": "2001-10-01",
+              "speaker": "小泉純一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00220011001/11"
+            },
+            {
+              "date": "2001-11-20",
+              "speaker": "江田康幸",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115304260X00920011120/18"
+            },
+            {
+              "date": "2001-05-25",
+              "speaker": "小泉純一郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X03220010525/46"
+            }
+          ]
+        },
+        {
+          "word": "小泉内閣",
+          "rank": 90,
+          "count": 1356,
+          "lift": 3.567386,
+          "source_candidates": [
+            {
+              "date": "2001-05-09",
+              "speaker": "小泉純一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X02820010509/4"
+            },
+            {
+              "date": "2001-06-12",
+              "speaker": "武正公一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X03820010612/22"
+            },
+            {
+              "date": "2001-11-09",
+              "speaker": "達増拓也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X01520011109/29"
+            }
+          ]
+        },
+        {
+          "word": "最終処理",
+          "rank": 97,
+          "count": 510,
+          "lift": 11.648251,
+          "source_candidates": [
+            {
+              "date": "2001-06-08",
+              "speaker": "小泉純一郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X03020010608/18"
+            },
+            {
+              "date": "2001-05-10",
+              "speaker": "小泉純一郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X02920010510/8"
+            },
+            {
+              "date": "2001-05-15",
+              "speaker": "穀田恵二",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X01720010515/274"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・平成13年経済財政白書",
+          "url": "https://www5.cao.go.jp/j-j/wp/wp-je01/wp-je01-00202.html",
+          "kind": "background"
+        },
+        {
+          "label": "参議院経済産業委員会（2001年5月29日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?current=-1&minId=115114080X00920010529",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（2001-01-31 森喜朗）",
+          "url": "https://kokkai.ndl.go.jp/txt/115105254X00120010131/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「不良債権」の代表発言候補（2001-11-30 長妻昭）",
+          "url": "https://kokkai.ndl.go.jp/txt/115305254X02120011130/30",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "米国同時多発テロと国際協力の枠組み",
+      "body": "米国同時多発テロを受け、安全保障をめぐる国会の議論は大きく変化した。国連安保理の決議を背景に国際的な対テロの取組が進み、日本がどのような役割を果たすかが問われた。\n\n10月にテロ対策特別措置法が成立し、自衛隊による協力支援活動、人道的支援などの制度が整えられた。アフガニスタンなどの地域の人々を支援する必要がある一方、憲法の下での武力行使や集団的自衛権との関係、国会が活動をどのように統制するかが争点だった。湾岸戦争とPKO法に続き、国際的な危機への対応のたびに国内法制が問われた。",
+      "ranked_words": [
+        {
+          "word": "テロ",
+          "rank": 2,
+          "count": 7264,
+          "lift": 8.181095,
+          "source_candidates": [
+            {
+              "date": "2001-10-19",
+              "speaker": "加藤紀文",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00420011019/8"
+            },
+            {
+              "date": "2001-10-25",
+              "speaker": "坂元一哉",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/7"
+            },
+            {
+              "date": "2001-10-01",
+              "speaker": "太田昭宏",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00220011001/13"
+            }
+          ]
+        },
+        {
+          "word": "国連",
+          "rank": 28,
+          "count": 5043,
+          "lift": 2.39623,
+          "source_candidates": [
+            {
+              "date": "2001-02-26",
+              "speaker": "佐藤行雄",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/115114308X00320010226/42"
+            },
+            {
+              "date": "2001-04-18",
+              "speaker": "井上美代",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/115114308X00620010418/8"
+            },
+            {
+              "date": "2001-02-14",
+              "speaker": "原田勝広",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/115114308X00120010214/11"
+            }
+          ]
+        },
+        {
+          "word": "自衛権",
+          "rank": 40,
+          "count": 2250,
+          "lift": 3.624351,
+          "source_candidates": [
+            {
+              "date": "2001-10-25",
+              "speaker": "阿部浩己",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/11"
+            },
+            {
+              "date": "2001-06-14",
+              "speaker": "浦部法穂",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115104184X00720010614/105"
+            },
+            {
+              "date": "2001-05-14",
+              "speaker": "久間章生",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X01620010514/34"
+            }
+          ]
+        },
+        {
+          "word": "集団的",
+          "rank": 50,
+          "count": 1508,
+          "lift": 4.948119,
+          "source_candidates": [
+            {
+              "date": "2001-05-14",
+              "speaker": "久間章生",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X01620010514/34"
+            },
+            {
+              "date": "2001-05-22",
+              "speaker": "筆坂秀世",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115115261X01520010522/198"
+            },
+            {
+              "date": "2001-09-18",
+              "speaker": "米田建三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115203968X00220010918/15"
+            }
+          ]
+        },
+        {
+          "word": "行使",
+          "rank": 57,
+          "count": 3416,
+          "lift": 2.433096,
+          "source_candidates": [
+            {
+              "date": "2001-10-25",
+              "speaker": "阿部浩己",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/11"
+            },
+            {
+              "date": "2001-12-03",
+              "speaker": "畑野君枝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X01620011203/17"
+            },
+            {
+              "date": "2001-10-10",
+              "speaker": "土田龍司",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00520011010/27"
+            }
+          ]
+        },
+        {
+          "word": "アフガニスタン",
+          "rank": 62,
+          "count": 1304,
+          "lift": 4.950822,
+          "source_candidates": [
+            {
+              "date": "2001-10-25",
+              "speaker": "田中浩一郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/5"
+            },
+            {
+              "date": "2001-10-11",
+              "speaker": "松浪健四郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115304303X00320011011/80"
+            },
+            {
+              "date": "2001-03-01",
+              "speaker": "松浪健四郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115105268X00120010301/226"
+            }
+          ]
+        },
+        {
+          "word": "武力行使",
+          "rank": 77,
+          "count": 1253,
+          "lift": 4.334098,
+          "source_candidates": [
+            {
+              "date": "2001-12-03",
+              "speaker": "畑野君枝",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X01620011203/17"
+            },
+            {
+              "date": "2001-10-25",
+              "speaker": "阿部浩己",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/11"
+            },
+            {
+              "date": "2001-10-02",
+              "speaker": "東祥三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00320011002/3"
+            }
+          ]
+        },
+        {
+          "word": "自衛隊",
+          "rank": 80,
+          "count": 5364,
+          "lift": 1.792111,
+          "source_candidates": [
+            {
+              "date": "2001-10-10",
+              "speaker": "木島日出夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00520011010/30"
+            },
+            {
+              "date": "2001-10-25",
+              "speaker": "吉田健一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/115313954X00120011025/9"
+            },
+            {
+              "date": "2001-11-22",
+              "speaker": "赤嶺政賢",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X01820011122/34"
+            }
+          ]
+        },
+        {
+          "word": "集団的自衛権",
+          "rank": 93,
+          "count": 1352,
+          "lift": 3.408111,
+          "source_candidates": [
+            {
+              "date": "2001-05-22",
+              "speaker": "筆坂秀世",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115115261X01520010522/198"
+            },
+            {
+              "date": "2001-09-18",
+              "speaker": "米田建三",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115203968X00220010918/15"
+            },
+            {
+              "date": "2001-05-10",
+              "speaker": "土井たか子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X02920010510/12"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "防衛省・テロ対策特措法",
+          "url": "https://www.mod.go.jp/rdb/kinchu/public_relations/seminar/001/material03.pdf#page=12",
+          "kind": "background"
+        },
+        {
+          "label": "防衛省・国際社会のテロへの取組",
+          "url": "https://www.mod.go.jp/rdb/kyushu/seminar/001/001-01.pdf#page=4",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「テロ」の代表発言候補（2001-10-19 加藤紀文）",
+          "url": "https://kokkai.ndl.go.jp/txt/115315254X00420011019/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国連」の代表発言候補（2001-02-26 佐藤行雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/115114308X00320010226/42",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "外務省報償費、不透明な公金の責任",
+      "body": "外交交渉などでは公開できない支出が必要になる場合があるが、使途が明らかにされにくいことから、監督の仕組みが重要になる。この年、外務省の元要人外国訪問支援室長、松尾克俊による公金横領事件が表面化した。\n\n報償費や機密費の使途、管理、官邸との関係が国会で追及された。外交の機密性を守りながら、公金の適正な支出と責任の所在をどのように確認するかが問題だった。秘密を必要とする行政ほど、内部での適切な検査と説明責任が不可欠になる。翌年には外務省改革がいっそう大きな政治課題となった。\n\nまた中小企業経営者福祉事業団（KSD）をめぐる事件では、公益法人の資金と政治との関係に批判が集まった。公金の管理だけでなく、政治活動への資金の流れも国会の争点となった。",
+      "ranked_words": [
+        {
+          "word": "報償費",
+          "rank": 7,
+          "count": 2343,
+          "lift": 29.088478,
+          "source_candidates": [
+            {
+              "date": "2001-03-23",
+              "speaker": "千葉景子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115115261X01220010323/5"
+            },
+            {
+              "date": "2001-03-26",
+              "speaker": "千葉景子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X01220010326/22"
+            },
+            {
+              "date": "2001-03-01",
+              "speaker": "河野洋平",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115105268X00120010301/177"
+            }
+          ]
+        },
+        {
+          "word": "機密費",
+          "rank": 10,
+          "count": 1411,
+          "lift": 33.03256,
+          "source_candidates": [
+            {
+              "date": "2001-02-13",
+              "speaker": "西村眞悟",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00420010213/395"
+            },
+            {
+              "date": "2001-03-26",
+              "speaker": "福島瑞穂",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X01220010326/30"
+            },
+            {
+              "date": "2001-02-09",
+              "speaker": "志位和夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00320010209/315"
+            }
+          ]
+        },
+        {
+          "word": "法人",
+          "rank": 11,
+          "count": 8890,
+          "lift": 2.451796,
+          "source_candidates": [
+            {
+              "date": "2001-06-07",
+              "speaker": "能見善久",
+              "count": 86,
+              "url": "https://kokkai.ndl.go.jp/txt/115115206X01120010607/3"
+            },
+            {
+              "date": "2001-05-29",
+              "speaker": "太田達男",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/115105206X01320010529/2"
+            },
+            {
+              "date": "2001-04-02",
+              "speaker": "遠藤和良",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115114281X00220010402/7"
+            }
+          ]
+        },
+        {
+          "word": "松尾",
+          "rank": 12,
+          "count": 1419,
+          "lift": 19.386089,
+          "source_candidates": [
+            {
+              "date": "2001-05-29",
+              "speaker": "佐藤道夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115113950X01120010529/266"
+            },
+            {
+              "date": "2001-02-08",
+              "speaker": "北側一雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00220010208/56"
+            },
+            {
+              "date": "2001-02-19",
+              "speaker": "河野洋平",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00820010219/235"
+            }
+          ]
+        },
+        {
+          "word": "外務省",
+          "rank": 14,
+          "count": 6476,
+          "lift": 2.615678,
+          "source_candidates": [
+            {
+              "date": "2001-06-27",
+              "speaker": "土肥隆一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/115103968X01720010627/20"
+            },
+            {
+              "date": "2001-02-27",
+              "speaker": "佐藤道夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115113950X00220010227/106"
+            },
+            {
+              "date": "2001-02-28",
+              "speaker": "上田勇",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/115103968X00220010228/25"
+            }
+          ]
+        },
+        {
+          "word": "KSD",
+          "rank": 15,
+          "count": 2038,
+          "lift": 8.029206,
+          "source_candidates": [
+            {
+              "date": "2001-02-06",
+              "speaker": "土井たか子",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X00320010206/13"
+            },
+            {
+              "date": "2001-02-05",
+              "speaker": "上田清司",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X00220010205/11"
+            },
+            {
+              "date": "2001-04-02",
+              "speaker": "増田敏男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/115114281X00220010402/11"
+            }
+          ]
+        },
+        {
+          "word": "公益法人",
+          "rank": 21,
+          "count": 1944,
+          "lift": 5.971807,
+          "source_candidates": [
+            {
+              "date": "2001-05-29",
+              "speaker": "太田達男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/115105206X01320010529/2"
+            },
+            {
+              "date": "2001-06-07",
+              "speaker": "能見善久",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/115115206X01120010607/3"
+            },
+            {
+              "date": "2001-02-15",
+              "speaker": "若松謙維",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00620010215/33"
+            }
+          ]
+        },
+        {
+          "word": "公益",
+          "rank": 39,
+          "count": 2960,
+          "lift": 2.934751,
+          "source_candidates": [
+            {
+              "date": "2001-05-29",
+              "speaker": "太田達男",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/115105206X01320010529/2"
+            },
+            {
+              "date": "2001-06-07",
+              "speaker": "能見善久",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/115115206X01120010607/3"
+            },
+            {
+              "date": "2001-02-15",
+              "speaker": "若松謙維",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00620010215/33"
+            }
+          ]
+        },
+        {
+          "word": "公金",
+          "rank": 85,
+          "count": 677,
+          "lift": 8.804166,
+          "source_candidates": [
+            {
+              "date": "2001-02-15",
+              "speaker": "達増拓也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115105261X00620010215/362"
+            },
+            {
+              "date": "2001-02-28",
+              "speaker": "飯村豊",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115103968X00220010228/117"
+            },
+            {
+              "date": "2001-02-05",
+              "speaker": "河野洋平",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X00220010205/15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院・外務省機密費の上納問題に関する答弁書",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_shitsumon_pdf_t.nsf/html/shitsumon/pdfT/b174250.pdf/%24File/b174250.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "2001年2月8日の予算委員会・北側一雄発言（再掲）",
+          "url": "https://seiji-db.jp/statements/1138150/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「報償費」の代表発言候補（2001-03-23 千葉景子）",
+          "url": "https://kokkai.ndl.go.jp/txt/115115261X01220010323/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「機密費」の代表発言候補（2001-02-13 西村眞悟）",
+          "url": "https://kokkai.ndl.go.jp/txt/115105261X00420010213/395",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "司法制度改革とハンセン病患者の救済",
+      "body": "紛争を法的に解決するには時間や費用がかかり、誰もが十分に司法へアクセスできるわけではなかった。6月、司法制度改革審議会は意見書を提出し、法曹人口の拡大や国民が司法に参加する制度などを提言した。司法制度改革推進法も成立した。\n\n5月にはハンセン病元患者らが国の隔離政策の責任を問う訴訟で熊本地裁が国の責任を認めた。政府は控訴を断念し、補償などの対応を進めた。長期にわたり人権を侵害された人々に対し、行政が過去の政策の誤りを認めて救済するという重要な転換だった。司法は制度改革の対象であると同時に、国の責任を問う場でもあった。",
+      "ranked_words": [
+        {
+          "word": "改革",
+          "rank": 1,
+          "count": 19300,
+          "lift": 3.407124,
+          "source_candidates": [
+            {
+              "date": "2001-01-31",
+              "speaker": "森喜朗",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115105254X00120010131/14"
+            },
+            {
+              "date": "2001-01-31",
+              "speaker": "森喜朗",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X00120010131/11"
+            },
+            {
+              "date": "2001-10-31",
+              "speaker": "小川敏夫",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00720011031/27"
+            }
+          ]
+        },
+        {
+          "word": "司法制度",
+          "rank": 20,
+          "count": 1502,
+          "lift": 8.836503,
+          "source_candidates": [
+            {
+              "date": "2001-10-24",
+              "speaker": "堀籠幸男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/115305206X00320011024/11"
+            },
+            {
+              "date": "2001-10-18",
+              "speaker": "森山眞弓",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00720011018/40"
+            },
+            {
+              "date": "2001-11-08",
+              "speaker": "田中成明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115315206X00620011108/3"
+            }
+          ]
+        },
+        {
+          "word": "司法",
+          "rank": 23,
+          "count": 3943,
+          "lift": 2.953673,
+          "source_candidates": [
+            {
+              "date": "2001-10-31",
+              "speaker": "小川敏夫",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00720011031/27"
+            },
+            {
+              "date": "2001-10-18",
+              "speaker": "森山眞弓",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00720011018/40"
+            },
+            {
+              "date": "2001-10-24",
+              "speaker": "戒能通厚",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/115305206X00320011024/7"
+            }
+          ]
+        },
+        {
+          "word": "制度改革",
+          "rank": 45,
+          "count": 1783,
+          "lift": 4.344254,
+          "source_candidates": [
+            {
+              "date": "2001-10-18",
+              "speaker": "森山眞弓",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00720011018/40"
+            },
+            {
+              "date": "2001-10-24",
+              "speaker": "戒能通厚",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115305206X00320011024/7"
+            },
+            {
+              "date": "2001-10-31",
+              "speaker": "福田康夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00720011031/29"
+            }
+          ]
+        },
+        {
+          "word": "訴訟",
+          "rank": 48,
+          "count": 3077,
+          "lift": 2.703958,
+          "source_candidates": [
+            {
+              "date": "2001-12-04",
+              "speaker": "成田頼明",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/115304601X01420011204/2"
+            },
+            {
+              "date": "2001-12-07",
+              "speaker": "松井孝治",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X01820011207/5"
+            },
+            {
+              "date": "2001-11-28",
+              "speaker": "岩原紳作",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115305206X01420011128/2"
+            }
+          ]
+        },
+        {
+          "word": "ハンセン病",
+          "rank": 61,
+          "count": 865,
+          "lift": 8.900703,
+          "source_candidates": [
+            {
+              "date": "2001-06-11",
+              "speaker": "鈴木俊一",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/115104260X02020010611/1"
+            },
+            {
+              "date": "2001-05-31",
+              "speaker": "江田五月",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115114260X01320010531/38"
+            },
+            {
+              "date": "2001-06-14",
+              "speaker": "神美知宏",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115114260X01620010614/15"
+            }
+          ]
+        },
+        {
+          "word": "司法制度改革",
+          "rank": 84,
+          "count": 1119,
+          "lift": 4.573197,
+          "source_candidates": [
+            {
+              "date": "2001-10-18",
+              "speaker": "森山眞弓",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/115305254X00720011018/40"
+            },
+            {
+              "date": "2001-10-24",
+              "speaker": "戒能通厚",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/115305206X00320011024/7"
+            },
+            {
+              "date": "2001-10-31",
+              "speaker": "福田康夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115315254X00720011031/29"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "法務省・裁判員制度と司法制度改革",
+          "url": "https://www.moj.go.jp/keiji1/saibanin_info_room_03.html",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・平成13年版厚生労働白書",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/kousei_roudou/2001/dl/06.pdf#page=8",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「改革」の代表発言候補（2001-01-31 森喜朗）",
+          "url": "https://kokkai.ndl.go.jp/txt/115105254X00120010131/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「司法制度」の代表発言候補（2001-10-24 堀籠幸男）",
+          "url": "https://kokkai.ndl.go.jp/txt/115305206X00320011024/11",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "BSE問題、食卓と農業への不安",
+      "body": "9月、国内で初めてBSE（牛海綿状脳症、当時は狂牛病とも呼ばれた）の感染牛が確認された。牛肉の安全への不安が広がり、畜産農家や流通・飲食業にも影響が及んだ。政府は10月から肉骨粉の飼料利用の完全禁止や、牛の全頭検査などを進めた。\n\n消費者の健康を守るだけでなく、検査結果や流通経路をどう伝え、農家などが被る経済的損失をどう支えるかが問題になった。食品安全に関する行政への信頼をどのように回復するかという議論は、2003年の食品安全基本法につながっていく。",
+      "ranked_words": [
+        {
+          "word": "狂牛病",
+          "rank": 49,
+          "count": 922,
+          "lift": 10.164516,
+          "source_candidates": [
+            {
+              "date": "2001-09-20",
+              "speaker": "桝屋敬悟",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/115215007X00120010920/7"
+            },
+            {
+              "date": "2001-10-30",
+              "speaker": "西山登紀子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115314080X00220011030/79"
+            },
+            {
+              "date": "2001-11-21",
+              "speaker": "石毛えい子",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115304889X00220011121/40"
+            }
+          ]
+        },
+        {
+          "word": "肉骨粉",
+          "rank": 69,
+          "count": 1288,
+          "lift": 4.510987,
+          "source_candidates": [
+            {
+              "date": "2001-10-17",
+              "speaker": "鮫島宗明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/115305007X00220011017/51"
+            },
+            {
+              "date": "2001-09-20",
+              "speaker": "武部勤",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/115215007X00120010920/5"
+            },
+            {
+              "date": "2001-09-26",
+              "speaker": "江田康幸",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/115205007X00220010926/83"
+            }
+          ]
+        },
+        {
+          "word": "検査",
+          "rank": 88,
+          "count": 6756,
+          "lift": 1.628327,
+          "source_candidates": [
+            {
+              "date": "2001-11-27",
+              "speaker": "金子晃",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/115304127X00520011127/4"
+            },
+            {
+              "date": "2001-11-28",
+              "speaker": "金子晃",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/115314103X00220011128/7"
+            },
+            {
+              "date": "2001-11-07",
+              "speaker": "柳澤伯夫",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/115304376X00720011107/50"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・BSE国内対策の経緯",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/bse/domesticmeasures.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「狂牛病」の代表発言候補（2001-09-20 桝屋敬悟）",
+          "url": "https://kokkai.ndl.go.jp/txt/115215007X00120010920/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「肉骨粉」の代表発言候補（2001-10-17 鮫島宗明）",
+          "url": "https://kokkai.ndl.go.jp/txt/115305007X00220011017/51",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "企業年金とPCB、長期間残るリスクへの対応",
+      "body": "企業の経営悪化や雇用の流動化が進む中、退職後の生活を支える企業年金を見直す必要が生じた。10月に確定拠出年金法が施行され、拠出した資金の運用結果に応じて給付を受ける制度が導入された。個人が運用する選択肢が広がる半面、運用リスクの理解が重要になった。\n\n環境分野では長期間保管されてきた有害なPCB廃棄物の処理を進めるため、6月に特別措置法が成立した。過去の経済活動から引き継いだ負担を長期間放置しないよう、処理の責任と計画を明確にする必要があった。",
+      "ranked_words": [
+        {
+          "word": "企業年金",
+          "rank": 24,
+          "count": 1133,
+          "lift": 13.250566,
+          "source_candidates": [
+            {
+              "date": "2001-06-05",
+              "speaker": "渡部記安",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/115104260X01720010605/8"
+            },
+            {
+              "date": "2001-05-23",
+              "speaker": "向山孝史",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/115104260X01320010523/6"
+            },
+            {
+              "date": "2001-05-25",
+              "speaker": "木島日出夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/115104260X01420010525/49"
+            }
+          ]
+        },
+        {
+          "word": "PCB",
+          "rank": 27,
+          "count": 1709,
+          "lift": 6.079293,
+          "source_candidates": [
+            {
+              "date": "2001-06-07",
+              "speaker": "森田昌敏",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/115114006X01420010607/12"
+            },
+            {
+              "date": "2001-04-03",
+              "speaker": "森田昌敏",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/115104006X00820010403/2"
+            },
+            {
+              "date": "2001-06-14",
+              "speaker": "岡澤和好",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/115114006X01520010614/10"
+            }
+          ]
+        },
+        {
+          "word": "確定拠出年金",
+          "rank": 91,
+          "count": 589,
+          "lift": 10.041973,
+          "source_candidates": [
+            {
+              "date": "2001-06-13",
+              "speaker": "坂口力",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/115115254X03120010613/20"
+            },
+            {
+              "date": "2001-06-05",
+              "speaker": "辻哲夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/115104260X01720010605/158"
+            },
+            {
+              "date": "2001-06-07",
+              "speaker": "辻哲夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/115114260X01520010607/186"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・確定拠出年金の改正経緯",
+          "url": "https://www.mhlw.go.jp/content/12601000/000494946.pdf#page=16",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・PCB廃棄物特別措置法",
+          "url": "https://www.env.go.jp/press/2683.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「企業年金」の代表発言候補（2001-06-05 渡部記安）",
+          "url": "https://kokkai.ndl.go.jp/txt/115104260X01720010605/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「PCB」の代表発言候補（2001-06-07 森田昌敏）",
+          "url": "https://kokkai.ndl.go.jp/txt/115114006X01420010607/12",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "世紀",
+      "rank": 5,
+      "count": 5289,
+      "lift": 6.673188,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "株式",
+      "rank": 8,
+      "count": 4423,
+      "lift": 5.484719,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "森",
+      "rank": 13,
+      "count": 2282,
+      "lift": 7.302176,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "株価",
+      "rank": 16,
+      "count": 2077,
+      "lift": 7.763127,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "柳澤",
+      "rank": 18,
+      "count": 1456,
+      "lift": 10.728908,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "体験",
+      "rank": 25,
+      "count": 2096,
+      "lift": 4.94903,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "IT",
+      "rank": 26,
+      "count": 3136,
+      "lift": 3.298813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "女性",
+      "rank": 29,
+      "count": 4388,
+      "lift": 2.50813,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "景気",
+      "rank": 30,
+      "count": 4591,
+      "lift": 2.418261,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "破綻",
+      "rank": 31,
+      "count": 2124,
+      "lift": 4.294012,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "森林",
+      "rank": 32,
+      "count": 3311,
+      "lift": 2.952501,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "体験活動",
+      "rank": 33,
+      "count": 959,
+      "lift": 12.962182,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "セーフガード",
+      "rank": 34,
+      "count": 1106,
+      "lift": 9.591548,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ブッシュ",
+      "rank": 35,
+      "count": 1498,
+      "lift": 5.949451,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経済財政",
+      "rank": 36,
+      "count": 1511,
+      "lift": 5.851647,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "RCC",
+      "rank": 37,
+      "count": 1541,
+      "lift": 5.595296,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "坂口",
+      "rank": 38,
+      "count": 1166,
+      "lift": 8.277328,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "パキスタン",
+      "rank": 41,
+      "count": 1076,
+      "lift": 8.7316,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "憲法",
+      "rank": 42,
+      "count": 8222,
+      "lift": 1.769848,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "被害者",
+      "rank": 43,
+      "count": 3727,
+      "lift": 2.492524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学級",
+      "rank": 44,
+      "count": 2037,
+      "lift": 3.830599,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "塩川",
+      "rank": 46,
+      "count": 1210,
+      "lift": 6.741171,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "沖縄",
+      "rank": 51,
+      "count": 4496,
+      "lift": 2.194666,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "京都",
+      "rank": 52,
+      "count": 2021,
+      "lift": 3.633448,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "議定書",
+      "rank": 53,
+      "count": 1673,
+      "lift": 4.33187,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金融機関",
+      "rank": 55,
+      "count": 4947,
+      "lift": 2.074252,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "PKO",
+      "rank": 56,
+      "count": 2161,
+      "lift": 3.372582,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共事業",
+      "rank": 58,
+      "count": 3188,
+      "lift": 2.521476,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自己",
+      "rank": 59,
+      "count": 2629,
+      "lift": 2.8264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "税理士",
+      "rank": 60,
+      "count": 1127,
+      "lift": 6.102755,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "参加",
+      "rank": 63,
+      "count": 5096,
+      "lift": 1.942175,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "株主",
+      "rank": 64,
+      "count": 1838,
+      "lift": 3.471733,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育改革",
+      "rank": 65,
+      "count": 1226,
+      "lift": 5.141297,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出席停止",
+      "rank": 66,
+      "count": 594,
+      "lift": 17.87324,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "武器",
+      "rank": 67,
+      "count": 2106,
+      "lift": 3.009684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "イスラム",
+      "rank": 68,
+      "count": 930,
+      "lift": 6.958981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "基本法",
+      "rank": 70,
+      "count": 3023,
+      "lift": 2.358178,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "弁護士",
+      "rank": 71,
+      "count": 2700,
+      "lift": 2.498853,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "回復",
+      "rank": 72,
+      "count": 3820,
+      "lift": 2.08945,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "難民",
+      "rank": 73,
+      "count": 1719,
+      "lift": 3.341078,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アフガン",
+      "rank": 74,
+      "count": 964,
+      "lift": 5.980563,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有明海",
+      "rank": 75,
+      "count": 741,
+      "lift": 8.797662,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "サービサー",
+      "rank": 76,
+      "count": 618,
+      "lift": 12.211135,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "株式市場",
+      "rank": 78,
+      "count": 728,
+      "lift": 8.685867,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "事故",
+      "rank": 79,
+      "count": 7097,
+      "lift": 1.645533,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子供達",
+      "rank": 81,
+      "count": 3014,
+      "lift": 2.270171,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "焼却",
+      "rank": 82,
+      "count": 917,
+      "lift": 6.046179,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "男女",
+      "rank": 83,
+      "count": 1685,
+      "lift": 3.202211,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "システム",
+      "rank": 86,
+      "count": 4666,
+      "lift": 1.841899,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "投票",
+      "rank": 87,
+      "count": 2872,
+      "lift": 2.236458,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "林業",
+      "rank": 89,
+      "count": 1997,
+      "lift": 2.701996,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "米国",
+      "rank": 92,
+      "count": 3645,
+      "lift": 1.969852,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "子ども",
+      "rank": 94,
+      "count": 6569,
+      "lift": 1.604477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 95,
+      "count": 3894,
+      "lift": 1.888682,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界",
+      "rank": 96,
+      "count": 7815,
+      "lift": 1.528056,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "首相",
+      "rank": 98,
+      "count": 1822,
+      "lift": 2.687236,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外交",
+      "rank": 99,
+      "count": 4180,
+      "lift": 1.820022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公開",
+      "rank": 100,
+      "count": 2991,
+      "lift": 2.064434,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 42,
+    "remaining": 58
+  }
+}

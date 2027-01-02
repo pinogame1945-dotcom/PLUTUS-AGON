@@ -1,0 +1,1801 @@
+{
+  "year": 1978,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "円高不況と日中平和友好条約、成田開港",
+  "summary": "不況・円高・地震・予知が上位。産業構造の変化と雇用対策、日中関係、空港建設、地震への備えが重なった。",
+  "period": {
+    "from": "1978-01-01",
+    "until": "1978-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "円高に苦しんだ造船・輸出産業",
+      "body": "1977年末に1ドル240円だった為替相場は、翌年10月末には176円まで動いた。ドル建ての契約を結んでいる輸出企業にとって、同じ金額の商品を売っても日本円で受け取る代金が減る。不況が1位、円高が2位になった背景にはこうした急激な変化があり、とりわけ石油危機後の船舶需要の低迷が重なった造船業の経営は厳しかった。\n\n国会では特定不況産業安定臨時措置法が審議され、構造不況業種の過剰な設備を縮小する仕組みが整えられた。企業の生産能力を減らせば、その工場で働く人や下請け企業の仕事も減る。雇用を維持できるか、離職者に別の仕事を確保できるかが問題になった。一方で原材料や製品の輸入には円高の恩恵があり、差益の還元も求められた。円高は立場によって利益にも損失にもなった。",
+      "ranked_words": [
+        {
+          "word": "不況",
+          "rank": 1,
+          "count": 9029,
+          "lift": 7.555309,
+          "source_candidates": [
+            {
+              "date": "1978-03-02",
+              "speaker": "大成正雄",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/35"
+            },
+            {
+              "date": "1978-04-27",
+              "speaker": "中里忠仁",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01219780427/38"
+            },
+            {
+              "date": "1978-03-15",
+              "speaker": "河本敏夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X00819780315/5"
+            }
+          ]
+        },
+        {
+          "word": "円高",
+          "rank": 2,
+          "count": 5845,
+          "lift": 5.959896,
+          "source_candidates": [
+            {
+              "date": "1978-02-13",
+              "speaker": "大内啓伍",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108405261X01119780213/184"
+            },
+            {
+              "date": "1978-05-09",
+              "speaker": "大内啓伍",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X02919780509/63"
+            },
+            {
+              "date": "1978-04-19",
+              "speaker": "村上茂利",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108404629X02619780419/193"
+            }
+          ]
+        },
+        {
+          "word": "業種",
+          "rank": 7,
+          "count": 5069,
+          "lift": 4.999967,
+          "source_candidates": [
+            {
+              "date": "1978-04-20",
+              "speaker": "濃野滋",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X00919780420/105"
+            },
+            {
+              "date": "1978-03-23",
+              "speaker": "濃野滋",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X00919780323/176"
+            },
+            {
+              "date": "1978-01-27",
+              "speaker": "岸田文武",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X00119780127/22"
+            }
+          ]
+        },
+        {
+          "word": "差益",
+          "rank": 8,
+          "count": 2855,
+          "lift": 9.953095,
+          "source_candidates": [
+            {
+              "date": "1978-08-30",
+              "speaker": "天谷直弘",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X03419780830/5"
+            },
+            {
+              "date": "1978-07-11",
+              "speaker": "天谷直弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X03319780711/129"
+            },
+            {
+              "date": "1978-08-29",
+              "speaker": "宮澤喜一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108405063X01419780829/180"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 10,
+          "count": 8173,
+          "lift": 2.839983,
+          "source_candidates": [
+            {
+              "date": "1978-06-14",
+              "speaker": "橋本利一",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X02319780614/9"
+            },
+            {
+              "date": "1978-04-11",
+              "speaker": "河本敏夫",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X02119780411/10"
+            },
+            {
+              "date": "1978-04-18",
+              "speaker": "河本敏夫",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X02019780418/230"
+            }
+          ]
+        },
+        {
+          "word": "雇用",
+          "rank": 12,
+          "count": 10836,
+          "lift": 2.316912,
+          "source_candidates": [
+            {
+              "date": "1978-03-23",
+              "speaker": "富塚三夫",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/108415262X00119780323/4"
+            },
+            {
+              "date": "1978-05-11",
+              "speaker": "田中寿美子",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108414410X01419780511/18"
+            },
+            {
+              "date": "1978-04-25",
+              "speaker": "畑田薫",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/108413830X00719780425/9"
+            }
+          ]
+        },
+        {
+          "word": "造船",
+          "rank": 15,
+          "count": 2923,
+          "lift": 5.8531,
+          "source_candidates": [
+            {
+              "date": "1978-04-25",
+              "speaker": "平本文男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108413830X00719780425/3"
+            },
+            {
+              "date": "1978-03-17",
+              "speaker": "高橋正男",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108403830X00519780317/10"
+            },
+            {
+              "date": "1978-04-04",
+              "speaker": "畑田薫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X01419780404/16"
+            }
+          ]
+        },
+        {
+          "word": "不況業種",
+          "rank": 20,
+          "count": 2068,
+          "lift": 8.408993,
+          "source_candidates": [
+            {
+              "date": "1978-04-12",
+              "speaker": "羽生田進",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108404410X01219780412/2"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "河本敏夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/17"
+            },
+            {
+              "date": "1978-03-15",
+              "speaker": "河本敏夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X00819780315/5"
+            }
+          ]
+        },
+        {
+          "word": "構造不況",
+          "rank": 21,
+          "count": 1838,
+          "lift": 9.316106,
+          "source_candidates": [
+            {
+              "date": "1978-03-02",
+              "speaker": "鍛治清",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/25"
+            },
+            {
+              "date": "1978-04-04",
+              "speaker": "河野徳三",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X01419780404/4"
+            },
+            {
+              "date": "1978-04-26",
+              "speaker": "内田忠夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01119780426/3"
+            }
+          ]
+        },
+        {
+          "word": "設備",
+          "rank": 28,
+          "count": 8422,
+          "lift": 2.085533,
+          "source_candidates": [
+            {
+              "date": "1978-03-07",
+              "speaker": "河合良一",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/108404629X01119780307/2"
+            },
+            {
+              "date": "1978-04-26",
+              "speaker": "青山陽一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01119780426/7"
+            },
+            {
+              "date": "1978-04-04",
+              "speaker": "中島道治",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X01419780404/14"
+            }
+          ]
+        },
+        {
+          "word": "特定不況",
+          "rank": 30,
+          "count": 1762,
+          "lift": 7.524947,
+          "source_candidates": [
+            {
+              "date": "1978-10-06",
+              "speaker": "藤井勝志",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108504410X00119781006/9"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "藤井勝志",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108514410X00219781019/3"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "左近友三郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108514461X00219781019/302"
+            }
+          ]
+        },
+        {
+          "word": "過剰",
+          "rank": 40,
+          "count": 3136,
+          "lift": 3.218386,
+          "source_candidates": [
+            {
+              "date": "1978-06-06",
+              "speaker": "白井晋太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108414720X01519780606/114"
+            },
+            {
+              "date": "1978-04-04",
+              "speaker": "宝田善",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X01419780404/2"
+            },
+            {
+              "date": "1978-04-20",
+              "speaker": "藤原一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X00919780420/38"
+            }
+          ]
+        },
+        {
+          "word": "還元",
+          "rank": 49,
+          "count": 2374,
+          "lift": 3.570159,
+          "source_candidates": [
+            {
+              "date": "1978-08-30",
+              "speaker": "豊島格",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108415061X00119780830/114"
+            },
+            {
+              "date": "1978-11-21",
+              "speaker": "神谷和男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108504103X00319781121/235"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "村山達雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108404629X02119780405/64"
+            }
+          ]
+        },
+        {
+          "word": "不況産業",
+          "rank": 51,
+          "count": 971,
+          "lift": 11.226493,
+          "source_candidates": [
+            {
+              "date": "1978-04-26",
+              "speaker": "内田忠夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01119780426/3"
+            },
+            {
+              "date": "1978-04-06",
+              "speaker": "野呂恭一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01919780406/11"
+            },
+            {
+              "date": "1978-03-23",
+              "speaker": "和田静夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108414410X00519780323/3"
+            }
+          ]
+        },
+        {
+          "word": "離職者",
+          "rank": 61,
+          "count": 1787,
+          "lift": 4.141995,
+          "source_candidates": [
+            {
+              "date": "1978-08-07",
+              "speaker": "佐々木満",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108414410X00219780807/3"
+            },
+            {
+              "date": "1978-03-28",
+              "speaker": "上原康助",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108404410X00819780328/136"
+            },
+            {
+              "date": "1978-10-13",
+              "speaker": "細野正",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108504410X00219781013/159"
+            }
+          ]
+        },
+        {
+          "word": "構造不況業種",
+          "rank": 72,
+          "count": 1108,
+          "lift": 6.712833,
+          "source_candidates": [
+            {
+              "date": "1978-03-02",
+              "speaker": "河本敏夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/17"
+            },
+            {
+              "date": "1978-03-15",
+              "speaker": "河本敏夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X00819780315/5"
+            },
+            {
+              "date": "1978-04-25",
+              "speaker": "森下昭司",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01019780425/260"
+            }
+          ]
+        },
+        {
+          "word": "下請け",
+          "rank": 78,
+          "count": 2708,
+          "lift": 2.724316,
+          "source_candidates": [
+            {
+              "date": "1978-04-25",
+              "speaker": "長田武士",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X02319780425/6"
+            },
+            {
+              "date": "1978-04-11",
+              "speaker": "宇野信次郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108413830X00619780411/22"
+            },
+            {
+              "date": "1978-02-06",
+              "speaker": "坂井弘一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108405261X00819780206/183"
+            }
+          ]
+        },
+        {
+          "word": "臨時措置法",
+          "rank": 80,
+          "count": 1823,
+          "lift": 3.627253,
+          "source_candidates": [
+            {
+              "date": "1978-06-02",
+              "speaker": "水野武夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108414205X01619780602/11"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "大成正雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/35"
+            },
+            {
+              "date": "1978-05-08",
+              "speaker": "城雄二",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108404209X01519780508/110"
+            }
+          ]
+        },
+        {
+          "word": "輸入",
+          "rank": 82,
+          "count": 8140,
+          "lift": 1.672549,
+          "source_candidates": [
+            {
+              "date": "1978-04-27",
+              "speaker": "西松義夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01219780427/43"
+            },
+            {
+              "date": "1978-10-09",
+              "speaker": "太田淳夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108515261X00319781009/76"
+            },
+            {
+              "date": "1978-03-23",
+              "speaker": "杉山克己",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00519780323/28"
+            }
+          ]
+        },
+        {
+          "word": "措置法",
+          "rank": 86,
+          "count": 2256,
+          "lift": 2.99864,
+          "source_candidates": [
+            {
+              "date": "1978-06-02",
+              "speaker": "水野武夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108414205X01619780602/11"
+            },
+            {
+              "date": "1978-03-08",
+              "speaker": "中村自明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108404629X01219780308/4"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "大成正雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/35"
+            }
+          ]
+        },
+        {
+          "word": "造船業",
+          "rank": 91,
+          "count": 901,
+          "lift": 7.386644,
+          "source_candidates": [
+            {
+              "date": "1978-03-17",
+              "speaker": "正宗猪早夫",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108403830X00519780317/8"
+            },
+            {
+              "date": "1978-04-27",
+              "speaker": "中曽敬",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01219780427/3"
+            },
+            {
+              "date": "1978-04-19",
+              "speaker": "小此木彦三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108403830X00719780419/195"
+            }
+          ]
+        },
+        {
+          "word": "安定",
+          "rank": 93,
+          "count": 9443,
+          "lift": 1.569967,
+          "source_candidates": [
+            {
+              "date": "1978-04-27",
+              "speaker": "中里忠仁",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01219780427/38"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "河本敏夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/17"
+            },
+            {
+              "date": "1978-01-21",
+              "speaker": "村山達雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X00319780121/13"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・昭和53年労働経済の分析",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1978/dl/05.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・特定不況産業安定臨時措置法案（4月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?current=-1&minId=108405254X01919780406",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「不況」の代表発言候補（1978-03-02 大成正雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/35",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「円高」の代表発言候補（1978-02-13 大内啓伍）",
+          "url": "https://kokkai.ndl.go.jp/txt/108405261X01119780213/184",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日中平和友好条約と反覇権",
+      "body": "1972年に国交を正常化した日本と中国は、次に長期的な平和と協力の取り決めを結ぼうとした。しかし中ソ対立が続く中で、覇権への反対を条約に書けば、日本がソ連に対抗する立場を取ると受け止められる懸念もあった。3月29日、園田直外相は日中だけでなく「アジアの安定と平和」を願うことが条約の目的だと答弁した。\n\n8月12日に日中平和友好条約が北京で署名され、10月23日に発効した。覇権を求める試みに反対する規定と、第三国との関係について各国の立場に影響を及ぼさないという規定の両方が盛り込まれた。国会の言葉には、友好を進めながら冷戦下の外交関係を保とうとした交渉が刻まれている。",
+      "ranked_words": [
+        {
+          "word": "日中",
+          "rank": 5,
+          "count": 4755,
+          "lift": 5.912141,
+          "source_candidates": [
+            {
+              "date": "1978-10-16",
+              "speaker": "鈴切康雄",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36"
+            },
+            {
+              "date": "1978-08-18",
+              "speaker": "園田直",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00119780818/2"
+            },
+            {
+              "date": "1978-08-18",
+              "speaker": "園田直",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108403968X02519780818/2"
+            }
+          ]
+        },
+        {
+          "word": "友好条約",
+          "rank": 6,
+          "count": 2189,
+          "lift": 27.116998,
+          "source_candidates": [
+            {
+              "date": "1978-10-16",
+              "speaker": "鈴切康雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "中江要介",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108403968X01119780405/20"
+            },
+            {
+              "date": "1978-09-29",
+              "speaker": "園田直",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108515254X00319780929/11"
+            }
+          ]
+        },
+        {
+          "word": "友好",
+          "rank": 9,
+          "count": 3687,
+          "lift": 6.518385,
+          "source_candidates": [
+            {
+              "date": "1978-10-16",
+              "speaker": "鈴切康雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "中江要介",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108403968X01119780405/20"
+            },
+            {
+              "date": "1978-09-20",
+              "speaker": "園田直",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00219780920/11"
+            }
+          ]
+        },
+        {
+          "word": "覇権",
+          "rank": 16,
+          "count": 1756,
+          "lift": 13.361449,
+          "source_candidates": [
+            {
+              "date": "1978-02-20",
+              "speaker": "中川秀直",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108405261X01719780220/166"
+            },
+            {
+              "date": "1978-10-14",
+              "speaker": "中江要介",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108503968X00219781014/309"
+            },
+            {
+              "date": "1978-10-16",
+              "speaker": "寺前巖",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/40"
+            }
+          ]
+        },
+        {
+          "word": "条約",
+          "rank": 24,
+          "count": 12828,
+          "lift": 1.804481,
+          "source_candidates": [
+            {
+              "date": "1978-02-16",
+              "speaker": "村田良平",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00219780216/9"
+            },
+            {
+              "date": "1978-10-13",
+              "speaker": "曾禰益",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108503968X00119781013/404"
+            },
+            {
+              "date": "1978-10-18",
+              "speaker": "秦野章",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/108513968X00519781018/193"
+            }
+          ]
+        },
+        {
+          "word": "平和友好条約",
+          "rank": 38,
+          "count": 1433,
+          "lift": 8.819849,
+          "source_candidates": [
+            {
+              "date": "1978-10-16",
+              "speaker": "鈴切康雄",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "中江要介",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108403968X01119780405/20"
+            },
+            {
+              "date": "1978-10-06",
+              "speaker": "小林進",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108505261X00519781006/10"
+            }
+          ]
+        },
+        {
+          "word": "中国",
+          "rank": 44,
+          "count": 7973,
+          "lift": 1.875881,
+          "source_candidates": [
+            {
+              "date": "1978-05-09",
+              "speaker": "中江要介",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01419780509/82"
+            },
+            {
+              "date": "1978-05-25",
+              "speaker": "中江要介",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108414461X01619780525/72"
+            },
+            {
+              "date": "1978-10-06",
+              "speaker": "小林進",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108505261X00519781006/10"
+            }
+          ]
+        },
+        {
+          "word": "日中平和友好条約",
+          "rank": 50,
+          "count": 1133,
+          "lift": 8.588429,
+          "source_candidates": [
+            {
+              "date": "1978-10-16",
+              "speaker": "鈴切康雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36"
+            },
+            {
+              "date": "1978-08-18",
+              "speaker": "土井たか子",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108403968X02519780818/10"
+            },
+            {
+              "date": "1978-10-09",
+              "speaker": "福田赳夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108515261X00319781009/128"
+            }
+          ]
+        },
+        {
+          "word": "ソ連",
+          "rank": 63,
+          "count": 4509,
+          "lift": 2.177902,
+          "source_candidates": [
+            {
+              "date": "1978-03-28",
+              "speaker": "戸叶武",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00819780328/186"
+            },
+            {
+              "date": "1978-06-02",
+              "speaker": "戸叶武",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X02419780602/43"
+            },
+            {
+              "date": "1978-08-18",
+              "speaker": "園田直",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00119780818/17"
+            }
+          ]
+        },
+        {
+          "word": "園田",
+          "rank": 81,
+          "count": 999,
+          "lift": 7.208901,
+          "source_candidates": [
+            {
+              "date": "1978-06-15",
+              "speaker": "戸叶武",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X02619780615/10"
+            },
+            {
+              "date": "1978-03-28",
+              "speaker": "戸叶武",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00819780328/186"
+            },
+            {
+              "date": "1978-03-30",
+              "speaker": "戸叶武",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108413968X00919780330/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1979年版（中国との関係）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1979/s54-2-1-1.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・園田直外相（3月29日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/108403968X00919780329/49",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「日中」の代表発言候補（1978-10-16 鈴切康雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/108505254X00619781016/36",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「友好条約」の代表発言候補（1978-04-05 中江要介）",
+          "url": "https://kokkai.ndl.go.jp/txt/108403968X01119780405/20",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "大地震に備える法律",
+      "body": "地震が3位、予知が4位。1976年に東海地方で大規模地震が起こる可能性が研究者から指摘され、観測機器を用いた監視体制の強化が始まった。しかし地震の前兆らしい変化が見つかった場合、行政はいつ、どのように警戒を知らせ、住民や企業はどう対応すればよいのかという問題が残っていた。\n\n1978年に大規模地震対策特別措置法が制定された。強化地域の指定、観測体制や警戒宣言、自治体などの防災計画を結びつける制度である。この年6月には宮城県沖地震も発生した。地震発生前から暮らしを守る仕組みを行政に組み込もうとした時代であり、地震予知を巡る科学的知見が防災の制度設計に直結していた。",
+      "ranked_words": [
+        {
+          "word": "地震",
+          "rank": 3,
+          "count": 7539,
+          "lift": 3.849712,
+          "source_candidates": [
+            {
+              "date": "1978-03-22",
+              "speaker": "力武常次",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/108403913X00419780322/8"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "茂木清夫",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/108504339X00319781019/10"
+            },
+            {
+              "date": "1978-02-16",
+              "speaker": "萩原尊禮",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/108404339X00419780216/2"
+            }
+          ]
+        },
+        {
+          "word": "予知",
+          "rank": 4,
+          "count": 3289,
+          "lift": 11.965505,
+          "source_candidates": [
+            {
+              "date": "1978-02-16",
+              "speaker": "萩原尊禮",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/108404339X00419780216/2"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "宇津徳治",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/108504339X00319781019/8"
+            },
+            {
+              "date": "1978-03-22",
+              "speaker": "力武常次",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108403913X00419780322/8"
+            }
+          ]
+        },
+        {
+          "word": "地震予知",
+          "rank": 67,
+          "count": 1119,
+          "lift": 6.802772,
+          "source_candidates": [
+            {
+              "date": "1978-03-22",
+              "speaker": "力武常次",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108403913X00419780322/8"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "茂木清夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108504339X00319781019/10"
+            },
+            {
+              "date": "1978-04-19",
+              "speaker": "土屋興三",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108404339X01019780419/8"
+            }
+          ]
+        },
+        {
+          "word": "措置法",
+          "rank": 86,
+          "count": 2256,
+          "lift": 2.99864,
+          "source_candidates": [
+            {
+              "date": "1978-06-02",
+              "speaker": "水野武夫",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108414205X01619780602/11"
+            },
+            {
+              "date": "1978-03-08",
+              "speaker": "中村自明",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108404629X01219780308/4"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "大成正雄",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01019780302/35"
+            }
+          ]
+        },
+        {
+          "word": "観測",
+          "rank": 90,
+          "count": 2264,
+          "lift": 2.900853,
+          "source_candidates": [
+            {
+              "date": "1978-03-23",
+              "speaker": "下鶴大輔",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108404345X00219780323/2"
+            },
+            {
+              "date": "1978-10-19",
+              "speaker": "茂木清夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108504339X00319781019/10"
+            },
+            {
+              "date": "1978-11-22",
+              "speaker": "渡辺偉夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108514339X00119781122/85"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "内閣府・東海地震と防災対策",
+          "url": "https://www.bousai.go.jp/kazan/kakonotaisaku/sinkasai/s302.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国立国会図書館・日本法令索引（大規模地震対策特別措置法）",
+          "url": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000067418",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「地震」の代表発言候補（1978-03-22 力武常次）",
+          "url": "https://kokkai.ndl.go.jp/txt/108403913X00419780322/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「予知」の代表発言候補（1978-02-16 萩原尊禮）",
+          "url": "https://kokkai.ndl.go.jp/txt/108404339X00419780216/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "成田空港、開港までの歳月",
+      "body": "海外旅行や国際航空貨物の需要が拡大し、羽田に代わる大規模な国際空港の建設が進められた。しかし農地を生活の基盤とする地元住民らは建設に反発し、用地取得や工事、警備をめぐる対立が長期化した。開港が11位、成田が14位に入るのはそのためだ。\n\n1978年5月20日、新東京国際空港（現在の成田空港）が開港した。都市の交通需要に応える大規模な公共事業である一方、公団を通じて用地や施設を整備する際に、地域住民の負担をどう扱うかが問題になった。空港が完成しても、地域との関係を修復する課題は残った。",
+      "ranked_words": [
+        {
+          "word": "開港",
+          "rank": 11,
+          "count": 2054,
+          "lift": 16.852388,
+          "source_candidates": [
+            {
+              "date": "1978-03-29",
+              "speaker": "上林繁次郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108415254X01119780329/26"
+            },
+            {
+              "date": "1978-05-11",
+              "speaker": "福永健司",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108413830X01019780511/9"
+            },
+            {
+              "date": "1978-03-30",
+              "speaker": "井上裕",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01719780330/7"
+            }
+          ]
+        },
+        {
+          "word": "成田",
+          "rank": 14,
+          "count": 2385,
+          "lift": 8.829808,
+          "source_candidates": [
+            {
+              "date": "1978-04-20",
+              "speaker": "高橋寿夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108415206X00819780420/150"
+            },
+            {
+              "date": "1978-03-02",
+              "speaker": "横路孝弘",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108405267X00419780302/216"
+            },
+            {
+              "date": "1978-03-29",
+              "speaker": "青木薪次",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108415254X01119780329/16"
+            }
+          ]
+        },
+        {
+          "word": "公共事業",
+          "rank": 35,
+          "count": 4542,
+          "lift": 2.70229,
+          "source_candidates": [
+            {
+              "date": "1978-01-25",
+              "speaker": "竹入義勝",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X00519780125/3"
+            },
+            {
+              "date": "1978-04-13",
+              "speaker": "宇田川璋仁",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108404720X01219780413/2"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "粟屋敏信",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108404149X01019780405/6"
+            }
+          ]
+        },
+        {
+          "word": "空港",
+          "rank": 37,
+          "count": 4369,
+          "lift": 2.761017,
+          "source_candidates": [
+            {
+              "date": "1978-05-31",
+              "speaker": "伊江朝雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108413895X00719780531/80"
+            },
+            {
+              "date": "1978-03-23",
+              "speaker": "福永健司",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108413830X00319780323/145"
+            },
+            {
+              "date": "1978-03-29",
+              "speaker": "青木薪次",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108415254X01119780329/16"
+            }
+          ]
+        },
+        {
+          "word": "公団",
+          "rank": 39,
+          "count": 6777,
+          "lift": 2.088897,
+          "source_candidates": [
+            {
+              "date": "1978-02-09",
+              "speaker": "岡田隆郎",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/108414149X00219780209/12"
+            },
+            {
+              "date": "1978-04-11",
+              "speaker": "河本敏夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X02119780411/10"
+            },
+            {
+              "date": "1978-04-18",
+              "speaker": "河本敏夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108404461X02019780418/230"
+            }
+          ]
+        },
+        {
+          "word": "成田空港",
+          "rank": 56,
+          "count": 1140,
+          "lift": 7.70011,
+          "source_candidates": [
+            {
+              "date": "1978-03-29",
+              "speaker": "青木薪次",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108415254X01119780329/16"
+            },
+            {
+              "date": "1978-03-03",
+              "speaker": "井上普方",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108405270X00519780303/143"
+            },
+            {
+              "date": "1978-05-11",
+              "speaker": "黒川忠雄",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108404199X01119780511/2"
+            }
+          ]
+        },
+        {
+          "word": "公共",
+          "rank": 57,
+          "count": 10243,
+          "lift": 1.64917,
+          "source_candidates": [
+            {
+              "date": "1978-02-10",
+              "speaker": "新田俊三",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/108405262X00219780210/2"
+            },
+            {
+              "date": "1978-01-25",
+              "speaker": "竹入義勝",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X00519780125/3"
+            },
+            {
+              "date": "1978-01-26",
+              "speaker": "二宮文造",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108415254X00519780126/7"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "成田国際空港・空港の歴史",
+          "url": "https://www.narita-airport.jp/ja/discover/history/",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・首都圏空港の整備の歴史",
+          "url": "https://www.mlit.go.jp/common/000228436.pdf#page=17",
+          "kind": "background"
+        },
+        {
+          "label": "成田国際空港・成田空港問題の推移",
+          "url": "https://www.narita-airport.jp/ja/company/csr/kyosei-transition/",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「開港」の代表発言候補（1978-03-29 上林繁次郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/108415254X01119780329/26",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「成田」の代表発言候補（1978-04-20 高橋寿夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/108415206X00819780420/150",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "森林と林業の経営を立て直す",
+      "body": "特徴語13位は森林組合、23位は森林、29位は国有林だった。木材の輸入が増え、国内林業は採算の悪化などに直面する一方、山の手入れは水源や国土の保全にもつながっていた。1978年には森林法から独立した森林組合法が制定され、森林所有者の共同事業を行う組織の制度が整えられた。同年、国有林野事業改善特別措置法も制定された。造林や林業は、長期に資源を育てていく仕事をどう経営として続けるかという課題を抱えていた。",
+      "ranked_words": [
+        {
+          "word": "森林組合",
+          "rank": 13,
+          "count": 2069,
+          "lift": 12.62612,
+          "source_candidates": [
+            {
+              "date": "1978-04-05",
+              "speaker": "島田琢郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00919780405/51"
+            },
+            {
+              "date": "1978-03-17",
+              "speaker": "中川一郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00319780317/2"
+            },
+            {
+              "date": "1978-04-14",
+              "speaker": "初村滝一郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108415007X00719780414/2"
+            }
+          ]
+        },
+        {
+          "word": "森林",
+          "rank": 23,
+          "count": 4629,
+          "lift": 3.10917,
+          "source_candidates": [
+            {
+              "date": "1978-05-10",
+              "speaker": "須藤徹男",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X02219780510/170"
+            },
+            {
+              "date": "1978-03-17",
+              "speaker": "中川一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00319780317/2"
+            },
+            {
+              "date": "1978-04-05",
+              "speaker": "島田琢郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00919780405/51"
+            }
+          ]
+        },
+        {
+          "word": "国有林",
+          "rank": 29,
+          "count": 2392,
+          "lift": 5.232634,
+          "source_candidates": [
+            {
+              "date": "1978-03-17",
+              "speaker": "島田琢郎",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108405254X01419780317/14"
+            },
+            {
+              "date": "1978-10-13",
+              "speaker": "原茂",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108504103X00119781013/82"
+            },
+            {
+              "date": "1978-05-09",
+              "speaker": "藍原義邦",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108404889X01819780509/181"
+            }
+          ]
+        },
+        {
+          "word": "造林",
+          "rank": 43,
+          "count": 1998,
+          "lift": 4.546388,
+          "source_candidates": [
+            {
+              "date": "1978-03-17",
+              "speaker": "芳賀貢",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X00319780317/4"
+            },
+            {
+              "date": "1978-04-11",
+              "speaker": "芳賀貢",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108405007X01219780411/212"
+            },
+            {
+              "date": "1978-10-13",
+              "speaker": "原茂",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108504103X00119781013/82"
+            }
+          ]
+        },
+        {
+          "word": "林業",
+          "rank": 75,
+          "count": 2720,
+          "lift": 2.765101,
+          "source_candidates": [
+            {
+              "date": "1978-04-18",
+              "speaker": "藍原義邦",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108415007X00819780418/177"
+            },
+            {
+              "date": "1978-03-01",
+              "speaker": "伊東正義",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108405270X00319780301/36"
+            },
+            {
+              "date": "1978-03-30",
+              "speaker": "藍原義邦",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108415268X00219780330/97"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "林野庁・林政年表",
+          "url": "https://www.rinya.maff.go.jp/j/kouhou/nenpyou.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「森林組合」の代表発言候補（1978-04-05 島田琢郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/108405007X00919780405/51",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「森林」の代表発言候補（1978-05-10 須藤徹男）",
+          "url": "https://kokkai.ndl.go.jp/txt/108405007X02219780510/170",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "大学",
+      "rank": 17,
+      "count": 11262,
+      "lift": 2.044229,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "備蓄",
+      "rank": 18,
+      "count": 3346,
+      "lift": 4.745713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "瀬戸内海",
+      "rank": 19,
+      "count": 2040,
+      "lift": 8.659429,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福田",
+      "rank": 22,
+      "count": 2829,
+      "lift": 4.989917,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大陸",
+      "rank": 25,
+      "count": 1956,
+      "lift": 7.19281,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共同開発",
+      "rank": 26,
+      "count": 1735,
+      "lift": 8.34205,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教員",
+      "rank": 27,
+      "count": 5217,
+      "lift": 2.681692,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指導",
+      "rank": 31,
+      "count": 15908,
+      "lift": 1.638923,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "対処",
+      "rank": 32,
+      "count": 7536,
+      "lift": 2.132094,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大学院",
+      "rank": 33,
+      "count": 2126,
+      "lift": 5.504955,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "過激派",
+      "rank": 34,
+      "count": 1116,
+      "lift": 16.202343,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 36,
+      "count": 8866,
+      "lift": 1.937389,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "窒素",
+      "rank": 41,
+      "count": 1567,
+      "lift": 6.469111,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教員養成",
+      "rank": 42,
+      "count": 1249,
+      "lift": 8.567978,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再処理",
+      "rank": 45,
+      "count": 2010,
+      "lift": 4.469251,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生産調整",
+      "rank": 46,
+      "count": 1851,
+      "lift": 4.87318,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "韓国",
+      "rank": 47,
+      "count": 5718,
+      "lift": 2.099989,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "引き渡し",
+      "rank": 48,
+      "count": 1389,
+      "lift": 6.403179,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境基準",
+      "rank": 52,
+      "count": 1842,
+      "lift": 4.38556,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発",
+      "rank": 53,
+      "count": 14437,
+      "lift": 1.525111,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タンカー",
+      "rank": 54,
+      "count": 1418,
+      "lift": 5.816057,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "同和",
+      "rank": 55,
+      "count": 1867,
+      "lift": 4.218649,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "弁護人",
+      "rank": 58,
+      "count": 1430,
+      "lift": 5.416857,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "竹島",
+      "rank": 59,
+      "count": 1276,
+      "lift": 6.144486,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "操業",
+      "rank": 60,
+      "count": 2322,
+      "lift": 3.29367,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経常",
+      "rank": 62,
+      "count": 1801,
+      "lift": 4.077013,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 64,
+      "count": 5902,
+      "lift": 1.936149,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "育種",
+      "rank": 65,
+      "count": 871,
+      "lift": 10.464521,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "環境庁",
+      "rank": 66,
+      "count": 4684,
+      "lift": 2.108295,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "業界",
+      "rank": 68,
+      "count": 4041,
+      "lift": 2.246698,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海里",
+      "rank": 69,
+      "count": 2107,
+      "lift": 3.380483,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "品種",
+      "rank": 70,
+      "count": 1770,
+      "lift": 3.92418,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "消化",
+      "rank": 71,
+      "count": 1929,
+      "lift": 3.625046,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "景気",
+      "rank": 73,
+      "count": 5115,
+      "lift": 2.00634,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "犯罪人",
+      "rank": 74,
+      "count": 843,
+      "lift": 10.416011,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "進学",
+      "rank": 76,
+      "count": 1358,
+      "lift": 4.983863,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "作物",
+      "rank": 77,
+      "count": 1904,
+      "lift": 3.543306,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "司法書士",
+      "rank": 79,
+      "count": 1171,
+      "lift": 5.842648,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "転作",
+      "rank": 83,
+      "count": 1439,
+      "lift": 4.467475,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産省",
+      "rank": 84,
+      "count": 5543,
+      "lift": 1.892884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有事",
+      "rank": 85,
+      "count": 2038,
+      "lift": 3.251248,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 87,
+      "count": 5982,
+      "lift": 1.831267,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見通し",
+      "rank": 88,
+      "count": 7198,
+      "lift": 1.722812,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収支",
+      "rank": 89,
+      "count": 4126,
+      "lift": 2.104586,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用問題",
+      "rank": 92,
+      "count": 1119,
+      "lift": 5.479485,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共同",
+      "rank": 94,
+      "count": 6901,
+      "lift": 1.705061,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "畑作",
+      "rank": 95,
+      "count": 995,
+      "lift": 6.115651,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ウイスキー",
+      "rank": 96,
+      "count": 781,
+      "lift": 8.741982,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "廃棄",
+      "rank": 97,
+      "count": 1800,
+      "lift": 3.262132,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公共投資",
+      "rank": 98,
+      "count": 1686,
+      "lift": 3.409651,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出願",
+      "rank": 99,
+      "count": 1321,
+      "lift": 4.219103,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "金利",
+      "rank": 100,
+      "count": 5490,
+      "lift": 1.805752,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 48,
+    "remaining": 52
+  }
+}

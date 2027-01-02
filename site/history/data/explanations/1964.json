@@ -1,0 +1,1688 @@
+{
+  "year": 1964,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "東京五輪と開放経済、成長のひずみ",
+  "summary": "池田・税理士・オリンピック・中小企業が上位。五輪と新幹線、OECD加盟、税理士法改正案、金融取引、災害・治安問題を追う。",
+  "period": {
+    "from": "1964-01-01",
+    "until": "1964-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "東京オリンピックと社会基盤の整備",
+      "body": "1959年に開催が決まった東京オリンピックを迎え、日本は戦後の復興と経済発展を国際社会に示す機会を得た。池田内閣の下で進められた所得倍増政策は、競技施設だけでなく、都市を支えるインフラ整備とも重なった。東京湾岸や首都圏の道路、鉄道、空港などの建設は、選手・観客の移動に限らず増加する通勤者や貨物輸送にも対応する事業だった。\n\n10月1日に国鉄の東海道新幹線が東京―新大阪間で開業した。高速列車による長距離移動の短縮により、東京と大阪を中心とする経済圏の結びつきが強まった。新線では道路と鉄道の踏切をなくすなど、従来の鉄道とは異なる設計が採用された。運輸政策では都市内輸送と長距離輸送をそれぞれ整える必要があり、外国からの観光客を迎える施設の整備も進んだ。\n\n東京五輪は10月10日に開幕した。池田勇人首相は大会後に退陣を表明し、11月に佐藤栄作内閣が発足する。成長の目標を引き継ぎながら、そのひずみに対応する課題が残された。",
+      "ranked_words": [
+        {
+          "word": "池田",
+          "rank": 1,
+          "count": 4093,
+          "lift": 6.492834,
+          "source_candidates": [
+            {
+              "date": "1964-06-24",
+              "speaker": "山花秀雄",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X04019640624/10"
+            },
+            {
+              "date": "1964-01-23",
+              "speaker": "河野密",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X00419640123/3"
+            },
+            {
+              "date": "1964-01-24",
+              "speaker": "川上貫一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X00519640124/28"
+            }
+          ]
+        },
+        {
+          "word": "オリンピック",
+          "rank": 3,
+          "count": 3657,
+          "lift": 4.9393,
+          "source_candidates": [
+            {
+              "date": "1964-02-13",
+              "speaker": "春日由三",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104613811X00319640213/4"
+            },
+            {
+              "date": "1964-07-31",
+              "speaker": "柳田秀一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104605206X04619640731/79"
+            },
+            {
+              "date": "1964-05-22",
+              "speaker": "松永勇",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104603812X00519640522/2"
+            }
+          ]
+        },
+        {
+          "word": "建設",
+          "rank": 31,
+          "count": 9839,
+          "lift": 1.669892,
+          "source_candidates": [
+            {
+              "date": "1964-01-29",
+              "speaker": "勝澤芳雄",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X00119640129/8"
+            },
+            {
+              "date": "1964-02-11",
+              "speaker": "久保三郎",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/104613830X00319640211/7"
+            },
+            {
+              "date": "1964-04-14",
+              "speaker": "畑谷正実",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X02119640414/3"
+            }
+          ]
+        },
+        {
+          "word": "国鉄",
+          "rank": 43,
+          "count": 7549,
+          "lift": 1.711815,
+          "source_candidates": [
+            {
+              "date": "1964-03-24",
+              "speaker": "久保三郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X01919640324/8"
+            },
+            {
+              "date": "1964-03-25",
+              "speaker": "岩川修二",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/104603883X00419640325/12"
+            },
+            {
+              "date": "1964-05-12",
+              "speaker": "深草克巳",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/104613877X00119640512/4"
+            }
+          ]
+        },
+        {
+          "word": "道路",
+          "rank": 46,
+          "count": 8986,
+          "lift": 1.609125,
+          "source_candidates": [
+            {
+              "date": "1964-02-06",
+              "speaker": "尾之内由紀夫",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X00419640206/6"
+            },
+            {
+              "date": "1964-05-12",
+              "speaker": "瀬戸山三男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104604149X02819640512/3"
+            },
+            {
+              "date": "1964-06-11",
+              "speaker": "瀬戸山三男",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X03419640611/74"
+            }
+          ]
+        },
+        {
+          "word": "池田内閣",
+          "rank": 58,
+          "count": 1395,
+          "lift": 3.982165
+        },
+        {
+          "word": "倍増",
+          "rank": 69,
+          "count": 1507,
+          "lift": 3.452152
+        },
+        {
+          "word": "運輸",
+          "rank": 79,
+          "count": 6786,
+          "lift": 1.602679,
+          "source_candidates": [
+            {
+              "date": "1964-05-19",
+              "speaker": "千葉信",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104614889X03219640519/12"
+            },
+            {
+              "date": "1964-08-01",
+              "speaker": "吉田忠三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104613830X00319640801/96"
+            },
+            {
+              "date": "1964-02-29",
+              "speaker": "吉田忠三郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104613830X00819640229/5"
+            }
+          ]
+        },
+        {
+          "word": "列車",
+          "rank": 85,
+          "count": 1394,
+          "lift": 3.285663,
+          "source_candidates": [
+            {
+              "date": "1964-03-11",
+              "speaker": "川上寿一",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104603883X00219640311/4"
+            },
+            {
+              "date": "1964-12-02",
+              "speaker": "磯崎叡",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104703830X00119641202/4"
+            },
+            {
+              "date": "1964-04-01",
+              "speaker": "川上寿一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/104603883X00519640401/2"
+            }
+          ]
+        },
+        {
+          "word": "踏切",
+          "rank": 95,
+          "count": 1179,
+          "lift": 3.476527,
+          "source_candidates": [
+            {
+              "date": "1964-03-18",
+              "speaker": "徳永勝",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/104603883X00319640318/4"
+            },
+            {
+              "date": "1964-04-28",
+              "speaker": "野間千代三",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X03119640428/2"
+            },
+            {
+              "date": "1964-12-03",
+              "speaker": "磯崎叡",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/104713830X00219641203/5"
+            }
+          ]
+        },
+        {
+          "word": "観光",
+          "rank": 96,
+          "count": 2494,
+          "lift": 2.166118,
+          "source_candidates": [
+            {
+              "date": "1964-04-16",
+              "speaker": "勝澤芳雄",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X02419640416/66"
+            },
+            {
+              "date": "1964-03-24",
+              "speaker": "吉田忠三郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/104613830X01519640324/30"
+            },
+            {
+              "date": "1964-03-13",
+              "speaker": "梶本保邦",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X01719640313/10"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "国立公文書館・東海道新幹線の開業",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/contents/14/index02.html",
+          "kind": "background"
+        },
+        {
+          "label": "日本オリンピック委員会・東京1964",
+          "url": "https://www.joc.or.jp/past_games/tokyo1964/",
+          "kind": "background"
+        },
+        {
+          "label": "国立公文書館・高度成長の時代へ 年表",
+          "url": "https://www.archives.go.jp/exhibition/digital/high-growth/history.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「池田」の代表発言候補（1964-06-24 山花秀雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/104605254X04019640624/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「オリンピック」の代表発言候補（1964-02-13 春日由三）",
+          "url": "https://kokkai.ndl.go.jp/txt/104613811X00319640213/4",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "オリンピック": "オリンピック",
+        "池田内閣": "池田内閣",
+        "倍増": "倍増",
+        "道路": "道路",
+        "建設": "建設",
+        "国鉄": "国鉄",
+        "列車": "列車",
+        "踏切": "踏切",
+        "運輸": "運輸",
+        "観光": "観光",
+        "池田": "池田"
+      }
+    },
+    {
+      "title": "OECD加盟と開放経済への移行",
+      "body": "日本は1960年に貿易・為替の自由化計画を決めて以来、海外の製品やサービスとの競争を受け入れる方向へ進んだ。1964年4月には国際通貨基金の8条国へ移行し、経常的な国際取引に関する為替制限の撤廃を原則とする義務を負った。同月、日本は経済協力開発機構（OECD）に加盟した。戦後の援助を受ける国から、先進工業国の経済協力の枠組みに加わる国へ変わったのである。\n\n4月27日の参議院本会議の記録には、OECDへの加盟条件と、海運・保険・投資その他の取引について、留保した事項を除いて自由化する義務が説明されている。国会では加盟条約の承認と批准の手続、開放経済の下で国内産業をどう守るかが問題となった。輸出を増やして海外市場を獲得する一方、輸入増加による国際収支の悪化を防ぐ必要もある。国内企業には品質や生産性の向上という課題が一層重くなった。経済を外に開放することは、成長の機会と競争の圧力を同時にもたらした。",
+      "ranked_words": [
+        {
+          "word": "OECD",
+          "rank": 14,
+          "count": 2053,
+          "lift": 5.373141,
+          "source_candidates": [
+            {
+              "date": "1964-04-24",
+              "speaker": "野坂參三",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/104613968X01819640424/181"
+            },
+            {
+              "date": "1964-02-11",
+              "speaker": "松平忠久",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X00619640211/23"
+            },
+            {
+              "date": "1964-03-03",
+              "speaker": "中山賀博",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104613968X00619640303/5"
+            }
+          ]
+        },
+        {
+          "word": "開放経済",
+          "rank": 24,
+          "count": 971,
+          "lift": 12.671293,
+          "source_candidates": [
+            {
+              "date": "1964-03-18",
+              "speaker": "野々山一三",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/104615254X01119640318/53"
+            },
+            {
+              "date": "1964-02-14",
+              "speaker": "木村禧八郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/104615254X00719640214/28"
+            },
+            {
+              "date": "1964-03-17",
+              "speaker": "木村禧八郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/104614629X01619640317/2"
+            }
+          ]
+        },
+        {
+          "word": "加盟",
+          "rank": 30,
+          "count": 1940,
+          "lift": 4.084022,
+          "source_candidates": [
+            {
+              "date": "1964-02-14",
+              "speaker": "岡田宗司",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104615254X00719640214/14"
+            },
+            {
+              "date": "1964-04-24",
+              "speaker": "野坂參三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104613968X01819640424/181"
+            },
+            {
+              "date": "1964-02-11",
+              "speaker": "松平忠久",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X00619640211/23"
+            }
+          ]
+        },
+        {
+          "word": "開放",
+          "rank": 35,
+          "count": 1938,
+          "lift": 3.774948,
+          "source_candidates": [
+            {
+              "date": "1964-02-19",
+              "speaker": "淡谷悠藏",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104605268X00319640219/8"
+            },
+            {
+              "date": "1964-03-24",
+              "speaker": "中澤茂一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X02419640324/33"
+            },
+            {
+              "date": "1964-03-18",
+              "speaker": "野々山一三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/104615254X01119640318/53"
+            }
+          ]
+        },
+        {
+          "word": "海運",
+          "rank": 51,
+          "count": 1891,
+          "lift": 3.20054,
+          "source_candidates": [
+            {
+              "date": "1964-04-21",
+              "speaker": "大平正芳",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104604889X02419640421/17"
+            },
+            {
+              "date": "1964-12-17",
+              "speaker": "久保三郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104703830X00319641217/53"
+            },
+            {
+              "date": "1964-05-29",
+              "speaker": "久保三郎",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X03819640529/4"
+            }
+          ]
+        },
+        {
+          "word": "自由化",
+          "rank": 55,
+          "count": 3432,
+          "lift": 2.197065,
+          "source_candidates": [
+            {
+              "date": "1964-02-20",
+              "speaker": "矢山有作",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X00619640220/10"
+            },
+            {
+              "date": "1964-05-20",
+              "speaker": "赤城宗徳",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X04919640520/124"
+            },
+            {
+              "date": "1964-06-03",
+              "speaker": "赤城宗徳",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/104604889X04019640603/65"
+            }
+          ]
+        },
+        {
+          "word": "国際収支",
+          "rank": 56,
+          "count": 1763,
+          "lift": 3.30087,
+          "source_candidates": [
+            {
+              "date": "1964-03-13",
+              "speaker": "渡辺武",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104615262X00219640313/4"
+            },
+            {
+              "date": "1964-02-12",
+              "speaker": "山中宏",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104605262X00119640212/25"
+            },
+            {
+              "date": "1964-03-24",
+              "speaker": "小松幹",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X01619640324/11"
+            }
+          ]
+        },
+        {
+          "word": "批准",
+          "rank": 62,
+          "count": 2237,
+          "lift": 2.712688,
+          "source_candidates": [
+            {
+              "date": "1964-06-02",
+              "speaker": "大場鐘作",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104604313X01219640602/8"
+            },
+            {
+              "date": "1964-03-13",
+              "speaker": "大橋武夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104614629X01519640313/32"
+            },
+            {
+              "date": "1964-02-27",
+              "speaker": "原口幸隆",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104614443X00119640227/4"
+            }
+          ]
+        },
+        {
+          "word": "条約",
+          "rank": 63,
+          "count": 10093,
+          "lift": 1.510589,
+          "source_candidates": [
+            {
+              "date": "1964-02-13",
+              "speaker": "入江啓四郎",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/104605262X00219640213/37"
+            },
+            {
+              "date": "1964-03-05",
+              "speaker": "村岡三郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/104613968X00719640305/2"
+            },
+            {
+              "date": "1964-05-08",
+              "speaker": "川上貫一",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/104603968X02219640508/91"
+            }
+          ]
+        },
+        {
+          "word": "輸出",
+          "rank": 64,
+          "count": 6597,
+          "lift": 1.670126,
+          "source_candidates": [
+            {
+              "date": "1964-03-03",
+              "speaker": "森崎久壽",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/104614461X00919640303/80"
+            },
+            {
+              "date": "1964-04-10",
+              "speaker": "松岡亮",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X03519640410/10"
+            },
+            {
+              "date": "1964-06-05",
+              "speaker": "松岡亮",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X04219640605/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・OECD加盟条件（4月27日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104615254X02019640427",
+          "kind": "related_record"
+        },
+        {
+          "label": "外務省・1965年外交青書 経済国際機関との関係",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1965/s40-5-2.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「OECD」の代表発言候補（1964-04-24 野坂參三）",
+          "url": "https://kokkai.ndl.go.jp/txt/104613968X01819640424/181",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「開放経済」の代表発言候補（1964-03-18 野々山一三）",
+          "url": "https://kokkai.ndl.go.jp/txt/104615254X01119640318/53",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立公文書館・IMF8条国への移行",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s39_1964_01.html",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "自由化": "自由化",
+        "OECD": "OECD",
+        "加盟": "加盟",
+        "海運": "海運",
+        "条約": "条約",
+        "批准": "批准",
+        "開放経済": "開放経済",
+        "輸出": "輸出",
+        "国際収支": "国際収支",
+        "開放": "開放"
+      }
+    },
+    {
+      "title": "なぜ税理士が特徴語2位だったのか",
+      "body": "東京五輪の年でありながら、特徴語2位は税理士だった。企業数や個人事業者が増え、申告納税制度を支える専門家の役割が大きくなる中で、税理士制度の全面的な見直しが国会の議題となった。1961年の法改正時の附帯決議を受けて税制調査会が制度の再検討を行い、1964年に税理士法改正案が提出された。\n\n6月22日の参議院大蔵委員会では、政府が納税義務者の信頼を得る専門家の育成と業務運営の適正化を図る法案だと説明した。税務に携わった職員の資格認定、税理士の登録や業務上の規律などをめぐり、税理士団体側には独立性や資格制度のあり方への懸念があった。大蔵省の行政と、納税者を支援する立場との距離をどう確保するかという問題でもあった。法案は衆議院で修正可決されたが、参議院で継続審査となり翌1965年に廃案となった。",
+      "ranked_words": [
+        {
+          "word": "税理士",
+          "rank": 2,
+          "count": 2225,
+          "lift": 10.422262,
+          "source_candidates": [
+            {
+              "date": "1964-06-22",
+              "speaker": "泉美之松",
+              "count": 75,
+              "url": "https://kokkai.ndl.go.jp/txt/104614629X04019640622/80"
+            },
+            {
+              "date": "1964-06-16",
+              "speaker": "前田幸蔵",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X05319640616/6"
+            },
+            {
+              "date": "1964-04-14",
+              "speaker": "纐纈彌三",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X03319640414/3"
+            }
+          ]
+        },
+        {
+          "word": "大蔵省",
+          "rank": 52,
+          "count": 7143,
+          "lift": 1.67755
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院大蔵委員会・税理士法改正案（6月22日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104614629X04019640622",
+          "kind": "related_record"
+        },
+        {
+          "label": "財務省・高度成長下の税制",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/s27-48/06_01.pdf#page=68",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "税理士": "税理士",
+        "大蔵省": "大蔵省"
+      }
+    },
+    {
+      "title": "歩積み・両建てと中小企業の資金繰り",
+      "body": "急速に拡大してきた中小企業では、商品を納入しても代金を手形で受け取り、満期まで現金にならないという事情があった。運転資金を確保するため銀行から融資を受けるが、融資の条件として預金を積ませる歩積みや、融資残高に対応する預金を維持させる両建てなどの慣行が問題となった。借り入れた資金の一部を事業に使えなければ、実際の資金調達負担は重くなり、経営が悪化した企業の倒産にも関係する。\n\n3月25日の衆議院大蔵委員会では田中角栄大蔵相が、歩積み・両建ての排除に取り組む方針を説明した。公庫による貸し付け、特に中小企業金融公庫の資金供給を活用して設備の近代化を支える一方、銀行との取引条件そのものを適正にすることが重要だった。中小企業が資金を調達できるかどうかは、輸入自由化に耐えうる企業を育てるためにも関係していた。",
+      "ranked_words": [
+        {
+          "word": "中小企業",
+          "rank": 4,
+          "count": 12999,
+          "lift": 1.957428,
+          "source_candidates": [
+            {
+              "date": "1964-04-22",
+              "speaker": "松平忠久",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/104604461X03519640422/2"
+            },
+            {
+              "date": "1964-03-12",
+              "speaker": "稲川宮雄",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/104615262X00119640312/27"
+            },
+            {
+              "date": "1964-03-19",
+              "speaker": "麻生良方",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/104605254X01519640319/30"
+            }
+          ]
+        },
+        {
+          "word": "手形",
+          "rank": 8,
+          "count": 2259,
+          "lift": 6.518361,
+          "source_candidates": [
+            {
+              "date": "1964-03-17",
+              "speaker": "平賀健太",
+              "count": 83,
+              "url": "https://kokkai.ndl.go.jp/txt/104605206X01519640317/10"
+            },
+            {
+              "date": "1964-03-03",
+              "speaker": "高橋進太郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104615261X00519640303/194"
+            },
+            {
+              "date": "1964-03-19",
+              "speaker": "小林英三",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104614461X01419640319/136"
+            }
+          ]
+        },
+        {
+          "word": "公庫",
+          "rank": 10,
+          "count": 5312,
+          "lift": 2.646487
+        },
+        {
+          "word": "近代化",
+          "rank": 11,
+          "count": 3464,
+          "lift": 3.551121
+        },
+        {
+          "word": "両建て",
+          "rank": 12,
+          "count": 1366,
+          "lift": 11.024285,
+          "source_candidates": [
+            {
+              "date": "1964-04-16",
+              "speaker": "高橋俊英",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104604640X00419640416/49"
+            },
+            {
+              "date": "1964-06-25",
+              "speaker": "春日一幸",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X05619640625/96"
+            },
+            {
+              "date": "1964-02-15",
+              "speaker": "田中角榮",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104605261X01419640215/64"
+            }
+          ]
+        },
+        {
+          "word": "歩積み",
+          "rank": 18,
+          "count": 1249,
+          "lift": 10.157891,
+          "source_candidates": [
+            {
+              "date": "1964-06-25",
+              "speaker": "春日一幸",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X05619640625/96"
+            },
+            {
+              "date": "1964-02-15",
+              "speaker": "田中角榮",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104605261X01419640215/64"
+            },
+            {
+              "date": "1964-03-12",
+              "speaker": "田中武夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X01919640312/3"
+            }
+          ]
+        },
+        {
+          "word": "融資",
+          "rank": 26,
+          "count": 7145,
+          "lift": 1.911113,
+          "source_candidates": [
+            {
+              "date": "1964-04-16",
+              "speaker": "渡辺勘吉",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X02619640416/19"
+            },
+            {
+              "date": "1964-03-06",
+              "speaker": "三輪昌男",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X01719640306/8"
+            },
+            {
+              "date": "1964-01-29",
+              "speaker": "綾部健太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X00119640129/10"
+            }
+          ]
+        },
+        {
+          "word": "倒産",
+          "rank": 50,
+          "count": 2194,
+          "lift": 2.881008,
+          "source_candidates": [
+            {
+              "date": "1964-12-04",
+              "speaker": "蕪木重二",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/104704461X00119641204/13"
+            },
+            {
+              "date": "1964-12-17",
+              "speaker": "板川正吾",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104705254X01019641217/21"
+            },
+            {
+              "date": "1964-12-04",
+              "speaker": "田中角榮",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104705261X00619641204/74"
+            }
+          ]
+        },
+        {
+          "word": "金融公庫",
+          "rank": 74,
+          "count": 2566,
+          "lift": 2.335192,
+          "source_candidates": [
+            {
+              "date": "1964-01-29",
+              "speaker": "丹羽兵助",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X00119640129/9"
+            },
+            {
+              "date": "1964-01-30",
+              "speaker": "松野孝一",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X00219640130/8"
+            },
+            {
+              "date": "1964-05-07",
+              "speaker": "田中角榮",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/104604629X03919640507/24"
+            }
+          ]
+        },
+        {
+          "word": "貸し付け",
+          "rank": 77,
+          "count": 3472,
+          "lift": 2.012067,
+          "source_candidates": [
+            {
+              "date": "1964-09-01",
+              "speaker": "鍋島直紹",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/104614103X00319640901/6"
+            },
+            {
+              "date": "1964-02-20",
+              "speaker": "三好重夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104604103X00619640220/8"
+            },
+            {
+              "date": "1964-12-15",
+              "speaker": "芳賀貢",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/104715254X00619641215/40"
+            }
+          ]
+        },
+        {
+          "word": "設備",
+          "rank": 83,
+          "count": 6189,
+          "lift": 1.626022
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院大蔵委員会・歩積み・両建て（3月25日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104604629X02519640325",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「中小企業」の代表発言候補（1964-04-22 松平忠久）",
+          "url": "https://kokkai.ndl.go.jp/txt/104604461X03519640422/2",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "中小企業": "中小企業",
+        "手形": "手形",
+        "融資": "融資",
+        "歩積み": "歩積み",
+        "両建て": "両建て",
+        "倒産": "倒産",
+        "公庫": "公庫",
+        "貸し付け": "貸し付け",
+        "金融公庫": "金融公庫",
+        "設備": "設備",
+        "近代化": "近代化"
+      }
+    },
+    {
+      "title": "新河川法と新潟地震、地域開発のリスク",
+      "body": "都市人口と工業用水需要が増大するにつれ、一つの河川を複数の自治体や目的ごとに管理することの限界が生じた。1964年には新河川法が制定され、従来の治水中心の制度から、利水も含めた水系単位の管理へ再編される。農林行政による土地改良・水路の改良、林業や国有林の管理と水源の保安林整備なども、水利用と災害予防を支える政策だった。\n\n6月16日には新潟地震が発生した。新潟市の地盤の液状化により、建物の傾斜や橋の被害が生じ、石油関連施設の火災も起きた。同日の衆議院本会議では自治大臣から被害状況が報告されている。工業都市における土地利用、施設の安全性、災害時の交通・通信の確保が、成長とともに重要になることを示した災害だった。\n\n一方、エネルギー転換が進む産炭地では閉山後にも地盤沈下などの鉱害が残り、その対策や地域の再建が別の課題として続いた。",
+      "ranked_words": [
+        {
+          "word": "林業",
+          "rank": 7,
+          "count": 3585,
+          "lift": 3.961938
+        },
+        {
+          "word": "改良",
+          "rank": 9,
+          "count": 4944,
+          "lift": 2.786374
+        },
+        {
+          "word": "土地改良",
+          "rank": 13,
+          "count": 2644,
+          "lift": 4.142251,
+          "source_candidates": [
+            {
+              "date": "1964-04-27",
+              "speaker": "丹羽雅次郎",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X02919640427/4"
+            },
+            {
+              "date": "1964-04-22",
+              "speaker": "黒河内透",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X04019640422/2"
+            },
+            {
+              "date": "1964-04-01",
+              "speaker": "丹羽雅次郎",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X02919640401/28"
+            }
+          ]
+        },
+        {
+          "word": "農林",
+          "rank": 15,
+          "count": 9795,
+          "lift": 1.834189,
+          "source_candidates": [
+            {
+              "date": "1964-04-07",
+              "speaker": "嶋岡静男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X03219640407/21"
+            },
+            {
+              "date": "1964-09-10",
+              "speaker": "高見三郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X06919640910/5"
+            },
+            {
+              "date": "1964-02-11",
+              "speaker": "齋藤誠",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X00419640211/6"
+            }
+          ]
+        },
+        {
+          "word": "河川",
+          "rank": 16,
+          "count": 4369,
+          "lift": 2.680969,
+          "source_candidates": [
+            {
+              "date": "1964-04-03",
+              "speaker": "畑谷正実",
+              "count": 246,
+              "url": "https://kokkai.ndl.go.jp/txt/104604149X01819640403/2"
+            },
+            {
+              "date": "1964-04-14",
+              "speaker": "畑谷正実",
+              "count": 245,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X02119640414/3"
+            },
+            {
+              "date": "1964-04-22",
+              "speaker": "金澤良雄",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/104604149X02319640422/4"
+            }
+          ]
+        },
+        {
+          "word": "河川法",
+          "rank": 22,
+          "count": 1272,
+          "lift": 8.093144,
+          "source_candidates": [
+            {
+              "date": "1964-04-03",
+              "speaker": "畑谷正実",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104604149X01819640403/2"
+            },
+            {
+              "date": "1964-04-14",
+              "speaker": "畑谷正実",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X02119640414/3"
+            },
+            {
+              "date": "1964-06-22",
+              "speaker": "石井桂",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/104614149X03619640622/9"
+            }
+          ]
+        },
+        {
+          "word": "新潟",
+          "rank": 32,
+          "count": 1712,
+          "lift": 4.464707,
+          "source_candidates": [
+            {
+              "date": "1964-06-23",
+              "speaker": "後藤信義",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104614720X04019640623/5"
+            },
+            {
+              "date": "1964-12-18",
+              "speaker": "松井誠",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104704339X00219641218/112"
+            },
+            {
+              "date": "1964-06-17",
+              "speaker": "廣瀬眞一",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/104603830X04519640617/3"
+            }
+          ]
+        },
+        {
+          "word": "産炭地",
+          "rank": 39,
+          "count": 1478,
+          "lift": 4.65413,
+          "source_candidates": [
+            {
+              "date": "1964-05-08",
+              "speaker": "川村一与",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104614589X00719640508/26"
+            },
+            {
+              "date": "1964-12-15",
+              "speaker": "豊瀬禎一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/104715077X00319641215/103"
+            },
+            {
+              "date": "1964-12-09",
+              "speaker": "小宮市太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104714589X00219641209/5"
+            }
+          ]
+        },
+        {
+          "word": "土地",
+          "rank": 47,
+          "count": 10816,
+          "lift": 1.524612
+        },
+        {
+          "word": "国有林",
+          "rank": 70,
+          "count": 1516,
+          "lift": 3.432858,
+          "source_candidates": [
+            {
+              "date": "1964-06-09",
+              "speaker": "熊井一夫",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X05619640609/15"
+            },
+            {
+              "date": "1964-06-05",
+              "speaker": "高見三郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X05519640605/1"
+            },
+            {
+              "date": "1964-04-16",
+              "speaker": "川俣清音",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X03819640416/5"
+            }
+          ]
+        },
+        {
+          "word": "鉱害",
+          "rank": 72,
+          "count": 1826,
+          "lift": 2.957679,
+          "source_candidates": [
+            {
+              "date": "1964-03-11",
+              "speaker": "三村保",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/104604589X00719640311/4"
+            },
+            {
+              "date": "1964-03-12",
+              "speaker": "天日光一",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/104604589X00819640312/3"
+            },
+            {
+              "date": "1964-09-10",
+              "speaker": "井手以誠",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/104604589X02519640910/8"
+            }
+          ]
+        },
+        {
+          "word": "保安林",
+          "rank": 91,
+          "count": 951,
+          "lift": 4.353888,
+          "source_candidates": [
+            {
+              "date": "1964-04-03",
+              "speaker": "田中重五",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/104615007X02119640403/4"
+            },
+            {
+              "date": "1964-02-11",
+              "speaker": "丹羽兵助",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X00419640211/8"
+            },
+            {
+              "date": "1964-03-26",
+              "speaker": "角屋堅次郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/104605007X02619640326/95"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院本会議・新潟地震の被害報告（6月16日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104605254X03619640616",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「土地改良」の代表発言候補（1964-04-27 丹羽雅次郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/104615007X02919640427/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「農林」の代表発言候補（1964-04-07 嶋岡静男）",
+          "url": "https://kokkai.ndl.go.jp/txt/104605007X03219640407/21",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "河川": "河川",
+        "河川法": "河川法",
+        "農林": "農林",
+        "土地改良": "土地改良",
+        "改良": "改良",
+        "林業": "林業",
+        "国有林": "国有林",
+        "保安林": "保安林",
+        "新潟": "新潟",
+        "土地": "土地",
+        "産炭地": "産炭地",
+        "鉱害": "鉱害"
+      }
+    },
+    {
+      "title": "ILO条約と労働組合の権利",
+      "body": "日本は国際社会における地位を高めていたが、公共部門の職員に対する組合活動の制限はILO（国際労働機関）で問題となっていた。1948年採択のILO第87号条約は結社の自由と労働者・使用者の団体を組織する権利を定める。日本では批准の前提として、公共企業体や地方公営企業の労働関係法令との調整が必要だった。\n\n1958年以降の労働組合によるILOへの申立てを受け、1964年4月にはILOの調査調停委員会へ問題を付託することとなった。公共部門の社会的機能を維持しながら、職員団体や労働組合に認められる団体交渉・組織活動の範囲をどこまで拡大するかが政治的な争点だった。翌年に国会承認を経て、日本は第87号条約を批准した。",
+      "ranked_words": [
+        {
+          "word": "ILO",
+          "rank": 6,
+          "count": 2560,
+          "lift": 5.791881,
+          "source_candidates": [
+            {
+              "date": "1964-06-02",
+              "speaker": "慶谷淑夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/104604313X01219640602/2"
+            },
+            {
+              "date": "1964-02-27",
+              "speaker": "青木盛夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/104614443X00119640227/2"
+            },
+            {
+              "date": "1964-03-03",
+              "speaker": "原口幸隆",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/104604410X01419640303/91"
+            }
+          ]
+        },
+        {
+          "word": "組合",
+          "rank": 21,
+          "count": 7816,
+          "lift": 1.898288
+        },
+        {
+          "word": "労働",
+          "rank": 36,
+          "count": 8027,
+          "lift": 1.736939
+        },
+        {
+          "word": "団体交渉",
+          "rank": 37,
+          "count": 1692,
+          "lift": 4.195198,
+          "source_candidates": [
+            {
+              "date": "1964-04-24",
+              "speaker": "大村邦夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/104604816X02319640424/44"
+            },
+            {
+              "date": "1964-02-12",
+              "speaker": "古池信三",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/104604816X00219640212/6"
+            },
+            {
+              "date": "1964-04-27",
+              "speaker": "澁谷直藏",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/104604313X00219640427/79"
+            }
+          ]
+        },
+        {
+          "word": "職員団体",
+          "rank": 86,
+          "count": 785,
+          "lift": 5.816922
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・1966年版外交青書 国際労働機関",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1966/s41-2-2.htm",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "組合": "組合",
+        "ILO": "ILO",
+        "労働": "労働",
+        "職員団体": "職員団体",
+        "団体交渉": "団体交渉"
+      }
+    },
+    {
+      "title": "暴力団と都市社会の治安問題",
+      "body": "特徴語5位に暴力団が入っている。1950年代後半から1960年代前半、暴力団による組織的な犯罪や、興行・歓楽街などの経済活動への介入が問題となった。前年に規制が強化された麻薬についても、犯罪組織による違法な流通の抑止が重要となった。\n\n6月23日の参議院外務委員会では警察側から、麻薬の問題に暴力団が関係し、過去2年間に重点的な取り締まりを行ったと説明された。海外と人・物の移動が増え、東京五輪を迎える日本にとって、組織犯罪や暴力への対応は国民の生活環境に関わる課題でもあった。",
+      "ranked_words": [
+        {
+          "word": "暴力団",
+          "rank": 5,
+          "count": 2844,
+          "lift": 5.661493
+        },
+        {
+          "word": "暴力",
+          "rank": 17,
+          "count": 2917,
+          "lift": 3.501428
+        },
+        {
+          "word": "麻薬",
+          "rank": 25,
+          "count": 1558,
+          "lift": 5.638246
+        },
+        {
+          "word": "取り締まり",
+          "rank": 61,
+          "count": 3166,
+          "lift": 2.23718
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院外務委員会・暴力団と麻薬犯罪対策（6月23日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=104613968X02319640623",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "暴力団": "暴力団",
+        "麻薬": "麻薬",
+        "取り締まり": "取り締まり",
+        "暴力": "暴力"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "原子力潜水艦",
+      "rank": 19,
+      "count": 1423,
+      "lift": 7.675861,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "監事",
+      "rank": 20,
+      "count": 1418,
+      "lift": 7.585828,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保安",
+      "rank": 23,
+      "count": 3737,
+      "lift": 2.66709,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日韓",
+      "rank": 27,
+      "count": 2315,
+      "lift": 3.57947,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 28,
+      "count": 4967,
+      "lift": 2.183607,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "造成",
+      "rank": 29,
+      "count": 2281,
+      "lift": 3.549264,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "合理化",
+      "rank": 33,
+      "count": 5093,
+      "lift": 2.096176,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 34,
+      "count": 6562,
+      "lift": 1.864453,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "天災",
+      "rank": 38,
+      "count": 1434,
+      "lift": 4.961731,
+      "source_candidates": [
+        {
+          "date": "1964-12-15",
+          "speaker": "芳賀貢",
+          "count": 12,
+          "url": "https://kokkai.ndl.go.jp/txt/104705007X00219641215/5"
+        },
+        {
+          "date": "1964-12-14",
+          "speaker": "芳賀貢",
+          "count": 10,
+          "url": "https://kokkai.ndl.go.jp/txt/104705254X00719641214/28"
+        },
+        {
+          "date": "1964-02-05",
+          "speaker": "矢山有作",
+          "count": 9,
+          "url": "https://kokkai.ndl.go.jp/txt/104614339X00319640205/57"
+        }
+      ]
+    },
+    {
+      "word": "給与",
+      "rank": 40,
+      "count": 6125,
+      "lift": 1.858276,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 41,
+      "count": 4822,
+      "lift": 2.039504,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収支",
+      "rank": 42,
+      "count": 4008,
+      "lift": 2.187145,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公営企業",
+      "rank": 44,
+      "count": 1237,
+      "lift": 5.275837,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農業",
+      "rank": 45,
+      "count": 11573,
+      "lift": 1.515809,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "風俗",
+      "rank": 48,
+      "count": 1018,
+      "lift": 6.095936,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "肥料",
+      "rank": 49,
+      "count": 2231,
+      "lift": 2.85201,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農民",
+      "rank": 53,
+      "count": 3715,
+      "lift": 2.123807,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "出資",
+      "rank": 54,
+      "count": 3207,
+      "lift": 2.275414,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "青少年",
+      "rank": 57,
+      "count": 2001,
+      "lift": 2.986708,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会館",
+      "rank": 59,
+      "count": 1251,
+      "lift": 4.400511,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勲章",
+      "rank": 60,
+      "count": 834,
+      "lift": 7.256604,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "深夜",
+      "rank": 65,
+      "count": 944,
+      "lift": 5.674287,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暴力行為",
+      "rank": 66,
+      "count": 808,
+      "lift": 7.010396,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育会館",
+      "rank": 67,
+      "count": 640,
+      "lift": 10.232999,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "構造改善",
+      "rank": 68,
+      "count": 2038,
+      "lift": 2.775333,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "産炭",
+      "rank": 71,
+      "count": 1855,
+      "lift": 2.928179,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鉱業権",
+      "rank": 73,
+      "count": 1225,
+      "lift": 4.007352,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 75,
+      "count": 6447,
+      "lift": 1.639458,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公社",
+      "rank": 76,
+      "count": 3905,
+      "lift": 1.927819,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "栄典",
+      "rank": 78,
+      "count": 621,
+      "lift": 8.960686,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発国",
+      "rank": 80,
+      "count": 837,
+      "lift": 5.675302,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "母子",
+      "rank": 81,
+      "count": 1114,
+      "lift": 4.016767,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調停",
+      "rank": 82,
+      "count": 2018,
+      "lift": 2.568808,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工業",
+      "rank": 84,
+      "count": 3560,
+      "lift": 1.947568,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建造",
+      "rank": 87,
+      "count": 1272,
+      "lift": 3.486004,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解釈",
+      "rank": 88,
+      "count": 6667,
+      "lift": 1.58394,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "風俗営業",
+      "rank": 89,
+      "count": 719,
+      "lift": 6.380391,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "等級",
+      "rank": 90,
+      "count": 1478,
+      "lift": 3.057426,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "叙勲",
+      "rank": 92,
+      "count": 493,
+      "lift": 10.906192,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "営業",
+      "rank": 93,
+      "count": 2982,
+      "lift": 2.028424,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本的",
+      "rank": 94,
+      "count": 3490,
+      "lift": 1.898017,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "僻地",
+      "rank": 97,
+      "count": 1161,
+      "lift": 3.481047,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地帯",
+      "rank": 98,
+      "count": 2598,
+      "lift": 2.117903,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小売り",
+      "rank": 99,
+      "count": 1813,
+      "lift": 2.545221,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "研究所",
+      "rank": 100,
+      "count": 2660,
+      "lift": 2.092192,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 55,
+    "remaining": 45
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}

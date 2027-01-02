@@ -1,0 +1,1589 @@
+{
+  "year": 1957,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "産業基盤の整備と中小企業・労働",
+  "summary": "組合・岸・東北・中小企業が上位。中小企業の組織化、最高裁改革案、地域開発、公共部門の賃金と原子力研究が進む。",
+  "period": {
+    "from": "1957-01-01",
+    "until": "1957-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "石橋内閣から岸内閣へ、中小企業の組織化",
+      "body": "1956年12月に成立した石橋内閣は、首相の石橋湛山が病気で退陣したため、1957年2月に岸信介内閣へ交代した。経済成長が進む一方で、資本力や技術力に乏しい小規模な工業・商業の業者は、大企業との取引や同業者間の競争で不利な条件に置かれていた。政府は個々の企業への支援に加え、業界自体が組織を持ち、共同事業や自主的な調整をできるようにする政策を進めた。\n\n10月22日の参議院商工委員会で岸首相は、中小企業が組織をつくり、その基盤の上で経営を安定させることが重要だと説明した。11月には中小企業団体の組織に関する法律（中小企業団体法）が制定され、既存の事業協同組合などに加えて商工組合を組織する仕組みが整えられた。中小企業団体による共同事業と競争秩序の調整を、独占禁止政策との関係も踏まえてどこまで認めるかが団体法審議の焦点だった。",
+      "ranked_words": [
+        {
+          "word": "岸",
+          "rank": 2,
+          "count": 4316,
+          "lift": 14.564103
+        },
+        {
+          "word": "中小企業",
+          "rank": 4,
+          "count": 13410,
+          "lift": 2.333747,
+          "source_candidates": [
+            {
+              "date": "1957-11-13",
+              "speaker": "近藤信一",
+              "count": 62,
+              "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8"
+            },
+            {
+              "date": "1957-04-09",
+              "speaker": "川上爲治",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X02419570409/6"
+            },
+            {
+              "date": "1957-02-06",
+              "speaker": "春日一幸",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X00619570206/20"
+            }
+          ]
+        },
+        {
+          "word": "団体法",
+          "rank": 15,
+          "count": 1669,
+          "lift": 12.146291,
+          "source_candidates": [
+            {
+              "date": "1957-04-27",
+              "speaker": "三井弘三",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03319570427/302"
+            },
+            {
+              "date": "1957-11-04",
+              "speaker": "小田橋貞寿",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102714461X00119571104/14"
+            },
+            {
+              "date": "1957-11-13",
+              "speaker": "近藤信一",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8"
+            }
+          ]
+        },
+        {
+          "word": "石橋",
+          "rank": 23,
+          "count": 1406,
+          "lift": 10.865185
+        },
+        {
+          "word": "工業",
+          "rank": 32,
+          "count": 4151,
+          "lift": 2.635403,
+          "source_candidates": [
+            {
+              "date": "1957-04-23",
+              "speaker": "鈴木義雄",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X02319570423/13"
+            },
+            {
+              "date": "1957-04-09",
+              "speaker": "山下正雄",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102613830X01619570409/15"
+            },
+            {
+              "date": "1957-04-16",
+              "speaker": "長谷川四郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X02019570416/64"
+            }
+          ]
+        },
+        {
+          "word": "業者",
+          "rank": 48,
+          "count": 4560,
+          "lift": 2.268584,
+          "source_candidates": [
+            {
+              "date": "1957-05-10",
+              "speaker": "高橋重一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102614410X03019570510/74"
+            },
+            {
+              "date": "1957-05-16",
+              "speaker": "次家幸徳",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X03519570516/6"
+            },
+            {
+              "date": "1957-05-09",
+              "speaker": "宮城タマヨ",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102615206X01919570509/8"
+            }
+          ]
+        },
+        {
+          "word": "石橋内閣",
+          "rank": 50,
+          "count": 752,
+          "lift": 18.164369
+        },
+        {
+          "word": "中小企業団体",
+          "rank": 62,
+          "count": 800,
+          "lift": 10.129088,
+          "source_candidates": [
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X03819570507/11"
+            },
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03519570507/1"
+            },
+            {
+              "date": "1957-11-13",
+              "speaker": "近藤信一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8"
+            }
+          ]
+        },
+        {
+          "word": "協同組合",
+          "rank": 68,
+          "count": 1989,
+          "lift": 3.242431,
+          "source_candidates": [
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03519570507/8"
+            },
+            {
+              "date": "1957-04-09",
+              "speaker": "川上爲治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X02419570409/6"
+            },
+            {
+              "date": "1957-11-13",
+              "speaker": "近藤信一",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8"
+            }
+          ]
+        },
+        {
+          "word": "商工組合",
+          "rank": 74,
+          "count": 721,
+          "lift": 10.786191,
+          "source_candidates": [
+            {
+              "date": "1957-04-09",
+              "speaker": "川上爲治",
+              "count": 63,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X02419570409/6"
+            },
+            {
+              "date": "1957-05-14",
+              "speaker": "川上為治",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X03319570514/150"
+            },
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03519570507/1"
+            }
+          ]
+        },
+        {
+          "word": "中小企業団体法",
+          "rank": 77,
+          "count": 654,
+          "lift": 12.388644,
+          "source_candidates": [
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X03819570507/11"
+            },
+            {
+              "date": "1957-11-13",
+              "speaker": "近藤信一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8"
+            },
+            {
+              "date": "1957-05-07",
+              "speaker": "福田篤泰",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03519570507/1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院商工委員会・岸首相の中小企業団体法案説明（10月22日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102614461X01219571022",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立国会図書館・岸内閣の成立",
+          "url": "https://www.ndl.go.jp/modern/cha6/description10.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「中小企業」の代表発言候補（1957-11-13 近藤信一）",
+          "url": "https://kokkai.ndl.go.jp/txt/102715254X00619571113/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「団体法」の代表発言候補（1957-04-27 三井弘三）",
+          "url": "https://kokkai.ndl.go.jp/txt/102604461X03319570427/302",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "石橋内閣": "石橋内閣",
+        "石橋": "石橋",
+        "岸": "岸",
+        "工業": "工業",
+        "業者": "業者",
+        "中小企業": "中小企業",
+        "中小企業団体法": "中小企業団体法",
+        "協同組合": "協同組合",
+        "商工組合": "商工組合",
+        "中小企業団体": "中小企業団体",
+        "団体法": "団体法"
+      }
+    },
+    {
+      "title": "最高裁判所の仕組みを変える構想",
+      "body": "特徴語5位の最高裁判所、7位の小法廷は、成長政策とは別の重要な制度論争を映している。新憲法施行から10年がたち、最終審として全国の事件を扱う裁判所には、事件処理の遅れや裁判官の負担という問題があった。\n\n3月8日の衆議院本会議で説明された裁判所法などの改正案は、一般の上告事件を処理するため最高裁に別個の小法廷を付属させ、首席判事などを増員するという構想だった。憲法判断を担う最高裁の本来の役割と、大量の上告事件に迅速に対応する役割をどう両立させるのか、さらに裁判官の身分や独立をどう維持するかが問題となった。法案は継続審議となったが、翌1958年の衆議院解散によって廃案となった。",
+      "ranked_words": [
+        {
+          "word": "最高裁判所",
+          "rank": 5,
+          "count": 3171,
+          "lift": 7.603009
+        },
+        {
+          "word": "小法廷",
+          "rank": 7,
+          "count": 1463,
+          "lift": 37.385702
+        },
+        {
+          "word": "裁判所",
+          "rank": 13,
+          "count": 6744,
+          "lift": 2.57549
+        },
+        {
+          "word": "上告",
+          "rank": 42,
+          "count": 1070,
+          "lift": 9.804231
+        },
+        {
+          "word": "判事",
+          "rank": 89,
+          "count": 1201,
+          "lift": 4.41243
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院本会議・裁判所法等改正案の趣旨説明（3月8日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102605254X01719570308",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院憲法調査会・最高裁判所の機構改革案",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_kenpou.nsf/html/kenpou/chosa/shukenshi044.pdf/%24File/shukenshi044.pdf#page=50",
+          "kind": "background"
+        }
+      ],
+      "highlighted_words": {
+        "最高裁判所": "最高裁判所",
+        "小法廷": "小法廷",
+        "裁判所": "裁判所",
+        "上告": "上告",
+        "判事": "判事"
+      }
+    },
+    {
+      "title": "東北開発とダム、高速道路の構想",
+      "body": "大都市圏を中心とする産業発展に対し、東北地方では農業中心の地域経済をどう発展させるかが課題だった。東北開発促進法が制定され、戦前の東北興業株式会社を東北開発株式会社へ改組する法律も整えられた。土地改良による農林業の生産の向上と、水力・資源を利用する産業の育成を組み合わせ、地域間の格差を縮める考え方である。\n\n同年、特定多目的ダム法により、洪水調節、発電、かんがいなど複数の目的を持つダムの建設・管理と費用分担の制度が整った。3月27日の建設委員会では高速自動車国道法案の趣旨が説明された。全国の重要地域を結ぶ高速自動車道路の整備を国が担い、自動車による輸送力を高めるための制度だった。大規模な工事には長期の箇年計画や用地、予算が必要であり、成長の基盤をどう作るかが問われた。",
+      "ranked_words": [
+        {
+          "word": "東北",
+          "rank": 3,
+          "count": 4606,
+          "lift": 6.140145,
+          "source_candidates": [
+            {
+              "date": "1957-03-28",
+              "speaker": "三浦一雄",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/102604321X00719570328/2"
+            },
+            {
+              "date": "1957-04-12",
+              "speaker": "植田俊雄",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/102614629X02819570412/2"
+            },
+            {
+              "date": "1957-03-04",
+              "speaker": "林田正治",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102615261X00319570304/5"
+            }
+          ]
+        },
+        {
+          "word": "予算",
+          "rank": 6,
+          "count": 31858,
+          "lift": 1.583674
+        },
+        {
+          "word": "農林",
+          "rank": 11,
+          "count": 10025,
+          "lift": 2.168922
+        },
+        {
+          "word": "ダム",
+          "rank": 19,
+          "count": 3514,
+          "lift": 3.578497,
+          "source_candidates": [
+            {
+              "date": "1957-03-22",
+              "speaker": "山本三郎",
+              "count": 109,
+              "url": "https://kokkai.ndl.go.jp/txt/102604149X01019570322/63"
+            },
+            {
+              "date": "1957-03-30",
+              "speaker": "山本三郎",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02019570330/9"
+            },
+            {
+              "date": "1957-03-29",
+              "speaker": "野間海造",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X01919570329/10"
+            }
+          ]
+        },
+        {
+          "word": "土地改良",
+          "rank": 21,
+          "count": 2568,
+          "lift": 4.636349,
+          "source_candidates": [
+            {
+              "date": "1957-03-28",
+              "speaker": "立川宗保",
+              "count": 55,
+              "url": "https://kokkai.ndl.go.jp/txt/102615007X02119570328/2"
+            },
+            {
+              "date": "1957-03-01",
+              "speaker": "安田善一郎",
+              "count": 47,
+              "url": "https://kokkai.ndl.go.jp/txt/102615007X01219570301/2"
+            },
+            {
+              "date": "1957-04-17",
+              "speaker": "堀末治",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X02619570417/17"
+            }
+          ]
+        },
+        {
+          "word": "箇年計画",
+          "rank": 25,
+          "count": 4072,
+          "lift": 2.910094
+        },
+        {
+          "word": "多目的ダム",
+          "rank": 40,
+          "count": 997,
+          "lift": 12.341874,
+          "source_candidates": [
+            {
+              "date": "1957-03-22",
+              "speaker": "山本三郎",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/102604149X01019570322/63"
+            },
+            {
+              "date": "1957-03-26",
+              "speaker": "美馬郁夫",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102615007X02019570326/85"
+            },
+            {
+              "date": "1957-03-30",
+              "speaker": "山本三郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02019570330/9"
+            }
+          ]
+        },
+        {
+          "word": "東北開発",
+          "rank": 41,
+          "count": 1194,
+          "lift": 8.736858,
+          "source_candidates": [
+            {
+              "date": "1957-04-12",
+              "speaker": "植田俊雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/102614629X02819570412/2"
+            },
+            {
+              "date": "1957-04-19",
+              "speaker": "鈴木直人",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102604321X01719570419/66"
+            },
+            {
+              "date": "1957-03-15",
+              "speaker": "竹谷源太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102604321X00519570315/19"
+            }
+          ]
+        },
+        {
+          "word": "高速自動車",
+          "rank": 55,
+          "count": 893,
+          "lift": 10.085653,
+          "source_candidates": [
+            {
+              "date": "1957-04-09",
+              "speaker": "富樫凱一",
+              "count": 98,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02419570409/4"
+            },
+            {
+              "date": "1957-04-04",
+              "speaker": "南條徳男",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02219570404/4"
+            },
+            {
+              "date": "1957-03-07",
+              "speaker": "山内公猷",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102613830X00619570307/15"
+            }
+          ]
+        },
+        {
+          "word": "高速自動車国道",
+          "rank": 63,
+          "count": 755,
+          "lift": 11.170665,
+          "source_candidates": [
+            {
+              "date": "1957-04-09",
+              "speaker": "富樫凱一",
+              "count": 98,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02419570409/4"
+            },
+            {
+              "date": "1957-03-27",
+              "speaker": "富樫凱一",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102604149X01219570327/4"
+            },
+            {
+              "date": "1957-04-04",
+              "speaker": "南條徳男",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02219570404/4"
+            }
+          ]
+        },
+        {
+          "word": "工事",
+          "rank": 71,
+          "count": 6418,
+          "lift": 1.769893,
+          "source_candidates": [
+            {
+              "date": "1957-02-07",
+              "speaker": "吉江勝保",
+              "count": 74,
+              "url": "https://kokkai.ndl.go.jp/txt/102614103X00419570207/63"
+            },
+            {
+              "date": "1957-02-18",
+              "speaker": "石渡達夫",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/102614103X00919570218/2"
+            },
+            {
+              "date": "1957-02-14",
+              "speaker": "上村照昌",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/102604103X00419570214/2"
+            }
+          ]
+        },
+        {
+          "word": "輸送力",
+          "rank": 81,
+          "count": 1082,
+          "lift": 5.293391,
+          "source_candidates": [
+            {
+              "date": "1957-09-27",
+              "speaker": "朝田靜夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102613830X00419570927/6"
+            },
+            {
+              "date": "1957-03-06",
+              "speaker": "岩間正男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X01119570306/18"
+            },
+            {
+              "date": "1957-03-19",
+              "speaker": "小柳勇",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102613856X00119570319/23"
+            }
+          ]
+        },
+        {
+          "word": "建設",
+          "rank": 88,
+          "count": 8127,
+          "lift": 1.585254,
+          "source_candidates": [
+            {
+              "date": "1957-04-09",
+              "speaker": "富樫凱一",
+              "count": 57,
+              "url": "https://kokkai.ndl.go.jp/txt/102614149X02419570409/4"
+            },
+            {
+              "date": "1957-03-22",
+              "speaker": "山本三郎",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/102604149X01019570322/63"
+            },
+            {
+              "date": "1957-03-26",
+              "speaker": "美馬郁夫",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102615007X02019570326/85"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "衆議院建設委員会・高速自動車国道法案（3月27日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102604149X01219570327&spkNum=2",
+          "kind": "related_record"
+        },
+        {
+          "label": "衆議院・東北開発株式会社関係法（制定時）",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02619570528142.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「東北」の代表発言候補（1957-03-28 三浦一雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/102604321X00719570328/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ダム」の代表発言候補（1957-03-22 山本三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/102604149X01019570322/63",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "東北": "東北",
+        "東北開発": "東北開発",
+        "土地改良": "土地改良",
+        "農林": "農林",
+        "多目的ダム": "多目的ダム",
+        "ダム": "ダム",
+        "建設": "建設",
+        "高速自動車国道": "高速自動車国道",
+        "高速自動車": "高速自動車",
+        "輸送力": "輸送力",
+        "工事": "工事",
+        "箇年計画": "箇年計画",
+        "予算": "予算"
+      }
+    },
+    {
+      "title": "国鉄の給与、仲裁裁定をどう実施するか",
+      "body": "国民経済の拡大に伴い、国鉄などの公共企業体には輸送・通信の需要増加に応える仕事が求められた。職員の昇給や給与水準をどう定めるかは、経営の効率と労働条件の両方に関係する。国鉄や各公社の現業職員は争議権を制約され、労使の意見が一致しなければ第三者による仲裁が大きな役割を果たした。\n\n11月11日の参議院本会議では、国鉄で本格的な賃金改訂に関する裁定が完全には実施されてこなかったという批判が出た。仲裁裁定を実現するには予算措置が必要とされる場合があり、組合にとっては裁定を得ても待遇改善に直結しないという問題があった。俸給表や勤務評定など人事上の評価をどう反映するかも、公共部門の給与制度の問題となる。\n\n鉄道設備を増やすための財源を確保するには運賃の見直しも考えられ、利用者の負担との調整が求められた。",
+      "ranked_words": [
+        {
+          "word": "組合",
+          "rank": 1,
+          "count": 12845,
+          "lift": 3.672929,
+          "source_candidates": [
+            {
+              "date": "1957-04-09",
+              "speaker": "川上爲治",
+              "count": 98,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X02419570409/6"
+            },
+            {
+              "date": "1957-02-21",
+              "speaker": "五島虎雄",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X01019570221/91"
+            },
+            {
+              "date": "1957-05-14",
+              "speaker": "川上為治",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X03319570514/150"
+            }
+          ]
+        },
+        {
+          "word": "国鉄",
+          "rank": 8,
+          "count": 9308,
+          "lift": 2.452679,
+          "source_candidates": [
+            {
+              "date": "1957-03-19",
+              "speaker": "小柳勇",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/102613856X00119570319/23"
+            },
+            {
+              "date": "1957-02-26",
+              "speaker": "稻葉秀三",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/102604103X00819570226/8"
+            },
+            {
+              "date": "1957-03-06",
+              "speaker": "大倉精一",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X01119570306/12"
+            }
+          ]
+        },
+        {
+          "word": "改訂",
+          "rank": 9,
+          "count": 3041,
+          "lift": 6.145165
+        },
+        {
+          "word": "仲裁",
+          "rank": 12,
+          "count": 2633,
+          "lift": 6.308746,
+          "source_candidates": [
+            {
+              "date": "1957-03-15",
+              "speaker": "横山利秋",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102604629X01419570315/59"
+            },
+            {
+              "date": "1957-04-27",
+              "speaker": "井堀繁雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X03619570427/15"
+            },
+            {
+              "date": "1957-05-13",
+              "speaker": "左藤義詮",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X03419570513/47"
+            }
+          ]
+        },
+        {
+          "word": "運賃",
+          "rank": 14,
+          "count": 4595,
+          "lift": 3.310453
+        },
+        {
+          "word": "裁定",
+          "rank": 16,
+          "count": 3099,
+          "lift": 4.704596,
+          "source_candidates": [
+            {
+              "date": "1957-04-12",
+              "speaker": "小柳勇",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102613830X01719570412/19"
+            },
+            {
+              "date": "1957-05-13",
+              "speaker": "内村清次",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/102615261X02919570513/175"
+            },
+            {
+              "date": "1957-04-27",
+              "speaker": "井堀繁雄",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X03619570427/15"
+            }
+          ]
+        },
+        {
+          "word": "公社",
+          "rank": 17,
+          "count": 5177,
+          "lift": 2.980471,
+          "source_candidates": [
+            {
+              "date": "1957-10-11",
+              "speaker": "靱勉",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102614816X00619571011/7"
+            },
+            {
+              "date": "1957-10-04",
+              "speaker": "小山武次",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/102604629X05019571004/6"
+            },
+            {
+              "date": "1957-04-18",
+              "speaker": "吉沢武雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102604816X02219570418/2"
+            }
+          ]
+        },
+        {
+          "word": "昇給",
+          "rank": 18,
+          "count": 1870,
+          "lift": 9.17246,
+          "source_candidates": [
+            {
+              "date": "1957-03-15",
+              "speaker": "永岡光治",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X01419570315/17"
+            },
+            {
+              "date": "1957-02-26",
+              "speaker": "佐野廣",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/102615077X00619570226/2"
+            },
+            {
+              "date": "1957-04-23",
+              "speaker": "松末誠一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02419570423/84"
+            }
+          ]
+        },
+        {
+          "word": "俸給表",
+          "rank": 29,
+          "count": 1455,
+          "lift": 7.529717,
+          "source_candidates": [
+            {
+              "date": "1957-04-23",
+              "speaker": "渡邊素良",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02419570423/112"
+            },
+            {
+              "date": "1957-03-30",
+              "speaker": "大山正",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/102615270X00219570330/44"
+            },
+            {
+              "date": "1957-05-18",
+              "speaker": "上原正吉",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X03819570518/48"
+            }
+          ]
+        },
+        {
+          "word": "給与",
+          "rank": 34,
+          "count": 6097,
+          "lift": 2.135432,
+          "source_candidates": [
+            {
+              "date": "1957-04-23",
+              "speaker": "入江乕男",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02419570423/66"
+            },
+            {
+              "date": "1957-03-16",
+              "speaker": "豊田黎一郎",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/102615262X00219570316/34"
+            },
+            {
+              "date": "1957-03-15",
+              "speaker": "永岡光治",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X01419570315/17"
+            }
+          ]
+        },
+        {
+          "word": "勤務評定",
+          "rank": 38,
+          "count": 1267,
+          "lift": 8.077782,
+          "source_candidates": [
+            {
+              "date": "1957-11-09",
+              "speaker": "矢嶋三義",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102715077X00419571109/4"
+            },
+            {
+              "date": "1957-11-11",
+              "speaker": "矢嶋三義",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/102705077X00419571111/2"
+            },
+            {
+              "date": "1957-12-23",
+              "speaker": "野原覺",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/102805254X00219571223/10"
+            }
+          ]
+        },
+        {
+          "word": "仲裁裁定",
+          "rank": 44,
+          "count": 1552,
+          "lift": 5.372928,
+          "source_candidates": [
+            {
+              "date": "1957-04-27",
+              "speaker": "井堀繁雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102605254X03619570427/15"
+            },
+            {
+              "date": "1957-05-13",
+              "speaker": "内村清次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102615261X02919570513/175"
+            },
+            {
+              "date": "1957-05-13",
+              "speaker": "左藤義詮",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X03419570513/47"
+            }
+          ]
+        },
+        {
+          "word": "現業",
+          "rank": 78,
+          "count": 1234,
+          "lift": 4.654325,
+          "source_candidates": [
+            {
+              "date": "1957-03-19",
+              "speaker": "瀧本忠男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102604889X01919570319/71"
+            },
+            {
+              "date": "1957-04-19",
+              "speaker": "浅井清",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X04119570419/10"
+            },
+            {
+              "date": "1957-09-03",
+              "speaker": "瀧本忠男",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/102604889X04519570903/37"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院本会議・国鉄の仲裁裁定実施をめぐる討論（11月11日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102715254X00419571111",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「組合」の代表発言候補（1957-04-09 川上爲治）",
+          "url": "https://kokkai.ndl.go.jp/txt/102604461X02419570409/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「国鉄」の代表発言候補（1957-03-19 小柳勇）",
+          "url": "https://kokkai.ndl.go.jp/txt/102613856X00119570319/23",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "国鉄": "国鉄",
+        "昇給": "昇給",
+        "給与": "給与",
+        "公社": "公社",
+        "現業": "現業",
+        "仲裁": "仲裁",
+        "改訂": "改訂",
+        "裁定": "裁定",
+        "仲裁裁定": "仲裁裁定",
+        "組合": "組合",
+        "俸給表": "俸給表",
+        "勤務評定": "勤務評定",
+        "運賃": "運賃"
+      }
+    },
+    {
+      "title": "健康保険の負担と皆保険への道",
+      "body": "1957年には医療費を誰が負担するかという健康保険制度の問題が続いた。4月25日の参議院地方行政委員会では、一部負担の導入をめぐり、当面の赤字解消に加えて医療給付や医療機関の整備が必要だという説明がなされた。診療報酬の点数をどのように設定するかによって医師側の収入も変わるため、患者の負担と保険財政、医療提供体制の三つを調整する必要があった。\n\n国民皆保険の実現に向け、自営業者や農業者など職場の保険に加入していない人を国民健康保険に取り込む強制加入の制度も問題となった。結核などの疾病対策とともに、広く国民が医療を利用できる社会保障制度への道が開かれていく。",
+      "ranked_words": [
+        {
+          "word": "健康保険",
+          "rank": 20,
+          "count": 2298,
+          "lift": 5.523095,
+          "source_candidates": [
+            {
+              "date": "1957-03-25",
+              "speaker": "吉田秀夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102614423X00119570325/46"
+            },
+            {
+              "date": "1957-03-25",
+              "speaker": "滝井義高",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X02919570325/132"
+            },
+            {
+              "date": "1957-03-13",
+              "speaker": "岡本隆一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X02319570313/30"
+            }
+          ]
+        },
+        {
+          "word": "保険",
+          "rank": 51,
+          "count": 5881,
+          "lift": 1.991773
+        },
+        {
+          "word": "強制加入",
+          "rank": 52,
+          "count": 790,
+          "lift": 14.466978,
+          "source_candidates": [
+            {
+              "date": "1957-10-22",
+              "speaker": "小幡治和",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102614461X01219571022/11"
+            },
+            {
+              "date": "1957-04-27",
+              "speaker": "川上爲治",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102604461X03319570427/193"
+            },
+            {
+              "date": "1957-04-08",
+              "speaker": "近藤信一",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/102615254X02419570408/12"
+            }
+          ]
+        },
+        {
+          "word": "点数",
+          "rank": 61,
+          "count": 1246,
+          "lift": 5.262091
+        },
+        {
+          "word": "結核",
+          "rank": 84,
+          "count": 1499,
+          "lift": 3.66793,
+          "source_candidates": [
+            {
+              "date": "1957-03-06",
+              "speaker": "丸山直友",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X01819570306/116"
+            },
+            {
+              "date": "1957-03-22",
+              "speaker": "滝井義高",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X02819570322/67"
+            },
+            {
+              "date": "1957-02-15",
+              "speaker": "八田貞義",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X00619570215/47"
+            }
+          ]
+        },
+        {
+          "word": "一部負担",
+          "rank": 90,
+          "count": 1000,
+          "lift": 5.420193,
+          "source_candidates": [
+            {
+              "date": "1957-03-25",
+              "speaker": "近藤文二",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/102614423X00119570325/49"
+            },
+            {
+              "date": "1957-03-06",
+              "speaker": "佐藤徳",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102604410X01819570306/91"
+            },
+            {
+              "date": "1957-03-28",
+              "speaker": "竹中恒夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/102614410X01619570328/197"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院地方行政委員会・健康保険と一部負担（4月25日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=102614720X03019570425",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「健康保険」の代表発言候補（1957-03-25 吉田秀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/102614423X00119570325/46",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "健康保険": "健康保険",
+        "一部負担": "一部負担",
+        "点数": "点数",
+        "保険": "保険",
+        "強制加入": "強制加入",
+        "結核": "結核"
+      }
+    },
+    {
+      "title": "原子力の研究が実用化へ向かう",
+      "body": "原子力基本法の制定から2年。原子力委員会を中心に、平和利用を目的とする原子力の制度が動き始めた。1957年8月には日本原子力研究所の研究炉が臨界に達し、日本でも原子のエネルギーを用いた研究が実際に進む段階となった。発電への利用を見据え、技術をどのように取り入れるか、研究機関をどう育てるかが課題となった。\n\nその一方、世界では核実験が続き、原水爆への反対運動も広がっていた。原子力の平和利用を推進することと、原水爆による被害・核軍拡に反対することは、同じ核技術をめぐる別の政治課題として国会で扱われた。",
+      "ranked_words": [
+        {
+          "word": "原子",
+          "rank": 36,
+          "count": 1154,
+          "lift": 10.242221,
+          "source_candidates": [
+            {
+              "date": "1957-05-07",
+              "speaker": "吉田法晴",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/102615261X02419570507/79"
+            },
+            {
+              "date": "1957-04-25",
+              "speaker": "田畑金光",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02619570425/116"
+            },
+            {
+              "date": "1957-02-14",
+              "speaker": "石橋政嗣",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/102604889X00519570214/72"
+            }
+          ]
+        },
+        {
+          "word": "研究",
+          "rank": 39,
+          "count": 13259,
+          "lift": 1.59621
+        },
+        {
+          "word": "原子力",
+          "rank": 66,
+          "count": 5253,
+          "lift": 1.919812,
+          "source_candidates": [
+            {
+              "date": "1957-04-02",
+              "speaker": "前田正男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/102603913X02219570402/86"
+            },
+            {
+              "date": "1957-04-04",
+              "speaker": "前田正男",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102603913X02419570404/2"
+            },
+            {
+              "date": "1957-04-11",
+              "speaker": "秋山長造",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02019570411/8"
+            }
+          ]
+        },
+        {
+          "word": "原子力委員会",
+          "rank": 67,
+          "count": 1435,
+          "lift": 4.387756,
+          "source_candidates": [
+            {
+              "date": "1957-04-02",
+              "speaker": "前田正男",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/102603913X02219570402/86"
+            },
+            {
+              "date": "1957-04-11",
+              "speaker": "秋山長造",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/102614889X02019570411/8"
+            },
+            {
+              "date": "1957-04-04",
+              "speaker": "前田正男",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/102603913X02419570404/2"
+            }
+          ]
+        },
+        {
+          "word": "原水爆",
+          "rank": 93,
+          "count": 986,
+          "lift": 5.459238
+        }
+      ],
+      "sources": [
+        {
+          "label": "原子力委員会・1957年の研究炉運転開始",
+          "url": "https://www.aec.go.jp/kettei/ugoki/geppou/V02/N09/195718V02N09.HTML",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「原子」の代表発言候補（1957-05-07 吉田法晴）",
+          "url": "https://kokkai.ndl.go.jp/txt/102615261X02419570507/79",
+          "kind": "related_record"
+        }
+      ],
+      "highlighted_words": {
+        "原子力委員会": "原子力委員会",
+        "原子力": "原子力",
+        "原子": "原子",
+        "研究": "研究",
+        "原水爆": "原水爆"
+      }
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "単価",
+      "rank": 10,
+      "count": 3871,
+      "lift": 4.337017,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "旅館",
+      "rank": 22,
+      "count": 1855,
+      "lift": 6.891817,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "最高",
+      "rank": 24,
+      "count": 5067,
+      "lift": 2.627852,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 26,
+      "count": 4986,
+      "lift": 2.531126,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 27,
+      "count": 5047,
+      "lift": 2.468363,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解決",
+      "rank": 28,
+      "count": 10205,
+      "lift": 1.785033,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "等級",
+      "rank": 30,
+      "count": 2003,
+      "lift": 4.87058,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自治",
+      "rank": 31,
+      "count": 5084,
+      "lift": 2.358814,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵省",
+      "rank": 33,
+      "count": 7304,
+      "lift": 1.981707,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 35,
+      "count": 4569,
+      "lift": 2.457887,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改良",
+      "rank": 37,
+      "count": 4053,
+      "lift": 2.616517,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公庫",
+      "rank": 43,
+      "count": 4197,
+      "lift": 2.393052,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "佐賀県",
+      "rank": 45,
+      "count": 974,
+      "lift": 10.937148,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "解釈",
+      "rank": 46,
+      "count": 6923,
+      "lift": 1.900836,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値上げ",
+      "rank": 47,
+      "count": 4400,
+      "lift": 2.313843,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "増収",
+      "rank": 49,
+      "count": 2155,
+      "lift": 3.714574,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 53,
+      "count": 5940,
+      "lift": 1.943178,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "予算単価",
+      "rank": 54,
+      "count": 784,
+      "lift": 13.264219,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "購連",
+      "rank": 56,
+      "count": 901,
+      "lift": 9.362519,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "預託",
+      "rank": 57,
+      "count": 1121,
+      "lift": 6.371561,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "輸出",
+      "rank": 58,
+      "count": 6294,
+      "lift": 1.837495,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "折衝",
+      "rank": 59,
+      "count": 3146,
+      "lift": 2.503959,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自治庁",
+      "rank": 60,
+      "count": 4297,
+      "lift": 2.129678,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 64,
+      "count": 4900,
+      "lift": 1.976523,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "闘争",
+      "rank": 65,
+      "count": 1339,
+      "lift": 4.749107,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収益事業",
+      "rank": 69,
+      "count": 731,
+      "lift": 11.089913,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "使用権",
+      "rank": 70,
+      "count": 720,
+      "lift": 11.42084,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再建団体",
+      "rank": 72,
+      "count": 876,
+      "lift": 7.97215,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特別会計",
+      "rank": 73,
+      "count": 3985,
+      "lift": 2.117632,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "赤字",
+      "rank": 75,
+      "count": 5529,
+      "lift": 1.844961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "米価",
+      "rank": 76,
+      "count": 2548,
+      "lift": 2.623959,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "会計",
+      "rank": 79,
+      "count": 5290,
+      "lift": 1.847102,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経費",
+      "rank": 80,
+      "count": 7437,
+      "lift": 1.653027,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "希望",
+      "rank": 82,
+      "count": 5795,
+      "lift": 1.773749,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "格好",
+      "rank": 83,
+      "count": 1755,
+      "lift": 3.240797,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調整事業",
+      "rank": 85,
+      "count": 599,
+      "lift": 12.89027,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "耕作",
+      "rank": 86,
+      "count": 1339,
+      "lift": 4.055686,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "根本的",
+      "rank": 87,
+      "count": 3415,
+      "lift": 2.142934,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大蔵",
+      "rank": 91,
+      "count": 5912,
+      "lift": 1.732073,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "調停",
+      "rank": 92,
+      "count": 1969,
+      "lift": 2.891022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処分",
+      "rank": 94,
+      "count": 5139,
+      "lift": 1.806491,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "売春",
+      "rank": 95,
+      "count": 1146,
+      "lift": 4.53702,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 96,
+      "count": 7642,
+      "lift": 1.596646,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "教育放送",
+      "rank": 97,
+      "count": 649,
+      "lift": 9.862139,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "許可",
+      "rank": 98,
+      "count": 4997,
+      "lift": 1.809274,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態勢",
+      "rank": 99,
+      "count": 1903,
+      "lift": 2.89033,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宇田",
+      "rank": 100,
+      "count": 523,
+      "lift": 14.574426,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は現代的な表記に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 53,
+    "remaining": 47
+  },
+  "editorial_revision": "expanded-20261231-v2"
+}

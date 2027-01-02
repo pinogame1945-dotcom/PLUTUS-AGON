@@ -1,0 +1,1739 @@
+{
+  "year": 2010,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "民主党政権の公約、普天間・口蹄疫と刑事司法",
+  "summary": "政権・鳩山・民主党・マニフェストが上位。公約を実際の政策へ移す過程と外交・畜産・司法の課題が重なった。",
+  "period": {
+    "from": "2010-01-01",
+    "until": "2010-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "政治主導、予算の決め方から変える",
+      "body": "前年の政権交代で発足した民主党を中心とする鳩山政権は、マニフェストで約束した政策を実施するため、官僚に依存してきた政策決定や予算編成を改めることを掲げた。行政刷新会議の事業仕分けでは、事業の必要性や費用、誰が実施すべきかを公開の場で点検した。\n\n支出の削減だけでなく、予算を新しい政策へ振り向けることが目的だったが、効果の見込みや現場への影響を短時間で判断できるかが問われた。6月には地域主権戦略大綱が閣議決定され、住民に身近な行政を地方自治体へ委ねる方針が示された。政治家が主導して決めることと、専門的知識を必要とする行政の継続性をどう両立するかが課題だった。\n\n9月の民主党代表選では菅直人首相と小沢一郎前幹事長が争い、菅首相が再選された。政策を進める上で、党内の意見をまとめることも課題だった。",
+      "ranked_words": [
+        {
+          "word": "政権",
+          "rank": 1,
+          "count": 12290,
+          "lift": 10.109758,
+          "source_candidates": [
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-02-01",
+              "speaker": "谷垣禎一",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3"
+            },
+            {
+              "date": "2010-10-07",
+              "speaker": "小坂憲次",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00220101007/2"
+            }
+          ]
+        },
+        {
+          "word": "鳩山",
+          "rank": 2,
+          "count": 5871,
+          "lift": 28.572348,
+          "source_candidates": [
+            {
+              "date": "2010-02-01",
+              "speaker": "谷垣禎一",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3"
+            },
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "谷垣禎一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/6"
+            }
+          ]
+        },
+        {
+          "word": "民主党",
+          "rank": 3,
+          "count": 10279,
+          "lift": 7.877736,
+          "source_candidates": [
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-10-08",
+              "speaker": "山口那津男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00320101008/2"
+            },
+            {
+              "date": "2010-10-07",
+              "speaker": "小坂憲次",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00220101007/2"
+            }
+          ]
+        },
+        {
+          "word": "マニフェスト",
+          "rank": 4,
+          "count": 4697,
+          "lift": 16.399344,
+          "source_candidates": [
+            {
+              "date": "2010-04-16",
+              "speaker": "近藤三津枝",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117404006X00820100416/45"
+            },
+            {
+              "date": "2010-02-01",
+              "speaker": "石原伸晃",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/6"
+            },
+            {
+              "date": "2010-03-02",
+              "speaker": "小泉進次郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X01120100302/49"
+            }
+          ]
+        },
+        {
+          "word": "菅",
+          "rank": 5,
+          "count": 4477,
+          "lift": 16.860333,
+          "source_candidates": [
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 73,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "西田昌司",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/26"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "谷垣禎一",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/6"
+            }
+          ]
+        },
+        {
+          "word": "仕分け",
+          "rank": 6,
+          "count": 3024,
+          "lift": 40.612614,
+          "source_candidates": [
+            {
+              "date": "2010-11-04",
+              "speaker": "菅直人",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00720101104/3"
+            },
+            {
+              "date": "2010-11-01",
+              "speaker": "松村龍二",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/117614281X00120101101/46"
+            },
+            {
+              "date": "2010-10-29",
+              "speaker": "竹谷とし子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/117614024X00520101029/48"
+            }
+          ]
+        },
+        {
+          "word": "小沢",
+          "rank": 8,
+          "count": 2797,
+          "lift": 25.27653,
+          "source_candidates": [
+            {
+              "date": "2010-02-01",
+              "speaker": "谷垣禎一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3"
+            },
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-05-13",
+              "speaker": "小里泰弘",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/117404601X01620100513/54"
+            }
+          ]
+        },
+        {
+          "word": "戦略",
+          "rank": 9,
+          "count": 5540,
+          "lift": 5.323028,
+          "source_candidates": [
+            {
+              "date": "2010-05-13",
+              "speaker": "鳩山由紀夫",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X02820100513/68"
+            },
+            {
+              "date": "2010-08-03",
+              "speaker": "仙谷由人",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/117504889X00120100803/69"
+            },
+            {
+              "date": "2010-04-07",
+              "speaker": "原口一博",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X01520100407/8"
+            }
+          ]
+        },
+        {
+          "word": "地域主権",
+          "rank": 10,
+          "count": 2359,
+          "lift": 21.623656,
+          "source_candidates": [
+            {
+              "date": "2010-04-16",
+              "speaker": "荒田英知",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/117414601X01320100416/11"
+            },
+            {
+              "date": "2010-05-25",
+              "speaker": "原口一博",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03120100525/47"
+            },
+            {
+              "date": "2010-04-07",
+              "speaker": "二之湯智",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X01520100407/7"
+            }
+          ]
+        },
+        {
+          "word": "削減",
+          "rank": 11,
+          "count": 5913,
+          "lift": 4.167777,
+          "source_candidates": [
+            {
+              "date": "2010-04-21",
+              "speaker": "近藤三津枝",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/117404080X00920100421/4"
+            },
+            {
+              "date": "2010-04-27",
+              "speaker": "近藤三津枝",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/117404007X00120100427/50"
+            },
+            {
+              "date": "2010-10-26",
+              "speaker": "齋藤健",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/117604006X00220101026/53"
+            }
+          ]
+        },
+        {
+          "word": "主権",
+          "rank": 12,
+          "count": 3424,
+          "lift": 8.140087,
+          "source_candidates": [
+            {
+              "date": "2010-05-25",
+              "speaker": "原口一博",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03120100525/47"
+            },
+            {
+              "date": "2010-04-15",
+              "speaker": "長谷部恭男",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/117414601X01220100415/3"
+            },
+            {
+              "date": "2010-04-07",
+              "speaker": "二之湯智",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X01520100407/7"
+            }
+          ]
+        },
+        {
+          "word": "交代",
+          "rank": 18,
+          "count": 2184,
+          "lift": 10.458579,
+          "source_candidates": [
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-04-23",
+              "speaker": "小泉進次郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117404889X01020100423/103"
+            },
+            {
+              "date": "2010-03-02",
+              "speaker": "三ッ矢憲生",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117404319X00420100302/42"
+            }
+          ]
+        },
+        {
+          "word": "政権交代",
+          "rank": 19,
+          "count": 1997,
+          "lift": 12.020886,
+          "source_candidates": [
+            {
+              "date": "2010-04-23",
+              "speaker": "小泉進次郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117404889X01020100423/103"
+            },
+            {
+              "date": "2010-03-02",
+              "speaker": "三ッ矢憲生",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117404319X00420100302/42"
+            },
+            {
+              "date": "2010-02-24",
+              "speaker": "高橋伸彰",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117405262X00120100224/60"
+            }
+          ]
+        },
+        {
+          "word": "事業仕分け",
+          "rank": 20,
+          "count": 1987,
+          "lift": 11.187297,
+          "source_candidates": [
+            {
+              "date": "2010-11-04",
+              "speaker": "菅直人",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00720101104/3"
+            },
+            {
+              "date": "2010-10-29",
+              "speaker": "竹谷とし子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/117614024X00520101029/48"
+            },
+            {
+              "date": "2010-11-01",
+              "speaker": "松村龍二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117614281X00120101101/46"
+            }
+          ]
+        },
+        {
+          "word": "幹事長",
+          "rank": 28,
+          "count": 1767,
+          "lift": 10.669823,
+          "source_candidates": [
+            {
+              "date": "2010-02-01",
+              "speaker": "谷垣禎一",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3"
+            },
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-02-03",
+              "speaker": "岡田直樹",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X00620100203/5"
+            }
+          ]
+        },
+        {
+          "word": "鳩山政権",
+          "rank": 53,
+          "count": 964,
+          "lift": 13.466127,
+          "source_candidates": [
+            {
+              "date": "2010-02-01",
+              "speaker": "谷垣禎一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3"
+            },
+            {
+              "date": "2010-04-28",
+              "speaker": "末松信介",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02020100428/16"
+            },
+            {
+              "date": "2010-01-19",
+              "speaker": "大島理森",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00220100119/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "生活経済政策研究所・2010年度予算編成の分析",
+          "url": "https://www.seikatsuken.or.jp/database/files/n201002-157-000.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "政府資料・地域主権戦略大綱",
+          "url": "https://www.mhlw.go.jp/shingi/2010/07/dl/s0720-2l.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「政権」の代表発言候補（2010-06-16 赤澤亮正）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「鳩山」の代表発言候補（2010-02-01 谷垣禎一）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405254X00520100201/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "日本新聞協会・2010年民主党代表選をめぐる報道",
+          "url": "https://www.pressnet.or.jp/publication/view/100921_727.html",
+          "kind": "background"
+        }
+      ]
+    },
+    {
+      "title": "子ども手当、高校授業料と農家の所得",
+      "body": "従来の支援を見直し、直接家計を支える政策が進められた。4月に始まった子ども手当は、中学校修了までの子ども一人につき月額1万3,000円で、初年度は所得制限を設けなかった。公立高校授業料の不徴収と私立高校等への就学支援金の制度も始まった。\n\n農業では米などを生産する農家への直接支払を行う戸別所得補償のモデル対策が実施された。教育費や農業所得を社会がどう支えるかという政策転換だったが、必要な財源が将来も確保できるか、給付対象や支給額をどう設計するかが大きな課題となった。",
+      "ranked_words": [
+        {
+          "word": "子ども手当",
+          "rank": 7,
+          "count": 3894,
+          "lift": 17.88684,
+          "source_candidates": [
+            {
+              "date": "2010-03-09",
+              "speaker": "山中光茂",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/117404260X00620100309/4"
+            },
+            {
+              "date": "2010-02-23",
+              "speaker": "古屋範子",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00920100223/9"
+            },
+            {
+              "date": "2010-03-17",
+              "speaker": "丸川珠代",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X00920100317/9"
+            }
+          ]
+        },
+        {
+          "word": "高校",
+          "rank": 29,
+          "count": 2630,
+          "lift": 5.175958,
+          "source_candidates": [
+            {
+              "date": "2010-03-26",
+              "speaker": "赤林英夫",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/117415104X00620100326/9"
+            },
+            {
+              "date": "2010-03-09",
+              "speaker": "小川正人",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/117405124X00520100309/86"
+            },
+            {
+              "date": "2010-02-25",
+              "speaker": "西博義",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X01020100225/52"
+            }
+          ]
+        },
+        {
+          "word": "子ども",
+          "rank": 30,
+          "count": 6905,
+          "lift": 2.353189,
+          "source_candidates": [
+            {
+              "date": "2010-02-10",
+              "speaker": "汐見稔幸",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/117414533X00120100210/11"
+            },
+            {
+              "date": "2010-04-22",
+              "speaker": "宮島清",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/117404582X00420100422/6"
+            },
+            {
+              "date": "2010-03-24",
+              "speaker": "森田明美",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/117414260X00720100324/11"
+            }
+          ]
+        },
+        {
+          "word": "所得補償",
+          "rank": 33,
+          "count": 1365,
+          "lift": 12.170853,
+          "source_candidates": [
+            {
+              "date": "2010-04-06",
+              "speaker": "江藤拓",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X00520100406/109"
+            },
+            {
+              "date": "2010-03-19",
+              "speaker": "佐藤昭郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117415007X00420100319/20"
+            },
+            {
+              "date": "2010-12-08",
+              "speaker": "小里泰弘",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117605007X00620101208/216"
+            }
+          ]
+        },
+        {
+          "word": "戸別",
+          "rank": 41,
+          "count": 1171,
+          "lift": 12.882953,
+          "source_candidates": [
+            {
+              "date": "2010-04-06",
+              "speaker": "加藤紘一",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X00520100406/63"
+            },
+            {
+              "date": "2010-07-28",
+              "speaker": "山田正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X01720100728/24"
+            },
+            {
+              "date": "2010-09-07",
+              "speaker": "山田正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117515007X00120100907/24"
+            }
+          ]
+        },
+        {
+          "word": "授業料",
+          "rank": 45,
+          "count": 1405,
+          "lift": 8.471376,
+          "source_candidates": [
+            {
+              "date": "2010-03-09",
+              "speaker": "小川正人",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/117405124X00520100309/86"
+            },
+            {
+              "date": "2010-03-26",
+              "speaker": "中西正人",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/117415104X00620100326/3"
+            },
+            {
+              "date": "2010-03-19",
+              "speaker": "加藤敏幸",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X01020100319/4"
+            }
+          ]
+        },
+        {
+          "word": "戸別所得補償",
+          "rank": 67,
+          "count": 1007,
+          "lift": 6.998086,
+          "source_candidates": [
+            {
+              "date": "2010-04-06",
+              "speaker": "江藤拓",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X00520100406/109"
+            },
+            {
+              "date": "2010-07-28",
+              "speaker": "山田正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X01720100728/24"
+            },
+            {
+              "date": "2010-09-07",
+              "speaker": "山田正彦",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/117515007X00120100907/24"
+            }
+          ]
+        },
+        {
+          "word": "財源",
+          "rank": 78,
+          "count": 5536,
+          "lift": 1.792979,
+          "source_candidates": [
+            {
+              "date": "2010-03-10",
+              "speaker": "礒崎陽輔",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X00820100310/28"
+            },
+            {
+              "date": "2010-11-09",
+              "speaker": "齋藤健",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/117605261X00720101109/135"
+            },
+            {
+              "date": "2010-02-23",
+              "speaker": "古屋範子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00920100223/9"
+            }
+          ]
+        },
+        {
+          "word": "モデル",
+          "rank": 79,
+          "count": 1599,
+          "lift": 3.443982,
+          "source_candidates": [
+            {
+              "date": "2010-04-27",
+              "speaker": "伴金美",
+              "count": 70,
+              "url": "https://kokkai.ndl.go.jp/txt/117404006X01020100427/4"
+            },
+            {
+              "date": "2010-06-01",
+              "speaker": "小沢鋭仁",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/117414006X01320100601/5"
+            },
+            {
+              "date": "2010-05-21",
+              "speaker": "小沢鋭仁",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02320100521/31"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・子ども手当と高校無償化の概要",
+          "url": "https://www.mhlw.go.jp/shingi/2010/05/dl/s0514-2g_0005.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "農林水産省・2010年度農業者戸別所得補償モデル対策",
+          "url": "https://www.maff.go.jp/j/budget/2010/pdf/jyuuten.pdf#page=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「子ども手当」の代表発言候補（2010-03-09 山中光茂）",
+          "url": "https://kokkai.ndl.go.jp/txt/117404260X00620100309/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「高校」の代表発言候補（2010-03-26 赤林英夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/117415104X00620100326/9",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "普天間飛行場、沖縄の負担と首相交代",
+      "body": "住宅地に近い普天間基地の危険性と沖縄への基地負担集中を背景に、鳩山首相は移設先の県外・国外への変更を模索した。しかし移設候補地の理解や米国との交渉が難航し、5月28日の日米共同発表では辺野古周辺に代替施設を設ける方針が示された。\n\n6月に鳩山首相が辞任し、菅直人内閣が発足した。6月15日の参議院本会議でも、移設を期待していた沖縄県民の受け止めや日米関係への影響が追及された。基地の移設は安全保障の問題であると同時に、実際に負担する地域住民との合意が欠かせない政治課題だった。",
+      "ranked_words": [
+        {
+          "word": "菅",
+          "rank": 5,
+          "count": 4477,
+          "lift": 16.860333,
+          "source_candidates": [
+            {
+              "date": "2010-06-16",
+              "speaker": "赤澤亮正",
+              "count": 73,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "西田昌司",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/26"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "谷垣禎一",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/6"
+            }
+          ]
+        },
+        {
+          "word": "沖縄",
+          "rank": 14,
+          "count": 5712,
+          "lift": 3.916283,
+          "source_candidates": [
+            {
+              "date": "2010-10-12",
+              "speaker": "下地幹郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/117605261X00220101012/135"
+            },
+            {
+              "date": "2010-10-25",
+              "speaker": "馬淵澄夫",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/117613895X00220101025/5"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "志位和夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/32"
+            }
+          ]
+        },
+        {
+          "word": "普天間",
+          "rank": 15,
+          "count": 3034,
+          "lift": 8.241615,
+          "source_candidates": [
+            {
+              "date": "2010-03-11",
+              "speaker": "山根隆治",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/117413950X00220100311/8"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "菅直人",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/21"
+            },
+            {
+              "date": "2010-10-12",
+              "speaker": "下地幹郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605261X00220101012/135"
+            }
+          ]
+        },
+        {
+          "word": "移設",
+          "rank": 38,
+          "count": 1410,
+          "lift": 10.376641,
+          "source_candidates": [
+            {
+              "date": "2010-03-16",
+              "speaker": "糸数慶子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/117414889X00220100316/85"
+            },
+            {
+              "date": "2010-10-12",
+              "speaker": "下地幹郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605261X00220101012/135"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "佐藤正久",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/16"
+            }
+          ]
+        },
+        {
+          "word": "合意",
+          "rank": 42,
+          "count": 4542,
+          "lift": 2.627158,
+          "source_candidates": [
+            {
+              "date": "2010-02-10",
+              "speaker": "山岸尚之",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/117414301X00120100210/6"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "重野安正",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/35"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "佐藤正久",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/16"
+            }
+          ]
+        },
+        {
+          "word": "県外",
+          "rank": 69,
+          "count": 747,
+          "lift": 10.231015,
+          "source_candidates": [
+            {
+              "date": "2010-05-10",
+              "speaker": "遠山清彦",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117403895X00320100510/91"
+            },
+            {
+              "date": "2010-03-16",
+              "speaker": "佐藤正久",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/117413950X00320100316/48"
+            },
+            {
+              "date": "2010-04-09",
+              "speaker": "小泉進次郎",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117403815X00420100409/8"
+            }
+          ]
+        },
+        {
+          "word": "普天間基地",
+          "rank": 81,
+          "count": 734,
+          "lift": 8.607762,
+          "source_candidates": [
+            {
+              "date": "2010-01-22",
+              "speaker": "赤嶺政賢",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117405261X00320100122/215"
+            },
+            {
+              "date": "2010-06-14",
+              "speaker": "志位和夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03620100614/32"
+            },
+            {
+              "date": "2010-06-15",
+              "speaker": "菅直人",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02820100615/21"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院調査室・普天間移設問題",
+          "url": "https://www.sangiin.go.jp/japanese/annai/chousa/rippou_chousa/backnumber/2011pdf/20110114042.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "参議院本会議（2010年6月15日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=117415254X02820100615",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「菅」の代表発言候補（2010-06-16 赤澤亮正）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405254X03720100616/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「沖縄」の代表発言候補（2010-10-12 下地幹郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/117605261X00220101012/135",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "尖閣諸島と中国、外交と法執行",
+      "body": "9月、尖閣諸島周辺の日本領海内で中国漁船と海上保安庁の巡視船が衝突する事案が起きた。漁船船長の逮捕、その後の釈放をめぐり、日本の国内法による対応と中国との外交関係が争点となった。\n\n衝突時の記録ビデオが流出した問題も起き、情報管理や国会への説明が問われた。外交上の判断、捜査機関の判断、国民への情報提供がどう関係するかという問題は、その後の領海警備や政府の危機管理にもつながった。",
+      "ranked_words": [
+        {
+          "word": "中国",
+          "rank": 31,
+          "count": 5850,
+          "lift": 2.563479,
+          "source_candidates": [
+            {
+              "date": "2010-04-14",
+              "speaker": "高木誠一郎",
+              "count": 60,
+              "url": "https://kokkai.ndl.go.jp/txt/117414301X00520100414/8"
+            },
+            {
+              "date": "2010-02-10",
+              "speaker": "李志東",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/117414301X00120100210/10"
+            },
+            {
+              "date": "2010-10-08",
+              "speaker": "岸信夫",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00320101008/15"
+            }
+          ]
+        },
+        {
+          "word": "ビデオ",
+          "rank": 50,
+          "count": 1212,
+          "lift": 9.598994,
+          "source_candidates": [
+            {
+              "date": "2010-11-17",
+              "speaker": "浜田和幸",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00920101117/13"
+            },
+            {
+              "date": "2010-10-29",
+              "speaker": "稲田朋美",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117605206X00320101029/92"
+            },
+            {
+              "date": "2010-11-15",
+              "speaker": "宮本岳志",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117605254X00820101115/12"
+            }
+          ]
+        },
+        {
+          "word": "尖閣",
+          "rank": 54,
+          "count": 1417,
+          "lift": 6.647628,
+          "source_candidates": [
+            {
+              "date": "2010-10-06",
+              "speaker": "稲田朋美",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/117605254X00220101006/9"
+            },
+            {
+              "date": "2010-10-07",
+              "speaker": "志位和夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605254X00320101007/6"
+            },
+            {
+              "date": "2010-10-29",
+              "speaker": "下村博文",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605124X00320101029/24"
+            }
+          ]
+        },
+        {
+          "word": "諸島",
+          "rank": 76,
+          "count": 1004,
+          "lift": 5.781284,
+          "source_candidates": [
+            {
+              "date": "2010-09-28",
+              "speaker": "前原誠司",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/117513950X00220100928/185"
+            },
+            {
+              "date": "2010-10-29",
+              "speaker": "下村博文",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605124X00320101029/24"
+            },
+            {
+              "date": "2010-11-25",
+              "speaker": "榛葉賀津也",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117613950X00520101125/113"
+            }
+          ]
+        },
+        {
+          "word": "海上保安庁",
+          "rank": 85,
+          "count": 1438,
+          "lift": 3.644062,
+          "source_candidates": [
+            {
+              "date": "2010-09-07",
+              "speaker": "前原誠司",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/117514319X00120100907/7"
+            },
+            {
+              "date": "2010-05-27",
+              "speaker": "榛葉賀津也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117414319X01420100527/30"
+            },
+            {
+              "date": "2010-11-15",
+              "speaker": "山本公一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/117605254X00820101115/22"
+            }
+          ]
+        },
+        {
+          "word": "尖閣諸島",
+          "rank": 95,
+          "count": 854,
+          "lift": 5.885685,
+          "source_candidates": [
+            {
+              "date": "2010-10-29",
+              "speaker": "下村博文",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/117605124X00320101029/24"
+            },
+            {
+              "date": "2010-10-07",
+              "speaker": "志位和夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117605254X00320101007/6"
+            },
+            {
+              "date": "2010-11-25",
+              "speaker": "榛葉賀津也",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117613950X00520101125/113"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書2011年版（中国との関係）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/2011/html/chapter2/chapter2_01_02.html",
+          "kind": "background"
+        },
+        {
+          "label": "日本新聞協会・尖閣衝突映像流出をめぐる論説",
+          "url": "https://www.pressnet.or.jp/publication/view/101124_873.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「中国」の代表発言候補（2010-04-14 高木誠一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/117414301X00520100414/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ビデオ」の代表発言候補（2010-11-17 浜田和幸）",
+          "url": "https://kokkai.ndl.go.jp/txt/117615254X00920101117/13",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "口蹄疫、家畜の感染と農家の生活",
+      "body": "4月に宮崎県で発生した口蹄疫は畜産業に大きな影響を及ぼした。感染の拡大を防ぐために家畜を処分する措置が講じられたが、農家にとって大切な牛や豚を失うことは、その後の経営や地域の雇用にも影響する。\n\n5月28日には口蹄疫対策特別措置法が全会一致で成立した。従来の措置だけでは対応が難しくなったことを踏まえ、感染防止のための追加措置を認めるとともに、畜産農家への補償や経営再建が重視された。病気を封じ込めることと、地域で産業を続けられる環境を整えることの双方が必要だった。",
+      "ranked_words": [
+        {
+          "word": "口蹄疫",
+          "rank": 21,
+          "count": 1464,
+          "lift": 21.198361,
+          "source_candidates": [
+            {
+              "date": "2010-05-26",
+              "speaker": "赤松広隆",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117415254X02420100526/16"
+            },
+            {
+              "date": "2010-05-25",
+              "speaker": "古川禎久",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X03120100525/24"
+            },
+            {
+              "date": "2010-12-08",
+              "speaker": "山根義久",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/117605007X00620101208/117"
+            }
+          ]
+        },
+        {
+          "word": "宮崎県",
+          "rank": 64,
+          "count": 742,
+          "lift": 13.309966,
+          "source_candidates": [
+            {
+              "date": "2010-05-11",
+              "speaker": "赤松広隆",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117405007X01020100511/2"
+            },
+            {
+              "date": "2010-05-13",
+              "speaker": "赤松広隆",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117415007X00820100513/5"
+            },
+            {
+              "date": "2010-12-08",
+              "speaker": "山根義久",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/117605007X00620101208/117"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "農林水産省・口蹄疫対策特別措置法",
+          "url": "https://www.maff.go.jp/j/syouan/soumu/pdf/siryo3.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "農林水産省・導入経緯",
+          "url": "https://www.maff.go.jp/j/syouan/douei/csf/attach/pdf/domestic-17.pdf#page=7",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「口蹄疫」の代表発言候補（2010-05-26 赤松広隆）",
+          "url": "https://kokkai.ndl.go.jp/txt/117415254X02420100526/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「宮崎県」の代表発言候補（2010-05-11 赤松広隆）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405007X01020100511/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "公訴時効と検察への信頼",
+      "body": "重大な犯罪で家族を失った遺族にとって、長い年月が経過したことで刑事責任を問えなくなる制度の存在は切実な問題だった。DNA鑑定などの捜査技術の進歩もあり、4月に刑法・刑事訴訟法が改正された。人を死亡させた犯罪で死刑に当たるものについて公訴時効が廃止され、その他の一定の犯罪でも期間が延長された。\n\n一方、大阪地検特捜部の証拠改ざん事件が発覚し、検察の捜査や証拠管理への信頼も揺らいだ。法律上の責任を問う期限だけでなく、捜査や裁判の過程の公正さをどう確保するかという司法制度の課題が残った。",
+      "ranked_words": [
+        {
+          "word": "検察",
+          "rank": 26,
+          "count": 2643,
+          "lift": 5.713768,
+          "source_candidates": [
+            {
+              "date": "2010-01-19",
+              "speaker": "鳩山由紀夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/117405254X00220100119/4"
+            },
+            {
+              "date": "2010-02-26",
+              "speaker": "中島政希",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/117405268X00220100226/31"
+            },
+            {
+              "date": "2010-10-07",
+              "speaker": "小坂憲次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/117615254X00220101007/2"
+            }
+          ]
+        },
+        {
+          "word": "時効",
+          "rank": 37,
+          "count": 1376,
+          "lift": 11.513425,
+          "source_candidates": [
+            {
+              "date": "2010-04-23",
+              "speaker": "大澤裕",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/117405206X00920100423/2"
+            },
+            {
+              "date": "2010-04-08",
+              "speaker": "細井土夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/117415206X00920100408/7"
+            },
+            {
+              "date": "2010-04-13",
+              "speaker": "千葉景子",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/117415206X01020100413/62"
+            }
+          ]
+        },
+        {
+          "word": "公訴時効",
+          "rank": 52,
+          "count": 793,
+          "lift": 21.543936,
+          "source_candidates": [
+            {
+              "date": "2010-04-23",
+              "speaker": "大澤裕",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/117405206X00920100423/2"
+            },
+            {
+              "date": "2010-04-08",
+              "speaker": "椎橋隆幸",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/117415206X00920100408/3"
+            },
+            {
+              "date": "2010-04-20",
+              "speaker": "千葉景子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117405206X00820100420/175"
+            }
+          ]
+        },
+        {
+          "word": "公訴",
+          "rank": 59,
+          "count": 889,
+          "lift": 12.570139,
+          "source_candidates": [
+            {
+              "date": "2010-04-23",
+              "speaker": "大澤裕",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/117405206X00920100423/2"
+            },
+            {
+              "date": "2010-04-08",
+              "speaker": "椎橋隆幸",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/117415206X00920100408/3"
+            },
+            {
+              "date": "2010-04-20",
+              "speaker": "千葉景子",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/117405206X00820100420/175"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・公訴時効制度の改正について",
+          "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/w-2011/html/zenbun/part2/s2_3_1c5.html",
+          "kind": "background"
+        },
+        {
+          "label": "衆議院法務委員会ニュース・2010年10月29日",
+          "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/News/Honbun/houmu17620101029003.pdf/%24File/houmu17620101029003.pdf#page=2",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「検察」の代表発言候補（2010-01-19 鳩山由紀夫）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405254X00220100119/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「時効」の代表発言候補（2010-04-23 大澤裕）",
+          "url": "https://kokkai.ndl.go.jp/txt/117405206X00920100423/2",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "仙谷",
+      "rank": 13,
+      "count": 1846,
+      "lift": 26.777984,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "原口",
+      "rank": 16,
+      "count": 1698,
+      "lift": 27.556825,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "前原",
+      "rank": 17,
+      "count": 1828,
+      "lift": 18.370947,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政治主導",
+      "rank": 22,
+      "count": 1587,
+      "lift": 15.997947,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "天下り",
+      "rank": 23,
+      "count": 2276,
+      "lift": 7.823779,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成長",
+      "rank": 24,
+      "count": 5313,
+      "lift": 3.062263,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政務",
+      "rank": 25,
+      "count": 1545,
+      "lift": 15.872994,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "主導",
+      "rank": 27,
+      "count": 2334,
+      "lift": 6.758457,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "雇用",
+      "rank": 32,
+      "count": 6207,
+      "lift": 2.451597,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "前政権",
+      "rank": 34,
+      "count": 1235,
+      "lift": 14.789128,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "お金",
+      "rank": 35,
+      "count": 4343,
+      "lift": 2.944111,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事",
+      "rank": 36,
+      "count": 2938,
+      "lift": 4.035538,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ダム",
+      "rank": 39,
+      "count": 2685,
+      "lift": 4.106,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "岡田",
+      "rank": 40,
+      "count": 1571,
+      "lift": 8.036717,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "長妻",
+      "rank": 43,
+      "count": 1397,
+      "lift": 8.730599,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改革",
+      "rank": 44,
+      "count": 8134,
+      "lift": 1.953031,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "検証",
+      "rank": 46,
+      "count": 2737,
+      "lift": 3.680886,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "目標",
+      "rank": 47,
+      "count": 5657,
+      "lift": 2.27116,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "成長戦略",
+      "rank": 48,
+      "count": 2304,
+      "lift": 4.286004,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "密約",
+      "rank": 49,
+      "count": 881,
+      "lift": 19.579952,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "幹部",
+      "rank": 51,
+      "count": 2186,
+      "lift": 4.28268,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "刷新",
+      "rank": 55,
+      "count": 1006,
+      "lift": 10.741348,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "野党",
+      "rank": 56,
+      "count": 2410,
+      "lift": 3.492539,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "デフレ",
+      "rank": 57,
+      "count": 1710,
+      "lift": 4.809563,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小沢幹事長",
+      "rank": 58,
+      "count": 835,
+      "lift": 15.260736,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "徳之島",
+      "rank": 60,
+      "count": 635,
+      "lift": 28.871656,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "亀井",
+      "rank": 61,
+      "count": 952,
+      "lift": 10.79598,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地球",
+      "rank": 62,
+      "count": 2110,
+      "lift": 3.709136,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "廃止",
+      "rank": 63,
+      "count": 4051,
+      "lift": 2.297952,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "制度改革",
+      "rank": 65,
+      "count": 1415,
+      "lift": 4.746407,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "無駄",
+      "rank": 66,
+      "count": 1628,
+      "lift": 3.983751,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "与党",
+      "rank": 68,
+      "count": 2886,
+      "lift": 2.491989,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "温暖化",
+      "rank": 70,
+      "count": 2047,
+      "lift": 3.087769,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "官邸",
+      "rank": 71,
+      "count": 1047,
+      "lift": 5.856422,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北澤",
+      "rank": 72,
+      "count": 640,
+      "lift": 13.072151,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "赤松",
+      "rank": 73,
+      "count": 713,
+      "lift": 10.435436,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公務員",
+      "rank": 74,
+      "count": 3873,
+      "lift": 2.078935,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国家戦略",
+      "rank": 75,
+      "count": 992,
+      "lift": 5.936952,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "鳩山内閣",
+      "rank": 77,
+      "count": 1083,
+      "lift": 5.220657,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地検",
+      "rank": 80,
+      "count": 778,
+      "lift": 7.852175,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "再就職",
+      "rank": 82,
+      "count": 1245,
+      "lift": 4.184801,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公務員制度",
+      "rank": 83,
+      "count": 914,
+      "lift": 5.940345,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "温暖化対策",
+      "rank": 84,
+      "count": 1203,
+      "lift": 4.31832,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アセス",
+      "rank": 86,
+      "count": 854,
+      "lift": 6.362927,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "独法",
+      "rank": 87,
+      "count": 1123,
+      "lift": 4.56433,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海兵隊",
+      "rank": 88,
+      "count": 886,
+      "lift": 6.037865,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "多様性",
+      "rank": 89,
+      "count": 1036,
+      "lift": 4.93769,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "無料化",
+      "rank": 90,
+      "count": 704,
+      "lift": 8.250347,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人件費",
+      "rank": 91,
+      "count": 1798,
+      "lift": 2.979568,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "八ツ場ダム",
+      "rank": 92,
+      "count": 616,
+      "lift": 10.386338,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "自民党",
+      "rank": 93,
+      "count": 3587,
+      "lift": 2.035095,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "生物",
+      "rank": 94,
+      "count": 1117,
+      "lift": 4.39892,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "協会けんぽ",
+      "rank": 96,
+      "count": 674,
+      "lift": 8.298493,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "中期",
+      "rank": 97,
+      "count": 1298,
+      "lift": 3.726691,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北朝鮮",
+      "rank": 98,
+      "count": 2414,
+      "lift": 2.416519,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "八ツ場",
+      "rank": 99,
+      "count": 752,
+      "lift": 6.853442,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日米",
+      "rank": 100,
+      "count": 3524,
+      "lift": 2.00036,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 43,
+    "remaining": 57
+  }
+}

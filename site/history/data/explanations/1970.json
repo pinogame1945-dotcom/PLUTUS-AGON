@@ -1,0 +1,1981 @@
+{
+  "year": 1970,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "公害国会、健康と暮らしを成長から守る",
+  "summary": "公害が1位、汚染が2位。公害関連14法の整備、農薬・交通安全・家内労働、沖縄返還と新著作権法を追う。",
+  "period": {
+    "from": "1970-01-01",
+    "until": "1970-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "公害国会と経済との調和条項",
+      "body": "1970年、日本は大阪万博を開催し、技術と経済の発展を世界へ示した。その裏側では、工業地域の大気や河川の汚染によって住民の健康が損なわれ、被害者が企業の責任を問う訴訟が続いていた。特徴語の第1位は公害、第2位は汚染である。\n\n1967年の公害対策基本法は生活環境の保全と経済の健全な発展との調和を掲げた。しかし被害が広がる中、経済優先と受け取られる条文の見直しが求められた。年末の第64回国会、いわゆる公害国会ではこの調和条項が削除され、公害関連14法が制定・改正された。12月17日、小野明は調和条項を削除しても環境基準や排出基準が変わらないとする政府答弁を追及した。理念を変えるだけでなく、住民を守る具体的な基準と規制が必要だという問題提起だった。公害罪を定める法律も成立し、対策の実効性を高める制度が整えられた。",
+      "ranked_words": [
+        {
+          "word": "公害",
+          "rank": 1,
+          "count": 23507,
+          "lift": 10.064622,
+          "source_candidates": [
+            {
+              "date": "1970-04-10",
+              "speaker": "都留重人",
+              "count": 67,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01019700410/2"
+            },
+            {
+              "date": "1970-11-26",
+              "speaker": "浅井美幸",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/106405254X00319701126/11"
+            },
+            {
+              "date": "1970-04-07",
+              "speaker": "庄司光",
+              "count": 52,
+              "url": "https://kokkai.ndl.go.jp/txt/106315262X00119700407/30"
+            }
+          ]
+        },
+        {
+          "word": "汚染",
+          "rank": 2,
+          "count": 7476,
+          "lift": 4.989167,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "小林純",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "中野和仁",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/11"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "中野和仁",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00119701203/9"
+            }
+          ]
+        },
+        {
+          "word": "公害対策",
+          "rank": 7,
+          "count": 3011,
+          "lift": 7.711073,
+          "source_candidates": [
+            {
+              "date": "1970-07-09",
+              "speaker": "内田常雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00219700709/40"
+            },
+            {
+              "date": "1970-11-27",
+              "speaker": "鹿島俊雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106415254X00319701127/12"
+            },
+            {
+              "date": "1970-09-29",
+              "speaker": "峯山昭範",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106314889X00319700929/124"
+            }
+          ]
+        },
+        {
+          "word": "排出",
+          "rank": 15,
+          "count": 3377,
+          "lift": 5.032729,
+          "source_candidates": [
+            {
+              "date": "1970-09-08",
+              "speaker": "見坊力男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01919700908/194"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "辻辰三郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106405206X00419701208/65"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "橋本登美三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106403830X00119701203/4"
+            }
+          ]
+        },
+        {
+          "word": "環境基準",
+          "rank": 18,
+          "count": 2482,
+          "lift": 6.764667,
+          "source_candidates": [
+            {
+              "date": "1970-05-08",
+              "speaker": "西川喬",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01319700508/2"
+            },
+            {
+              "date": "1970-04-01",
+              "speaker": "西川喬",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X00619700401/25"
+            },
+            {
+              "date": "1970-12-16",
+              "speaker": "内田常雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106414207X00519701216/113"
+            }
+          ]
+        },
+        {
+          "word": "大気",
+          "rank": 23,
+          "count": 2630,
+          "lift": 4.970194,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-10-06",
+              "speaker": "木川田一隆",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X02119701006/8"
+            },
+            {
+              "date": "1970-12-17",
+              "speaker": "戒能通孝",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106415206X00419701217/2"
+            }
+          ]
+        },
+        {
+          "word": "排出基準",
+          "rank": 37,
+          "count": 1004,
+          "lift": 11.568149,
+          "source_candidates": [
+            {
+              "date": "1970-12-07",
+              "speaker": "畑和",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106405206X00319701207/72"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "辻辰三郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106405206X00419701208/65"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "中谷鉄也",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00419701210/63"
+            }
+          ]
+        },
+        {
+          "word": "規制",
+          "rank": 39,
+          "count": 10993,
+          "lift": 1.661852,
+          "source_candidates": [
+            {
+              "date": "1970-03-19",
+              "speaker": "宮崎輝",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/106304461X00819700319/4"
+            },
+            {
+              "date": "1970-11-11",
+              "speaker": "竹岡勝美",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106304720X03219701111/145"
+            },
+            {
+              "date": "1970-09-08",
+              "speaker": "久保田誠三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106305100X00119700908/6"
+            }
+          ]
+        },
+        {
+          "word": "公害罪",
+          "rank": 58,
+          "count": 763,
+          "lift": 11.738612,
+          "source_candidates": [
+            {
+              "date": "1970-08-20",
+              "speaker": "中谷鉄也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106304461X03319700820/27"
+            },
+            {
+              "date": "1970-12-04",
+              "speaker": "竹本孫一",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106404384X00119701204/144"
+            },
+            {
+              "date": "1970-12-04",
+              "speaker": "小野明",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/106415254X00519701204/23"
+            }
+          ]
+        },
+        {
+          "word": "公害対策基本法",
+          "rank": 87,
+          "count": 781,
+          "lift": 6.445221,
+          "source_candidates": [
+            {
+              "date": "1970-04-24",
+              "speaker": "西川喬",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00619700424/109"
+            },
+            {
+              "date": "1970-12-04",
+              "speaker": "近藤英一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/106415254X00519701204/16"
+            },
+            {
+              "date": "1970-04-07",
+              "speaker": "庄司光",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106315262X00119700407/30"
+            }
+          ]
+        },
+        {
+          "word": "生活環境",
+          "rank": 98,
+          "count": 1370,
+          "lift": 3.308755,
+          "source_candidates": [
+            {
+              "date": "1970-04-24",
+              "speaker": "西川喬",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00619700424/109"
+            },
+            {
+              "date": "1970-04-01",
+              "speaker": "西川喬",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X00619700401/25"
+            },
+            {
+              "date": "1970-05-08",
+              "speaker": "西川喬",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01319700508/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・公害国会と公害対策基本法",
+          "url": "https://www.env.go.jp/policy/hakusyo/h05/9166.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・公害国会の法制整備",
+          "url": "https://www.env.go.jp/policy/hakusyo/h11/10932.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・小野明の質疑（12月17日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106414207X00619701217",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「公害」の代表発言候補（1970-04-10 都留重人）",
+          "url": "https://kokkai.ndl.go.jp/txt/106304381X01019700410/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「汚染」の代表発言候補（1970-12-10 小林純）",
+          "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "工場排水・大気汚染・土壌を測る",
+      "body": "特徴語には水質、排水、大気汚染、カドミウム、水銀、PPMといった具体的な測定対象が並ぶ。工場から流れ出た物質が川や海に入り、魚介類や農作物を通じて人体に取り込まれることもある。公害は目に見える煙や臭いだけで判断できないため、化学物質の濃度を測って基準と比較する行政が必要となった。\n\n公害国会では水質汚濁防止法が制定され、大気汚染防止法が改正された。対策の対象地域と対象物質を広げ、地方が地域の状況に応じたより厳しい規制を行える仕組みも整った。工場の排出を管理すること、下水道を整備すること、河川などの水域や土壌の状態を把握することが、健康と生活を守る一つの体系になっていった。",
+      "ranked_words": [
+        {
+          "word": "汚染",
+          "rank": 2,
+          "count": 7476,
+          "lift": 4.989167,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "小林純",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "中野和仁",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/11"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "中野和仁",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00119701203/9"
+            }
+          ]
+        },
+        {
+          "word": "水質",
+          "rank": 4,
+          "count": 3870,
+          "lift": 6.855194,
+          "source_candidates": [
+            {
+              "date": "1970-12-03",
+              "speaker": "佐藤一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00119701203/7"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "佐藤一郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106414461X00319701210/4"
+            },
+            {
+              "date": "1970-03-06",
+              "speaker": "西川喬",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00319700306/6"
+            }
+          ]
+        },
+        {
+          "word": "PPM",
+          "rank": 9,
+          "count": 2600,
+          "lift": 8.776445,
+          "source_candidates": [
+            {
+              "date": "1970-07-09",
+              "speaker": "小林純",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00219700709/217"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "小林純",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4"
+            },
+            {
+              "date": "1970-12-14",
+              "speaker": "小平芳平",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106414207X00319701214/111"
+            }
+          ]
+        },
+        {
+          "word": "カドミウム",
+          "rank": 10,
+          "count": 2570,
+          "lift": 8.59251,
+          "source_candidates": [
+            {
+              "date": "1970-06-10",
+              "speaker": "小林純",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01519700610/8"
+            },
+            {
+              "date": "1970-07-09",
+              "speaker": "小林純",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00219700709/217"
+            },
+            {
+              "date": "1970-06-09",
+              "speaker": "橋本道夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01419700609/267"
+            }
+          ]
+        },
+        {
+          "word": "工場",
+          "rank": 13,
+          "count": 7170,
+          "lift": 2.696985,
+          "source_candidates": [
+            {
+              "date": "1970-05-12",
+              "speaker": "北島武雄",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/106304629X03219700512/21"
+            },
+            {
+              "date": "1970-10-07",
+              "speaker": "高見豊治",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106314103X00719701007/181"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "松浦利尚",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/106404149X00219701208/100"
+            }
+          ]
+        },
+        {
+          "word": "排出",
+          "rank": 15,
+          "count": 3377,
+          "lift": 5.032729,
+          "source_candidates": [
+            {
+              "date": "1970-09-08",
+              "speaker": "見坊力男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01919700908/194"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "辻辰三郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106405206X00419701208/65"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "橋本登美三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106403830X00119701203/4"
+            }
+          ]
+        },
+        {
+          "word": "下水道",
+          "rank": 21,
+          "count": 2836,
+          "lift": 5.004313,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "吉兼三郎",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00319701210/6"
+            },
+            {
+              "date": "1970-12-09",
+              "speaker": "阿部昭吾",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/106404149X00319701209/193"
+            },
+            {
+              "date": "1970-12-04",
+              "speaker": "根本龍太郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/106415254X00519701204/19"
+            }
+          ]
+        },
+        {
+          "word": "汚濁",
+          "rank": 22,
+          "count": 2027,
+          "lift": 7.61493,
+          "source_candidates": [
+            {
+              "date": "1970-12-15",
+              "speaker": "植松守雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00419701215/64"
+            },
+            {
+              "date": "1970-05-08",
+              "speaker": "西川喬",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01319700508/2"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "佐藤一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106414461X00319701210/4"
+            }
+          ]
+        },
+        {
+          "word": "大気",
+          "rank": 23,
+          "count": 2630,
+          "lift": 4.970194,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-10-06",
+              "speaker": "木川田一隆",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X02119701006/8"
+            },
+            {
+              "date": "1970-12-17",
+              "speaker": "戒能通孝",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106415206X00419701217/2"
+            }
+          ]
+        },
+        {
+          "word": "排水",
+          "rank": 25,
+          "count": 2499,
+          "lift": 5.02396,
+          "source_candidates": [
+            {
+              "date": "1970-12-09",
+              "speaker": "相沢武彦",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00319701209/200"
+            },
+            {
+              "date": "1970-12-15",
+              "speaker": "宮崎仁",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/106414461X00419701215/2"
+            },
+            {
+              "date": "1970-08-21",
+              "speaker": "太田暢人",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106304461X03419700821/175"
+            }
+          ]
+        },
+        {
+          "word": "大気汚染",
+          "rank": 29,
+          "count": 2023,
+          "lift": 5.83262,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-10-06",
+              "speaker": "木川田一隆",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X02119701006/8"
+            },
+            {
+              "date": "1970-12-11",
+              "speaker": "内田常雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/106414208X00119701211/235"
+            }
+          ]
+        },
+        {
+          "word": "防止",
+          "rank": 30,
+          "count": 7916,
+          "lift": 2.045891,
+          "source_candidates": [
+            {
+              "date": "1970-02-25",
+              "speaker": "宮澤喜一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X00319700225/12"
+            },
+            {
+              "date": "1970-03-06",
+              "speaker": "宮澤喜一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00319700306/19"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "古川丈吉",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106405254X00519701203/16"
+            }
+          ]
+        },
+        {
+          "word": "水域",
+          "rank": 34,
+          "count": 2325,
+          "lift": 4.265897,
+          "source_candidates": [
+            {
+              "date": "1970-02-25",
+              "speaker": "西川喬",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X00319700225/21"
+            },
+            {
+              "date": "1970-05-08",
+              "speaker": "西川喬",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01319700508/2"
+            },
+            {
+              "date": "1970-12-17",
+              "speaker": "松永忠二",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00519701217/22"
+            }
+          ]
+        },
+        {
+          "word": "防止法",
+          "rank": 43,
+          "count": 1687,
+          "lift": 4.809288,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "長橋尚",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00219701208/146"
+            },
+            {
+              "date": "1970-12-09",
+              "speaker": "西川喬",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/106404149X00319701209/49"
+            }
+          ]
+        },
+        {
+          "word": "汚染防止法",
+          "rank": 45,
+          "count": 1092,
+          "lift": 8.126062,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-10-13",
+              "speaker": "馬場一也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106304461X03619701013/25"
+            },
+            {
+              "date": "1970-10-09",
+              "speaker": "杉原一雄",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00619701009/22"
+            }
+          ]
+        },
+        {
+          "word": "水質汚濁",
+          "rank": 66,
+          "count": 999,
+          "lift": 6.567429,
+          "source_candidates": [
+            {
+              "date": "1970-12-15",
+              "speaker": "植松守雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00419701215/64"
+            },
+            {
+              "date": "1970-12-08",
+              "speaker": "長橋尚",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00219701208/146"
+            },
+            {
+              "date": "1970-12-09",
+              "speaker": "角屋堅次郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/106403830X00419701209/178"
+            }
+          ]
+        },
+        {
+          "word": "土壌",
+          "rank": 74,
+          "count": 1644,
+          "lift": 3.574157,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "弘法健三",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/6"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "中野和仁",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/11"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "中野和仁",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00119701203/9"
+            }
+          ]
+        },
+        {
+          "word": "下水",
+          "rank": 77,
+          "count": 1297,
+          "lift": 4.345505,
+          "source_candidates": [
+            {
+              "date": "1970-12-08",
+              "speaker": "近江巳記夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/106404461X00219701208/173"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "吉兼三郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00319701210/6"
+            },
+            {
+              "date": "1970-12-17",
+              "speaker": "松永忠二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106414149X00519701217/26"
+            }
+          ]
+        },
+        {
+          "word": "水銀",
+          "rank": 95,
+          "count": 1197,
+          "lift": 3.770007,
+          "source_candidates": [
+            {
+              "date": "1970-05-08",
+              "speaker": "橋本道夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01319700508/241"
+            },
+            {
+              "date": "1970-12-17",
+              "speaker": "小平芳平",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106414207X00619701217/180"
+            },
+            {
+              "date": "1970-04-17",
+              "speaker": "橋本道夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519700417/19"
+            }
+          ]
+        },
+        {
+          "word": "人体",
+          "rank": 97,
+          "count": 904,
+          "lift": 4.975983,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "小林純",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4"
+            },
+            {
+              "date": "1970-06-10",
+              "speaker": "小林純",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X01519700610/8"
+            },
+            {
+              "date": "1970-07-09",
+              "speaker": "赤澤潔",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00219700709/238"
+            }
+          ]
+        },
+        {
+          "word": "大気汚染防止法",
+          "rank": 99,
+          "count": 714,
+          "lift": 6.560343,
+          "source_candidates": [
+            {
+              "date": "1970-10-08",
+              "speaker": "馬場一也",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00519701008/58"
+            },
+            {
+              "date": "1970-10-13",
+              "speaker": "馬場一也",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/106304461X03619701013/25"
+            },
+            {
+              "date": "1970-10-09",
+              "speaker": "杉原一雄",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00619701009/22"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・公害関連法制の推移",
+          "url": "https://www.env.go.jp/policy/hakusyo/h11/10932.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・公害対策基本法改正提案（12月10日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106414207X00219701210&spkNum=5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「汚染」の代表発言候補（1970-12-10 小林純）",
+          "url": "https://kokkai.ndl.go.jp/txt/106405007X00519701210/4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「水質」の代表発言候補（1970-12-03 佐藤一郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/106404461X00119701203/7",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "農薬と食べ物の安全",
+      "body": "6位の農薬はこの年の重要な論点である。農業の生産性を支えてきた殺虫剤などの中には、分解されにくく、環境に長く残るものがあった。9位のPPMとともに、27位のBHC、53位の毒性、65位の残留という語が並ぶのは、農作物を守る技術が食品や環境の安全と衝突したことを示す。\n\n公害国会における農薬取締法の改正などに続き、1971年にはBHCなどの有機塩素系農薬の販売が禁止・制限された。使わなくなった農薬の処理まで行政の課題となる。米の供給過剰に伴う生産調整の議論も始まっており、増産に重点を置いた時代の農政は、量・安全・環境の新しい課題へと向かっていた。",
+      "ranked_words": [
+        {
+          "word": "農薬",
+          "rank": 6,
+          "count": 3345,
+          "lift": 6.784924,
+          "source_candidates": [
+            {
+              "date": "1970-12-10",
+              "speaker": "中野和仁",
+              "count": 73,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/7"
+            },
+            {
+              "date": "1970-12-03",
+              "speaker": "中野和仁",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/106405007X00119701203/9"
+            },
+            {
+              "date": "1970-12-15",
+              "speaker": "三ツ林弥太郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00319701215/2"
+            }
+          ]
+        },
+        {
+          "word": "BHC",
+          "rank": 27,
+          "count": 1434,
+          "lift": 11.319,
+          "source_candidates": [
+            {
+              "date": "1970-05-08",
+              "speaker": "川城巖",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/106315061X01019700508/44"
+            },
+            {
+              "date": "1970-07-10",
+              "speaker": "武部文",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/106305063X01619700710/8"
+            },
+            {
+              "date": "1970-05-06",
+              "speaker": "田中寿美子",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106314207X00719700506/24"
+            }
+          ]
+        },
+        {
+          "word": "毒性",
+          "rank": 53,
+          "count": 1183,
+          "lift": 6.2185,
+          "source_candidates": [
+            {
+              "date": "1970-05-06",
+              "speaker": "蕨岡小太郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/106303913X01119700506/10"
+            },
+            {
+              "date": "1970-12-16",
+              "speaker": "加藤威二",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106414410X00419701216/68"
+            },
+            {
+              "date": "1970-04-23",
+              "speaker": "遠藤寛二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106303913X01019700423/17"
+            }
+          ]
+        },
+        {
+          "word": "生産調整",
+          "rank": 59,
+          "count": 1520,
+          "lift": 4.341482,
+          "source_candidates": [
+            {
+              "date": "1970-09-08",
+              "speaker": "北村暢",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106315007X00319700908/87"
+            },
+            {
+              "date": "1970-08-10",
+              "speaker": "渡辺美智雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106304103X02019700810/20"
+            },
+            {
+              "date": "1970-03-05",
+              "speaker": "門司亮",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106304720X00419700305/152"
+            }
+          ]
+        },
+        {
+          "word": "残留",
+          "rank": 65,
+          "count": 1139,
+          "lift": 5.646451,
+          "source_candidates": [
+            {
+              "date": "1970-10-09",
+              "speaker": "渡辺武",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/106314103X00919701009/286"
+            },
+            {
+              "date": "1970-12-10",
+              "speaker": "中野和仁",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/7"
+            },
+            {
+              "date": "1970-07-10",
+              "speaker": "武部文",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/106305063X01619700710/8"
+            }
+          ]
+        },
+        {
+          "word": "農政",
+          "rank": 78,
+          "count": 2271,
+          "lift": 2.745561,
+          "source_candidates": [
+            {
+              "date": "1970-04-08",
+              "speaker": "渡辺兵力",
+              "count": 66,
+              "url": "https://kokkai.ndl.go.jp/txt/106315262X00219700408/4"
+            },
+            {
+              "date": "1970-03-13",
+              "speaker": "北村暢",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106315007X00419700313/6"
+            },
+            {
+              "date": "1970-03-18",
+              "speaker": "中村波男",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106315254X00619700318/9"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "農林水産省・有機塩素系農薬の販売制限と処理",
+          "url": "https://www.maff.go.jp/j/nouyaku/n_maisetu/maisetu.html",
+          "kind": "background"
+        },
+        {
+          "label": "農林水産省・農薬政策と食の安全",
+          "url": "https://www.maff.go.jp/primaff/kanko/project/attach/pdf/040730_16kiki1_1_05.pdf#page=46",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「農薬」の代表発言候補（1970-12-10 中野和仁）",
+          "url": "https://kokkai.ndl.go.jp/txt/106415007X00219701210/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「BHC」の代表発言候補（1970-05-08 川城巖）",
+          "url": "https://kokkai.ndl.go.jp/txt/106315061X01019700508/44",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "交通戦争と働く人の安全",
+      "body": "車社会の拡大は大きな人的被害を生んだ。この年の道路交通事故の死者は16,765人で、警察庁の統計上のピークとなった。6月に交通安全対策基本法が制定され、国と地方が計画を立て、車両、道路、交通環境を総合的に改善する方針が定められた。自動車という便利な道具の普及に、安全対策が追いつく必要があった。\n\n働く場の安全も重要だった。家庭で製造や加工を請け負う家内労働者には、職場で雇用される人とは異なる働き方があり、報酬や危険な作業の条件を整える必要があった。5月の家内労働法では最低工賃や安全・衛生を定める仕組みが設けられた。成長を支えた、家庭の中の仕事にも保護の手が届き始めた。",
+      "ranked_words": [
+        {
+          "word": "交通",
+          "rank": 16,
+          "count": 8409,
+          "lift": 2.368187,
+          "source_candidates": [
+            {
+              "date": "1970-03-25",
+              "speaker": "平川幸藏",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/106304199X00519700325/6"
+            },
+            {
+              "date": "1970-04-27",
+              "speaker": "平川幸藏",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/106314199X00419700427/5"
+            },
+            {
+              "date": "1970-07-23",
+              "speaker": "鬼丸勝之",
+              "count": 54,
+              "url": "https://kokkai.ndl.go.jp/txt/106314199X00119700723/2"
+            }
+          ]
+        },
+        {
+          "word": "道路",
+          "rank": 17,
+          "count": 11077,
+          "lift": 2.056014,
+          "source_candidates": [
+            {
+              "date": "1970-04-25",
+              "speaker": "蓑輪健二郎",
+              "count": 94,
+              "url": "https://kokkai.ndl.go.jp/txt/106314149X01419700425/4"
+            },
+            {
+              "date": "1970-04-23",
+              "speaker": "田中一",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/106314149X01319700423/154"
+            },
+            {
+              "date": "1970-03-03",
+              "speaker": "蓑輪健二郎",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/106314149X00319700303/19"
+            }
+          ]
+        },
+        {
+          "word": "衛生",
+          "rank": 42,
+          "count": 3010,
+          "lift": 2.930441,
+          "source_candidates": [
+            {
+              "date": "1970-04-23",
+              "speaker": "砂田重民",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/106305063X01119700423/10"
+            },
+            {
+              "date": "1970-05-11",
+              "speaker": "渋谷邦彦",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/106314410X01919700511/11"
+            },
+            {
+              "date": "1970-03-28",
+              "speaker": "内田常雄",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/106315261X01019700328/94"
+            }
+          ]
+        },
+        {
+          "word": "自動車",
+          "rank": 60,
+          "count": 5854,
+          "lift": 1.863029,
+          "source_candidates": [
+            {
+              "date": "1970-03-06",
+              "speaker": "平川幸藏",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/106314199X00219700306/11"
+            },
+            {
+              "date": "1970-03-05",
+              "speaker": "平川幸藏",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106304199X00319700305/8"
+            },
+            {
+              "date": "1970-04-11",
+              "speaker": "橋本登美三郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106315261X01919700411/305"
+            }
+          ]
+        },
+        {
+          "word": "交通安全",
+          "rank": 72,
+          "count": 1781,
+          "lift": 3.348316,
+          "source_candidates": [
+            {
+              "date": "1970-03-25",
+              "speaker": "平川幸藏",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/106304199X00519700325/6"
+            },
+            {
+              "date": "1970-04-27",
+              "speaker": "平川幸藏",
+              "count": 42,
+              "url": "https://kokkai.ndl.go.jp/txt/106314199X00419700427/5"
+            },
+            {
+              "date": "1970-03-05",
+              "speaker": "山中貞則",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/106304199X00319700305/2"
+            }
+          ]
+        },
+        {
+          "word": "家内",
+          "rank": 81,
+          "count": 735,
+          "lift": 8.715751,
+          "source_candidates": [
+            {
+              "date": "1970-05-06",
+              "speaker": "野原正勝",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/106314410X01719700506/2"
+            },
+            {
+              "date": "1970-04-07",
+              "speaker": "野原正勝",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/106304410X00919700407/198"
+            },
+            {
+              "date": "1970-04-24",
+              "speaker": "本間熊藏",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/106304410X01419700424/222"
+            }
+          ]
+        },
+        {
+          "word": "家内労働者",
+          "rank": 84,
+          "count": 638,
+          "lift": 10.337301,
+          "source_candidates": [
+            {
+              "date": "1970-04-24",
+              "speaker": "本間熊藏",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/106304410X01419700424/222"
+            },
+            {
+              "date": "1970-04-07",
+              "speaker": "野原正勝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106304410X00919700407/198"
+            },
+            {
+              "date": "1970-05-06",
+              "speaker": "野原正勝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106314410X01719700506/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・昭和52年警察白書（交通事故死者数）",
+          "url": "https://www.npa.go.jp/hakusyo/s52/s520600.html",
+          "kind": "background"
+        },
+        {
+          "label": "国土交通省・交通安全対策基本法の制定",
+          "url": "https://www.mlit.go.jp/common/001125128.pdf#page=12",
+          "kind": "background"
+        },
+        {
+          "label": "厚生労働省・家内労働法",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=73059000&dataType=0&pageNo=1",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「交通」の代表発言候補（1970-03-25 平川幸藏）",
+          "url": "https://kokkai.ndl.go.jp/txt/106304199X00519700325/6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「道路」の代表発言候補（1970-04-25 蓑輪健二郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/106314149X01419700425/4",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "沖縄返還に向けた制度の準備",
+      "body": "前年の日米首脳合意に基づき、沖縄の1972年復帰へ向けた協議が始まった。日米安保条約は1970年6月に当初の10年間を迎え、その後も継続されることになった。琉球政府の行政や法制度をどう日本の制度へつなげるか、米軍基地や用地をどう扱うかなど、外交上の合意を実務へ落とし込む作業が必要になった。\n\n4月24日の参議院の特別委員会では、政府側が核抜き・本土並み・1972年中という日本側の返還条件を説明し、議員側はそこに基地機能の維持がどう関わるのかを問いただした。返還までの期間は、復帰後の住民生活や地域の将来を決める期間でもあった。",
+      "ranked_words": [
+        {
+          "word": "沖繩",
+          "rank": 5,
+          "count": 10303,
+          "lift": 2.494446,
+          "source_candidates": [
+            {
+              "date": "1970-11-27",
+              "speaker": "上原康助",
+              "count": 82,
+              "url": "https://kokkai.ndl.go.jp/txt/106405254X00419701127/9"
+            },
+            {
+              "date": "1970-04-28",
+              "speaker": "影山衛司",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/106303895X01319700428/2"
+            },
+            {
+              "date": "1970-03-27",
+              "speaker": "影山勇",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/106305206X01119700327/56"
+            }
+          ]
+        },
+        {
+          "word": "本土",
+          "rank": 8,
+          "count": 3813,
+          "lift": 5.335972,
+          "source_candidates": [
+            {
+              "date": "1970-04-28",
+              "speaker": "影山衛司",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/106303895X01319700428/2"
+            },
+            {
+              "date": "1970-03-27",
+              "speaker": "影山勇",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/106305206X01119700327/56"
+            },
+            {
+              "date": "1970-04-09",
+              "speaker": "影山勇",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/106315206X00919700409/4"
+            }
+          ]
+        },
+        {
+          "word": "返還",
+          "rank": 33,
+          "count": 4308,
+          "lift": 2.632982,
+          "source_candidates": [
+            {
+              "date": "1970-11-27",
+              "speaker": "上原康助",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106405254X00419701127/9"
+            },
+            {
+              "date": "1970-12-04",
+              "speaker": "愛知揆一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106403968X00119701204/5"
+            },
+            {
+              "date": "1970-05-07",
+              "speaker": "正木良明",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/106305254X02419700507/55"
+            }
+          ]
+        },
+        {
+          "word": "琉球",
+          "rank": 36,
+          "count": 1599,
+          "lift": 6.306224,
+          "source_candidates": [
+            {
+              "date": "1970-06-01",
+              "speaker": "山中貞則",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00119700601/3"
+            },
+            {
+              "date": "1970-04-24",
+              "speaker": "山中貞則",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00719700424/105"
+            },
+            {
+              "date": "1970-04-28",
+              "speaker": "小林彰",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106303895X01319700428/4"
+            }
+          ]
+        },
+        {
+          "word": "復帰",
+          "rank": 40,
+          "count": 2536,
+          "lift": 3.424664,
+          "source_candidates": [
+            {
+              "date": "1970-04-10",
+              "speaker": "愛知揆一",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00619700410/53"
+            },
+            {
+              "date": "1970-03-06",
+              "speaker": "山中貞則",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106303895X00319700306/4"
+            },
+            {
+              "date": "1970-03-06",
+              "speaker": "山中貞則",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00319700306/6"
+            }
+          ]
+        },
+        {
+          "word": "基地",
+          "rank": 75,
+          "count": 5027,
+          "lift": 1.88088,
+          "source_candidates": [
+            {
+              "date": "1970-11-27",
+              "speaker": "上原康助",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/106405254X00419701127/9"
+            },
+            {
+              "date": "1970-04-01",
+              "speaker": "角屋堅次郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106304381X00619700401/45"
+            },
+            {
+              "date": "1970-07-13",
+              "speaker": "矢山有作",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00219700713/25"
+            }
+          ]
+        },
+        {
+          "word": "琉球政府",
+          "rank": 86,
+          "count": 1270,
+          "lift": 3.753984,
+          "source_candidates": [
+            {
+              "date": "1970-06-01",
+              "speaker": "山中貞則",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00119700601/3"
+            },
+            {
+              "date": "1970-04-24",
+              "speaker": "山中貞則",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106313895X00719700424/105"
+            },
+            {
+              "date": "1970-04-28",
+              "speaker": "小林彰",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/106303895X01319700428/4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書（1971年版）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1971/s46-2-1-3.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・沖縄返還の条件をめぐる質疑（4月24日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=106313895X00719700424&spkNum=6",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「沖繩」の代表発言候補（1970-11-27 上原康助）",
+          "url": "https://kokkai.ndl.go.jp/txt/106405254X00419701127/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「本土」の代表発言候補（1970-04-28 影山衛司）",
+          "url": "https://kokkai.ndl.go.jp/txt/106303895X01319700428/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "新著作権法と文化の流通",
+      "body": "公害の語がランキングを占める中で、著作権が19位、映画が24位、著作者が28位に入っている。1899年に制定された旧著作権法の時代から、映画、ラジオ、テレビ、録音などのメディアが普及し、創作物を伝える手段も大きく変わっていた。\n\n1970年に著作権法が全面的に改められ、翌年1月に施行された。新法は著作物を創作した人の権利と、放送・出版・複製などによって社会が著作物を利用する際の仕組みを整理した。文化を生む人と、その文化を広く届ける事業者や利用者との関係を、技術の変化に応じて組み直す政策だった。",
+      "ranked_words": [
+        {
+          "word": "著作権",
+          "rank": 19,
+          "count": 2537,
+          "lift": 6.02815,
+          "source_candidates": [
+            {
+              "date": "1970-04-01",
+              "speaker": "大島渚",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/106305095X00419700401/2"
+            },
+            {
+              "date": "1970-03-11",
+              "speaker": "安達健二",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/106305077X00519700311/163"
+            },
+            {
+              "date": "1970-04-14",
+              "speaker": "安達健二",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/106315077X00919700414/5"
+            }
+          ]
+        },
+        {
+          "word": "映画",
+          "rank": 24,
+          "count": 2207,
+          "lift": 6.035614,
+          "source_candidates": [
+            {
+              "date": "1970-04-01",
+              "speaker": "大島渚",
+              "count": 80,
+              "url": "https://kokkai.ndl.go.jp/txt/106305095X00419700401/2"
+            },
+            {
+              "date": "1970-04-23",
+              "speaker": "西河克巳",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/106315077X01219700423/7"
+            },
+            {
+              "date": "1970-04-03",
+              "speaker": "大出俊",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/106304889X01019700403/33"
+            }
+          ]
+        },
+        {
+          "word": "著作者",
+          "rank": 28,
+          "count": 1260,
+          "lift": 14.380624,
+          "source_candidates": [
+            {
+              "date": "1970-04-14",
+              "speaker": "安達健二",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/106315077X00919700414/5"
+            },
+            {
+              "date": "1970-03-11",
+              "speaker": "安達健二",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/106305077X00519700311/163"
+            },
+            {
+              "date": "1970-04-02",
+              "speaker": "石川達三",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/106305095X00519700402/2"
+            }
+          ]
+        },
+        {
+          "word": "著作物",
+          "rank": 79,
+          "count": 1011,
+          "lift": 5.663126,
+          "source_candidates": [
+            {
+              "date": "1970-03-11",
+              "speaker": "安達健二",
+              "count": 59,
+              "url": "https://kokkai.ndl.go.jp/txt/106305077X00519700311/163"
+            },
+            {
+              "date": "1970-04-14",
+              "speaker": "安達健二",
+              "count": 58,
+              "url": "https://kokkai.ndl.go.jp/txt/106315077X00919700414/5"
+            },
+            {
+              "date": "1970-04-23",
+              "speaker": "野村義男",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/106315077X01219700423/16"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "文化庁・著作権法の制定と施行",
+          "url": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/pdf/h28_text.pdf#page=26",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「著作権」の代表発言候補（1970-04-01 大島渚）",
+          "url": "https://kokkai.ndl.go.jp/txt/106305095X00419700401/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「著作者」の代表発言候補（1970-04-14 安達健二）",
+          "url": "https://kokkai.ndl.go.jp/txt/106315077X00919700414/5",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "ガス",
+      "rank": 3,
+      "count": 6598,
+      "lift": 4.157968,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公害防止",
+      "rank": 11,
+      "count": 2969,
+      "lift": 6.845241,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生省",
+      "rank": 12,
+      "count": 8321,
+      "lift": 2.548755,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "厚生",
+      "rank": 14,
+      "count": 11224,
+      "lift": 2.114476,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公害問題",
+      "rank": 20,
+      "count": 1746,
+      "lift": 10.786664,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物価",
+      "rank": 26,
+      "count": 8267,
+      "lift": 2.10354,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林省",
+      "rank": 31,
+      "count": 5506,
+      "lift": 2.410603,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機長",
+      "rank": 32,
+      "count": 1265,
+      "lift": 10.892915,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 35,
+      "count": 7986,
+      "lift": 1.91928,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "過失",
+      "rank": 38,
+      "count": 1938,
+      "lift": 4.421187,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "騒音",
+      "rank": 41,
+      "count": 2467,
+      "lift": 3.468119,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "山中",
+      "rank": 44,
+      "count": 1253,
+      "lift": 6.72045,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発",
+      "rank": 46,
+      "count": 13140,
+      "lift": 1.528153,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農地法",
+      "rank": 47,
+      "count": 1412,
+      "lift": 5.312843,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "都市",
+      "rank": 48,
+      "count": 7533,
+      "lift": 1.778127,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農協",
+      "rank": 49,
+      "count": 3210,
+      "lift": 2.60791,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "各省",
+      "rank": 50,
+      "count": 4122,
+      "lift": 2.273155,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "箇年計画",
+      "rank": 51,
+      "count": 3746,
+      "lift": 2.381539,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農林",
+      "rank": 52,
+      "count": 8718,
+      "lift": 1.676763,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産省",
+      "rank": 54,
+      "count": 5271,
+      "lift": 1.983093,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "硫黄",
+      "rank": 55,
+      "count": 1156,
+      "lift": 6.113441,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 56,
+      "count": 7208,
+      "lift": 1.75684,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "佐藤",
+      "rank": 57,
+      "count": 2967,
+      "lift": 2.595613,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "メーカー",
+      "rank": 61,
+      "count": 3010,
+      "lift": 2.516505,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "繊維",
+      "rank": 62,
+      "count": 2162,
+      "lift": 3.088275,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "タクシー",
+      "rank": 63,
+      "count": 1947,
+      "lift": 3.331035,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "へどろ",
+      "rank": 64,
+      "count": 972,
+      "lift": 7.112408,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "四十四",
+      "rank": 67,
+      "count": 838,
+      "lift": 8.512897,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "私学",
+      "rank": 68,
+      "count": 1934,
+      "lift": 3.242412,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 69,
+      "count": 6099,
+      "lift": 1.781845,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小売り",
+      "rank": 70,
+      "count": 2073,
+      "lift": 3.016249,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "企画",
+      "rank": 71,
+      "count": 3289,
+      "lift": 2.272496,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "工事",
+      "rank": 73,
+      "count": 6898,
+      "lift": 1.700727,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "空港",
+      "rank": 76,
+      "count": 3263,
+      "lift": 2.248093,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 80,
+      "count": 5391,
+      "lift": 1.815221,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "近代化",
+      "rank": 82,
+      "count": 2438,
+      "lift": 2.532571,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "乗客",
+      "rank": 83,
+      "count": 906,
+      "lift": 6.03083,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "電気工事",
+      "rank": 85,
+      "count": 654,
+      "lift": 9.349061,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "飛行機",
+      "rank": 88,
+      "count": 2169,
+      "lift": 2.530477,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "毒物",
+      "rank": 89,
+      "count": 744,
+      "lift": 6.778994,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "離農",
+      "rank": 90,
+      "count": 764,
+      "lift": 6.453024,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "転用",
+      "rank": 91,
+      "count": 1230,
+      "lift": 3.775797,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "過疎",
+      "rank": 92,
+      "count": 1946,
+      "lift": 2.678095,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勤労青少年",
+      "rank": 93,
+      "count": 593,
+      "lift": 9.330281,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海洋",
+      "rank": 94,
+      "count": 2423,
+      "lift": 2.33798,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共同声明",
+      "rank": 96,
+      "count": 1275,
+      "lift": 3.550633,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "清掃",
+      "rank": 100,
+      "count": 903,
+      "lift": 4.792232,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 53,
+    "remaining": 47
+  }
+}

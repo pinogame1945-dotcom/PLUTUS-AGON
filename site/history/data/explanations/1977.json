@@ -1,0 +1,1965 @@
+{
+  "year": 1977,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "200海里時代の到来、日本の漁場と海底資源",
+  "summary": "海里・漁業・水域・領海が上位4語。海の利用をめぐる新しい国際秩序が、漁民の生活、領土問題、資源外交に波及した。",
+  "period": {
+    "from": "1977-01-01",
+    "until": "1977-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "海の境界線が変わった年",
+      "body": "特徴語の1位から4位までが海里、漁業、水域、領海という、きわめて珍しい年である。かつては遠洋まで出かけて魚を取っていた日本の漁船にとって、沿岸国が次々と自国の200海里以内の水産資源を管理し始めたことは、仕事の場が突然狭められることを意味した。一方、日本沿岸でも外国の漁船による操業に苦しむ漁民がいた。\n\n5月2日、領海法と漁業水域に関する暫定措置法が公布され、7月1日から実施された。領海は原則3海里から12海里へ拡張され、漁業については200海里の水域を設定した。ただし宗谷・津軽など五つの国際海峡の領海は3海里にとどめた。海洋法会議での議論や船舶の国際的な通航を踏まえた措置で、海を守ることと、貿易に必要な航路を確保することの両方が考慮された。",
+      "ranked_words": [
+        {
+          "word": "海里",
+          "rank": 1,
+          "count": 10931,
+          "lift": 24.925828,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "波多野里望",
+              "count": 71,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/7"
+            },
+            {
+              "date": "1977-04-19",
+              "speaker": "鈴木善幸",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01819770419/10"
+            },
+            {
+              "date": "1977-04-19",
+              "speaker": "鈴木善幸",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01119770419/3"
+            }
+          ]
+        },
+        {
+          "word": "漁業",
+          "rank": 2,
+          "count": 14473,
+          "lift": 4.946094,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "堂垣内尚弘",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "片岡清一",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X03119770603/73"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "亀井久興",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01719770607/4"
+            }
+          ]
+        },
+        {
+          "word": "水域",
+          "rank": 3,
+          "count": 6031,
+          "lift": 11.930213,
+          "source_candidates": [
+            {
+              "date": "1977-04-23",
+              "speaker": "北沢洋子",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/304"
+            },
+            {
+              "date": "1977-04-26",
+              "speaker": "波多野里望",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/7"
+            },
+            {
+              "date": "1977-06-04",
+              "speaker": "井口武夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01719770604/190"
+            }
+          ]
+        },
+        {
+          "word": "領海",
+          "rank": 4,
+          "count": 4740,
+          "lift": 11.80519,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "波多野里望",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/7"
+            },
+            {
+              "date": "1977-04-07",
+              "speaker": "市川雄一",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X01619770407/28"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "宮崎繁樹",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/4"
+            }
+          ]
+        },
+        {
+          "word": "海洋法",
+          "rank": 17,
+          "count": 2267,
+          "lift": 12.776205,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "山本草二",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02119770422/4"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "松井芳郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/2"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "麓多禎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/37"
+            }
+          ]
+        },
+        {
+          "word": "漁業水域",
+          "rank": 18,
+          "count": 1711,
+          "lift": 24.477448,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "波多野里望",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/7"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "鈴木善幸",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X02119770422/12"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "鈴木善幸",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01019770422/67"
+            }
+          ]
+        },
+        {
+          "word": "海峡",
+          "rank": 20,
+          "count": 2408,
+          "lift": 7.814364,
+          "source_candidates": [
+            {
+              "date": "1977-04-21",
+              "speaker": "正森成二",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02019770421/195"
+            },
+            {
+              "date": "1977-04-07",
+              "speaker": "伊藤公介",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X01619770407/37"
+            },
+            {
+              "date": "1977-03-18",
+              "speaker": "鈴木善幸",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X02519770318/30"
+            }
+          ]
+        },
+        {
+          "word": "海洋",
+          "rank": 21,
+          "count": 4041,
+          "lift": 3.854066,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "山本草二",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02119770422/4"
+            },
+            {
+              "date": "1977-04-07",
+              "speaker": "岡田利春",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X01619770407/22"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "麓多禎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/37"
+            }
+          ]
+        },
+        {
+          "word": "海洋法会議",
+          "rank": 24,
+          "count": 1915,
+          "lift": 9.671866,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "山本草二",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02119770422/4"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "松井芳郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/2"
+            },
+            {
+              "date": "1977-04-26",
+              "speaker": "柴田健治",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02219770426/248"
+            }
+          ]
+        },
+        {
+          "word": "沿岸",
+          "rank": 33,
+          "count": 2859,
+          "lift": 3.83784,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "石川勇作",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/30"
+            },
+            {
+              "date": "1977-04-05",
+              "speaker": "鶴園哲夫",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X00919770405/13"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "麓多禎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/37"
+            }
+          ]
+        },
+        {
+          "word": "漁船",
+          "rank": 34,
+          "count": 2988,
+          "lift": 3.633168,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "堂垣内尚弘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3"
+            },
+            {
+              "date": "1977-10-13",
+              "speaker": "瀬谷英行",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108213830X00119771013/5"
+            },
+            {
+              "date": "1977-05-19",
+              "speaker": "安武洋子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108013830X00919770519/159"
+            }
+          ]
+        },
+        {
+          "word": "通航",
+          "rank": 36,
+          "count": 1252,
+          "lift": 10.894128,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "山本草二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02119770422/4"
+            },
+            {
+              "date": "1977-04-25",
+              "speaker": "中島敏次郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108005038X00119770425/394"
+            },
+            {
+              "date": "1977-02-15",
+              "speaker": "中島敏次郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X00719770215/68"
+            }
+          ]
+        },
+        {
+          "word": "暫定",
+          "rank": 44,
+          "count": 2712,
+          "lift": 3.069346,
+          "source_candidates": [
+            {
+              "date": "1977-03-31",
+              "speaker": "小川半次",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X00819770331/24"
+            },
+            {
+              "date": "1977-03-30",
+              "speaker": "坊秀男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X02619770330/2"
+            },
+            {
+              "date": "1977-03-31",
+              "speaker": "坊秀男",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108015261X00919770331/6"
+            }
+          ]
+        },
+        {
+          "word": "漁民",
+          "rank": 59,
+          "count": 1900,
+          "lift": 3.259109,
+          "source_candidates": [
+            {
+              "date": "1977-11-17",
+              "speaker": "住江正三",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108213913X00619771117/8"
+            },
+            {
+              "date": "1977-04-26",
+              "speaker": "寺嶋伊弉雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/26"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "馬場昇",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01319770422/136"
+            }
+          ]
+        },
+        {
+          "word": "領海法",
+          "rank": 75,
+          "count": 706,
+          "lift": 9.481751,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "山本草二",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X02119770422/4"
+            },
+            {
+              "date": "1977-04-07",
+              "speaker": "渡辺朗",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X01619770407/33"
+            },
+            {
+              "date": "1977-04-06",
+              "speaker": "鳩山威一郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X00819770406/5"
+            }
+          ]
+        },
+        {
+          "word": "国際海峡",
+          "rank": 81,
+          "count": 871,
+          "lift": 6.471434,
+          "source_candidates": [
+            {
+              "date": "1977-02-15",
+              "speaker": "渡部一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X00719770215/163"
+            },
+            {
+              "date": "1977-04-20",
+              "speaker": "角屋堅次郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01919770420/103"
+            },
+            {
+              "date": "1977-04-26",
+              "speaker": "和田春生",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/17"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1977年版（海をめぐる諸問題）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1977_1/s52-2-2-6.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・衆議院本会議（4月29日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=108005254X02319770429&spkNum=4",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「海里」の代表発言候補（1977-04-26 波多野里望）",
+          "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「漁業」の代表発言候補（1977-04-26 堂垣内尚弘）",
+          "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "漁場を失う危機と日ソ漁業交渉",
+      "body": "前年末、ソ連が200海里漁業水域を設定すると、北洋で操業する日本の漁船は相手国の許可に頼らざるを得なくなった。3月に始まった日ソ漁業交渉は、魚をどれだけ取れるかという経済問題に加え、北方領土周辺の水域にどの国が権利を持つかという領土問題に直面した。\n\n4月26日、福田赳夫首相は「両方をひとつ確保しなければならぬ」と述べ、領土に関する日本の立場と長年培った漁場・漁獲を共に守る方針を示した。5月27日に交渉は妥結したが、漁獲量や操業条件が大きく変われば、北海道などの港町では漁民だけでなく水産加工業にも影響が及ぶ。漁業交渉が外交の中心に上がった理由がそこにある。",
+      "ranked_words": [
+        {
+          "word": "漁業",
+          "rank": 2,
+          "count": 14473,
+          "lift": 4.946094,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "堂垣内尚弘",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "片岡清一",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X03119770603/73"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "亀井久興",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01719770607/4"
+            }
+          ]
+        },
+        {
+          "word": "福田",
+          "rank": 6,
+          "count": 4034,
+          "lift": 7.857525,
+          "source_candidates": [
+            {
+              "date": "1977-10-07",
+              "speaker": "吉田忠三郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108215254X00319771007/2"
+            },
+            {
+              "date": "1977-02-04",
+              "speaker": "河野洋平",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X00419770204/16"
+            },
+            {
+              "date": "1977-02-04",
+              "speaker": "阿具根登",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X00319770204/9"
+            }
+          ]
+        },
+        {
+          "word": "ソ連",
+          "rank": 7,
+          "count": 7270,
+          "lift": 3.824526,
+          "source_candidates": [
+            {
+              "date": "1977-06-03",
+              "speaker": "菊池福治郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X03219770603/30"
+            },
+            {
+              "date": "1977-06-04",
+              "speaker": "木村汎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X02319770604/6"
+            },
+            {
+              "date": "1977-06-09",
+              "speaker": "羽生三七",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X02019770609/119"
+            }
+          ]
+        },
+        {
+          "word": "日ソ",
+          "rank": 11,
+          "count": 3799,
+          "lift": 6.8572,
+          "source_candidates": [
+            {
+              "date": "1977-04-20",
+              "speaker": "角屋堅次郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01919770420/93"
+            },
+            {
+              "date": "1977-02-25",
+              "speaker": "鳩山威一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108003895X00219770225/6"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "鈴木善幸",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01919770607/5"
+            }
+          ]
+        },
+        {
+          "word": "操業",
+          "rank": 12,
+          "count": 3987,
+          "lift": 6.27136,
+          "source_candidates": [
+            {
+              "date": "1977-03-31",
+              "speaker": "佐々木輝夫",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01219770331/3"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "鈴木善幸",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01919770607/5"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "鈴木善幸",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X03119770603/2"
+            }
+          ]
+        },
+        {
+          "word": "交渉",
+          "rank": 22,
+          "count": 9968,
+          "lift": 2.128906,
+          "source_candidates": [
+            {
+              "date": "1977-04-19",
+              "speaker": "鈴木善幸",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01819770419/10"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "鈴木善幸",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01919770607/5"
+            },
+            {
+              "date": "1977-06-07",
+              "speaker": "亀井久興",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01719770607/4"
+            }
+          ]
+        },
+        {
+          "word": "領土",
+          "rank": 23,
+          "count": 3479,
+          "lift": 4.374313,
+          "source_candidates": [
+            {
+              "date": "1977-06-09",
+              "speaker": "羽生三七",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X02019770609/119"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "福田赳夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X02119770422/15"
+            },
+            {
+              "date": "1977-04-25",
+              "speaker": "渡部一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108005038X00119770425/311"
+            }
+          ]
+        },
+        {
+          "word": "日ソ漁業",
+          "rank": 30,
+          "count": 1385,
+          "lift": 12.074689,
+          "source_candidates": [
+            {
+              "date": "1977-02-26",
+              "speaker": "鈴木善幸",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X01519770226/8"
+            },
+            {
+              "date": "1977-04-20",
+              "speaker": "角屋堅次郎",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01919770420/93"
+            },
+            {
+              "date": "1977-03-17",
+              "speaker": "瀬野栄次郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X00619770317/207"
+            }
+          ]
+        },
+        {
+          "word": "漁業交渉",
+          "rank": 32,
+          "count": 1388,
+          "lift": 11.225823,
+          "source_candidates": [
+            {
+              "date": "1977-04-20",
+              "speaker": "角屋堅次郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01919770420/93"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "武田一夫",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X02119770422/19"
+            },
+            {
+              "date": "1977-05-20",
+              "speaker": "福田赳夫",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/108014103X00819770520/24"
+            }
+          ]
+        },
+        {
+          "word": "漁船",
+          "rank": 34,
+          "count": 2988,
+          "lift": 3.633168,
+          "source_candidates": [
+            {
+              "date": "1977-04-26",
+              "speaker": "堂垣内尚弘",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3"
+            },
+            {
+              "date": "1977-10-13",
+              "speaker": "瀬谷英行",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108213830X00119771013/5"
+            },
+            {
+              "date": "1977-05-19",
+              "speaker": "安武洋子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108013830X00919770519/159"
+            }
+          ]
+        },
+        {
+          "word": "領土問題",
+          "rank": 38,
+          "count": 1579,
+          "lift": 6.993402,
+          "source_candidates": [
+            {
+              "date": "1977-06-09",
+              "speaker": "羽生三七",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X02019770609/119"
+            },
+            {
+              "date": "1977-05-20",
+              "speaker": "鳩山威一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108003895X00919770520/65"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "曾禰益",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X03219770603/20"
+            }
+          ]
+        },
+        {
+          "word": "漁獲量",
+          "rank": 39,
+          "count": 1152,
+          "lift": 11.045021,
+          "source_candidates": [
+            {
+              "date": "1977-08-23",
+              "speaker": "鈴木善幸",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/108104103X00219770823/24"
+            },
+            {
+              "date": "1977-04-14",
+              "speaker": "塩飽二郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108015272X00219770414/220"
+            },
+            {
+              "date": "1977-03-16",
+              "speaker": "鈴木善幸",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X02319770316/304"
+            }
+          ]
+        },
+        {
+          "word": "日ソ漁業交渉",
+          "rank": 74,
+          "count": 664,
+          "lift": 10.800571,
+          "source_candidates": [
+            {
+              "date": "1977-04-20",
+              "speaker": "角屋堅次郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X01919770420/93"
+            },
+            {
+              "date": "1977-03-17",
+              "speaker": "瀬野栄次郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/108005007X00619770317/207"
+            },
+            {
+              "date": "1977-04-16",
+              "speaker": "小川半次",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X00919770416/6"
+            }
+          ]
+        },
+        {
+          "word": "漁場",
+          "rank": 98,
+          "count": 1274,
+          "lift": 3.540054,
+          "source_candidates": [
+            {
+              "date": "1977-04-23",
+              "speaker": "池尻文二",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/302"
+            },
+            {
+              "date": "1977-04-26",
+              "speaker": "石川勇作",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/30"
+            },
+            {
+              "date": "1977-04-30",
+              "speaker": "鈴木善幸",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/108015007X01519770430/147"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1977年版（日ソ交渉）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1977_1/s52-1-3-1.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・福田赳夫首相（4月26日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/108005007X02219770426/281",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「漁業」の代表発言候補（1977-04-26 堂垣内尚弘）",
+          "url": "https://kokkai.ndl.go.jp/txt/108015007X01319770426/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「福田」の代表発言候補（1977-10-07 吉田忠三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/108215254X00319771007/2",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "日韓大陸棚協定と海底の石油",
+      "body": "魚だけでなく、海底に眠る石油も重要な争点だった。1974年に日本と韓国が署名した大陸棚協定は、北部の境界を定め、南部では両国の権利主張が重なる区域で石油資源を共同開発するという仕組みだった。過去の国会で審議未了となっていた協定はこの年、再び審議された。\n\n3月3日の参議院外務委員会で政府は、共同開発区域で両国の開発権者が探査・採掘することを説明した。海域の境界をめぐる外交と、石油危機を経験した日本の資源開発が交差したのである。協定は翌1978年6月22日に発効する。",
+      "ranked_words": [
+        {
+          "word": "韓国",
+          "rank": 5,
+          "count": 8922,
+          "lift": 3.561341,
+          "source_candidates": [
+            {
+              "date": "1977-06-03",
+              "speaker": "北沢洋子",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/46"
+            },
+            {
+              "date": "1977-06-02",
+              "speaker": "中江要介",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01519770602/85"
+            },
+            {
+              "date": "1977-05-24",
+              "speaker": "中江要介",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01219770524/18"
+            }
+          ]
+        },
+        {
+          "word": "協定",
+          "rank": 8,
+          "count": 12814,
+          "lift": 2.475476,
+          "source_candidates": [
+            {
+              "date": "1977-06-03",
+              "speaker": "北沢洋子",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/46"
+            },
+            {
+              "date": "1977-03-03",
+              "speaker": "村田良平",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X00219770303/7"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "菊池福治郎",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X03219770603/30"
+            }
+          ]
+        },
+        {
+          "word": "大陸",
+          "rank": 10,
+          "count": 2847,
+          "lift": 11.800105,
+          "source_candidates": [
+            {
+              "date": "1977-05-24",
+              "speaker": "中江要介",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01219770524/62"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "山本草二",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/6"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "宮崎繁樹",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/2"
+            }
+          ]
+        },
+        {
+          "word": "共同開発",
+          "rank": 13,
+          "count": 2438,
+          "lift": 13.680607,
+          "source_candidates": [
+            {
+              "date": "1977-04-23",
+              "speaker": "宮崎繁樹",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/4"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "宮崎繁樹",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/2"
+            },
+            {
+              "date": "1977-04-06",
+              "speaker": "鳩山威一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X00819770406/5"
+            }
+          ]
+        },
+        {
+          "word": "開発",
+          "rank": 14,
+          "count": 17452,
+          "lift": 1.973225,
+          "source_candidates": [
+            {
+              "date": "1977-06-03",
+              "speaker": "北沢洋子",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/46"
+            },
+            {
+              "date": "1977-11-24",
+              "speaker": "伊木正二",
+              "count": 39,
+              "url": "https://kokkai.ndl.go.jp/txt/108204589X00319771124/4"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "宮崎繁樹",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/4"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 15,
+          "count": 7950,
+          "lift": 2.93689,
+          "source_candidates": [
+            {
+              "date": "1977-06-03",
+              "speaker": "北沢洋子",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/46"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "倉八正",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/306"
+            },
+            {
+              "date": "1977-05-26",
+              "speaker": "橋本利一",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/108004476X00119770526/2"
+            }
+          ]
+        },
+        {
+          "word": "大陸棚",
+          "rank": 19,
+          "count": 1770,
+          "lift": 17.227836,
+          "source_candidates": [
+            {
+              "date": "1977-11-16",
+              "speaker": "中江要介",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108204461X00919771116/123"
+            },
+            {
+              "date": "1977-04-23",
+              "speaker": "北沢洋子",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/304"
+            },
+            {
+              "date": "1977-05-25",
+              "speaker": "大森誠一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108004461X02619770525/194"
+            }
+          ]
+        },
+        {
+          "word": "海域",
+          "rank": 31,
+          "count": 2434,
+          "lift": 5.050819,
+          "source_candidates": [
+            {
+              "date": "1977-04-22",
+              "speaker": "鈴木善幸",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01019770422/67"
+            },
+            {
+              "date": "1977-03-22",
+              "speaker": "間孝",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108003830X00619770322/15"
+            },
+            {
+              "date": "1977-04-29",
+              "speaker": "金子岩三",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X02319770429/12"
+            }
+          ]
+        },
+        {
+          "word": "境界",
+          "rank": 47,
+          "count": 1173,
+          "lift": 6.620741,
+          "source_candidates": [
+            {
+              "date": "1977-04-19",
+              "speaker": "安井吉典",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/108004889X01219770419/4"
+            },
+            {
+              "date": "1977-05-24",
+              "speaker": "中江要介",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01219770524/64"
+            },
+            {
+              "date": "1977-11-16",
+              "speaker": "中江要介",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108204461X00919771116/233"
+            }
+          ]
+        },
+        {
+          "word": "資源",
+          "rank": 48,
+          "count": 5365,
+          "lift": 2.00261,
+          "source_candidates": [
+            {
+              "date": "1977-03-02",
+              "speaker": "岡田利春",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108004589X00319770302/2"
+            },
+            {
+              "date": "1977-05-27",
+              "speaker": "鯨岡明",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01419770527/40"
+            },
+            {
+              "date": "1977-01-31",
+              "speaker": "福田赳夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X00219770131/4"
+            }
+          ]
+        },
+        {
+          "word": "共同",
+          "rank": 54,
+          "count": 6710,
+          "lift": 1.763435,
+          "source_candidates": [
+            {
+              "date": "1977-04-23",
+              "speaker": "宮崎繁樹",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01419770423/4"
+            },
+            {
+              "date": "1977-06-03",
+              "speaker": "宮崎繁樹",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/2"
+            },
+            {
+              "date": "1977-05-13",
+              "speaker": "星野力",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X01219770513/24"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・日韓大陸棚協定の説明（3月3日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=108013968X00219770303",
+          "kind": "related_record"
+        },
+        {
+          "label": "外務省・日韓大陸棚南部共同開発協定",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/treaty/pdfs/A-S53-617_1.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・外交青書1979年版（日韓大陸棚協定の発効）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1979/s54-2-1-1.htm",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「韓国」の代表発言候補（1977-06-03 北沢洋子）",
+          "url": "https://kokkai.ndl.go.jp/txt/108013968X01619770603/46",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「協定」の代表発言候補（1977-03-03 村田良平）",
+          "url": "https://kokkai.ndl.go.jp/txt/108013968X00219770303/7",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "円高の始まりと原子力外交",
+      "body": "第一次石油危機後の不況から回復を図る一方、1977年秋から円高が進み、輸出企業、とりわけ外貨収入に頼る業種は競争力の低下を心配した。輸入品の値下がりで生まれる差益を暮らしにどう還元するか、金利や景気対策で企業の倒産をどう防ぐかという問題も現れた。\n\n原子力では、米国のカーター政権が核拡散防止を重視したため、完成間近だった東海再処理施設の運転をめぐる日米交渉が難航した。9月、当初2年間に99トンの使用済燃料を再処理する合意に達した。国際的な保障措置の下で核燃料を扱うという取り決めは、エネルギーの自立を目指す政策が外交と切り離せないことを示した。",
+      "ranked_words": [
+        {
+          "word": "不況",
+          "rank": 9,
+          "count": 5587,
+          "lift": 4.745135,
+          "source_candidates": [
+            {
+              "date": "1977-10-07",
+              "speaker": "園田清充",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108215254X00319771007/21"
+            },
+            {
+              "date": "1977-08-02",
+              "speaker": "福田赳夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108115254X00419770802/11"
+            },
+            {
+              "date": "1977-10-08",
+              "speaker": "和田春生",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108215254X00419771008/22"
+            }
+          ]
+        },
+        {
+          "word": "景気",
+          "rank": 25,
+          "count": 6326,
+          "lift": 2.663303,
+          "source_candidates": [
+            {
+              "date": "1977-02-22",
+              "speaker": "中山太郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/108015254X00519770222/16"
+            },
+            {
+              "date": "1977-02-22",
+              "speaker": "木下和夫",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108005262X00219770222/2"
+            },
+            {
+              "date": "1977-01-31",
+              "speaker": "坊秀男",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X00219770131/8"
+            }
+          ]
+        },
+        {
+          "word": "カーター",
+          "rank": 28,
+          "count": 1811,
+          "lift": 9.436327,
+          "source_candidates": [
+            {
+              "date": "1977-10-14",
+              "speaker": "竹本孫一",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108205261X00519771014/221"
+            },
+            {
+              "date": "1977-03-25",
+              "speaker": "鳩山威一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X00519770325/2"
+            },
+            {
+              "date": "1977-03-30",
+              "speaker": "小林進",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108005261X02619770330/13"
+            }
+          ]
+        },
+        {
+          "word": "再処理",
+          "rank": 37,
+          "count": 2085,
+          "lift": 4.952989,
+          "source_candidates": [
+            {
+              "date": "1977-04-27",
+              "speaker": "瀬川正男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108003913X01119770427/12"
+            },
+            {
+              "date": "1977-05-19",
+              "speaker": "村山喜一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108005254X02819770519/28"
+            },
+            {
+              "date": "1977-03-22",
+              "speaker": "宇野宗佑",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108004103X00919770322/162"
+            }
+          ]
+        },
+        {
+          "word": "円高",
+          "rank": 43,
+          "count": 2928,
+          "lift": 2.964901,
+          "source_candidates": [
+            {
+              "date": "1977-08-30",
+              "speaker": "藤井直樹",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108115061X00119770830/7"
+            },
+            {
+              "date": "1977-11-01",
+              "speaker": "大塚岩夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/108214461X00319771101/45"
+            },
+            {
+              "date": "1977-10-25",
+              "speaker": "堀内光雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108205063X00219771025/78"
+            }
+          ]
+        },
+        {
+          "word": "原子力",
+          "rank": 49,
+          "count": 6047,
+          "lift": 1.910347,
+          "source_candidates": [
+            {
+              "date": "1977-05-11",
+              "speaker": "宇野宗佑",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/108003913X01219770511/2"
+            },
+            {
+              "date": "1977-11-02",
+              "speaker": "宇野宗佑",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108213913X00319771102/5"
+            },
+            {
+              "date": "1977-11-02",
+              "speaker": "宇野宗佑",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/108215254X00719771102/3"
+            }
+          ]
+        },
+        {
+          "word": "倒産",
+          "rank": 50,
+          "count": 2388,
+          "lift": 3.129753,
+          "source_candidates": [
+            {
+              "date": "1977-11-11",
+              "speaker": "田中龍夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108204461X00719771111/4"
+            },
+            {
+              "date": "1977-11-24",
+              "speaker": "田中龍夫",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108214461X00519771124/4"
+            },
+            {
+              "date": "1977-02-22",
+              "speaker": "渡辺嘉藏",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108005262X00219770222/4"
+            }
+          ]
+        },
+        {
+          "word": "差益",
+          "rank": 63,
+          "count": 1315,
+          "lift": 4.408814,
+          "source_candidates": [
+            {
+              "date": "1977-11-01",
+              "speaker": "原茂",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108204103X00519771101/19"
+            },
+            {
+              "date": "1977-08-30",
+              "speaker": "石田正實",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108115061X00119770830/9"
+            },
+            {
+              "date": "1977-11-17",
+              "speaker": "対馬孝且",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108214461X00419771117/73"
+            }
+          ]
+        },
+        {
+          "word": "金利",
+          "rank": 73,
+          "count": 5236,
+          "lift": 1.830742,
+          "source_candidates": [
+            {
+              "date": "1977-05-17",
+              "speaker": "原司郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/108014629X01119770517/11"
+            },
+            {
+              "date": "1977-11-22",
+              "speaker": "渡辺喜一",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/108204410X00419771122/31"
+            },
+            {
+              "date": "1977-10-25",
+              "speaker": "小宮山重四郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/108214816X00219771025/135"
+            }
+          ]
+        },
+        {
+          "word": "輸入",
+          "rank": 78,
+          "count": 7467,
+          "lift": 1.629447,
+          "source_candidates": [
+            {
+              "date": "1977-08-30",
+              "speaker": "藤井直樹",
+              "count": 53,
+              "url": "https://kokkai.ndl.go.jp/txt/108115061X00119770830/7"
+            },
+            {
+              "date": "1977-03-15",
+              "speaker": "寺前巖",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/108005270X00419770315/424"
+            },
+            {
+              "date": "1977-10-27",
+              "speaker": "水田治雄",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108214461X00219771027/53"
+            }
+          ]
+        },
+        {
+          "word": "エネルギー",
+          "rank": 79,
+          "count": 5658,
+          "lift": 1.769321,
+          "source_candidates": [
+            {
+              "date": "1977-05-27",
+              "speaker": "生田豊朗",
+              "count": 64,
+              "url": "https://kokkai.ndl.go.jp/txt/108013968X01419770527/3"
+            },
+            {
+              "date": "1977-05-26",
+              "speaker": "橋本利一",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/108004476X00119770526/2"
+            },
+            {
+              "date": "1977-08-24",
+              "speaker": "橋本利一",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/108104476X00119770824/2"
+            }
+          ]
+        },
+        {
+          "word": "金",
+          "rank": 90,
+          "count": 1006,
+          "lift": 4.746575,
+          "source_candidates": [
+            {
+              "date": "1977-09-22",
+              "speaker": "遠藤哲也",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108113814X00119770922/81"
+            },
+            {
+              "date": "1977-07-13",
+              "speaker": "三井脩",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X02719770713/199"
+            },
+            {
+              "date": "1977-08-24",
+              "speaker": "土井たか子",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/108104103X00319770824/139"
+            }
+          ]
+        },
+        {
+          "word": "保障措置",
+          "rank": 94,
+          "count": 651,
+          "lift": 7.936823,
+          "source_candidates": [
+            {
+              "date": "1977-10-14",
+              "speaker": "栗原弘善",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/108203968X00119771014/160"
+            },
+            {
+              "date": "1977-05-20",
+              "speaker": "鳩山威一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108003968X01919770520/2"
+            },
+            {
+              "date": "1977-11-15",
+              "speaker": "鳩山威一郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/108213968X00619771115/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・昭和53年労働経済の分析",
+          "url": "https://www.mhlw.go.jp/toukei_hakusho/hakusho/roudou/1978/dl/05.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "原子力委員会・昭和52年版原子力白書（日米共同決定）",
+          "url": "https://www.aec.go.jp/kettei/hakusho/1977/sb1020202.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「不況」の代表発言候補（1977-10-07 園田清充）",
+          "url": "https://kokkai.ndl.go.jp/txt/108215254X00319771007/21",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「景気」の代表発言候補（1977-02-22 中山太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/108015254X00519770222/16",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "全国共通の入学試験へ",
+      "body": "海の用語の中に入試が27位、テストが52位、試験が77位と入る。大学ごとに実施してきた入学試験のあり方を見直そうと、1977年には大学入試センターが発足した。国公立大学の入学希望者が共通の問題に答え、各大学の個別試験と組み合わせて選抜する共通第1次学力試験の準備が進んだ。4月7日、山東昭子議員が設置の経緯を質問し、海部俊樹文相は1979年度の選抜から共通一次試験を実施するための準備が必要だと答えた。最初の試験は1979年1月に実施される。国会の語の変化には、後に共通テストへと受け継がれる制度の出発点も残されている。",
+      "ranked_words": [
+        {
+          "word": "入試",
+          "rank": 27,
+          "count": 2055,
+          "lift": 8.222451,
+          "source_candidates": [
+            {
+              "date": "1977-03-16",
+              "speaker": "岡本道雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/108005077X00619770316/2"
+            },
+            {
+              "date": "1977-04-22",
+              "speaker": "山原健二郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/108005098X00519770422/18"
+            },
+            {
+              "date": "1977-04-06",
+              "speaker": "藤波孝生",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/108005098X00419770406/1"
+            }
+          ]
+        },
+        {
+          "word": "テスト",
+          "rank": 52,
+          "count": 1487,
+          "lift": 4.373878,
+          "source_candidates": [
+            {
+              "date": "1977-11-15",
+              "speaker": "山原健二郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/108205098X00219771115/11"
+            },
+            {
+              "date": "1977-11-01",
+              "speaker": "宗内昭春",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/108205098X00119771101/4"
+            },
+            {
+              "date": "1977-03-14",
+              "speaker": "有島重武",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/108005077X00519770314/274"
+            }
+          ]
+        },
+        {
+          "word": "試験",
+          "rank": 77,
+          "count": 4755,
+          "lift": 1.882066,
+          "source_candidates": [
+            {
+              "date": "1977-05-26",
+              "speaker": "桑原敬一",
+              "count": 92,
+              "url": "https://kokkai.ndl.go.jp/txt/108014410X01219770526/124"
+            },
+            {
+              "date": "1977-04-14",
+              "speaker": "湊秀雄",
+              "count": 50,
+              "url": "https://kokkai.ndl.go.jp/txt/108015077X01019770414/2"
+            },
+            {
+              "date": "1977-04-06",
+              "speaker": "加藤陸奥雄",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/108005098X00419770406/82"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "大学入試センター・大学入試センターのあゆみ",
+          "url": "https://www.dnc.ac.jp/about/enkaku/ayumi.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・山東昭子議員と海部俊樹文相（4月7日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=108015077X00819770407",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「入試」の代表発言候補（1977-03-16 岡本道雄）",
+          "url": "https://kokkai.ndl.go.jp/txt/108005077X00619770316/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「テスト」の代表発言候補（1977-11-15 山原健二郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/108205098X00219771115/11",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "国鉄",
+      "rank": 16,
+      "count": 10706,
+      "lift": 2.441193,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ハイジャック",
+      "rank": 26,
+      "count": 1616,
+      "lift": 13.183592,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日韓",
+      "rank": 29,
+      "count": 2903,
+      "lift": 4.52893,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "業種",
+      "rank": 35,
+      "count": 3271,
+      "lift": 3.334416,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ロッキード",
+      "rank": 40,
+      "count": 2092,
+      "lift": 4.188202,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "社債",
+      "rank": 41,
+      "count": 1593,
+      "lift": 5.532666,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "経済水域",
+      "rank": 42,
+      "count": 1122,
+      "lift": 8.940488,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "散布",
+      "rank": 45,
+      "count": 1024,
+      "lift": 8.919023,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "むつ",
+      "rank": 46,
+      "count": 1761,
+      "lift": 4.177699,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "姿勢",
+      "rank": 51,
+      "count": 5891,
+      "lift": 1.918981,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "主張",
+      "rank": 53,
+      "count": 6084,
+      "lift": 1.834895,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "イシコフ",
+      "rank": 55,
+      "count": 791,
+      "lift": 9.924578,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "地籍",
+      "rank": 56,
+      "count": 901,
+      "lift": 7.837868,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "韓国側",
+      "rank": 57,
+      "count": 1204,
+      "lift": 5.102118,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "児玉",
+      "rank": 58,
+      "count": 1155,
+      "lift": 5.340016,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業専管水域",
+      "rank": 60,
+      "count": 587,
+      "lift": 16.166308,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "貯金",
+      "rank": 61,
+      "count": 2662,
+      "lift": 2.567513,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "話し合い",
+      "rank": 62,
+      "count": 5336,
+      "lift": 1.857579,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "値上げ",
+      "rank": 64,
+      "count": 4394,
+      "lift": 1.989297,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海里時代",
+      "rank": 65,
+      "count": 868,
+      "lift": 7.36805,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "専管",
+      "rank": 66,
+      "count": 845,
+      "lift": 7.443788,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "豪州",
+      "rank": 67,
+      "count": 994,
+      "lift": 5.902335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "主任",
+      "rank": 68,
+      "count": 1159,
+      "lift": 4.877799,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "福田内閣",
+      "rank": 69,
+      "count": 879,
+      "lift": 6.945712,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "在韓",
+      "rank": 70,
+      "count": 670,
+      "lift": 10.933223,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ショック",
+      "rank": 71,
+      "count": 1525,
+      "lift": 3.68296,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "沖合い",
+      "rank": 72,
+      "count": 933,
+      "lift": 6.301894,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "赤字",
+      "rank": 76,
+      "count": 6038,
+      "lift": 1.738695,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "線引き",
+      "rank": 80,
+      "count": 1204,
+      "lift": 4.456518,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "友好",
+      "rank": 82,
+      "count": 1742,
+      "lift": 3.096714,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "犯人",
+      "rank": 83,
+      "count": 1241,
+      "lift": 4.112846,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見通し",
+      "rank": 84,
+      "count": 6540,
+      "lift": 1.661891,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "対処",
+      "rank": 85,
+      "count": 5741,
+      "lift": 1.714302,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "暫定協定",
+      "rank": 86,
+      "count": 580,
+      "lift": 11.41308,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業問題",
+      "rank": 87,
+      "count": 701,
+      "lift": 8.07443,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収支",
+      "rank": 88,
+      "count": 3697,
+      "lift": 2.000025,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運賃",
+      "rank": 89,
+      "count": 3372,
+      "lift": 2.066584,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "モスクワ",
+      "rank": 91,
+      "count": 852,
+      "lift": 5.73069,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商社",
+      "rank": 92,
+      "count": 1768,
+      "lift": 2.849129,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業協定",
+      "rank": 93,
+      "count": 774,
+      "lift": 6.193872,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 95,
+      "count": 6872,
+      "lift": 1.586549,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "有限",
+      "rank": 96,
+      "count": 621,
+      "lift": 8.448397,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "国内法",
+      "rank": 97,
+      "count": 1472,
+      "lift": 3.164774,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連側",
+      "rank": 99,
+      "count": 1134,
+      "lift": 3.914758,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防除",
+      "rank": 100,
+      "count": 1224,
+      "lift": 3.61766,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 55,
+    "remaining": 45
+  }
+}

@@ -1,0 +1,1845 @@
+{
+  "year": 1967,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "公害対策基本法と、成長を支える社会の再設計",
+  "summary": "公害が特徴語1位。新潟水俣病、交通事故、石炭産業の再建、医療保険、沖縄返還交渉から、高度成長の裏側をたどる。",
+  "period": {
+    "from": "1967-01-01",
+    "until": "1967-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "公害対策基本法と被害者の救済",
+      "body": "工業生産を増やし、輸出を伸ばすことが国家の目標だった時代に、工場の周辺で暮らす人々はその代償を負っていた。1965年に新潟県の阿賀野川流域で有機水銀中毒の患者が確認され、1967年6月には被害者による損害賠償請求訴訟が起こされた。企業の生産活動による利益と、健康を損なった住民の負担が、同じ地域に存在していた。\n\nこの年の特徴語1位は公害。8月に公害対策基本法が施行され、国・自治体・事業者の責任と、水質や大気、騒音などに対する施策の基本が法に定められた。7月17日、社会党の角屋堅次郎は政府案と野党案の違いとして「経済の健全な発展との調和」という文言を指摘した。経済を成長させながら健康を守るという政府の方針は、どちらを優先するのかという論争を生んだ。3年後の公害国会でこの条項は削除される。",
+      "ranked_words": [
+        {
+          "word": "公害",
+          "rank": 1,
+          "count": 8648,
+          "lift": 3.818053,
+          "source_candidates": [
+            {
+              "date": "1967-06-16",
+              "speaker": "角屋堅次郎",
+              "count": 90,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00919670616/5"
+            },
+            {
+              "date": "1967-06-07",
+              "speaker": "角屋堅次郎",
+              "count": 89,
+              "url": "https://kokkai.ndl.go.jp/txt/105504381X00819670607/5"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "島本虎三",
+              "count": 79,
+              "url": "https://kokkai.ndl.go.jp/txt/105604381X00419671011/2"
+            }
+          ]
+        },
+        {
+          "word": "水銀",
+          "rank": 21,
+          "count": 1340,
+          "lift": 4.894793,
+          "source_candidates": [
+            {
+              "date": "1967-11-10",
+              "speaker": "小沢貞孝",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105603913X00419671110/81"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "小沢貞孝",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105603913X00319671011/43"
+            },
+            {
+              "date": "1967-04-04",
+              "speaker": "石田宥全",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105505261X01119670404/161"
+            }
+          ]
+        },
+        {
+          "word": "公害対策",
+          "rank": 53,
+          "count": 1280,
+          "lift": 3.328701,
+          "source_candidates": [
+            {
+              "date": "1967-06-07",
+              "speaker": "角屋堅次郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105504381X00819670607/5"
+            },
+            {
+              "date": "1967-06-16",
+              "speaker": "角屋堅次郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00919670616/5"
+            },
+            {
+              "date": "1967-06-02",
+              "speaker": "角屋堅次郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X02219670602/12"
+            }
+          ]
+        },
+        {
+          "word": "騒音",
+          "rank": 66,
+          "count": 1640,
+          "lift": 2.600963,
+          "source_candidates": [
+            {
+              "date": "1967-10-11",
+              "speaker": "島本虎三",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105604381X00419671011/2"
+            },
+            {
+              "date": "1967-09-11",
+              "speaker": "澤雄次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105603830X00419670911/105"
+            },
+            {
+              "date": "1967-06-16",
+              "speaker": "梶田久春",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00919670616/37"
+            }
+          ]
+        },
+        {
+          "word": "阿賀野川",
+          "rank": 76,
+          "count": 543,
+          "lift": 7.215309,
+          "source_candidates": [
+            {
+              "date": "1967-11-10",
+              "speaker": "小沢貞孝",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105603913X00419671110/115"
+            },
+            {
+              "date": "1967-09-11",
+              "speaker": "小沢貞孝",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105604381X00319670911/124"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "小沢貞孝",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105603913X00319671011/4"
+            }
+          ]
+        },
+        {
+          "word": "業者",
+          "rank": 78,
+          "count": 3535,
+          "lift": 1.791526,
+          "source_candidates": [
+            {
+              "date": "1967-06-02",
+              "speaker": "北側義一",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105504149X01319670602/76"
+            },
+            {
+              "date": "1967-12-12",
+              "speaker": "岡三郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105713830X00219671212/23"
+            },
+            {
+              "date": "1967-05-11",
+              "speaker": "細見卓",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105514629X00719670511/4"
+            }
+          ]
+        },
+        {
+          "word": "水質",
+          "rank": 87,
+          "count": 1388,
+          "lift": 2.644675,
+          "source_candidates": [
+            {
+              "date": "1967-10-11",
+              "speaker": "島本虎三",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105604381X00419671011/2"
+            },
+            {
+              "date": "1967-07-14",
+              "speaker": "池尻文二",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105504383X00119670714/8"
+            },
+            {
+              "date": "1967-06-13",
+              "speaker": "古賀雷四郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105514149X01419670613/9"
+            }
+          ]
+        },
+        {
+          "word": "基本法",
+          "rank": 91,
+          "count": 2591,
+          "lift": 1.894417,
+          "source_candidates": [
+            {
+              "date": "1967-06-02",
+              "speaker": "板川正吾",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X02219670602/14"
+            },
+            {
+              "date": "1967-05-23",
+              "speaker": "藤田藤太郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105514410X00919670523/37"
+            },
+            {
+              "date": "1967-06-16",
+              "speaker": "坊秀男",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105504381X01019670616/13"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "環境省・昭和49年環境白書（新潟水俣病）",
+          "url": "https://www.env.go.jp/policy/hakusyo/s49/1517.html",
+          "kind": "background"
+        },
+        {
+          "label": "環境省・公害対策基本法の経緯",
+          "url": "https://www.env.go.jp/policy/hakusyo/h05/9166.html",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・角屋堅次郎（7月17日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/105504381X01519670717/95",
+          "kind": "related_record"
+        },
+        {
+          "label": "国立公文書館・公害対策基本法",
+          "url": "https://www.archives.go.jp/ayumi/kobetsu/s42_1967_01.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「公害」の代表発言候補（1967-06-16 角屋堅次郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/105514380X00919670616/5",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「水銀」の代表発言候補（1967-11-10 小沢貞孝）",
+          "url": "https://kokkai.ndl.go.jp/txt/105603913X00419671110/81",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "車社会の到来と反則金制度",
+      "body": "自家用車やトラックの普及によって、人と物資を運ぶ速度が上がった。一方、道路や信号機、歩道などの安全施設の整備は、その変化に追いついていなかった。鉄道と道路が交差する踏切も事故の危険が高い場所であり、国会では踏切道の改良や立体交差化の費用負担が議論された。\n\n1967年の道路交通法改正では、軽微な違反を刑事手続だけで処理していた仕組みを見直し、一定額の反則金を納めることで刑事手続への移行を避けられる交通反則通告制度を導入することになった（翌年7月実施）。大量の違反を処理する警察・裁判所の負担と、違反者に刑事罰を科すことの均衡を図る制度だった。交通事故と交通安全がともに上位に現れる背景には、車が暮らしの一部になりつつあった社会がある。",
+      "ranked_words": [
+        {
+          "word": "交通",
+          "rank": 5,
+          "count": 6898,
+          "lift": 2.218498,
+          "source_candidates": [
+            {
+              "date": "1967-06-06",
+              "speaker": "登坂重次郎",
+              "count": 69,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X00819670606/2"
+            },
+            {
+              "date": "1967-05-12",
+              "speaker": "宮崎清文",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00219670512/50"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "太田一夫",
+              "count": 61,
+              "url": "https://kokkai.ndl.go.jp/txt/105604199X00419671011/2"
+            }
+          ]
+        },
+        {
+          "word": "踏切",
+          "rank": 13,
+          "count": 1559,
+          "lift": 5.550923,
+          "source_candidates": [
+            {
+              "date": "1967-07-06",
+              "speaker": "古川丈吉",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X01219670706/3"
+            },
+            {
+              "date": "1967-07-12",
+              "speaker": "古川丈吉",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X01519670712/2"
+            },
+            {
+              "date": "1967-04-20",
+              "speaker": "宮崎清文",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X00319670420/4"
+            }
+          ]
+        },
+        {
+          "word": "交通安全",
+          "rank": 15,
+          "count": 1895,
+          "lift": 4.111402,
+          "source_candidates": [
+            {
+              "date": "1967-05-12",
+              "speaker": "宮崎清文",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00219670512/50"
+            },
+            {
+              "date": "1967-03-29",
+              "speaker": "宮崎清文",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X00219670329/10"
+            },
+            {
+              "date": "1967-06-06",
+              "speaker": "登坂重次郎",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X00819670606/2"
+            }
+          ]
+        },
+        {
+          "word": "反則金",
+          "rank": 18,
+          "count": 815,
+          "lift": 11.425719,
+          "source_candidates": [
+            {
+              "date": "1967-06-30",
+              "speaker": "山内一夫",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/105504720X02919670630/5"
+            },
+            {
+              "date": "1967-07-18",
+              "speaker": "山内一夫",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/105514720X02419670718/10"
+            },
+            {
+              "date": "1967-07-11",
+              "speaker": "山口鶴男",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105504720X03219670711/40"
+            }
+          ]
+        },
+        {
+          "word": "交通事故",
+          "rank": 27,
+          "count": 1584,
+          "lift": 3.830578,
+          "source_candidates": [
+            {
+              "date": "1967-05-12",
+              "speaker": "宮崎清文",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00219670512/50"
+            },
+            {
+              "date": "1967-03-29",
+              "speaker": "宮崎清文",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X00219670329/10"
+            },
+            {
+              "date": "1967-06-30",
+              "speaker": "大野元美",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105504720X02919670630/7"
+            }
+          ]
+        },
+        {
+          "word": "道路",
+          "rank": 51,
+          "count": 7277,
+          "lift": 1.535925,
+          "source_candidates": [
+            {
+              "date": "1967-11-21",
+              "speaker": "大河原一次",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/105614149X00119671121/13"
+            },
+            {
+              "date": "1967-06-15",
+              "speaker": "蓑輪健二郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105514149X01519670615/3"
+            },
+            {
+              "date": "1967-04-25",
+              "speaker": "板川正吾",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105505270X00619670425/24"
+            }
+          ]
+        },
+        {
+          "word": "踏切道",
+          "rank": 72,
+          "count": 649,
+          "lift": 5.733216,
+          "source_candidates": [
+            {
+              "date": "1967-07-06",
+              "speaker": "古川丈吉",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X01219670706/3"
+            },
+            {
+              "date": "1967-07-12",
+              "speaker": "古川丈吉",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X01519670712/2"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "太田一夫",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105604199X00419671011/2"
+            }
+          ]
+        },
+        {
+          "word": "安全施設",
+          "rank": 85,
+          "count": 722,
+          "lift": 4.560139,
+          "source_candidates": [
+            {
+              "date": "1967-07-06",
+              "speaker": "古川丈吉",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105504199X01219670706/3"
+            },
+            {
+              "date": "1967-07-12",
+              "speaker": "古川丈吉",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X01519670712/2"
+            },
+            {
+              "date": "1967-05-12",
+              "speaker": "宮崎清文",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105514380X00219670512/50"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "警察庁・昭和52年警察白書（反則通告制度）",
+          "url": "https://www.npa.go.jp/hakusyo/s52/s520600.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「交通」の代表発言候補（1967-06-06 登坂重次郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/105504199X00819670606/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「踏切」の代表発言候補（1967-07-06 古川丈吉）",
+          "url": "https://kokkai.ndl.go.jp/txt/105504199X01219670706/3",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "石炭から石油へ、産業をどう支えるか",
+      "body": "燃料の中心が石炭から石油へ移ると、かつて復興を支えた炭鉱は閉山や人員整理に直面した。鉱山の町では、炭鉱の操業が商店や住宅、家族の暮らしまで支えていたため、企業の合理化は地域全体の問題になった。\n\nこの年、石炭鉱業の安定や離職者の再就職、産炭地振興、鉱害復旧を支える石炭対策特別会計が新設された。5月18日の衆議院本会議の報告では、初年度の会計規模は約522億円と説明された。原重油関税の収入を主な財源にする構造は、新しいエネルギー源への転換によって失われる仕事をどう支えるかという政策そのものだった。\n\n他方、中小企業には大企業との生産力の差を縮めるため、共同で事業を営む協業組合の制度が創設された。工場・設備・販売の協業を進め、小規模経営でも投資できるようにする産業の近代化策である。",
+      "ranked_words": [
+        {
+          "word": "近代化",
+          "rank": 7,
+          "count": 2924,
+          "lift": 3.519121,
+          "source_candidates": [
+            {
+              "date": "1967-05-31",
+              "speaker": "中澤茂一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105504339X00219670531/178"
+            },
+            {
+              "date": "1967-05-17",
+              "speaker": "加藤誠一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105515262X00219670517/34"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "草野一郎平",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105604103X00319671011/2"
+            }
+          ]
+        },
+        {
+          "word": "石炭",
+          "rank": 8,
+          "count": 5232,
+          "lift": 2.353746,
+          "source_candidates": [
+            {
+              "date": "1967-05-17",
+              "speaker": "菅野和太郎",
+              "count": 43,
+              "url": "https://kokkai.ndl.go.jp/txt/105514589X00219670517/67"
+            },
+            {
+              "date": "1967-06-09",
+              "speaker": "渡辺惣蔵",
+              "count": 40,
+              "url": "https://kokkai.ndl.go.jp/txt/105504589X01719670609/59"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "田畑金光",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/105604589X00419671011/4"
+            }
+          ]
+        },
+        {
+          "word": "炭鉱",
+          "rank": 11,
+          "count": 3100,
+          "lift": 2.991629,
+          "source_candidates": [
+            {
+              "date": "1967-06-23",
+              "speaker": "田口良明",
+              "count": 51,
+              "url": "https://kokkai.ndl.go.jp/txt/105504589X02019670623/2"
+            },
+            {
+              "date": "1967-10-11",
+              "speaker": "田畑金光",
+              "count": 49,
+              "url": "https://kokkai.ndl.go.jp/txt/105604589X00419671011/4"
+            },
+            {
+              "date": "1967-12-01",
+              "speaker": "吉武恵市",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/105614589X00219671201/7"
+            }
+          ]
+        },
+        {
+          "word": "中小企業",
+          "rank": 35,
+          "count": 8814,
+          "lift": 1.556436,
+          "source_candidates": [
+            {
+              "date": "1967-05-17",
+              "speaker": "加藤誠一",
+              "count": 65,
+              "url": "https://kokkai.ndl.go.jp/txt/105515262X00219670517/34"
+            },
+            {
+              "date": "1967-05-16",
+              "speaker": "菅野和太郎",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X01319670516/3"
+            },
+            {
+              "date": "1967-05-24",
+              "speaker": "近藤信一",
+              "count": 46,
+              "url": "https://kokkai.ndl.go.jp/txt/105515254X01119670524/5"
+            }
+          ]
+        },
+        {
+          "word": "協業組合",
+          "rank": 41,
+          "count": 455,
+          "lift": 17.918407,
+          "source_candidates": [
+            {
+              "date": "1967-07-18",
+              "speaker": "菅野和太郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105504461X03219670718/95"
+            },
+            {
+              "date": "1967-05-19",
+              "speaker": "菅野和太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105504461X00919670519/44"
+            },
+            {
+              "date": "1967-05-25",
+              "speaker": "菅野和太郎",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X00619670525/43"
+            }
+          ]
+        },
+        {
+          "word": "協業",
+          "rank": 50,
+          "count": 782,
+          "lift": 5.730154,
+          "source_candidates": [
+            {
+              "date": "1967-05-18",
+              "speaker": "森本修",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105515007X00619670518/35"
+            },
+            {
+              "date": "1967-05-19",
+              "speaker": "菅野和太郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105504461X00919670519/44"
+            },
+            {
+              "date": "1967-05-25",
+              "speaker": "菅野和太郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X00619670525/43"
+            }
+          ]
+        },
+        {
+          "word": "鉱業",
+          "rank": 84,
+          "count": 1310,
+          "lift": 2.777696,
+          "source_candidates": [
+            {
+              "date": "1967-10-11",
+              "speaker": "田畑金光",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/105604589X00419671011/4"
+            },
+            {
+              "date": "1967-05-17",
+              "speaker": "菅野和太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105514589X00219670517/67"
+            },
+            {
+              "date": "1967-05-11",
+              "speaker": "井上亮",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105504589X00719670511/19"
+            }
+          ]
+        },
+        {
+          "word": "石炭鉱業",
+          "rank": 99,
+          "count": 990,
+          "lift": 3.082801,
+          "source_candidates": [
+            {
+              "date": "1967-05-17",
+              "speaker": "菅野和太郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105514589X00219670517/67"
+            },
+            {
+              "date": "1967-05-11",
+              "speaker": "井上亮",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105504589X00719670511/19"
+            },
+            {
+              "date": "1967-06-28",
+              "speaker": "坊秀男",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105504589X02119670628/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・石炭対策特別会計法案（5月18日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105505254X01419670518&spkNum=3",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・協業組合制度の創設（5月25日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105514461X00619670525",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「近代化」の代表発言候補（1967-05-31 中澤茂一）",
+          "url": "https://kokkai.ndl.go.jp/txt/105504339X00219670531/178",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「石炭」の代表発言候補（1967-05-17 菅野和太郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/105514589X00219670517/67",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "農家の収入と都市の食卓",
+      "body": "人口が都市へ移り、働き手の不足が農村の経営に影響する一方、食卓では米以外の食品の需要が高まっていた。牛乳や果樹も特徴語の上位に入り、農業政策が主食の確保から、多様化する食生活に対応する方向へ広がっていたことがうかがえる。\n\n農家の収入を支える米価は、消費者の生活費にも影響を与えた。米の生産性が高まり、豊作が続くようになると、政府が買い上げる米の量と食糧管理に伴う財政負担も次第に増える。さらにこの年は地域によって干魃（干ばつ）や干害が生じ、農林省の支援や被害への対応も取り上げられた。全国で生産が拡大しても、一つの農村では天候が収入を左右する。農政には、生産力と地域の生活を同時に守る役割が求められた。",
+      "ranked_words": [
+        {
+          "word": "牛乳",
+          "rank": 14,
+          "count": 1597,
+          "lift": 5.183006,
+          "source_candidates": [
+            {
+              "date": "1967-04-05",
+              "speaker": "三巻秋子",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/105505063X00419670405/10"
+            },
+            {
+              "date": "1967-05-26",
+              "speaker": "恩田博",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/105504461X01219670526/197"
+            },
+            {
+              "date": "1967-06-02",
+              "speaker": "恩田博",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105515061X00319670602/62"
+            }
+          ]
+        },
+        {
+          "word": "米価",
+          "rank": 24,
+          "count": 2591,
+          "lift": 2.738817,
+          "source_candidates": [
+            {
+              "date": "1967-07-13",
+              "speaker": "赤羽重太",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/105505007X03419670713/11"
+            },
+            {
+              "date": "1967-11-10",
+              "speaker": "大口駿一",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105604103X00519671110/9"
+            },
+            {
+              "date": "1967-07-18",
+              "speaker": "中村時雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105505007X03519670718/66"
+            }
+          ]
+        },
+        {
+          "word": "干魃",
+          "rank": 25,
+          "count": 729,
+          "lift": 11.415084,
+          "source_candidates": [
+            {
+              "date": "1967-10-06",
+              "speaker": "柴田淑次",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105604339X00419671006/12"
+            },
+            {
+              "date": "1967-11-17",
+              "speaker": "太田康二",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105614339X00219671117/6"
+            },
+            {
+              "date": "1967-06-21",
+              "speaker": "中村喜四郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105514339X00419670621/5"
+            }
+          ]
+        },
+        {
+          "word": "果樹",
+          "rank": 26,
+          "count": 1318,
+          "lift": 4.737628,
+          "source_candidates": [
+            {
+              "date": "1967-06-27",
+              "speaker": "大和田啓気",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105505007X02619670627/6"
+            },
+            {
+              "date": "1967-07-20",
+              "speaker": "倉石忠雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105515007X02719670720/348"
+            },
+            {
+              "date": "1967-05-17",
+              "speaker": "平林剛",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105504629X01319670517/108"
+            }
+          ]
+        },
+        {
+          "word": "農林省",
+          "rank": 32,
+          "count": 4088,
+          "lift": 2.03785,
+          "source_candidates": [
+            {
+              "date": "1967-06-22",
+              "speaker": "加瀬完",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105514024X02119670622/59"
+            },
+            {
+              "date": "1967-10-24",
+              "speaker": "八木一郎",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105615007X00219671024/207"
+            },
+            {
+              "date": "1967-05-16",
+              "speaker": "大島清",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/105515262X00119670516/37"
+            }
+          ]
+        },
+        {
+          "word": "干害",
+          "rank": 60,
+          "count": 585,
+          "lift": 7.25377,
+          "source_candidates": [
+            {
+              "date": "1967-10-06",
+              "speaker": "稲富稜人",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105604339X00419671006/111"
+            },
+            {
+              "date": "1967-06-15",
+              "speaker": "池田清志",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105504339X00419670615/2"
+            },
+            {
+              "date": "1967-06-21",
+              "speaker": "武内五郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105514339X00419670621/18"
+            }
+          ]
+        },
+        {
+          "word": "農林",
+          "rank": 65,
+          "count": 6888,
+          "lift": 1.514607,
+          "source_candidates": [
+            {
+              "date": "1967-10-09",
+              "speaker": "芳賀貢",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105605007X00519671009/9"
+            },
+            {
+              "date": "1967-04-19",
+              "speaker": "倉石忠雄",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105505268X00119670419/6"
+            },
+            {
+              "date": "1967-06-22",
+              "speaker": "加瀬完",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105514024X02119670622/59"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "農林水産省・米の需給と食管制度の変遷",
+          "url": "https://www.maff.go.jp/j/council/seisaku/kikaku/bukai/03/pdf/ref_data2.pdf#page=30",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「牛乳」の代表発言候補（1967-04-05 三巻秋子）",
+          "url": "https://kokkai.ndl.go.jp/txt/105505063X00419670405/10",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「米価」の代表発言候補（1967-07-13 赤羽重太）",
+          "url": "https://kokkai.ndl.go.jp/txt/105505007X03419670713/11",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "港湾・原子力を担う公団と事業団",
+      "body": "特徴語2位の事業団、4位の公団は、高度成長期に政府が特定の政策を実施する組織をつくったことと関係している。10月、京浜・阪神の外貿埠頭公団が発足した。貿易量の拡大と貨物輸送のコンテナ化に対応するため、大型船が利用できる埠頭の整備を計画的に進める組織であった。\n\n同じ10月には動力炉・核燃料開発事業団も発足した。石油への依存が増す中で、将来のエネルギー源を確保する観点から原子炉や核燃料の研究開発を担った。港湾のインフラと新技術という異なる事業に専用の法人を設ける手法が、当時の国の産業政策を特徴づけている。",
+      "ranked_words": [
+        {
+          "word": "事業団",
+          "rank": 2,
+          "count": 5554,
+          "lift": 3.511117,
+          "source_candidates": [
+            {
+              "date": "1967-05-18",
+              "speaker": "石野久男",
+              "count": 44,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X01419670518/14"
+            },
+            {
+              "date": "1967-07-04",
+              "speaker": "村田浩",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X01419670704/3"
+            },
+            {
+              "date": "1967-07-05",
+              "speaker": "一本松たまき",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105503913X02019670705/78"
+            }
+          ]
+        },
+        {
+          "word": "公団",
+          "rank": 4,
+          "count": 6645,
+          "lift": 2.596577,
+          "source_candidates": [
+            {
+              "date": "1967-12-15",
+              "speaker": "大森創造",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/105714103X00219671215/20"
+            },
+            {
+              "date": "1967-07-05",
+              "speaker": "原口忠次郎",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/105503830X02219670705/6"
+            },
+            {
+              "date": "1967-07-20",
+              "speaker": "米田冨士雄",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105513830X02119670720/16"
+            }
+          ]
+        },
+        {
+          "word": "埠頭",
+          "rank": 23,
+          "count": 839,
+          "lift": 9.275173,
+          "source_candidates": [
+            {
+              "date": "1967-06-30",
+              "speaker": "大橋武夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105503830X02019670630/2"
+            },
+            {
+              "date": "1967-07-13",
+              "speaker": "金丸信",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105513830X01919670713/167"
+            },
+            {
+              "date": "1967-07-20",
+              "speaker": "玉井正元",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105513830X02119670720/10"
+            }
+          ]
+        },
+        {
+          "word": "動力炉",
+          "rank": 47,
+          "count": 663,
+          "lift": 7.601972,
+          "source_candidates": [
+            {
+              "date": "1967-07-04",
+              "speaker": "村田浩",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X01419670704/3"
+            },
+            {
+              "date": "1967-05-24",
+              "speaker": "二階堂進",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105503913X00819670524/3"
+            },
+            {
+              "date": "1967-06-15",
+              "speaker": "二階堂進",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X01119670615/5"
+            }
+          ]
+        },
+        {
+          "word": "コンテナ",
+          "rank": 49,
+          "count": 960,
+          "lift": 4.594437,
+          "source_candidates": [
+            {
+              "date": "1967-07-04",
+              "speaker": "堀武夫",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/105503830X02119670704/3"
+            },
+            {
+              "date": "1967-07-20",
+              "speaker": "米田冨士雄",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/105513830X02119670720/16"
+            },
+            {
+              "date": "1967-07-05",
+              "speaker": "米田富士雄",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105503830X02219670705/8"
+            }
+          ]
+        },
+        {
+          "word": "長期",
+          "rank": 90,
+          "count": 4047,
+          "lift": 1.646431,
+          "source_candidates": [
+            {
+              "date": "1967-07-24",
+              "speaker": "中山素平",
+              "count": 56,
+              "url": "https://kokkai.ndl.go.jp/txt/105504640X00319670724/51"
+            },
+            {
+              "date": "1967-08-23",
+              "speaker": "千頭暎臣",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/105604640X00219670823/4"
+            },
+            {
+              "date": "1967-11-21",
+              "speaker": "矢田恒久",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105604640X00319671121/2"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "運輸省・外貿コンテナ船のための埠頭整備",
+          "url": "https://www.mlit.go.jp/hakusyo/transport/shouwa45/ind070403/002.html",
+          "kind": "background"
+        },
+        {
+          "label": "原子力委員会・動力炉・核燃料開発事業団の発足",
+          "url": "https://www.aec.go.jp/kettei/ugoki/geppou/V12/N10/196701V12N10.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「事業団」の代表発言候補（1967-05-18 石野久男）",
+          "url": "https://kokkai.ndl.go.jp/txt/105505254X01419670518/14",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「公団」の代表発言候補（1967-12-15 大森創造）",
+          "url": "https://kokkai.ndl.go.jp/txt/105714103X00219671215/20",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "皆保険の財政と患者負担",
+      "body": "国民皆保険が実現して6年が過ぎたが、医療を受ける人が増えるにつれて保険財政をどう維持するかという問題が生じた。厚生省は健康保険と船員保険に関する臨時特例法を提案した。政府管掌健保の財政対策として保険料や患者の一部負担が争点になった。\n\n病気になった人の負担を小さくする制度を維持するには、事業主・加入者・国がそれぞれ費用を負担する必要がある。医療費をどのように分け合うべきかという今日まで続く問題が、皆保険制度の成立から間もない国会ですでに取り上げられていた。",
+      "ranked_words": [
+        {
+          "word": "厚生",
+          "rank": 6,
+          "count": 9023,
+          "lift": 1.941522,
+          "source_candidates": [
+            {
+              "date": "1967-08-04",
+              "speaker": "枝村要作",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/105605254X00619670804/148"
+            },
+            {
+              "date": "1967-08-08",
+              "speaker": "藤田藤太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/105614410X00219670808/71"
+            },
+            {
+              "date": "1967-08-18",
+              "speaker": "藤田藤太郎",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/105615254X00819670818/59"
+            }
+          ]
+        },
+        {
+          "word": "厚生省",
+          "rank": 9,
+          "count": 6111,
+          "lift": 2.129443,
+          "source_candidates": [
+            {
+              "date": "1967-11-10",
+              "speaker": "小沢貞孝",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105603913X00419671110/81"
+            },
+            {
+              "date": "1967-05-23",
+              "speaker": "高橋正春",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105514410X00919670523/39"
+            },
+            {
+              "date": "1967-06-16",
+              "speaker": "坊秀男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105504381X01019670616/3"
+            }
+          ]
+        },
+        {
+          "word": "保険",
+          "rank": 22,
+          "count": 5486,
+          "lift": 1.902469,
+          "source_candidates": [
+            {
+              "date": "1967-03-29",
+              "speaker": "影山衛司",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/105514461X00319670329/6"
+            },
+            {
+              "date": "1967-06-27",
+              "speaker": "金丸冨夫",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/105513830X01419670627/162"
+            },
+            {
+              "date": "1967-07-06",
+              "speaker": "横川正市",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105514816X01619670706/9"
+            }
+          ]
+        },
+        {
+          "word": "健保",
+          "rank": 62,
+          "count": 954,
+          "lift": 4.017594,
+          "source_candidates": [
+            {
+              "date": "1967-08-18",
+              "speaker": "佐野芳雄",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105615254X00819670818/55"
+            },
+            {
+              "date": "1967-08-14",
+              "speaker": "森勝治",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/105614410X00519670814/47"
+            },
+            {
+              "date": "1967-08-16",
+              "speaker": "片山武夫",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105614410X00719670816/109"
+            }
+          ]
+        },
+        {
+          "word": "一部負担",
+          "rank": 86,
+          "count": 775,
+          "lift": 4.211481,
+          "source_candidates": [
+            {
+              "date": "1967-08-17",
+              "speaker": "山本伊三郎",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/105615254X00719670817/20"
+            },
+            {
+              "date": "1967-08-18",
+              "speaker": "藤田藤太郎",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/105615254X00819670818/59"
+            },
+            {
+              "date": "1967-08-08",
+              "speaker": "熊崎正夫",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/105614410X00219670808/78"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・健康保険法及び船員保険法の臨時特例に関する法案（5月30日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=105505254X01919670530",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・昭和42年健保特例法当時の患者負担（1997年5月27日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=114014237X01319970527",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「厚生」の代表発言候補（1967-08-04 枝村要作）",
+          "url": "https://kokkai.ndl.go.jp/txt/105605254X00619670804/148",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「厚生省」の代表発言候補（1967-11-10 小沢貞孝）",
+          "url": "https://kokkai.ndl.go.jp/txt/105603913X00419671110/81",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "沖縄・小笠原返還とベトナム戦争",
+      "body": "1952年の独立回復後も、琉球や小笠原には米国の施政権が残されていた。住民が日本への復帰を求める中で、佐藤栄作首相は11月にジョンソン米大統領と会談した。小笠原の早期返還に道筋がつき、沖縄についても日本への返還を目指して両国が協議を続ける方針が示された。\n\n交渉を難しくした背景の一つが、アメリカの関与が拡大していたベトナム戦争である。沖縄は米軍にとって重要な拠点であり、日本側には領土の復帰を求めながら日米関係を維持するという難題があった。ベトナムが3位、施政権が12位という組合せから、遠い戦争と日本の戦後処理が同時進行していたことが読み取れる。",
+      "ranked_words": [
+        {
+          "word": "ベトナム",
+          "rank": 3,
+          "count": 3411,
+          "lift": 4.620173,
+          "source_candidates": [
+            {
+              "date": "1967-06-28",
+              "speaker": "岡田宗司",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/105515254X02019670628/8"
+            },
+            {
+              "date": "1967-06-23",
+              "speaker": "勝間田清一",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X02919670623/9"
+            },
+            {
+              "date": "1967-12-11",
+              "speaker": "成田知巳",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/105705261X00219671211/186"
+            }
+          ]
+        },
+        {
+          "word": "佐藤",
+          "rank": 10,
+          "count": 3039,
+          "lift": 3.058912,
+          "source_candidates": [
+            {
+              "date": "1967-08-07",
+              "speaker": "矢尾喜三郎",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/105605254X00919670807/108"
+            },
+            {
+              "date": "1967-07-29",
+              "speaker": "山花秀雄",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/105605254X00319670729/3"
+            },
+            {
+              "date": "1967-12-08",
+              "speaker": "平林剛",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/105705254X00419671208/3"
+            }
+          ]
+        },
+        {
+          "word": "施政権",
+          "rank": 12,
+          "count": 1543,
+          "lift": 5.743218,
+          "source_candidates": [
+            {
+              "date": "1967-06-09",
+              "speaker": "大浜信泉",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105513909X00819670609/7"
+            },
+            {
+              "date": "1967-06-06",
+              "speaker": "大濱信泉",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/105503909X01019670606/2"
+            },
+            {
+              "date": "1967-04-21",
+              "speaker": "東郷文彦",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/105513909X00319670421/18"
+            }
+          ]
+        },
+        {
+          "word": "返還",
+          "rank": 29,
+          "count": 3280,
+          "lift": 2.282278,
+          "source_candidates": [
+            {
+              "date": "1967-12-08",
+              "speaker": "岡田宗司",
+              "count": 45,
+              "url": "https://kokkai.ndl.go.jp/txt/105715254X00319671208/3"
+            },
+            {
+              "date": "1967-12-08",
+              "speaker": "竹入義勝",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/105705254X00419671208/22"
+            },
+            {
+              "date": "1967-12-07",
+              "speaker": "愛知揆一",
+              "count": 26,
+              "url": "https://kokkai.ndl.go.jp/txt/105705254X00319671207/14"
+            }
+          ]
+        },
+        {
+          "word": "琉球",
+          "rank": 54,
+          "count": 974,
+          "lift": 4.240038,
+          "source_candidates": [
+            {
+              "date": "1967-06-05",
+              "speaker": "山川泰邦",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105503909X00919670605/6"
+            },
+            {
+              "date": "1967-07-04",
+              "speaker": "寺嶋芳一郎",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/105503909X01619670704/4"
+            },
+            {
+              "date": "1967-06-05",
+              "speaker": "山川泰邦",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105513909X00719670605/4"
+            }
+          ]
+        },
+        {
+          "word": "ベトナム戦争",
+          "rank": 73,
+          "count": 698,
+          "lift": 5.219962,
+          "source_candidates": [
+            {
+              "date": "1967-12-11",
+              "speaker": "成田知巳",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/105705261X00219671211/186"
+            },
+            {
+              "date": "1967-06-28",
+              "speaker": "岡田宗司",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/105515254X02019670628/8"
+            },
+            {
+              "date": "1967-05-23",
+              "speaker": "松本七郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/105505254X01519670523/15"
+            }
+          ]
+        },
+        {
+          "word": "小笠原",
+          "rank": 75,
+          "count": 944,
+          "lift": 3.796088,
+          "source_candidates": [
+            {
+              "date": "1967-12-08",
+              "speaker": "岡田宗司",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/105715254X00319671208/3"
+            },
+            {
+              "date": "1967-06-07",
+              "speaker": "渡部一郎",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/105503968X01019670607/73"
+            },
+            {
+              "date": "1967-06-23",
+              "speaker": "岡田宗司",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/105513909X00919670623/7"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省外交史料館・沖縄返還協定への経緯",
+          "url": "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/page24_001761.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「ベトナム」の代表発言候補（1967-06-28 岡田宗司）",
+          "url": "https://kokkai.ndl.go.jp/txt/105515254X02019670628/8",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「佐藤」の代表発言候補（1967-08-07 矢尾喜三郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/105605254X00919670807/108",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "収用",
+      "rank": 16,
+      "count": 1706,
+      "lift": 4.199611,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "抜本対策",
+      "rank": 17,
+      "count": 765,
+      "lift": 13.582837,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公債",
+      "rank": 19,
+      "count": 2873,
+      "lift": 2.690919,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "態度",
+      "rank": 20,
+      "count": 5686,
+      "lift": 1.905932,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学術",
+      "rank": 28,
+      "count": 1856,
+      "lift": 3.268106,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "保安",
+      "rank": 30,
+      "count": 2902,
+      "lift": 2.43012,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政治資金規正",
+      "rank": 31,
+      "count": 893,
+      "lift": 7.007104,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "漁業",
+      "rank": 33,
+      "count": 4867,
+      "lift": 1.88335,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "赤字",
+      "rank": 34,
+      "count": 5283,
+      "lift": 1.806349,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "抜本",
+      "rank": 36,
+      "count": 1365,
+      "lift": 3.875506,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "建て前",
+      "rank": 37,
+      "count": 3851,
+      "lift": 1.989698,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "砂利",
+      "rank": 38,
+      "count": 945,
+      "lift": 5.465788,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "勧告",
+      "rank": 39,
+      "count": 4487,
+      "lift": 1.869356,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "給与",
+      "rank": 40,
+      "count": 4998,
+      "lift": 1.786279,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公害基本法",
+      "rank": 42,
+      "count": 678,
+      "lift": 7.943243,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "政治資金",
+      "rank": 43,
+      "count": 1766,
+      "lift": 2.883638,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "規正",
+      "rank": 44,
+      "count": 1187,
+      "lift": 3.910229,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "労働力",
+      "rank": 45,
+      "count": 1749,
+      "lift": 2.86299,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "小売り",
+      "rank": 46,
+      "count": 1725,
+      "lift": 2.862615,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "箇年計画",
+      "rank": 48,
+      "count": 2923,
+      "lift": 2.119024,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "物価",
+      "rank": 52,
+      "count": 5648,
+      "lift": 1.63519,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産",
+      "rank": 55,
+      "count": 5885,
+      "lift": 1.612954,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "資本",
+      "rank": 56,
+      "count": 3679,
+      "lift": 1.868263,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "取引所",
+      "rank": 57,
+      "count": 1021,
+      "lift": 3.854534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共済",
+      "rank": 58,
+      "count": 2130,
+      "lift": 2.312402,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "過熱",
+      "rank": 59,
+      "count": 567,
+      "lift": 7.745881,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "硬直化",
+      "rank": 61,
+      "count": 686,
+      "lift": 5.793925,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "衛生",
+      "rank": 63,
+      "count": 2088,
+      "lift": 2.304855,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "交際費",
+      "rank": 64,
+      "count": 799,
+      "lift": 4.749127,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "各省",
+      "rank": 67,
+      "count": 3053,
+      "lift": 1.917903,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "運輸",
+      "rank": 68,
+      "count": 5670,
+      "lift": 1.579431,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "制度審議会",
+      "rank": 69,
+      "count": 1071,
+      "lift": 3.469594,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "寄付",
+      "rank": 70,
+      "count": 1801,
+      "lift": 2.428937,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公社",
+      "rank": 71,
+      "count": 3216,
+      "lift": 1.870347,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "公債発行",
+      "rank": 74,
+      "count": 633,
+      "lift": 5.889995,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防止",
+      "rank": 77,
+      "count": 5396,
+      "lift": 1.587154,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "石油ガス",
+      "rank": 79,
+      "count": 493,
+      "lift": 8.076808,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "補償",
+      "rank": 80,
+      "count": 4238,
+      "lift": 1.685962,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "振興事業団",
+      "rank": 81,
+      "count": 779,
+      "lift": 4.341407,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "特別措置",
+      "rank": 82,
+      "count": 1433,
+      "lift": 2.656008,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "仲買",
+      "rank": 83,
+      "count": 674,
+      "lift": 5.000131,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "通産省",
+      "rank": 88,
+      "count": 3910,
+      "lift": 1.677175,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ガス",
+      "rank": 89,
+      "count": 2709,
+      "lift": 1.891139,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "藤枝",
+      "rank": 92,
+      "count": 446,
+      "lift": 7.310868,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防除",
+      "rank": 93,
+      "count": 935,
+      "lift": 3.248502,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "冷房",
+      "rank": 94,
+      "count": 411,
+      "lift": 8.238481,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "大阪",
+      "rank": 95,
+      "count": 2895,
+      "lift": 1.803297,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "処置",
+      "rank": 96,
+      "count": 3195,
+      "lift": 1.74543,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "収用法",
+      "rank": 97,
+      "count": 855,
+      "lift": 3.47823,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "日本学術会議",
+      "rank": 98,
+      "count": 910,
+      "lift": 3.293022,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "人事院勧告",
+      "rank": 100,
+      "count": 980,
+      "lift": 3.10084,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 49,
+    "remaining": 51
+  }
+}

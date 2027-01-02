@@ -1,0 +1,1766 @@
+{
+  "year": 1982,
+  "analysis_revision": 6,
+  "source_run": 52944594964,
+  "status": "editorial_draft",
+  "title": "参議院比例代表制と老人保健、財政再建の壁",
+  "summary": "臨調・政党・全国区・軍縮・摩擦が上位。選挙制度、高齢者医療、税収不足、車検、貿易・教科書問題が国会を動かした。",
+  "period": {
+    "from": "1982-01-01",
+    "until": "1982-12-31"
+  },
+  "source_rank_count": 100,
+  "themes": [
+    {
+      "title": "全国区から政党の名簿へ",
+      "body": "参議院には全国を一つの選挙区とする全国区があった。候補者は全国に活動範囲を広げる必要があり、選挙運動の費用の大きさや、知名度・組織力に左右されるという問題が指摘された。政党が2位、全国区が3位、選挙が11位、名簿が15位となった1982年は、参議院の選挙方法が大きく変わった年である。\n\n8月6日、金丸三郎参議院議員は全国区の弊害を是正し、国民の政治的な意思を反映するため「政党本位の比例代表制」を採用すると説明した。一方、7月の公聴会では日本婦人有権者同盟の紀平悌子が拘束名簿式に反対する意見を述べている。新しい比例代表制では、有権者は政党に投票し、その得票数に応じて配分された議席に名簿順位の高い候補者が当選する。翌1983年の参議院選挙から導入され、地方区と全国の比例代表を組み合わせる制度へ移行した。",
+      "ranked_words": [
+        {
+          "word": "政党",
+          "rank": 2,
+          "count": 6077,
+          "lift": 4.439348,
+          "source_candidates": [
+            {
+              "date": "1982-06-24",
+              "speaker": "長谷川正安",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X01219820624/3"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "栗林卓司",
+              "count": 36,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01819820514/11"
+            },
+            {
+              "date": "1982-07-27",
+              "speaker": "中井洽",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X02919820727/17"
+            }
+          ]
+        },
+        {
+          "word": "全国区",
+          "rank": 3,
+          "count": 1733,
+          "lift": 19.809728,
+          "source_candidates": [
+            {
+              "date": "1982-07-30",
+              "speaker": "佐藤観樹",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00419820730/26"
+            },
+            {
+              "date": "1982-08-12",
+              "speaker": "栗林卓司",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/16"
+            },
+            {
+              "date": "1982-07-06",
+              "speaker": "佐治敬三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109614227X00119820706/3"
+            }
+          ]
+        },
+        {
+          "word": "選挙",
+          "rank": 11,
+          "count": 7706,
+          "lift": 2.416916,
+          "source_candidates": [
+            {
+              "date": "1982-07-06",
+              "speaker": "原龍之助",
+              "count": 48,
+              "url": "https://kokkai.ndl.go.jp/txt/109614227X00119820706/11"
+            },
+            {
+              "date": "1982-08-12",
+              "speaker": "杣正夫",
+              "count": 41,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/136"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "栗林卓司",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01819820514/11"
+            }
+          ]
+        },
+        {
+          "word": "名簿",
+          "rank": 15,
+          "count": 1989,
+          "lift": 6.584301,
+          "source_candidates": [
+            {
+              "date": "1982-08-12",
+              "speaker": "野末陳平",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/20"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "宮之原貞光",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X00819820514/3"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "宮之原貞光",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01819820514/3"
+            }
+          ]
+        },
+        {
+          "word": "比例代表制",
+          "rank": 26,
+          "count": 992,
+          "lift": 11.578435,
+          "source_candidates": [
+            {
+              "date": "1982-04-16",
+              "speaker": "多田省吾",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X00319820416/79"
+            },
+            {
+              "date": "1982-06-18",
+              "speaker": "富田信男",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X01019820618/7"
+            },
+            {
+              "date": "1982-08-12",
+              "speaker": "杣正夫",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/136"
+            }
+          ]
+        },
+        {
+          "word": "地方区",
+          "rank": 35,
+          "count": 795,
+          "lift": 10.903975,
+          "source_candidates": [
+            {
+              "date": "1982-07-30",
+              "speaker": "佐藤観樹",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00419820730/26"
+            },
+            {
+              "date": "1982-08-04",
+              "speaker": "安藤巖",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00619820804/300"
+            },
+            {
+              "date": "1982-08-12",
+              "speaker": "栗林卓司",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/16"
+            }
+          ]
+        },
+        {
+          "word": "本位",
+          "rank": 38,
+          "count": 1033,
+          "lift": 6.909839,
+          "source_candidates": [
+            {
+              "date": "1982-07-27",
+              "speaker": "堀昌雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X02919820727/13"
+            },
+            {
+              "date": "1982-08-17",
+              "speaker": "堀昌雄",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X01219820817/43"
+            },
+            {
+              "date": "1982-08-12",
+              "speaker": "堀昌雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/35"
+            }
+          ]
+        },
+        {
+          "word": "政党本位",
+          "rank": 70,
+          "count": 605,
+          "lift": 9.447389,
+          "source_candidates": [
+            {
+              "date": "1982-07-27",
+              "speaker": "堀昌雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X02919820727/13"
+            },
+            {
+              "date": "1982-08-17",
+              "speaker": "堀昌雄",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X01219820817/43"
+            },
+            {
+              "date": "1982-06-24",
+              "speaker": "長谷川正安",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X01219820624/3"
+            }
+          ]
+        },
+        {
+          "word": "候補者",
+          "rank": 75,
+          "count": 1345,
+          "lift": 3.362889,
+          "source_candidates": [
+            {
+              "date": "1982-08-12",
+              "speaker": "近藤忠孝",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/18"
+            },
+            {
+              "date": "1982-08-07",
+              "speaker": "高橋正男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109604222X00119820807/8"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "宮之原貞光",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X00819820514/3"
+            }
+          ]
+        },
+        {
+          "word": "有権者",
+          "rank": 89,
+          "count": 819,
+          "lift": 4.678822,
+          "source_candidates": [
+            {
+              "date": "1982-08-12",
+              "speaker": "野末陳平",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/20"
+            },
+            {
+              "date": "1982-07-06",
+              "speaker": "紀平悌子",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109614227X00119820706/9"
+            },
+            {
+              "date": "1982-07-27",
+              "speaker": "堀昌雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X02919820727/13"
+            }
+          ]
+        },
+        {
+          "word": "選挙運動",
+          "rank": 91,
+          "count": 945,
+          "lift": 4.008255,
+          "source_candidates": [
+            {
+              "date": "1982-08-12",
+              "speaker": "杣正夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109604219X00919820812/162"
+            },
+            {
+              "date": "1982-07-06",
+              "speaker": "川村俊夫",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109614227X00119820706/5"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "宮之原貞光",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109614226X00819820514/3"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "参議院・参議院議員選挙制度の変遷",
+          "url": "https://www.sangiin.go.jp/japanese/san60/s60_shiryou/senkyo.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・金丸三郎議員（8月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/109604219X00719820806/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "会議録・紀平悌子公述人（7月6日）",
+          "url": "https://kokkai.ndl.go.jp/simple/txt/109614227X00119820706/9",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「政党」の代表発言候補（1982-06-24 長谷川正安）",
+          "url": "https://kokkai.ndl.go.jp/txt/109614226X01219820624/3",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「全国区」の代表発言候補（1982-07-30 佐藤観樹）",
+          "url": "https://kokkai.ndl.go.jp/txt/109604219X00419820730/26",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "高齢者の医療費を誰が支払うのか",
+      "body": "1973年に全国で老人医療費の無料化が始まったが、高齢者の増加などによって老人の医療費が急増した。退職者が国民健康保険へ移るため、国保の財政は特に厳しくなった。国民全体で費用を分担する仕組みと、患者自身の負担をどう設定するかが議論された。\n\n8月に老人保健法が成立し、翌1983年2月から施行された。外来は月400円、入院は当初2か月を限度に1日300円の自己負担を求め、患者負担を除く医療費の3割を公費、7割を各保険者が負担する制度とした。健康診査や疾病予防などの保健事業も盛り込まれた。高齢者医療を支えることと、社会の負担を持続可能にすることの両立が問われていた。",
+      "ranked_words": [
+        {
+          "word": "老人",
+          "rank": 8,
+          "count": 3298,
+          "lift": 5.078687,
+          "source_candidates": [
+            {
+              "date": "1982-03-23",
+              "speaker": "長谷川保",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/2"
+            },
+            {
+              "date": "1982-04-26",
+              "speaker": "小池昇",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01119820426/7"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "増子忠道",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109604424X00419820514/6"
+            }
+          ]
+        },
+        {
+          "word": "保健",
+          "rank": 29,
+          "count": 2287,
+          "lift": 3.577738,
+          "source_candidates": [
+            {
+              "date": "1982-03-23",
+              "speaker": "渡部通子",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X00219820323/10"
+            },
+            {
+              "date": "1982-04-26",
+              "speaker": "川村政一",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01119820426/3"
+            },
+            {
+              "date": "1982-04-21",
+              "speaker": "古川貞二郎",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109604424X00319820421/2"
+            }
+          ]
+        },
+        {
+          "word": "老人保健",
+          "rank": 60,
+          "count": 1215,
+          "lift": 4.358726,
+          "source_candidates": [
+            {
+              "date": "1982-04-26",
+              "speaker": "西野嘉一郎",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01119820426/11"
+            },
+            {
+              "date": "1982-08-10",
+              "speaker": "森下元晴",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109604889X02019820810/2"
+            },
+            {
+              "date": "1982-08-19",
+              "speaker": "森下元晴",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109614889X01319820819/4"
+            }
+          ]
+        },
+        {
+          "word": "老人保健法",
+          "rank": 87,
+          "count": 770,
+          "lift": 5.189269,
+          "source_candidates": [
+            {
+              "date": "1982-04-26",
+              "speaker": "西野嘉一郎",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01119820426/11"
+            },
+            {
+              "date": "1982-03-01",
+              "speaker": "大原亨",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109605268X00319820301/26"
+            },
+            {
+              "date": "1982-08-09",
+              "speaker": "田口一男",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/109604410X01219820809/8"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "厚生労働省・厚生労働白書（老人医療費と老人保健法）",
+          "url": "https://www.mhlw.go.jp/wp/hakusyo/kousei/11/dl/01-02.pdf#page=26",
+          "kind": "background"
+        },
+        {
+          "label": "国立社会保障・人口問題研究所・医療保険制度史",
+          "url": "https://www.ipss.go.jp/publication/j/shiryou/no.13/data/kaidai/03.html",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「老人」の代表発言候補（1982-03-23 長谷川保）",
+          "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/2",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「保健」の代表発言候補（1982-03-23 渡部通子）",
+          "url": "https://kokkai.ndl.go.jp/txt/109614410X00219820323/10",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "歳入欠陥と増税なき財政再建",
+      "body": "臨調が1位、税収が6位、財政再建が7位。石油危機を境に経済成長も税収の伸びも鈍ったが、社会保障などの支出は景気にかかわらず増加した。経済が回復すれば自然に税収が伸び、赤字国債を減らせるという期待は、景気低迷によって崩れ始めた。\n\n当初見込んだ税収が得られず、必要な歳入が不足する歳入欠陥が31位に入る。鈴木内閣の下で臨調は国鉄などの改革や歳出抑制を求めたが、景気の回復には国内の消費や投資、つまり内需を支える政策も必要だった。歳出削減と景気回復、さらには減税を求める声が同時に存在するという矛盾が、行政改革を進める上での壁となった。",
+      "ranked_words": [
+        {
+          "word": "臨調",
+          "rank": 1,
+          "count": 4644,
+          "lift": 8.668189,
+          "source_candidates": [
+            {
+              "date": "1982-04-20",
+              "speaker": "阿部未喜男",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109604941X00119820420/104"
+            },
+            {
+              "date": "1982-05-12",
+              "speaker": "黒柳明",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01719820512/16"
+            },
+            {
+              "date": "1982-08-03",
+              "speaker": "本岡昭次",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109614410X01719820803/113"
+            }
+          ]
+        },
+        {
+          "word": "税収",
+          "rank": 6,
+          "count": 3508,
+          "lift": 4.852365,
+          "source_candidates": [
+            {
+              "date": "1982-06-17",
+              "speaker": "梅澤節男",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/109604645X00219820617/63"
+            },
+            {
+              "date": "1982-02-18",
+              "speaker": "山田耻目",
+              "count": 25,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X01219820218/10"
+            },
+            {
+              "date": "1982-04-22",
+              "speaker": "福田幸弘",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109614629X01119820422/4"
+            }
+          ]
+        },
+        {
+          "word": "財政再建",
+          "rank": 7,
+          "count": 2870,
+          "lift": 6.116159,
+          "source_candidates": [
+            {
+              "date": "1982-02-12",
+              "speaker": "牛嶋正",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00119820212/6"
+            },
+            {
+              "date": "1982-01-29",
+              "speaker": "矢追秀彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X00519820129/2"
+            },
+            {
+              "date": "1982-04-05",
+              "speaker": "植木光教",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01119820405/2"
+            }
+          ]
+        },
+        {
+          "word": "国債",
+          "rank": 12,
+          "count": 4796,
+          "lift": 3.259521,
+          "source_candidates": [
+            {
+              "date": "1982-04-21",
+              "speaker": "村本周三",
+              "count": 37,
+              "url": "https://kokkai.ndl.go.jp/txt/109614629X01019820421/3"
+            },
+            {
+              "date": "1982-03-31",
+              "speaker": "村本周三",
+              "count": 33,
+              "url": "https://kokkai.ndl.go.jp/txt/109604629X01519820331/4"
+            },
+            {
+              "date": "1982-04-09",
+              "speaker": "堀昌雄",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/109604629X01919820409/171"
+            }
+          ]
+        },
+        {
+          "word": "再建",
+          "rank": 16,
+          "count": 4620,
+          "lift": 2.841747,
+          "source_candidates": [
+            {
+              "date": "1982-02-12",
+              "speaker": "牛嶋正",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00119820212/6"
+            },
+            {
+              "date": "1982-01-29",
+              "speaker": "矢追秀彦",
+              "count": 19,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X00519820129/2"
+            },
+            {
+              "date": "1982-04-05",
+              "speaker": "植木光教",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01119820405/2"
+            }
+          ]
+        },
+        {
+          "word": "景気",
+          "rank": 20,
+          "count": 4458,
+          "lift": 2.665885,
+          "source_candidates": [
+            {
+              "date": "1982-03-31",
+              "speaker": "安倍晋太郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109614461X00719820331/70"
+            },
+            {
+              "date": "1982-02-13",
+              "speaker": "金森久雄",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00219820213/54"
+            },
+            {
+              "date": "1982-02-12",
+              "speaker": "林健久",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00119820212/61"
+            }
+          ]
+        },
+        {
+          "word": "財政",
+          "rank": 24,
+          "count": 14938,
+          "lift": 1.537834,
+          "source_candidates": [
+            {
+              "date": "1982-02-12",
+              "speaker": "宮脇長定",
+              "count": 38,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00119820212/63"
+            },
+            {
+              "date": "1982-01-29",
+              "speaker": "矢追秀彦",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X00519820129/2"
+            },
+            {
+              "date": "1982-01-25",
+              "speaker": "渡辺美智雄",
+              "count": 31,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X00219820125/7"
+            }
+          ]
+        },
+        {
+          "word": "鈴木",
+          "rank": 28,
+          "count": 2405,
+          "lift": 3.47323,
+          "source_candidates": [
+            {
+              "date": "1982-08-18",
+              "speaker": "竹入義勝",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X03319820818/6"
+            },
+            {
+              "date": "1982-06-22",
+              "speaker": "対馬孝且",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X02119820622/12"
+            },
+            {
+              "date": "1982-01-28",
+              "speaker": "佐々木良作",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X00419820128/6"
+            }
+          ]
+        },
+        {
+          "word": "歳入欠陥",
+          "rank": 31,
+          "count": 799,
+          "lift": 12.643286,
+          "source_candidates": [
+            {
+              "date": "1982-06-25",
+              "speaker": "藤田高敏",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X02219820625/4"
+            },
+            {
+              "date": "1982-02-03",
+              "speaker": "藤田高敏",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X00419820203/68"
+            },
+            {
+              "date": "1982-04-14",
+              "speaker": "多田省吾",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01319820414/28"
+            }
+          ]
+        },
+        {
+          "word": "石油",
+          "rank": 33,
+          "count": 4174,
+          "lift": 2.169712,
+          "source_candidates": [
+            {
+              "date": "1982-08-05",
+              "speaker": "小松国男",
+              "count": 32,
+              "url": "https://kokkai.ndl.go.jp/txt/109604475X00119820805/2"
+            },
+            {
+              "date": "1982-03-26",
+              "speaker": "水田稔",
+              "count": 28,
+              "url": "https://kokkai.ndl.go.jp/txt/109604461X00719820326/14"
+            },
+            {
+              "date": "1982-02-24",
+              "speaker": "安倍晋太郎",
+              "count": 27,
+              "url": "https://kokkai.ndl.go.jp/txt/109613809X00219820224/5"
+            }
+          ]
+        },
+        {
+          "word": "内需",
+          "rank": 46,
+          "count": 1435,
+          "lift": 4.136951,
+          "source_candidates": [
+            {
+              "date": "1982-01-28",
+              "speaker": "竹入義勝",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X00419820128/3"
+            },
+            {
+              "date": "1982-02-05",
+              "speaker": "正木良明",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X00619820205/6"
+            },
+            {
+              "date": "1982-02-13",
+              "speaker": "高橋正男",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00219820213/4"
+            }
+          ]
+        },
+        {
+          "word": "赤字国債",
+          "rank": 48,
+          "count": 1102,
+          "lift": 5.420185,
+          "source_candidates": [
+            {
+              "date": "1982-04-09",
+              "speaker": "堀昌雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109604629X01919820409/171"
+            },
+            {
+              "date": "1982-06-24",
+              "speaker": "大内啓伍",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X02119820624/144"
+            },
+            {
+              "date": "1982-12-16",
+              "speaker": "藤田高敏",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109705261X00419821216/47"
+            }
+          ]
+        },
+        {
+          "word": "減税",
+          "rank": 67,
+          "count": 3357,
+          "lift": 2.070844,
+          "source_candidates": [
+            {
+              "date": "1982-02-13",
+              "speaker": "大川政三",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00219820213/2"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "古田精司",
+              "count": 24,
+              "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/25"
+            },
+            {
+              "date": "1982-07-08",
+              "speaker": "竹本孫一",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109604645X00319820708/39"
+            }
+          ]
+        },
+        {
+          "word": "行政改革",
+          "rank": 71,
+          "count": 1796,
+          "lift": 2.828133,
+          "source_candidates": [
+            {
+              "date": "1982-02-12",
+              "speaker": "宮脇長定",
+              "count": 22,
+              "url": "https://kokkai.ndl.go.jp/txt/109605262X00119820212/63"
+            },
+            {
+              "date": "1982-04-22",
+              "speaker": "河本敏夫",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109605063X00619820422/5"
+            },
+            {
+              "date": "1982-12-09",
+              "speaker": "中曽根康弘",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109705254X00519821209/7"
+            }
+          ]
+        },
+        {
+          "word": "歳入",
+          "rank": 79,
+          "count": 2141,
+          "lift": 2.445653,
+          "source_candidates": [
+            {
+              "date": "1982-04-23",
+              "speaker": "渡辺美智雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01519820423/2"
+            },
+            {
+              "date": "1982-05-12",
+              "speaker": "渡辺美智雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109604103X00319820512/214"
+            },
+            {
+              "date": "1982-05-14",
+              "speaker": "渡辺美智雄",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01819820514/15"
+            }
+          ]
+        },
+        {
+          "word": "伸び",
+          "rank": 84,
+          "count": 1804,
+          "lift": 2.610593,
+          "source_candidates": [
+            {
+              "date": "1982-06-17",
+              "speaker": "大竹宏繁",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109604645X00219820617/5"
+            },
+            {
+              "date": "1982-04-27",
+              "speaker": "土屋佳照",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109614720X01019820427/17"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "真藤恒",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109614816X00219820323/52"
+            }
+          ]
+        },
+        {
+          "word": "欠陥",
+          "rank": 94,
+          "count": 1541,
+          "lift": 2.715505,
+          "source_candidates": [
+            {
+              "date": "1982-04-14",
+              "speaker": "多田省吾",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01319820414/28"
+            },
+            {
+              "date": "1982-06-25",
+              "speaker": "藤田高敏",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X02219820625/4"
+            },
+            {
+              "date": "1982-02-03",
+              "speaker": "藤田高敏",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X00419820203/68"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "経済企画庁・昭和57年年次経済報告（財政）",
+          "url": "https://www5.cao.go.jp/keizai3/keizaiwp/wp-je82/wp-je82-01303.html",
+          "kind": "background"
+        },
+        {
+          "label": "財務省財務総合政策研究所・財政構造改革の経緯",
+          "url": "https://www.mof.go.jp/pri/publication/policy_history/series/h1-12/1_2.pdf",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「臨調」の代表発言候補（1982-04-20 阿部未喜男）",
+          "url": "https://kokkai.ndl.go.jp/txt/109604941X00119820420/104",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「税収」の代表発言候補（1982-06-17 梅澤節男）",
+          "url": "https://kokkai.ndl.go.jp/txt/109604645X00219820617/63",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "米国との貿易摩擦、歴史教科書の問題",
+      "body": "自動車など日本製品の輸出が拡大し、米国や欧州では国内産業への影響を訴える声が強まった。日本は輸出制限や市場開放などによって貿易摩擦を緩和しようとした。4位の軍縮、9位の防衛、25位のシーレーンにも、冷戦下での西側諸国との関係が表れている。\n\n同じ年、歴史教科書の検定をめぐり、アジアへの過去の侵略などの記述に関して中国や韓国から批判が寄せられた。政府は8月の官房長官談話を経て、近隣アジア諸国との国際理解・協調に配慮する検定基準を設けた。日本の国内制度である教科書検定が、国際関係の問題として審議されたのである。",
+      "ranked_words": [
+        {
+          "word": "軍縮",
+          "rank": 4,
+          "count": 2349,
+          "lift": 9.933957,
+          "source_candidates": [
+            {
+              "date": "1982-03-26",
+              "speaker": "佐藤誼",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109605077X00519820326/16"
+            },
+            {
+              "date": "1982-05-27",
+              "speaker": "中山正暉",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109605254X02319820527/6"
+            },
+            {
+              "date": "1982-01-29",
+              "speaker": "江田五月",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X00519820129/34"
+            }
+          ]
+        },
+        {
+          "word": "摩擦",
+          "rank": 5,
+          "count": 2362,
+          "lift": 9.548936,
+          "source_candidates": [
+            {
+              "date": "1982-05-13",
+              "speaker": "持田恵三",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109615007X01219820513/12"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "池間誠",
+              "count": 10,
+              "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/27"
+            },
+            {
+              "date": "1982-04-05",
+              "speaker": "植木光教",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01119820405/2"
+            }
+          ]
+        },
+        {
+          "word": "防衛",
+          "rank": 9,
+          "count": 9830,
+          "lift": 2.211818,
+          "source_candidates": [
+            {
+              "date": "1982-10-07",
+              "speaker": "伊藤宗一郎",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/109603818X00519821007/2"
+            },
+            {
+              "date": "1982-02-26",
+              "speaker": "伊藤宗一郎",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/109613818X00219820226/2"
+            },
+            {
+              "date": "1982-02-24",
+              "speaker": "伊藤宗一郎",
+              "count": 29,
+              "url": "https://kokkai.ndl.go.jp/txt/109603818X00219820224/4"
+            }
+          ]
+        },
+        {
+          "word": "検定",
+          "rank": 19,
+          "count": 1995,
+          "lift": 5.488695,
+          "source_candidates": [
+            {
+              "date": "1982-08-06",
+              "speaker": "三浦隆",
+              "count": 34,
+              "url": "https://kokkai.ndl.go.jp/txt/109605077X01919820806/238"
+            },
+            {
+              "date": "1982-09-14",
+              "speaker": "本岡昭次",
+              "count": 15,
+              "url": "https://kokkai.ndl.go.jp/txt/109614103X00119820914/107"
+            },
+            {
+              "date": "1982-08-10",
+              "speaker": "鈴木勲",
+              "count": 13,
+              "url": "https://kokkai.ndl.go.jp/txt/109615077X01519820810/155"
+            }
+          ]
+        },
+        {
+          "word": "教科書",
+          "rank": 21,
+          "count": 2598,
+          "lift": 3.886008,
+          "source_candidates": [
+            {
+              "date": "1982-08-06",
+              "speaker": "三浦隆",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/109605077X01919820806/238"
+            },
+            {
+              "date": "1982-12-22",
+              "speaker": "林寛子",
+              "count": 35,
+              "url": "https://kokkai.ndl.go.jp/txt/109715261X00319821222/302"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "高木健太郎",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109615077X00319820323/272"
+            }
+          ]
+        },
+        {
+          "word": "貿易摩擦",
+          "rank": 22,
+          "count": 1529,
+          "lift": 7.079109,
+          "source_candidates": [
+            {
+              "date": "1982-05-13",
+              "speaker": "持田恵三",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109615007X01219820513/12"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "池間誠",
+              "count": 9,
+              "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/27"
+            },
+            {
+              "date": "1982-04-21",
+              "speaker": "山口巌",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109605007X01719820421/2"
+            }
+          ]
+        },
+        {
+          "word": "シーレーン",
+          "rank": 25,
+          "count": 1126,
+          "lift": 9.2446,
+          "source_candidates": [
+            {
+              "date": "1982-04-12",
+              "speaker": "渡部一郎",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109603818X00319820412/212"
+            },
+            {
+              "date": "1982-10-12",
+              "speaker": "和田一仁",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109604103X01019821012/338"
+            },
+            {
+              "date": "1982-02-23",
+              "speaker": "市川雄一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109605261X01619820223/18"
+            }
+          ]
+        },
+        {
+          "word": "侵略",
+          "rank": 61,
+          "count": 1667,
+          "lift": 3.252089,
+          "source_candidates": [
+            {
+              "date": "1982-08-06",
+              "speaker": "山原健二郎",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109605077X01919820806/254"
+            },
+            {
+              "date": "1982-08-10",
+              "speaker": "上田耕一郎",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109613818X00519820810/122"
+            },
+            {
+              "date": "1982-08-09",
+              "speaker": "東中光雄",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109603968X02419820809/143"
+            }
+          ]
+        },
+        {
+          "word": "貿易",
+          "rank": 65,
+          "count": 4054,
+          "lift": 1.930621,
+          "source_candidates": [
+            {
+              "date": "1982-03-23",
+              "speaker": "池間誠",
+              "count": 23,
+              "url": "https://kokkai.ndl.go.jp/txt/109615262X00119820323/27"
+            },
+            {
+              "date": "1982-05-13",
+              "speaker": "持田恵三",
+              "count": 18,
+              "url": "https://kokkai.ndl.go.jp/txt/109615007X01219820513/12"
+            },
+            {
+              "date": "1982-04-20",
+              "speaker": "加藤隆司",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109604640X00119820420/77"
+            }
+          ]
+        },
+        {
+          "word": "開放",
+          "rank": 68,
+          "count": 1322,
+          "lift": 3.613172,
+          "source_candidates": [
+            {
+              "date": "1982-04-01",
+              "speaker": "澤田道夫",
+              "count": 8,
+              "url": "https://kokkai.ndl.go.jp/txt/109614816X00519820401/50"
+            },
+            {
+              "date": "1982-02-24",
+              "speaker": "奥田量三",
+              "count": 7,
+              "url": "https://kokkai.ndl.go.jp/txt/109604816X00219820224/189"
+            },
+            {
+              "date": "1982-03-12",
+              "speaker": "田澤吉郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/109615261X00619820312/364"
+            }
+          ]
+        },
+        {
+          "word": "市場開放",
+          "rank": 93,
+          "count": 769,
+          "lift": 4.920265,
+          "source_candidates": [
+            {
+              "date": "1982-03-12",
+              "speaker": "田澤吉郎",
+              "count": 6,
+              "url": "https://kokkai.ndl.go.jp/txt/109615261X00619820312/364"
+            },
+            {
+              "date": "1982-03-19",
+              "speaker": "田澤吉郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/109605007X00819820319/139"
+            },
+            {
+              "date": "1982-03-23",
+              "speaker": "安倍晋太郎",
+              "count": 5,
+              "url": "https://kokkai.ndl.go.jp/txt/109614461X00419820323/108"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "外務省・外交青書1982年版（通商問題）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1982/s57-2020200.htm",
+          "kind": "background"
+        },
+        {
+          "label": "外務省・外交青書1983年版（1982年年表）",
+          "url": "https://www.mofa.go.jp/mofaj/gaiko/bluebook/1983/s58-nenpyou-3.htm",
+          "kind": "background"
+        },
+        {
+          "label": "会議録・近隣諸国条項の経緯（2014年5月9日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?current=-1&minId=118605124X01620140509",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「軍縮」の代表発言候補（1982-03-26 佐藤誼）",
+          "url": "https://kokkai.ndl.go.jp/txt/109605077X00519820326/16",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「摩擦」の代表発言候補（1982-05-13 持田恵三）",
+          "url": "https://kokkai.ndl.go.jp/txt/109615007X01219820513/12",
+          "kind": "related_record"
+        }
+      ]
+    },
+    {
+      "title": "車検と自動車の定期点検",
+      "body": "定期点検が13位、車検が53位に入る。自動車が一般家庭にも普及する中で、技術の進歩に対応して検査の頻度を見直し、利用者の負担を減らそうとした。5月13日の参議院内閣委員会では、新車の最初の車検を2年から3年へ延ばし、初回の6か月点検を廃止できるという運輸技術審議会の答申が説明された。\n\n検査間隔を延ばす一方で、ユーザーが普段から自分の車を点検・整備する重要性も強調された。効率化と安全を両立させようとした、日常生活に近い制度改革だった。",
+      "ranked_words": [
+        {
+          "word": "定期点検",
+          "rank": 13,
+          "count": 1142,
+          "lift": 30.189518,
+          "source_candidates": [
+            {
+              "date": "1982-07-08",
+              "speaker": "角田達郎",
+              "count": 21,
+              "url": "https://kokkai.ndl.go.jp/txt/109613832X00119820708/7"
+            },
+            {
+              "date": "1982-04-09",
+              "speaker": "笹野好男",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01219820409/6"
+            },
+            {
+              "date": "1982-07-06",
+              "speaker": "宇野則義",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109613830X01119820706/165"
+            }
+          ]
+        },
+        {
+          "word": "ユーザー",
+          "rank": 34,
+          "count": 1318,
+          "lift": 5.151663,
+          "source_candidates": [
+            {
+              "date": "1982-05-12",
+              "speaker": "広田幸一",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01719820512/10"
+            },
+            {
+              "date": "1982-04-09",
+              "speaker": "笹野好男",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01219820409/6"
+            },
+            {
+              "date": "1982-05-13",
+              "speaker": "安武洋子",
+              "count": 11,
+              "url": "https://kokkai.ndl.go.jp/txt/109614889X01119820513/185"
+            }
+          ]
+        },
+        {
+          "word": "点検",
+          "rank": 47,
+          "count": 2090,
+          "lift": 3.016978,
+          "source_candidates": [
+            {
+              "date": "1982-04-09",
+              "speaker": "笹野好男",
+              "count": 30,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01219820409/6"
+            },
+            {
+              "date": "1982-07-06",
+              "speaker": "宇野則義",
+              "count": 20,
+              "url": "https://kokkai.ndl.go.jp/txt/109613830X01119820706/67"
+            },
+            {
+              "date": "1982-04-06",
+              "speaker": "吉原米治",
+              "count": 16,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01019820406/65"
+            }
+          ]
+        },
+        {
+          "word": "車検",
+          "rank": 53,
+          "count": 782,
+          "lift": 8.221314,
+          "source_candidates": [
+            {
+              "date": "1982-04-09",
+              "speaker": "遠間武夫",
+              "count": 17,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01219820409/8"
+            },
+            {
+              "date": "1982-04-13",
+              "speaker": "四ツ谷光子",
+              "count": 14,
+              "url": "https://kokkai.ndl.go.jp/txt/109603830X01319820413/89"
+            },
+            {
+              "date": "1982-05-12",
+              "speaker": "黒柳明",
+              "count": 12,
+              "url": "https://kokkai.ndl.go.jp/txt/109615254X01719820512/16"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "会議録・道路運送車両法の改正経緯（5月13日）",
+          "url": "https://kokkai.ndl.go.jp/simple/detail?minId=109614889X01119820513",
+          "kind": "related_record"
+        },
+        {
+          "label": "国土交通省・自動車検査制度の変遷",
+          "url": "https://www.mlit.go.jp/jidosha/iinkai/seibi/teisyutu.pdf#page=3",
+          "kind": "background"
+        },
+        {
+          "label": "国会会議録・「定期点検」の代表発言候補（1982-07-08 角田達郎）",
+          "url": "https://kokkai.ndl.go.jp/txt/109613832X00119820708/7",
+          "kind": "related_record"
+        },
+        {
+          "label": "国会会議録・「ユーザー」の代表発言候補（1982-05-12 広田幸一）",
+          "url": "https://kokkai.ndl.go.jp/txt/109615254X01719820512/10",
+          "kind": "related_record"
+        }
+      ]
+    }
+  ],
+  "remaining_review_words": [
+    {
+      "word": "アメリカ",
+      "rank": 10,
+      "count": 15569,
+      "lift": 1.797287,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "送達",
+      "rank": 14,
+      "count": 1295,
+      "lift": 17.37867,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "幼稚園",
+      "rank": 17,
+      "count": 2076,
+      "lift": 5.772784,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アルコール",
+      "rank": 18,
+      "count": 1431,
+      "lift": 9.771751,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "過料",
+      "rank": 23,
+      "count": 965,
+      "lift": 16.123502,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ホテル",
+      "rank": 27,
+      "count": 1718,
+      "lift": 4.924775,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "見通し",
+      "rank": 30,
+      "count": 5598,
+      "lift": 2.038329,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "宅地",
+      "rank": 32,
+      "count": 2182,
+      "lift": 3.224054,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "機長",
+      "rank": 36,
+      "count": 862,
+      "lift": 9.377763,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "高金利",
+      "rank": 37,
+      "count": 785,
+      "lift": 11.057081,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "住宅",
+      "rank": 39,
+      "count": 7173,
+      "lift": 1.734997,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "北炭",
+      "rank": 40,
+      "count": 806,
+      "lift": 9.900053,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "カード",
+      "rank": 41,
+      "count": 1300,
+      "lift": 4.924148,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "談合",
+      "rank": 42,
+      "count": 1161,
+      "lift": 5.560888,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警備",
+      "rank": 43,
+      "count": 1794,
+      "lift": 3.504785,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "学校法人化",
+      "rank": 44,
+      "count": 508,
+      "lift": 26.573524,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "前倒し",
+      "rank": 45,
+      "count": 1339,
+      "lift": 4.587534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外国人登録",
+      "rank": 49,
+      "count": 869,
+      "lift": 7.432098,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "展望",
+      "rank": 50,
+      "count": 1886,
+      "lift": 3.166735,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "グリーンカード",
+      "rank": 51,
+      "count": 1114,
+      "lift": 5.175038,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "世界経済",
+      "rank": 52,
+      "count": 1060,
+      "lift": 5.400606,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "登録",
+      "rank": 54,
+      "count": 3114,
+      "lift": 2.274534,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "管財人",
+      "rank": 55,
+      "count": 774,
+      "lift": 8.130137,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "ソ連",
+      "rank": 56,
+      "count": 3092,
+      "lift": 2.260548,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "簡易裁判所",
+      "rank": 57,
+      "count": 949,
+      "lift": 5.938935,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "警備員",
+      "rank": 58,
+      "count": 622,
+      "lift": 11.726707,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "開発",
+      "rank": 59,
+      "count": 9524,
+      "lift": 1.527092,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "行革",
+      "rank": 62,
+      "count": 1599,
+      "lift": 3.353043,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "住宅建設",
+      "rank": 63,
+      "count": 966,
+      "lift": 5.492961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "多重",
+      "rank": 64,
+      "count": 819,
+      "lift": 6.758714,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "防除",
+      "rank": 66,
+      "count": 1079,
+      "lift": 4.555994,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "旅行業者",
+      "rank": 69,
+      "count": 570,
+      "lift": 10.578961,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "外国人",
+      "rank": 72,
+      "count": 2575,
+      "lift": 2.27884,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "船員",
+      "rank": 73,
+      "count": 1288,
+      "lift": 3.521311,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "改修",
+      "rank": 74,
+      "count": 1395,
+      "lift": 3.299087,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "アメリカ側",
+      "rank": 76,
+      "count": 1560,
+      "lift": 3.002966,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "法人化",
+      "rank": 77,
+      "count": 785,
+      "lift": 5.765654,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "財政事情",
+      "rank": 78,
+      "count": 1058,
+      "lift": 4.115516,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "立候補",
+      "rank": 80,
+      "count": 785,
+      "lift": 5.728069,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "海里",
+      "rank": 81,
+      "count": 1347,
+      "lift": 3.239922,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "異性",
+      "rank": 82,
+      "count": 546,
+      "lift": 9.412721,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "GNP",
+      "rank": 83,
+      "count": 1206,
+      "lift": 3.5339,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "選挙制度",
+      "rank": 85,
+      "count": 1178,
+      "lift": 3.532601,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "判決",
+      "rank": 86,
+      "count": 2522,
+      "lift": 2.173015,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "登載",
+      "rank": 88,
+      "count": 454,
+      "lift": 11.593048,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "伐倒",
+      "rank": 90,
+      "count": 495,
+      "lift": 9.315713,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "商号",
+      "rank": 92,
+      "count": 535,
+      "lift": 8.116079,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "旅行",
+      "rank": 95,
+      "count": 965,
+      "lift": 3.841248,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "指紋",
+      "rank": 96,
+      "count": 884,
+      "lift": 4.075144,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "琵琶湖",
+      "rank": 97,
+      "count": 684,
+      "lift": 5.239127,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "共済",
+      "rank": 98,
+      "count": 1822,
+      "lift": 2.37724,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "農産物",
+      "rank": 99,
+      "count": 1592,
+      "lift": 2.550016,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    },
+    {
+      "word": "簡裁",
+      "rank": 100,
+      "count": 549,
+      "lift": 6.886238,
+      "reason": "本文のテーマには採用しなかった。年別ランキングには収録。"
+    }
+  ],
+  "method_note": "v6特徴語上位100語を起点に、当時の背景・国会での争点・制度の変化を整理した。本文の太字は関連する特徴語（読みやすさのため複合語全体を強調する場合がある）。順位・回数は集計値であり、発言の賛否を示さない。背景資料と会議録を区別し、代表発言候補は追加調査の参照先として掲載した。全発言の精読は行っていない。",
+  "coverage": {
+    "analyzed": 100,
+    "used_in_themes": 47,
+    "remaining": 53
+  }
+}
