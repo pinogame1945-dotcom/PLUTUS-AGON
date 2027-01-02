@@ -17,6 +17,7 @@ WORDS = re.compile(r'<span class="word-rank">(\d+)位</span>(.*?)</a>', re.S)
 HEADING = re.compile(r'<h2>(.*?)</h2>', re.S)
 FOOTER = re.compile(r'(<section class="story-end">)\s*(<p>.*?</p>)\s*(<p>.*?</p>)', re.S)
 RANK = re.compile(r'(.+?)が(?:特徴語)?([0-9]+)位')
+MARK = re.compile(r'<strong>(.*?)</strong>', re.S)
 BOLD_NOTE = re.compile(r'本文の太字は関連する特徴語（([^）]+)）。')
 
 
@@ -37,9 +38,94 @@ def strip_repeated_rank(text: str, chips: set[tuple[str, int]]) -> str:
     return text
 
 
+def read_marked(value: str) -> tuple[str, list[tuple[int, int]]]:
+    """Read the original annotation, not a fresh substring search of the article."""
+    chunks = []
+    ranges = []
+    cursor = offset = 0
+    for m in MARK.finditer(value):
+        prefix, word = unescape(value[cursor:m.start()]), unescape(m[1])
+        chunks.extend((prefix, word))
+        offset += len(prefix)
+        ranges.append((offset, offset + len(word)))
+        offset += len(word)
+        cursor = m.end()
+    chunks.append(unescape(value[cursor:]))
+    return ''.join(chunks), ranges
+
+
+def replace_marked(text: str, ranges: list[tuple[int, int]], start: int, end: int,
+                   replacement: str) -> tuple[str, list[tuple[int, int]]]:
+    """Keep existing annotations outside a reviewed edit; carry retained words inside it."""
+    delta = len(replacement) - (end - start)
+    result = []
+    for left, right in ranges:
+        if right <= start:
+            result.append((left, right))
+        elif left >= end:
+            result.append((left + delta, right + delta))
+        elif left >= start and right <= end:
+            word = text[left:right]
+            # Reuse only originally marked text that survives the reviewed replacement.
+            at = replacement.find(word)
+            if at != -1:
+                result.append((start + at, start + at + len(word)))
+        else:
+            raise ValueError('Editorial edit splits a source keyword annotation')
+    return text[:start] + replacement + text[end:], sorted(set(result))
+
+
+def feature_keys(word: str, terms: set[str]) -> set[str]:
+    """Match the source's compound presentation to related feature words."""
+    if word in terms:
+        return {word}
+    matches = {t for t in terms if t in word}
+    # Where a compound is itself a ranked word, do not also count its substrings.
+    return {t for t in matches if not any(t != other and t in other for other in matches)} or {word}
+
+
+def render_first_marks(text: str, ranges: list[tuple[int, int]], terms: set[str],
+                       seen: set[str], stats: Counter) -> str:
+    output_ranges = []
+    for left, right in ranges:
+        word = text[left:right]
+        keys = feature_keys(word, terms)
+        fresh = keys - seen
+        if not fresh:
+            stats['repeated_marks_suppressed'] += 1
+            continue
+        seen.update(fresh)
+        stats['first_feature_marks'] += 1
+        if fresh == keys:
+            output_ranges.append((left, right))
+        else:
+            # In a compound with both new and previously shown feature words,
+            # only the new portion stays bold.
+            for key in fresh:
+                at = word.find(key)
+                if at != -1:
+                    output_ranges.append((left + at, left + at + len(key)))
+    merged = []
+    for left, right in sorted(output_ranges):
+        if merged and left < merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], right))
+        else:
+            merged.append((left, right))
+    chunks = []
+    cursor = 0
+    for left, right in merged:
+        chunks.extend((escape(text[cursor:left], quote=False),
+                       '<strong>' + escape(text[left:right], quote=False) + '</strong>'))
+        cursor = right
+    chunks.append(escape(text[cursor:], quote=False))
+    return ''.join(chunks)
+
+
 def edit_story(html: str, rules: list[dict], label: str) -> tuple[str, Counter]:
     stats = Counter(pages=1)
     seen = set()
+    seen_features: set[str] = set()
+    terms = {plain(word) for _, word in WORDS.findall(html) if plain(word)}
     def topic(match: re.Match) -> str:
         content = match[1]
         heading = HEADING.search(content)
@@ -57,29 +143,29 @@ def edit_story(html: str, rules: list[dict], label: str) -> tuple[str, Counter]:
         def paragraph(p: re.Match) -> str:
             nonlocal number
             number += 1
-            text, count = re.subn(r'<strong>', '', p[1])
-            text = text.replace('</strong>', '')
-            stats['removed_bold'] += count
+            text, ranges = read_marked(p[1])
+            stats['source_marks'] += len(ranges)
             # Exact reviewed edits are confined to the original body paragraph.
             for idx, rule in relevant:
-                before = escape(rule['before'], quote=False)
-                after = escape(rule['after'], quote=False)
+                before, after = rule['before'], rule['after']
                 if before in text:
                     if text.count(before) != 1 or applied[idx]:
                         raise ValueError(f'{label}: ambiguous sentence: {rule["before"]}')
-                    text = text.replace(before, after, 1)
+                    start = text.index(before)
+                    text, ranges = replace_marked(text, ranges, start, start + len(before), after)
                     applied[idx] += 1
                     stats['reviewed_sentences'] += 1
             if number == 1:
                 trimmed = strip_repeated_rank(text, chips)
                 # Do not remove the only paragraph even if all it contains is ranks.
                 if trimmed != text and (trimmed.strip() or len(bodies) > 1):
-                    text = trimmed
+                    text, ranges = replace_marked(text, ranges, 0, len(text) - len(trimmed), '')
                     stats['removed_rank_lists'] += 1
             if not text.strip() and len(bodies) > 1:
                 stats['removed_empty_paragraphs'] += 1
                 return ''
-            return f'<p class="story-body">{text}</p>'
+            marked = render_first_marks(text, ranges, terms, seen_features, stats)
+            return f'<p class="story-body">{marked}</p>'
         content = BODY.sub(paragraph, content)
         if not BODY.search(content):
             raise ValueError(f'{label}: empty story section after edits')
@@ -94,7 +180,7 @@ def edit_story(html: str, rules: list[dict], label: str) -> tuple[str, Counter]:
         raise ValueError(f'{label}: stale editorial rules: {missing}')
     def footer(match: re.Match) -> str:
         def note(m: re.Match) -> str:
-            return '旧字体や表記の差は読みやすい形に調整した。' if '旧字体' in m[1] else ''
+            return '本文の太字は関連する特徴語の初出を示す。' + ('旧字体や表記の差は読みやすい形に調整した。' if '旧字体' in m[1] else '')
         method, count = BOLD_NOTE.subn(note, match[2])
         if count != 1:
             raise ValueError(f'{label}: unexpected methodology note')

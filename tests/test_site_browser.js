@@ -32,14 +32,16 @@ async function checkNav(page,label,width,expected,archive=false){
   console.log(`PASS ${width}px ${label} navigation`);
 }
 async function checkStory(page,width,label){
-  assert.equal(await page.locator('.story-body strong').count(),0);
+  const marks=await page.locator('.story-body strong').allTextContents();
+  assert.ok(marks.length>0);
+  assert.equal(new Set(marks).size,marks.length,'first occurrence only');
   assert.ok(await page.locator('.story-words a').count()>0);
   const method=page.locator('.story-method');
   assert.equal(await method.count(),1);
   assert.equal(await method.getAttribute('open'),null);
   await method.locator('summary').click();
   assert.notEqual(await method.getAttribute('open'),null);
-  assert.ok(await method.innerText().then(x=>x.includes('発言の賛否を示さない')));
+  assert.ok(await method.innerText().then(x=>x.includes('発言の賛否を示さない')&&x.includes('特徴語の初出')));
   const source=page.locator('.story-source').first();
   await source.locator('summary').click();
   assert.ok(await source.locator('a[href^="https://"]').first().isVisible());
