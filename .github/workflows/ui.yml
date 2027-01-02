@@ -10,6 +10,8 @@ on:
       - 'tests/test_site_browser.js'
       - 'tests/test_site_structure.py'
       - 'scripts/assemble_site.py'
+      - 'scripts/archive_quality.py'
+      - 'scripts/site_link_audit.py'
       - 'scripts/build_history_frequent.py'
       - 'scripts/history_frequent.py'
       - 'scripts/story_editorial.py'

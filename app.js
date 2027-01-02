@@ -174,7 +174,10 @@ async function render(){
  if(match){state.tab='analysis';state.analysisView=match[1]}
  if(analysisUI)analysisUI.cleanChart();
  document.querySelectorAll('.nav [data-tab]').forEach(b=>{const active=b.dataset.tab===state.tab;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
- const id=hash.startsWith('#member=')?decodeURIComponent(hash.slice(8)):null;
+ let id=null;
+ if(hash.startsWith('#member=')){
+  try{id=decodeURIComponent(hash.slice(8))}catch{el.innerHTML='<p class="notice error">議員のURLが正しくありません。</p><button class="back" data-back>一覧に戻る</button>';return}
+ }
  activeMember=null;
  if(!id&&state.tab==='rules'){rules();return}
  el.innerHTML='<p class="notice">データを読み込んでいます…</p>';
@@ -194,7 +197,8 @@ document.addEventListener('click',e=>{
  const row=e.target.closest('[data-member-row]');
  if(row&&!e.target.closest('a,button,input,select,summary')&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){openMember(row.dataset.memberRow);return}
  const b=e.target.closest('button');if(!b)return;
- if(b.hasAttribute('data-retry')){render()}
+ if(b.hasAttribute('data-init-retry')){init()}
+ else if(b.hasAttribute('data-retry')){render()}
 
  else if(b.dataset.profileView&&activeMember){state.profileView=b.dataset.profileView;state.eventPage=0;profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('[data-profile-view="'+state.profileView+'"]')?.focus({preventScroll:true})}
  else if(b.dataset.eventPage&&activeMember){state.eventPage+=Number(b.dataset.eventPage);profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('.profile-nav')?.scrollIntoView({block:'start'})}
@@ -215,6 +219,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('error',e=>{if(e.target?.matches?.('.portrait img')){e.target.parentElement.classList.add('portrait-empty');e.target.remove()}},true);
 window.addEventListener('hashchange',e=>{if(!location.hash&&state.tab==='analysis'&&e.oldURL&&new URL(e.oldURL).hash.startsWith('#analysis='))state.tab='ranking';const restore=returnScroll;returnScroll=null;const next=sequence+1;const done=render();window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'});if(restore!==null)done.then(()=>{if(sequence===next)window.scrollTo({top:restore,behavior:'instant'})})});
 async function init(){
+ el.innerHTML='<p class="notice">公開記録を読み込んでいます…</p>';
  try{
   const requested=new URLSearchParams(location.search).get('session');
   const portraitRequest=fetch(assetPrefix+'photos/manifest.json',{cache:'no-cache',...(typeof AbortSignal!=='undefined'&&AbortSignal.timeout?{signal:AbortSignal.timeout(6000)}:{})}).catch(()=>null);
@@ -234,11 +239,16 @@ async function init(){
   }
   const r=await fetch(dataBase+'meta.json',{cache:'no-cache'});if(!r.ok)throw Error('meta');
   meta=await r.json();
+  // Download the initial member shards while the independent portrait manifest
+  // completes. A rejected preload stays recoverable by the normal render path.
+  const initialHash=location.hash;
+  let initialHouse='lower';try{if(decodeURIComponent(initialHash).startsWith('#member=参議院-'))initialHouse='upper'}catch{}
+  (initialHash==='#analysis=committee'?loadCommitteeData():load(initialHouse)).catch(()=>{});
   try{const p=await portraitRequest;if(p?.ok){const value=await p.json();if(value.version===1&&value.photos&&typeof value.photos==='object')portraits=value.photos}}catch(e){console.warn('Portraits unavailable:',e)}
   document.getElementById('season').textContent='第'+meta.session+'回国会';
   document.getElementById('total').textContent=fmt(Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
   document.getElementById('range').textContent=meta.from.replace(/-/g,'/')+' – '+meta.until.slice(5).replace('-','/');
   render();
- }catch(e){el.innerHTML='<p class="notice error">集計データを読み込めません。</p>';console.error(e)}
+ }catch(e){el.innerHTML='<div class="load-error panel"><p class="notice error">集計データを読み込めません。</p><button class="analysis-action primary-action" data-init-retry>再試行</button></div>';console.error(e)}
 }
 init();

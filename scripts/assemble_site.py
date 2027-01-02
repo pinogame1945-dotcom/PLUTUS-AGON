@@ -18,9 +18,13 @@ from collections import Counter
 if __package__:
     from .story_editorial import edit_story, load_rules
     from .history_frequent import mount as mount_frequency
+    from .archive_quality import patch_archive_apps, remove_coverage_note
+    from .site_link_audit import audit as audit_links
 else:
     from story_editorial import edit_story, load_rules
     from history_frequent import mount as mount_frequency
+    from archive_quality import patch_archive_apps, remove_coverage_note
+    from site_link_audit import audit as audit_links
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -215,6 +219,7 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
                 activate_frequency(dest, supplement)
             elif len(list((dest / "data" / "years").glob("*.json"))) == 80:
                 raise FileNotFoundError("Frequency supplement missing from complete historical snapshot")
+        patch_archive_apps(dest)
         for suffix, _, _ in ARCHIVE_NAV:
             required = dest / suffix
             if not (required / "index.html" if required.is_dir() else required).is_file():
@@ -228,10 +233,13 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
                 label = f"{section}/{page.stem}"
                 html, stats = edit_story(html, rules.get(label, []), label)
                 editorial_stats.update(stats)
+                html, removed = remove_coverage_note(html)
+                editorial_stats["removed_coverage_notes"] += removed
             page.write_text(decorate_archive(output, page, section, html), encoding="utf-8")
             count += 1
         print(f"{section}: {count} HTML pages integrated")
     print(f"Annual-story editorial pass: {dict(editorial_stats)}")
+    audit_links(output)
     print("Public site assembled: portal, activity, history and imperial")
 
 
