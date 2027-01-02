@@ -1,5 +1,6 @@
 """Dependency-free contract tests for the public site assembler."""
 import re
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -8,6 +9,7 @@ from scripts.assemble_site import assemble, decorate_archive, header, archive_ac
 from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked, render_first_marks
 from scripts.history_frequent import apply_year
 from scripts.archive_quality import remove_coverage_note
+from scripts.activity_bundles import mount as mount_activity_bundles
 from scripts.site_link_audit import audit
 from scripts.site_seo import apply as apply_seo, validate as validate_seo, BASE as SEO_BASE
 import xml.etree.ElementTree as ET
@@ -188,6 +190,33 @@ class SiteStructure(unittest.TestCase):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
             with self.subTest(filename=filename):
                 self.assertEqual(archive_active(Path(filename)), active)
+
+    def test_activity_bundles_preserve_every_record_and_archived_session(self):
+        import shutil
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)/'data'
+            shutil.copytree(ROOT/'data',root,ignore=shutil.ignore_patterns('archive'))
+            archive = root/'archive'/'221'
+            archive.mkdir(parents=True)
+            for file in root.glob('*.json'):
+                shutil.copy2(file,archive/file.name)
+            meta = json.loads((archive/'meta.json').read_text())
+            meta['session'],meta['revision'] = 221,'archived-revision'
+            (archive/'meta.json').write_text(json.dumps(meta,ensure_ascii=False))
+            original = {p:p.read_bytes() for p in root.rglob('*.json')}
+            mount_activity_bundles(root)
+            for p,raw in original.items():
+                self.assertEqual(p.read_bytes(),raw)
+            for directory in (root,archive):
+                meta = json.loads((directory/'meta.json').read_text())
+                for house,files in meta['files'].items():
+                    parts = [json.loads((directory/f).read_text()) for f in files]
+                    expected = {'members':[m for part in parts for m in part['members']],
+                                'events':{k:v for part in parts for k,v in part['events'].items()}}
+                    for kind,records in expected.items():
+                        bundle = json.loads((directory/f'activity-{house}-{kind}.json').read_text())
+                        self.assertEqual(bundle,{'revision':str(meta.get('revision') or meta.get('asOf') or meta['version']),
+                                                 'house':house,'kind':kind,kind:records})
 
     def test_full_assembly_and_unchanged_source(self):
         with tempfile.TemporaryDirectory() as d:

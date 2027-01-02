@@ -30,15 +30,45 @@ async function fetchShard(url,request=fetch,pause=ms=>new Promise(r=>setTimeout(
   await pause(Math.max(retry,400*2**attempt));
  }
 }
-async function load(h){
- if(store[h])return store[h];if(pendingLoads[h])return pendingLoads[h];
- pendingLoads[h]=(async()=>{
+// The publication build also emits revision-bound bundles; all original shards
+// remain available for old snapshots and recovery from CDN/deployment skew.
+const bundledActivity=document.documentElement?.dataset?.activityBundles==='true';
+const originalLoads={};
+async function loadOriginal(h){
+ if(originalLoads[h])return originalLoads[h];
+ originalLoads[h]=(async()=>{
   const files=meta.files[h],rev=revision();
   const results=await Promise.allSettled(files.map(file=>queueShard(()=>fetchShard(dataBase+file+'?v='+rev))));
   const failure=results.find(r=>r.status==='rejected');if(failure)throw failure.reason;
-  const parts=results.map(r=>r.value);return store[h]={members:parts.flatMap(p=>p.members),events:Object.assign({},...parts.map(p=>p.events))};
+  const parts=results.map(r=>r.value);return {members:parts.flatMap(p=>p.members),events:Object.assign({},...parts.map(p=>p.events))};
  })();
- try{return await pendingLoads[h]}finally{delete pendingLoads[h]}
+ try{return await originalLoads[h]}catch(error){delete originalLoads[h];throw error}
+}
+async function loadPart(h,kind){
+ const d=store[h]||(store[h]={members:null,events:null});
+ if(d[kind]!==null)return d[kind];
+ const key=h+'-'+kind;if(pendingLoads[key])return pendingLoads[key];
+ pendingLoads[key]=(async()=>{
+  if(bundledActivity){
+   try{
+    const value=await fetchShard(dataBase+'activity-'+h+'-'+kind+'.json?v='+revision());
+    if(value.revision!==String(meta.revision||meta.asOf||meta.version)||value.house!==h||value.kind!==kind||
+      (kind==='members'?!Array.isArray(value.members)||value.members.length!==meta.counts.roster[h==='lower'?'衆議院':'参議院']:!value.events||typeof value.events!=='object'||Array.isArray(value.events)))throw Error('Bundle mismatch');
+    return d[kind]=value[kind];
+   }catch(error){console.warn('Activity bundle unavailable; restoring original shards:',error)}
+  }
+  const full=await loadOriginal(h);d.members=full.members;d.events=full.events;return d[kind];
+ })();
+ try{return await pendingLoads[key]}finally{delete pendingLoads[key]}
+}
+async function load(h,needEvents=false){
+ await Promise.all([loadPart(h,'members'),...(needEvents?[loadPart(h,'events')]:[])]);
+ const d=store[h];
+ if(needEvents&&d.members.some(m=>m.events.some(id=>!Object.hasOwn(d.events,id)))){
+  const full=await loadOriginal(h);d.members=full.members;d.events=full.events;
+  if(d.members.some(m=>m.events.some(id=>!Object.hasOwn(d.events,id))))throw Error('Incomplete activity records');
+ }
+ return d;
 }
 function buttons(){return '<div class="seg" aria-label="院"><button data-house="lower" aria-pressed="'+(state.house==='lower')+'" class="'+(state.house==='lower'?'active':'')+'">衆議院</button><button data-house="upper" aria-pressed="'+(state.house==='upper')+'" class="'+(state.house==='upper'?'active':'')+'">参議院</button></div>'}
 function memberHref(id){return '#member='+encodeURIComponent(id)}
@@ -59,7 +89,15 @@ function photoFor(m){
 }
 function portrait(m,kind='small'){
   const p=photoFor(m);
-  return '<span class="portrait portrait-'+kind+(p?'':' portrait-empty')+'" '+(p?'data-portrait-member="'+esc(m.id)+'"':'role="img" aria-label="写真なし"')+'>'+(p?'<img src="'+assetPrefix+'photos/'+esc(p.local_path)+'" alt="'+esc(m.name)+'" loading="lazy" decoding="async">':'')+'</span>';
+  return '<span class="portrait portrait-'+kind+(p?'':' portrait-empty')+'" data-portrait-member="'+esc(m.id)+'" '+(p?'':'role="img" aria-label="写真なし"')+'>'+(p?'<img src="'+assetPrefix+'photos/'+esc(p.local_path)+'" alt="'+esc(m.name)+'" loading="lazy" decoding="async">':'')+'</span>';
+}
+function hydratePortraits(){
+ const members=new Map(Object.values(store).flatMap(d=>d.members||[]).map(m=>[m.id,m]));
+ for(const slot of el.querySelectorAll('.portrait-empty[data-portrait-member]')){
+  const m=members.get(slot.dataset.portraitMember),p=m&&photoFor(m);if(!p)continue;
+  const img=document.createElement('img');img.src=assetPrefix+'photos/'+p.local_path;img.alt=m.name;img.loading='lazy';img.decoding='async';
+  slot.classList.remove('portrait-empty');slot.removeAttribute('role');slot.removeAttribute('aria-label');slot.append(img);
+ }
 }
 function creditDetails(m){
  const p=photoFor(m);if(!p)return '';
@@ -73,7 +111,7 @@ function renderPhotoCredits(){
  const foot=document.getElementById('page-photo-credits');if(!foot)return;
  const ids=[...new Set([...el.querySelectorAll('[data-portrait-member] img')].map(img=>img.parentElement.dataset.portraitMember))];
  const single=!!el.querySelector('.profile-card');const key=JSON.stringify([single,ids]);if(key===creditsKey)return;creditsKey=key;
- const members=new Map(Object.values(store).flatMap(d=>d.members).map(m=>[m.id,m]));
+ const members=new Map(Object.values(store).flatMap(d=>d.members||[]).map(m=>[m.id,m]));
  const lines=ids.map(id=>members.get(id)).filter(Boolean).map(creditDetails).filter(Boolean);
  foot.hidden=!lines.length;
  if(!lines.length){foot.innerHTML='';return}
@@ -132,7 +170,7 @@ function profile(d,id){
   const m=d.members.find(x=>x.id===id);if(!m){el.innerHTML='<p class="notice error">該当する議員が見つかりません。</p><button class="back" data-back>一覧に戻る</button>';return}
   activeMember=id;const rank=rankList(d.members,'score').find(x=>x.id===id).rank;
   const roleRank=rankList(d.members.filter(x=>x.position===m.position),'score').find(x=>x.id===id).rank;
-  const events=m.events.map(x=>d.events[x]).filter(Boolean), types=['すべて',...new Set(events.map(x=>x.kind))];
+  const events=d.events?m.events.map(x=>d.events[x]).filter(Boolean):[], eventCount=d.events?events.length:m.events.length, types=['すべて',...new Set(events.map(x=>x.kind))];
   const filtered=state.eventFilter==='すべて'?events:events.filter(x=>x.kind===state.eventFilter);
   const general=[['委員出席',m.attendance],['通常発言会議',m.meetings],['通常発言回数',m.turns],['質問主意書',m.questions],['議員立法提出',m.bills],['提出賛成',m.cosponsors],['公布法案',m.laws],['修正動議・修正案提出発言',m.amendments],['附帯決議提案発言',m.resolutions]];
   const official=[['理事・幹事出席',m.directorMeetings],['議事運営会議',m.chairMeetings],['議事運営発言',m.chairTurns],['政府側出席',m.governmentAttendance],['政府側発言会議',m.governmentMeetings],['政府側発言回数',m.governmentTurns]];
@@ -142,7 +180,7 @@ function profile(d,id){
   const person='<div class="profilehead"><div class="profile-person"><div class="profile-photo">'+portrait(m,'profile')+'</div><div class="profile-person-text"><div class="profile-meta">'+esc(m.house)+' · '+esc(m.party)+' · '+esc(m.position)+'</div><h2>'+heading(m)+'</h2>'+(alias?'<p class="alias">'+esc(alias)+'</p>':'')+'<p class="reading">'+esc(m.kana)+'</p><p class="district">'+esc(m.district)+'</p><p class="term">'+(m.house==='衆議院'?'当選 '+esc(m.term)+'回':'任期満了 '+esc(m.term))+'</p><a class="official" href="'+link(m.profile)+'" target="_blank" rel="noopener noreferrer">公式プロフィール ↗</a></div></div></div>';
   const actions='<div class="profile-actions"><button class="analysis-action primary-action" data-member-compare="'+esc(m.id)+'">比較に追加</button><button class="analysis-action" data-member-trend="'+esc(m.id)+'">活動推移</button></div>';
   const headline='<div class="stats profile-stats">'+stat('活動ポイント',fmt(m.score),true)+stat('院内順位',fmt(rank)+'位')+stat('同役割内順位',fmt(roleRank)+'位 / '+fmt(m.rolePeers)+'人')+stat('役割平均との差',metricVal(m,'roleDelta'))+'</div>';
-  const tabHtml='<nav class="profile-nav" aria-label="議員詳細">'+tabs.map(([key,label])=>'<button data-profile-view="'+key+'" class="'+(state.profileView===key?'active':'')+'" '+(state.profileView===key?'aria-current="page"':'')+'>'+label+(key==='activity'?' <span>'+fmt(events.length)+'</span>':'')+'</button>').join('')+'</nav>';
+  const tabHtml='<nav class="profile-nav" aria-label="議員詳細">'+tabs.map(([key,label])=>'<button data-profile-view="'+key+'" class="'+(state.profileView===key?'active':'')+'" '+(state.profileView===key?'aria-current="page"':'')+'>'+label+(key==='activity'?' <span>'+fmt(eventCount)+'</span>':'')+'</button>').join('')+'</nav>';
   const overview='<div class="profile-overview">'+statset('議員活動',general)+statset('委員会運営・政務',official)+(m.governmentRoles?.length?'<p class="notice role-note">会議録上の政府側肩書：'+m.governmentRoles.map(esc).join(' / ')+'</p>':'')+(m.house==='参議院'?statset('本会議・記名採決',[['賛否投票',m.voted],['投票なし（記録）',m.notVoted],['投票記録数',m.recordedVotes]]):'')+'<div class="profile-charts">'+bars('委員会等への出席',m.attendanceTopics??[],'対象の出席記録なし')+bars('通常発言した会議',m.topics??[],'対象の発言記録なし')+'</div></div>';
   const committeesHtml='<section class="panel"><h3>委員会名簿</h3>'+(committees.length?'<ul class="committee-list">'+committees.map(c=>'<li><span>'+anchor(c.url,c.name)+'</span><b>'+esc(c.role)+'</b><small>'+esc(c.asOf)+'</small></li>').join('')+'</ul>':'<p class="notice">公開名簿に掲載された所属委員会はありません。</p>')+'<p class="notice">取得日時点の所属を表示しています。</p></section>';
   const pageSize=25, pages=Math.max(1,Math.ceil(filtered.length/pageSize));state.eventPage=Math.min(state.eventPage,pages-1);
@@ -167,7 +205,7 @@ async function governmentPage(seq){
 function rules(){
  const c=meta.counts,x=c.extended;el.innerHTML='<section class="panel rules"><h2>集計ルール</h2><p>第'+meta.session+'回国会（'+esc(meta.from)+'〜'+esc(meta.until)+'）の公開資料。データ取得日 '+esc(meta.asOf)+'。</p><h3>活動ポイント</h3><dl><dt>委員出席・通常発言会議・理事等の出席・議事運営会議・政府側出席・政府側発言会議　各1点</dt><dd>議員名が確認できた同一会議で、各活動種別を1回。委員長の進行と政府答弁は通常発言から分けます。発言回数の多さは直接加点しません。</dd><dt>質問主意書3点 / 議員立法提出5点 / 公布追加10点 / 提出賛成1点</dt><dd>公式の提出者・賛成者一覧を氏名照合。政府提出法案は個人の得点外。</dd><dt>修正動議・修正案提出発言3点 / 附帯決議案提案発言1点</dt><dd>会議録で実際の提出を明言した代表発言のみ。全提案者や成立を網羅する指標ではありません。</dd></dl><h3>役割別評価</h3><p>会期中の政府側発言・出席や議事運営、理事としての出席から役割を分類。複数の役割の場合は政務、委員長等、理事等を優先。役割平均との差は、同じ院・同じ役割の平均ポイントとの差。</p><p>採決は参議院のみ。投票なしは欠席とは限りません。会議録から実際の出席を確認できますが、委員の異動により出席義務のある会議数が確定できないため、出席率・欠席数は未算出。委員名簿の取得時点の所属は会期中全期間に遡及しません。点は公開された活動量であり、政策や能力の評価ではありません。</p><h3>集計対象</h3><ul><li>議員名簿：衆議院 '+fmt(c.roster['衆議院'])+'人／参議院 '+fmt(c.roster['参議院'])+'人</li><li>会議録：'+fmt(c.meetings.meetings)+'会議、'+fmt(c.meetings.records)+'発言記録</li><li>委員出席：'+fmt(x.attendanceHeaders)+'会議、延べ'+fmt(x.attendanceRecords)+'人回</li><li>委員名簿：衆院 '+fmt(x.committeeRosters['衆議院'])+'種類／参院 '+fmt(x.committeeRosters['参議院'])+'種類、延べ'+fmt(x.committeeMemberships)+'人枠</li><li>政府側発言：'+fmt(x.governmentTurns)+'件／議事運営発言 '+fmt(x.chairTurns)+'件</li><li>質問主意書：'+fmt(c.questions.rows)+'件／議員立法 '+fmt(c.bills.pages)+'件</li><li>修正動議・修正案提出発言：'+fmt(x.amendments)+'件／附帯決議提案発言 '+fmt(x.resolutions)+'件</li><li>参院記名採決：'+fmt(c.votes.parsed)+'件／閣法 '+fmt(x.governmentBills)+'件</li></ul><p>質問主意書・法案は公式一覧の掲載範囲。共同名義の省略表記は推定で補いません。未取得のデータを活動なしとはみなしません。</p><h3>公式出典</h3><ul>'+Object.entries(meta.sources).map(([k,v])=>'<li>'+anchor(v,k)+'</li>').join('')+'</ul><p>'+anchor('https://github.com/pinogame1945-dotcom/PLUTUS-AGON','公開データ・ソースコード')+'</p>'+((meta.warnings||[]).length?'<p>一部の共同提出者・委員会名簿など、公開資料で確認できない項目は集計対象外です。</p>':'')+'</section>';
 }
-async function loadCommitteeData(){if(store.both)return store.both;const [lower,upper]=await Promise.all([load('lower'),load('upper')]);return store.both={members:[...lower.members,...upper.members],events:{...lower.events,...upper.events}}}
+async function loadCommitteeData(){if(store.both)return store.both;const [lower,upper]=await Promise.all([load('lower',true),load('upper',true)]);return store.both={members:[...lower.members,...upper.members],events:{...lower.events,...upper.events}}}
 async function render(){
  const seq=++sequence;
  const hash=location.hash, match=hash.match(/^#analysis=(compare|trend|committee|party)$/);
@@ -184,7 +222,8 @@ async function render(){
  try{
   if(!id&&state.tab==='government'){await governmentPage(seq);return}
   const h=id?(id.startsWith('参議院-')?'upper':'lower'):state.house;
-  const d=await (!id&&state.tab==='analysis'&&state.analysisView==='committee'?loadCommitteeData():load(h));if(seq!==sequence)return;
+  const needEvents=id?state.profileView==='activity':state.tab==='analysis'&&state.analysisView==='trend';
+  const d=await (!id&&state.tab==='analysis'&&state.analysisView==='committee'?loadCommitteeData():load(h,needEvents));if(seq!==sequence)return;
   if(id)profile(d,id);
   else if(state.tab==='parties')parties(d);
   else if(state.tab==='analysis')analyzer().render(state.analysisView,d,h,meta);
@@ -200,7 +239,7 @@ document.addEventListener('click',e=>{
  if(b.hasAttribute('data-init-retry')){init()}
  else if(b.hasAttribute('data-retry')){render()}
 
- else if(b.dataset.profileView&&activeMember){state.profileView=b.dataset.profileView;state.eventPage=0;profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('[data-profile-view="'+state.profileView+'"]')?.focus({preventScroll:true})}
+ else if(b.dataset.profileView&&activeMember){state.profileView=b.dataset.profileView;state.eventPage=0;const view=state.profileView,d=store[activeMember.startsWith('参議院-')?'upper':'lower'];if(view==='activity'&&!d.events){const done=render(),seq=sequence;done.then(()=>{if(seq===sequence)document.querySelector('[data-profile-view="'+view+'"]')?.focus({preventScroll:true})})}else{profile(d,activeMember);document.querySelector('[data-profile-view="'+view+'"]')?.focus({preventScroll:true})}}
  else if(b.dataset.eventPage&&activeMember){state.eventPage+=Number(b.dataset.eventPage);profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('.profile-nav')?.scrollIntoView({block:'start'})}
  else if(b.dataset.tab){state.tab=b.dataset.tab;state.page=0;state.eventFilter='すべて';state.eventPage=0;state.profileView='overview';if(state.tab==='analysis'){openAnalysis(state.analysisView)}else if(location.hash)location.hash='';else{render();if(b.closest('footer'))window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'})}}
  else if(b.dataset.analysisView){openAnalysis(b.dataset.analysisView)}
@@ -222,7 +261,9 @@ async function init(){
  el.innerHTML='<p class="notice">公開記録を読み込んでいます…</p>';
  try{
   const requested=new URLSearchParams(location.search).get('session');
-  const portraitRequest=fetch(assetPrefix+'photos/manifest.json',{cache:'no-cache',...(typeof AbortSignal!=='undefined'&&AbortSignal.timeout?{signal:AbortSignal.timeout(6000)}:{})}).catch(()=>null);
+  fetch(assetPrefix+'photos/manifest.json',{cache:'no-cache',...(typeof AbortSignal!=='undefined'&&AbortSignal.timeout?{signal:AbortSignal.timeout(6000)}:{})}).then(async p=>{if(p.ok){const value=await p.json();if(value.version===1&&value.photos&&typeof value.photos==='object'){portraits=value.photos;hydratePortraits()}}}).catch(e=>console.warn('Portraits unavailable:',e));
+  // On the unqualified current-session URL, metadata is independent of the session list.
+  const currentMeta=!requested?fetch(assetPrefix+'data/meta.json',{cache:'no-cache'}).catch(()=>null):null;
   // Old snapshots without a session index remain compatible.
   const response=await fetch(assetPrefix+'data/sessions.json',{cache:'no-cache'});
   if(response.ok){
@@ -237,14 +278,8 @@ async function init(){
     select.onchange=()=>{const url=new URL(location.href);url.searchParams.set('session',select.value);url.hash='';location.href=url.toString()};
    }
   }
-  const r=await fetch(dataBase+'meta.json',{cache:'no-cache'});if(!r.ok)throw Error('meta');
+  const r=(dataBase===assetPrefix+'data/'&&currentMeta?await currentMeta:null)||await fetch(dataBase+'meta.json',{cache:'no-cache'});if(!r.ok)throw Error('meta');
   meta=await r.json();
-  // Download the initial member shards while the independent portrait manifest
-  // completes. A rejected preload stays recoverable by the normal render path.
-  const initialHash=location.hash;
-  let initialHouse='lower';try{if(decodeURIComponent(initialHash).startsWith('#member=参議院-'))initialHouse='upper'}catch{}
-  (initialHash==='#analysis=committee'?loadCommitteeData():load(initialHouse)).catch(()=>{});
-  try{const p=await portraitRequest;if(p?.ok){const value=await p.json();if(value.version===1&&value.photos&&typeof value.photos==='object')portraits=value.photos}}catch(e){console.warn('Portraits unavailable:',e)}
   document.getElementById('season').textContent='第'+meta.session+'回国会';
   document.getElementById('total').textContent=fmt(Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
   document.getElementById('range').textContent=meta.from.replace(/-/g,'/')+' – '+meta.until.slice(5).replace('-','/');

@@ -55,10 +55,15 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       const page=await context.newPage(),errors=[];
       page.on('pageerror',e=>errors.push(e.message));
       const meta=JSON.parse(fs.readFileSync(path.join(root,'data/meta.json'),'utf8'));
-      const forced={lower:0,upper:0};
-      if(width===390)for(const house of ['lower','upper'])await page.route('**/data/'+meta.files[house][0]+'?*',route=>++forced[house]===1?route.fulfill({status:503,body:'Temporary test outage'}):route.continue());
+      const forced={lower:0,upper:0},dataRequests=[];
+      let releasePortrait,portraitHeld=false;
+      if(assembled&&width===390)await page.route('**/photos/manifest.json',async route=>{portraitHeld=true;await new Promise(resolve=>releasePortrait=resolve);await route.continue()});
+      page.on('request',r=>{const u=new URL(r.url());if(u.pathname.includes('/data/'))dataRequests.push(u.pathname.split('/').pop())});
+      if(width===390)for(const house of ['lower','upper'])await page.route('**/data/'+(assembled?'activity-'+house+'-members.json':meta.files[house][0])+'?*',route=>++forced[house]===1?route.fulfill({status:503,body:'Temporary test outage'}):route.continue());
       await page.goto(base);await page.locator('.member-table tbody [data-member-row]').first().waitFor();
       if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
+      if(assembled&&width===390){assert.ok(portraitHeld,'Portrait manifest is intentionally blocked until the ranking renders');const photoResponse=page.waitForResponse(r=>r.url().endsWith('/photos/manifest.json'));releasePortrait();await photoResponse;}
+      if(assembled){assert.equal(dataRequests.filter(f=>f==='activity-lower-members.json').length,width===390?2:1);assert.ok(!dataRequests.some(f=>/events|^(lower|upper)-members-/.test(f)),'No event or original shard request on cold ranking')}
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
       assert.equal(await page.title(),assembled?'国会議員の活動ランキング・議員名鑑 | PLUTUS 国会':'国会議員活動ランキング | PLUTUS');
       const palette=await page.evaluate(()=>({header:getComputedStyle(document.querySelector('.mast')).backgroundColor,headerText:getComputedStyle(document.querySelector('.mast')).color,session:getComputedStyle(document.querySelector('.session-band')).backgroundColor,footer:getComputedStyle(document.querySelector('.site-footer')).backgroundColor,score:getComputedStyle(document.querySelector('.num')).color,theme:document.querySelector('meta[name="theme-color"]').content}));
@@ -127,7 +132,8 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       assert.equal(await page.getByRole('navigation',{name:'議員詳細'}).getByRole('button').count(),3);
       const credit=page.locator('#page-photo-credits .credit-line');
       if(await credit.count()){assert.equal(await credit.count(),1);assert.ok(await credit.locator('a').count()>=3);await check(page,'profile footer attribution',width);await credit.scrollIntoViewIfNeeded();if(width===390)await page.screenshot({path:path.join(output,'390-profile-footer.png')})}
-      await page.getByRole('button',{name:/^活動記録/}).click();await page.locator('#event-type').waitFor();await check(page,'activity records',width);await snap(page,width,'records');
+      if(assembled)assert.ok(!dataRequests.some(f=>f.includes('events')),'Overview stays independent of event data');
+      await page.getByRole('button',{name:/^活動記録/}).click();await page.locator('#event-type').waitFor();if(assembled)assert.equal(dataRequests.filter(f=>f==='activity-upper-events.json').length,1,'Events only fetched on demand');await check(page,'activity records',width);await snap(page,width,'records');
       if(await page.locator('[data-event-page="1"]').count()){await page.locator('[data-event-page="1"]').click();assert.match(await page.locator('.pager').innerText(),/2\s*\//)}
       await page.getByRole('button',{name:'所属委員会',exact:true}).click();await page.getByRole('heading',{name:'委員会名簿'}).waitFor();await check(page,'committee membership',width);
       await clickNav(page,'議員名鑑');await page.locator('.directory-table').waitFor();await check(page,'directory',width);await snap(page,width,'directory');
@@ -164,6 +170,16 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       await clickNav(page,'集計ルール');await page.locator('.rules').waitFor();await check(page,'rules',width);await snap(page,width,'rules');
       assert.deepEqual(errors,[],`Browser errors at ${width}px: ${errors.join(';')}`);
       await context.close();
+    }
+    if(assembled){
+      const context=await browser.newContext({viewport:{width:390,height:844}}),page=await context.newPage();
+      await page.route('**/data/activity-lower-members.json?*',r=>r.fulfill({status:404,body:'Simulated missing bundle'}));
+      const files=[];page.on('request',r=>{const file=new URL(r.url()).pathname.split('/').pop();if(/^lower-(members|events)-/.test(file))files.push(file)});
+      await page.goto(base);await page.locator('.member-table tbody [data-member-row]').first().waitFor();
+      const meta=JSON.parse(fs.readFileSync(path.join(root,'data/meta.json'),'utf8'));
+      assert.deepEqual([...new Set(files)].sort(),[...meta.files.lower].sort(),'Missing bundle falls back to the unchanged complete shards');
+      assert.equal(await page.locator('.member-table tbody .rank').first().innerText(),'1');
+      await context.close();console.log('PASS missing bundle falls back to original shards');
     }
   }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
