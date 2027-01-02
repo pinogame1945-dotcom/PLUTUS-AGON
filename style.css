@@ -476,3 +476,155 @@ tbody tr:hover{background:#f1f6fa}
  .directory-table th:nth-child(3),.directory-table td:nth-child(3){width:auto}
  .party-table th:nth-child(3){max-width:none;text-wrap:balance}
 }
+
+/* Activity UI, second pass: one ranked list, flat data groups and a comparison matrix.
+   Keep the established blue identity and all source/portrait links. */
+#content .seg button,.controls input,.controls select,.sort-control select,
+.analysis-control select,.analysis-search input,.event-filter select,
+#content .analysis-action,#content .pager button,#content .back{min-height:44px}
+#content .seg{padding:2px;gap:1px}
+#content .seg button{padding-block:8px}
+#content .controls{margin-bottom:8px}
+.list-controls #position{grid-column:auto}
+.list-toolbar{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin:0 0 8px;min-height:44px}
+.list-count{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-weight:700;min-width:0}
+#clear-filters{border:0;background:transparent;color:var(--accent);font-size:12px;font-weight:650;padding:8px 0;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.sort-control{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:650;min-width:0}
+.sort-control span{white-space:nowrap}
+.sort-control select{width:clamp(140px,25vw,250px);min-width:0;background:#fff;border:1px solid #ccd6df;border-radius:6px;padding:8px 10px;font-size:14px}
+.member-table,.party-table{border-collapse:collapse}
+.table-shell{border-radius:8px}
+.member-table th,.party-table th{background:#e2e9ef}
+.member-table .top-rank .rank{color:var(--accent);font-weight:800}
+.member-table .top-rank:first-child td{background:#f2f7fc}
+.member-table .top-rank:first-child:hover td{background:#eaf2fa}
+.member-table .row-sub,.ranked-table .row-sub{font-size:12px;line-height:1.4}
+.member-table td.member{padding-block:7px}
+.empty-result{text-align:center!important;padding:24px 12px;white-space:normal;color:var(--muted)}
+.party-table .name{color:var(--accent)}
+.party-table .name span{font-size:16px;font-weight:650;color:var(--muted)}
+.party-analysis-link{display:block;min-height:32px;color:var(--accent);text-underline-offset:3px}
+/* Profile header: identity and score before secondary actions. */
+.profile-card{border-radius:8px}
+.profilehead{margin-bottom:12px}
+.profile-person{align-items:flex-start}
+.profile-meta{font-size:12px}
+.profile-person-text .official{display:inline-flex;align-items:center;min-height:30px;padding:2px 0;font-size:12px;margin-top:2px}
+.profile-stats{gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.profile-stats .stat{border-radius:0;background:#fff;padding:10px 12px;gap:4px}
+.profile-stats .key-stat{background:var(--accent-soft)}
+.profile-stats .stat strong{font-size:24px}
+.profile-stats .key-stat strong{font-size:32px}
+.profile-stats .stat:nth-child(3) strong{font-size:21px}
+.profile-caption{align-items:center;min-height:30px;margin:4px 0 8px}
+.profile-actions{display:flex;flex-direction:row;align-items:stretch;justify-content:flex-end;gap:8px}
+.profile-actions .analysis-action{min-width:134px}
+.profile-nav,.analysis-nav{padding:0;gap:0;border-radius:6px;border-bottom:1px solid var(--line)}
+.profile-nav button,.analysis-nav button{border:0;border-radius:0;border-bottom:3px solid transparent;background:#fff;min-height:44px;padding:9px 4px;font-size:14px}
+.profile-nav button.active,.analysis-nav button.active{background:#fff;border:0;border-bottom:3px solid var(--accent);color:var(--accent)}
+.profile-nav button:focus-visible,.analysis-nav button:focus-visible{outline-offset:-3px}
+.profile-nav button{flex:1}
+.profile-nav span{font-size:12px}
+.stats-group,.analysis-block,.panel{border-radius:8px}
+.profile-overview .stats-heading{margin:0 0 7px}
+.compact-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px;background:transparent}
+.compact-stats .stat{background:transparent;border-radius:0;border-top:1px solid var(--line);padding:9px 0;min-height:44px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
+.compact-stats .stat span{font-size:13px;line-height:1.4}
+.compact-stats .stat strong{font-size:20px;flex:none;white-space:nowrap}
+.profile-charts{margin-top:8px}
+.panel .event-filter{align-items:center}
+.panel .event-filter select{height:auto}
+.profile-caption .text-link{min-height:32px}
+/* The selected members form a compact roster; one metric per comparison row. */
+.compare-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.compare-card{display:grid;grid-template-columns:minmax(0,1fr) 90px 44px;gap:8px;align-items:center;border:0;border-left:3px solid var(--series);border-bottom:1px solid var(--line);border-radius:0;background:#fff;padding:8px 0 8px 8px;min-width:0}
+.compare-card .compare-person{display:flex;align-items:center;gap:9px;flex-wrap:nowrap;position:static;padding:0;min-width:0}
+.compare-card .compare-person .portrait{width:40px;height:49px}
+.compare-card .name{font-size:15px}
+.compare-card small{font-size:12px}
+.compare-card .compare-rank{font-size:11px;line-height:1.4}
+.compare-card .compare-points{display:flex;flex-direction:column;align-items:flex-end;gap:2px;margin:0;text-align:right;min-width:0}
+.compare-card .compare-points span{font-size:11px;white-space:nowrap}
+.compare-card .compare-points strong{font-size:25px;line-height:1.15}
+.compare-card .icon-button{position:static;width:44px;height:44px;min-height:44px;align-self:center;background:transparent;border:1px solid var(--line);border-radius:6px;font-size:22px}
+.compare-card .icon-button:hover{background:var(--tile)}
+.comparison-shell{border:1px solid var(--line);border-radius:6px}
+.compare-matrix{table-layout:fixed;width:100%;text-align:right;font-variant-numeric:tabular-nums}
+.compare-matrix thead th{padding:11px 8px;background:#edf1f4;white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center;border-bottom:3px solid var(--series,transparent);font-size:13px;color:var(--ink)}
+.compare-matrix thead th:first-child{width:30%;text-align:left;border-bottom-color:var(--line)}
+.compare-matrix tbody th{background:#fff;color:var(--ink);font-size:13px;font-weight:650;text-align:left;white-space:normal;overflow-wrap:anywhere;padding:10px 8px;border-top:1px solid var(--line);text-wrap:wrap}
+.compare-matrix td{padding:9px 10px;vertical-align:middle;border-top:1px solid var(--line)}
+.compare-matrix td strong{font-size:18px;line-height:1.3;font-weight:750;display:block;white-space:nowrap}
+.matrix-track{height:4px;margin-top:4px;border-radius:2px;background:#e5ebf0;overflow:hidden}
+.matrix-track i{display:block;height:100%;border-radius:2px}
+.analysis-stats{gap:0;background:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-stat{border-radius:0;background:#fff;padding:10px 12px;border-right:1px solid var(--line)}
+.analysis-stat:last-child{border-right:0}
+.analysis-stat span{font-size:13px}
+.analysis-stat strong{font-size:25px;overflow-wrap:anywhere}
+.analysis-details summary{min-height:44px;padding-block:12px}
+.analysis-block .analysis-note{margin-bottom:0}
+.committee-controls .analysis-control:first-child{flex:1.6}
+#content>.stats{gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px}
+#content>.stats .stat{border-radius:0}
+#content>.stats .stat.key-stat{background:var(--accent-soft)}
+.ministry-track{background:transparent;overflow:visible}
+.ministry-total{display:block;height:100%;background:#c9d7e2;border-radius:4px;overflow:hidden}
+.government-ministries .section-head{margin-bottom:12px}
+.rules dl dt{border-top:1px solid var(--line);padding-top:10px}
+.rules dl dd{margin:5px 0 14px}
+@media(max-width:760px){
+  .list-toolbar{gap:4px 8px;margin-bottom:7px}
+  .sort-control{margin-left:auto;gap:6px}
+  .sort-control select{width:clamp(138px,43vw,205px);font-size:16px;padding-inline:7px}
+  .member-table td.member{padding-block:6px}
+  .member-table .row-sub,.ranked-table .row-sub{font-size:11.5px}
+  .member-table td.num{font-size:19px}
+  .profilehead{margin-bottom:10px}
+  .profile-card .profile-person-text .official{font-size:12px}
+  .profile-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .profile-actions .analysis-action{min-width:0}
+  .profile-stats .stat{padding:9px;gap:3px}
+  .profile-stats .stat strong{font-size:23px}
+  .profile-stats .key-stat strong{font-size:30px}
+  .profile-stats .stat:nth-child(3) strong{font-size:18px}
+  .profile-nav,.analysis-nav{padding:0;gap:0;margin-bottom:10px}
+  .profile-nav button,.analysis-nav button{font-size:13px;padding-inline:2px;min-height:44px}
+  .compact-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+  .compact-stats .stat{padding:8px 0;min-height:44px;gap:5px}
+  .compact-stats .stat span{font-size:12px}
+  .compact-stats .stat strong{font-size:18px}
+  .compare-cards{grid-template-columns:1fr;gap:0}
+  .compare-card{grid-template-columns:minmax(0,1fr) 72px 44px;gap:6px;padding:7px 0 7px 7px}
+  .compare-card .compare-person{gap:7px}
+  .compare-card .name{font-size:14px}
+  .compare-card small{font-size:11px}
+  .compare-card .compare-points strong{font-size:24px}
+  .compare-card .compare-person .portrait{width:34px;height:44px}
+  .compare-matrix thead th:first-child{width:31%}
+  .compare-matrix thead th{font-size:12px;padding:8px 3px}
+  .compare-matrix tbody th{font-size:12px;padding:7px 4px}
+  .compare-matrix td{padding:7px 4px}
+  .compare-matrix td strong{font-size:15px}
+  .analysis-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .analysis-stat{padding:9px 8px;border-top:1px solid var(--line)}
+  .analysis-stat:nth-child(-n+2){border-top:0}
+  .analysis-stat:nth-child(even){border-right:0}
+  .analysis-stat span{font-size:12px}
+  .analysis-stat strong{font-size:22px}
+  .committee-controls .analysis-control:first-child{flex:1.55}
+  .committee-controls .analysis-control:last-child{flex:1}
+}
+@media(max-width:360px){
+  .analysis-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .analysis-nav button{font-size:13px}
+  .analysis-nav button:nth-child(n+3){border-top:1px solid var(--line)}
+  .profile-nav button{font-size:12px}
+  .compare-card .compare-person .portrait{width:30px;height:39px}
+  .compare-card .compare-person{gap:5px}
+  .compare-card .name{font-size:13px}
+  .compare-matrix thead th{font-size:11.5px}
+  .compare-matrix td{padding-inline:2px}
+  .compare-matrix td strong{font-size:14px}
+  .committee-controls .analysis-control:first-child,.committee-controls .analysis-control:last-child{flex:1 1 100%}
+}
