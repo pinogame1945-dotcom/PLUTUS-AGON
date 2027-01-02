@@ -8,7 +8,7 @@ const clean=s=>s.trim().normalize("NFKC").replace(/[a-z]/g,c=>c.toUpperCase());
 const detail=(y,w)=>"./?year="+y+(w?"&word="+encodeURIComponent(w):"");
 const compareURL=words=>"compare.html?words="+words.map(encodeURIComponent).join(",");
 function say(s){$("explore-status").textContent=s;$("explore-status").hidden=!s}
-async function get(path){if(!cached.has(path))cached.set(path,fetch("data/"+path).then(r=>{if(!r.ok)throw Error("データを読み込めませんでした");return r.json()}).catch(e=>{cached.delete(path);throw e}));return cached.get(path)}
+async function get(path){if(!cached.has(path))cached.set(path,fetch("data/"+path+"?v=id100").then(r=>{if(!r.ok)throw Error("データを読み込めませんでした");return r.json()}).catch(e=>{cached.delete(path);throw e}));return cached.get(path)}
 async function hash(v){const d=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));return new Uint8Array(d)[0].toString(16).padStart(2,"0")}
 let index,annual=new Map(),selected=[],metric="rate",start=1890,end=1947,seq=0,timer,addBusy=false;
 function rate(count,year){return count==null?null:count/annual.get(year).tokens*10000}

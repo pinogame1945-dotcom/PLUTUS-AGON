@@ -18,7 +18,7 @@ function format(n){return n==null?"—":integer.format(n)}
 function rate(n,y){return n==null?null:n/annual.get(y).tokens*10000}
 async function json(path){
   if(!cache.has(path)){
-    cache.set(path,fetch("data/"+path).then(r=>{if(!r.ok)throw Error("データを読み込めませんでした");return r.json()}).catch(e=>{cache.delete(path);throw e}));
+    cache.set(path,fetch("data/"+path+"?v=id100").then(r=>{if(!r.ok)throw Error("データを読み込めませんでした");return r.json()}).catch(e=>{cache.delete(path);throw e}));
   }return cache.get(path)
 }
 async function hash(s){const digest=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return new Uint8Array(digest)[0].toString(16).padStart(2,"0")}
@@ -120,7 +120,7 @@ async function focusYear(y){
 }
 async function init(){
   try{const params=new URLSearchParams(location.search);index=await json("index.json");try{stories=new Map((await json("explanations/index.json")).map(s=>[s.year,s]));}catch{}annual=new Map(index.annual.map(a=>[a.year,a]));
-    $("coverage").textContent=index.first_year+"–"+index.last_year+"年 · "+format(index.total_speech_records)+"発言 · "+format(index.unique_retained_words)+"語";
+    $("coverage").textContent=index.first_year+"–"+index.last_year+"年 · "+format(index.total_speech_records)+"発言 · "+format(index.unique_retained_words)+"語 · ID-1.0.0";
     for(const a of index.annual){const opt=item("option",a.year+"年");opt.value=String(a.year);$("year").append(opt)}
     $("year").addEventListener("change",e=>changeYear(e.target.value));$("prev-year").addEventListener("click",()=>changeYear(year-1));$("next-year").addEventListener("click",()=>changeYear(year+1));
     document.querySelectorAll("[data-kind]").forEach(btn=>btn.addEventListener("click",()=>{kind=btn.dataset.kind;document.querySelectorAll("[data-kind]").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));shown=25;renderRank()}));
