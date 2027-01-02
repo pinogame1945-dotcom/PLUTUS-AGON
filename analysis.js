@@ -108,7 +108,8 @@
     function update(){if(!last)return;const active=document.activeElement;render(...last);if(!active||!el.contains(active)&&active===document.body)return;
       let target=active.id?document.getElementById(active.id):null;
       for(const key of ['aMode','aCompareGroup','aPage'])if(!target&&active.dataset?.[key])target=[...el.querySelectorAll('button')].find(b=>b.dataset[key]===active.dataset[key]&&!b.disabled);
-      if(!target&&(active.dataset?.aPick||active.dataset?.aRemove))target=document.getElementById('a-search')||el.querySelector('[data-a-remove]');
+      if(!target&&active.dataset?.aRemove)target=[...el.querySelectorAll('[data-a-remove]')].at(-1)||document.getElementById('a-search');
+      if(!target&&active.dataset?.aPick)target=document.getElementById('a-search')||el.querySelector('[data-a-remove]');
       if(target&&!target.disabled)target.focus({preventScroll:true});else if(active.dataset?.aPage){const heading=el.querySelector('.analysis-heading h2');heading.tabIndex=-1;heading.focus({preventScroll:true})}
     }
     function memberSlots(d,h,ids){
