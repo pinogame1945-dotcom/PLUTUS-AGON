@@ -5,8 +5,13 @@ import unittest
 from pathlib import Path
 from scripts.assemble_site import assemble, decorate_archive, header, archive_active, ARCHIVE_NAV
 
+from scripts.story_editorial import edit_story, strip_repeated_rank
+
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = '''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>史料</title></head><body><header class="mast"><a href="../">旧ヘッダー</a></header><nav class="explore-nav" aria-label="旧メニュー"><div class="inner explore-tabs"><a href="./">年別</a></div></nav><main class="inner"><h1>史料</h1><p>本文 <strong>原文</strong> <a href="https://example.org/evidence">原典</a></p><nav aria-label="章"><a href="#part">章</a></nav><h2 id="part">章</h2></main><footer>運営：PLUTUS</footer></body></html>'''
+
+ANNUAL = ARCHIVE.replace('<h2 id="part">章</h2>', """<h2 id="part">章</h2><section class="story-topic"><h2>国会の仕事</h2><p class="story-body"><strong>請願</strong>が2位、<strong>議会</strong>が4位。議員が請願を紹介した。</p><p class="story-body">原典を確認した。締めの文章。</p><div class="story-words"><a href="../?word=1"><span class="word-rank">2位</span>請願</a><a href="../?word=2"><span class="word-rank">4位</span>議会</a></div><details class="story-source"><summary>原典</summary><a href="https://example.org/original">会議録</a></details></section><section class="story-end"><p>本文の太字は関連する特徴語（旧字体・表記の差は読みやすい形に調整）。順位・回数は集計値であり、発言の賛否を示さない。</p><p>上位100語のうち、本文で扱った語：2語。</p><a href="./">一覧</a></section>""")
+
 
 
 class SiteStructure(unittest.TestCase):
@@ -20,13 +25,45 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('href="../../imperial/">帝国議会', out)
         self.assertIn('href="../debates/">政策論争史', out)
         self.assertIn('href="./" aria-current="page">年別解説', out)
-        self.assertIn('href="../../site-shell.css?v=1"', out)
+        self.assertIn('href="../../site-shell.css?v=2"', out)
         self.assertIn('name="robots" content="noindex,nofollow"', out)
         # Except for the skip-link anchor, the entire article remains byte-identical.
         old_main = re.search(r'<main[^>]*>(.*?)</main>', ARCHIVE, re.S).group(1)
         new_main = re.search(r'<main[^>]*>(.*?)</main>', out, re.S).group(1)
         self.assertEqual(old_main, new_main)
         self.assertIn('href="../../">国会トップ', out)
+
+    def test_editorial_safe_redundancy_and_exact_edit(self):
+        out, stats = edit_story(ANNUAL, [{'heading':'国会の仕事','before':'締めの文章。','after':'新しい締め。'}], 'fixture')
+        self.assertIn('<p class="story-body">議員が請願を紹介した。</p>', out)
+        self.assertIn('原典を確認した。新しい締め。', out)
+        self.assertEqual(stats['removed_bold'], 2)
+        self.assertEqual(stats['removed_rank_lists'], 1)
+        self.assertEqual(stats['reviewed_sentences'], 1)
+        self.assertIn('<strong>原文</strong>', out) # unrelated content preserved
+        self.assertIn('href="https://example.org/original"', out)
+        self.assertIn('<span class="word-rank">2位</span>請願', out)
+        self.assertIn('旧字体や表記の差は読みやすい形に調整した。', out)
+        self.assertIn('発言の賛否を示さない。', out)
+        self.assertIn('<details class="story-method">', out)
+        self.assertNotIn('story-contents', out)
+        with self.assertRaises(ValueError):
+            edit_story(ANNUAL, [{'heading':'国会の仕事','before':'不存在。','after':''}], 'fixture')
+
+    def test_rank_removal_never_removes_context_or_unmatched_values(self):
+        chips = {('請願',2),('議会',4)}
+        for original in ['請願が3位。説明。','請願が2位、議会が5位。説明。','請願が2位となった理由を考える。','この年は請願が2位。']:
+            self.assertEqual(strip_repeated_rank(original,chips),original)
+
+    def test_long_story_contents(self):
+        section = re.search(r'<section class="story-topic">.*?</section>', ANNUAL, re.S)[0]
+        long = ANNUAL.replace(section,section*7)
+        out, stats = edit_story(long, [], 'fixture')
+        self.assertEqual(stats['contents'], 1)
+        self.assertEqual(out.count('class="story-contents"'),1)
+        for i in range(1,8):
+            self.assertIn(f'href="#agon-story-{i}"',out)
+            self.assertIn(f'id="agon-story-{i}"',out)
 
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
@@ -54,7 +91,7 @@ class SiteStructure(unittest.TestCase):
                         page = page/'index.html'
                     page.parent.mkdir(parents=True,exist_ok=True)
                     page.write_text(ARCHIVE,encoding='utf-8')
-                page = snapshot/'stories'/'1947.html'; page.write_text(ARCHIVE,encoding='utf-8')
+                page = snapshot/'stories'/'0001.html'; page.write_text(ANNUAL,encoding='utf-8')
             output = folder/'site'
             assemble(source,folder/'history',folder/'imperial',output)
             portal = (output/'index.html').read_text()
@@ -70,8 +107,8 @@ class SiteStructure(unittest.TestCase):
             self.assertIn('id="content"',act)
             self.assertEqual((output/'data'/'example.json').read_text(),'{}')
             self.assertEqual((output/'photos'/'example.webp').read_bytes(),b'example')
-            self.assertEqual((folder/'history'/'stories'/'1947.html').read_text(),ARCHIVE)
-            self.assertIn('noindex,nofollow',(output/'history'/'stories'/'1947.html').read_text())
+            self.assertEqual((folder/'history'/'stories'/'0001.html').read_text(),ANNUAL)
+            self.assertIn('noindex,nofollow',(output/'history'/'stories'/'0001.html').read_text())
             self.assertFalse((output/'activity'/'data').exists())
             with self.assertRaises(ValueError):
                 assemble(source,folder/'history',folder/'imperial',output)
