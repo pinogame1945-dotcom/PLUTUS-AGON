@@ -10,6 +10,7 @@ on:
       - 'tests/test_site_browser.js'
       - 'tests/test_site_structure.py'
       - 'scripts/assemble_site.py'
+      - 'scripts/build_history_frequent.py'
       - 'scripts/story_editorial.py'
       - 'scripts/story_edits.json'
       - 'portal/**'
@@ -18,6 +19,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   browser:
     runs-on: ubuntu-latest
@@ -50,6 +52,25 @@ jobs:
           ref: ${{ steps.snapshots.outputs.imperial }}
           path: _imperial_snapshot
           persist-credentials: false
+      - name: Download the saved V6 annual normalization outputs
+        if: ${{ hashFiles('portal/history-frequent/*.json.gz') == '' }}
+        uses: actions/download-artifact@v4
+        with:
+          pattern: diet-trends-normalized-v6-*
+          path: ${{ runner.temp }}/agon-v6
+          run-id: 52944594964
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+      - name: Build and verify the frequency supplement
+        if: ${{ hashFiles('portal/history-frequent/*.json.gz') == '' }}
+        run: python scripts/build_history_frequent.py --artifacts "$RUNNER_TEMP/agon-v6" --snapshot _history_snapshot/preview-site/data --output portal/history-frequent
+      - name: Keep the verified frequency supplement
+        uses: actions/upload-artifact@v4
+        with:
+          name: agon-history-frequent-v6
+          path: portal/history-frequent/
+          if-no-files-found: error
+          retention-days: 3
       - name: Verify and assemble the public site
         run: |
           python -m unittest discover -s tests -p test_site_structure.py -v
