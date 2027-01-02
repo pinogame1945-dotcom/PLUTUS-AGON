@@ -17,8 +17,10 @@ from collections import Counter
 
 if __package__:
     from .story_editorial import edit_story, load_rules
+    from .history_frequent import mount as mount_frequency
 else:
     from story_editorial import edit_story, load_rules
+    from history_frequent import mount as mount_frequency
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -127,6 +129,24 @@ def imperial_story_index(html: str) -> str:
     return html[:groups[0].start()] + nav + "".join(sections) + html[groups[-1].end():]
 
 
+def activate_frequency(dest: Path, bundles: Path) -> None:
+    """Add the previously missing mode to the pinned postwar app only."""
+    mount_frequency(dest / "data", bundles)
+    page=dest / "index.html"
+    html=page.read_text(encoding="utf-8")
+    html=once(r'<button data-kind="distinctive" aria-pressed="true">特徴語</button>',
+              '<button data-kind="frequent" aria-pressed="false">頻出語</button><button data-kind="distinctive" aria-pressed="true">特徴語</button>',html,str(page))
+    html=once(r'src="history\.js\?v=[^"]+"','src="history.js?v=6e1-frequent1"',html,str(page))
+    html=once(r'ランキングは当年50回かつ3会議以上の語が対象。', '頻出語は当年20回以上の収録・ランキング対象語を出現回数順に最大200位まで表示します。他のランキングは当年50回かつ3会議以上の語が対象。',html,str(page))
+    page.write_text(html,encoding="utf-8")
+    js=dest / "history.js"
+    source=js.read_text(encoding="utf-8")
+    source=once(r'const modes=\{\n','const modes={\n  frequent:["頻出語","収録・ランキング対象語を出現回数順に表示（最大200位）。","出現回数"],\n',source,str(js))
+    source=once(r'fetch\("data/"\+path\)', 'fetch("data/"+path+((path==="index.json"||path.startsWith("years/"))?"?v=6-frequent1":""))', source,str(js))
+    source=once(r'flatMap\(k=>r\[k\]\)', 'flatMap(k=>r[k]||[])',source,str(js))
+    js.write_text(source,encoding="utf-8")
+
+
 def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     # Keep the article, data/scripts, IDs and all source links intact.
     html = once(r'<header class="mast">.*?</header>',
@@ -149,7 +169,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
         html = once(r'<script defer src="discovery\.js\?v=[^"]+"></script>',
                     f'<script defer src="{script}?v=1"></script>', html, str(page))
     css = rel_url(root, page, "archive-ui.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=1"></head>',
+    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=2"></head>',
                 shell_css(root, page, html), str(page))
 
 
@@ -189,6 +209,12 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
     for section, snapshot in (("history", history), ("imperial", imperial)):
         dest = output / section
         shutil.copytree(snapshot, dest)
+        if section == "history":
+            supplement = source / "portal" / "history-frequent"
+            if supplement.is_dir():
+                activate_frequency(dest, supplement)
+            elif len(list((dest / "data" / "years").glob("*.json"))) == 80:
+                raise FileNotFoundError("Frequency supplement missing from complete historical snapshot")
         for suffix, _, _ in ARCHIVE_NAV:
             required = dest / suffix
             if not (required / "index.html" if required.is_dir() else required).is_file():

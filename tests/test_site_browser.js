@@ -62,6 +62,27 @@ async function checkRanking(page,width,region){
   assert.equal(await page.locator('.rank-row .stat').first().evaluate(e=>e.firstChild.nodeValue),new Intl.NumberFormat('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:1}).format(data.distinctive[0].lift)+'倍');
   await checkTargets(page,'.year-picker button,.year-picker select,.tabs button,.rank-row,.search>button',region+' ranking');
   await checkSingleLineLabels(page,'.tabs button',region+' ranking types');
+  assert.equal(await page.locator('.tabs button').count(),6,region+' six ranking modes');
+  await page.locator('[data-kind="frequent"]').click();
+  const frequent=data.frequent;
+  assert.equal(frequent.length,200,region+' frequency coverage');
+  assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),frequent[0].word);
+  assert.ok((await page.locator('.rank-row .term small').first().innerText()).includes(frequent[0].count.toLocaleString('ja-JP')+'回'));
+  assert.ok((await page.locator('.rank-row .term small').first().innerText()).includes(frequent[0].meeting_count.toLocaleString('ja-JP')+'会議'));
+  await archiveSnap(page,width,region+'-frequent');
+  if(width===390){
+    for(let i=0;i<7;i++)await page.locator('#more').click();
+    assert.equal(await page.locator('.rank-row').count(),200);
+    assert.ok(await page.locator('#more').isHidden());
+    await page.locator('.rank-row').first().click();
+    await page.locator('#word-detail').waitFor();
+    assert.equal(await page.locator('#word-title').innerText(),frequent[0].word);
+    await page.locator('#year-focus .evidence a').first().waitFor();
+    assert.equal(await page.locator('#year-focus .evidence a').first().getAttribute('href'),data.evidence[String(frequent[0].word_id)][0].url);
+    await page.locator('#close-detail').click();
+  }
+  await page.locator('[data-kind="distinctive"]').click();
+  assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),data.distinctive[0].word);
   await archiveSnap(page,width,region+'-ranking');
   await page.locator('#prev-year').click();
   await page.waitForFunction(y=>document.getElementById('year').value===String(y-1)&&!document.getElementById('ranking').hidden,year);
