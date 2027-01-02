@@ -21,6 +21,12 @@ async function checkTargets(page,selector,label){
   assert.ok(sizes.length>0,label+': controls missing');
   for(const item of sizes)assert.ok(item.height>=44,label+': touch target '+item.name+' '+item.height);
 }
+async function checkSingleLineLabels(page,selector,label){
+  const wrapped=await page.locator(selector).evaluateAll(els=>els.filter(e=>{
+    const range=document.createRange();range.selectNodeContents(e);return range.getClientRects().length>1;
+  }).map(e=>e.textContent.trim()));
+  assert.deepEqual(wrapped,[],label+': wrapped navigation text');
+}
 async function globalPosition(page){
   return page.locator('.agon-global-brand,.agon-global-nav,.agon-global-parent').evaluateAll(els=>els.map(e=>{const b=e.getBoundingClientRect();return [b.x,b.y,b.width,b.height].map(Math.round)}));
 }
@@ -37,6 +43,7 @@ async function checkNav(page,label,width,expected,archive=false,reference=null){
   const geometry=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,menu:[...document.querySelectorAll('.agon-global-nav a,.agon-subnav a')].map(e=>({name:e.textContent,box:e.getBoundingClientRect().toJSON()}))}));
   assert.ok(geometry.scroll<=geometry.width+1,`${label} ${width}px horizontal overflow: ${geometry.scroll}`);
   for(const item of geometry.menu){assert.ok(item.box.left>=-1&&item.box.right<=geometry.width+1&&item.box.height>=44,`${label} ${width}px navigation out of bounds: ${item.name}`)}
+  if(width>=390)await checkSingleLineLabels(page,'.agon-global-nav a,.agon-subnav a',label);
   const position=await globalPosition(page);
   if(reference)assert.deepEqual(position,reference,label+': common header alignment changed');
   console.log(`PASS ${width}px ${label} navigation`);
@@ -80,6 +87,7 @@ async function checkStory(page,width,label){
       assert.equal(await page.evaluate(()=>document.activeElement.className),'agon-skip');
       await page.keyboard.press('Tab');
       assert.equal(await page.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle),'solid');
+      await page.evaluate(()=>document.activeElement.blur());
       if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width)){fs.mkdirSync(process.env.UI_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-portal.png`),fullPage:false})}
       await page.locator('.agon-global-nav').getByRole('link',{name:'議員活動',exact:true}).click();
       await page.locator('.leader-main').first().waitFor();
@@ -89,6 +97,7 @@ async function checkStory(page,width,label){
       assert.equal(await page.getByRole('heading',{level:1,name:'国会議員活動'}).count(),1);
       assert.equal(await page.locator('.agon-visually-hidden').evaluate(e=>e.getBoundingClientRect().height),1);
       await checkTargets(page,'.site-nav .nav button','activity tabs');
+      if(width>=390)await checkSingleLineLabels(page,'.site-nav .nav button','activity tabs');
       if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-activity-shell.png`),fullPage:false});
       await page.locator('.agon-global-nav').getByRole('link',{name:'戦後国会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
