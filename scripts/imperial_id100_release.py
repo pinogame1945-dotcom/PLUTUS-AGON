@@ -19,7 +19,7 @@ SOURCE_TREE_SHA256="1b7f799c2c73a7b1f1bebbbe3bcd9d2b41e0ea249fed557e35c1aaa37edb
 FROZEN_POLICY_BLOB="ffc4236205a0b40e3345244e937a08b7daa13f02"
 FROZEN_HISTORY_BLOB="c78ec6f4c513dfcaac7a36efe4094fa2b3277d8e"
 EXACT=frozenset(("ノデアル","スコトハ","メマシタ"))
-YEAR_ONLY={1890:frozenset(("スルガ",))}
+YEAR_ONLY={1890:frozenset(("スルガ","サレタ"))}
 RANKS=("distinctive","frequent","rising_yoy","rising_5y","newly_retained","concentrated")
 TOP_FIELDS=("top_frequent","top_phrases","top_widespread_members","top_widespread_meetings")
 
@@ -88,7 +88,7 @@ def release(annual_root,prior,output):
         "release_workflow_commit":os.environ.get("GITHUB_SHA"),
         "ranking_only_exact":sorted(EXACT),"ranking_only_by_year":{str(y):sorted(ws) for y,ws in YEAR_ONLY.items()},
         "ranking_policy_frozen":True,"raw_reanalysis":False}
-    ix["method"]["finalization"]="ID-1.0.0 uses the unchanged ID-0.21.0 retained-word counts and word IDs; three exact grammar labels and one 1890-only ambiguous label excluded from display rankings."
+    ix["method"]["finalization"]="ID-1.0.0 uses the unchanged ID-0.21.0 retained-word counts and word IDs; three exact grammar labels and two 1890-only grammar labels excluded from display rankings."
     write(finalroot/"index.json",ix)
     check(oldix["annual"]==ix["annual"],"Annual metadata/counts changed")
     for key in ("total_speech_records","total_word_year_rows","unique_retained_words","orthography","series_shards"):
@@ -100,7 +100,7 @@ def release(annual_root,prior,output):
           and sum(a["analyzed_speeches"] for a in ix["annual"])==1664328,"Unexpected source totals")
     # Exact delta only: each retained previously-ranked row is numerically
     # identical, including IDs, counts and every score.
-    deltas=[];flagged_before=Counter();new_top200=[];overview_hits=[]
+    deltas=[];flagged_before=Counter();new_top200=[];overview_hits=[];overview_overrides={}
     for y in history.YEARS:
         before=read(oldroot/"years"/f"{y}.json")
         after=read(finalroot/"years"/f"{y}.json")
@@ -125,16 +125,32 @@ def release(annual_root,prior,output):
         # source indices; existing annual overview lists are audited.
         source_index=read(annual_root/f"{history.PREFIX}{y}"/"public/index.json")
         hits={k:[v[1] for v in source_index[k] if v[1] in exclude] for k in TOP_FIELDS}
-        if any(hits.values()):overview_hits.append({"year":y,"hits":hits})
-    check(sum(flagged_before.values())==5,("Unexpected existing displayed rank hits",flagged_before))
+        if any(hits.values()):
+            overview_hits.append({"year":y,"hits":hits})
+            # For this observed 1890 meeting-spread case the frozen ordering
+            # and fields are recoverable verbatim from the full word index.
+            # Refuse to silently truncate a phrase ranking or change the formula.
+            check(y==1890 and hits["top_widespread_meetings"]==["スルガ"] and not any(hits[k] for k in TOP_FIELDS if k!="top_widespread_meetings"),("Unexpected annual rank impact",y,hits))
+            source_words=read(annual_root/f"{history.PREFIX}{y}"/"public/words/index.json")
+            old_excluded=set(source_index["ranking_excluded_labels"])
+            def meeting_top(extra):
+                ranked=sorted(((wid,r) for wid,r in enumerate(source_words) if r[0] not in old_excluded|extra),key=lambda wr:(-wr[1][3],-wr[1][4],-wr[1][1],wr[1][0]))[:50]
+                return [[wid,r[0],r[1],r[4],r[5],r[3]] for wid,r in ranked]
+            old_top=meeting_top(set())
+            check(old_top==source_index["top_widespread_meetings"],"Annual source overview formula mismatch")
+            new_top=meeting_top(exclude)
+            check([r[1] for r in new_top if r not in old_top]==["帝国"],"Unexpected annual meeting-rank replacement")
+            check(not any(r[1] in exclude for r in new_top),"Annual overview exclusion leaked")
+            overview_overrides[str(y)]={"top_widespread_meetings":new_top}
+    check(sum(flagged_before.values())==6,("Unexpected existing displayed rank hits",flagged_before))
     check({(r["year"],r["word"]) for r in new_top200}=={(1890,"中村"),(1890,"俸給"),(1903,"明言")},"Unexpected replacement feature words")
-    check(not overview_hits,("Annual overview exception; needs review",overview_hits))
+    check(set(overview_overrides)=={"1890"},("Annual overview override mismatch",overview_hits))
     # These are separate display policies, not mutation of ID21 word data.
     overlays={str(y):sorted(EXACT|YEAR_ONLY.get(y,frozenset())) for y in history.YEARS}
     write(output/"release-audit"/"annual-display-overlay.json",{"ranking_revision":VERSION,
         "normalization_revision":NORMALIZATION_REVISION,"source_run":SOURCE_RUN,
         "apply_to":"ranking labels only (including monthly/profile ranking renderers if used); never filter search series/word lookups",
-        "additional_rank_exclusions_by_year":overlays,"source_word_indices_sha256":unchanged})
+        "additional_rank_exclusions_by_year":overlays,"source_word_indices_sha256":unchanged,"annual_overview_overrides":overview_overrides})
     manifest={"version":VERSION,"normalization_revision":NORMALIZATION_REVISION,"publication":False,"source_run":SOURCE_RUN,
         "source_workflow_commit":SOURCE_COMMIT,"source_integrated_zip_sha256":SOURCE_ZIP_SHA256,
         "source_tree_sha256":SOURCE_TREE_SHA256,"source_history_rebuilt_identically":True,
@@ -144,9 +160,9 @@ def release(annual_root,prior,output):
         "top100_slots_unchanged":5800,"top200_slots":11600,"old_ranked_hits_removed":dict(flagged_before),
         "new_feature_top200_slots":len(new_top200),"new_top200":new_top200,"rank_deltas":deltas,
         "global_rank_exclusions_added":sorted(EXACT),"year_rank_exclusions_added":{str(y):sorted(v) for y,v in YEAR_ONLY.items()},
-        "rankings_tree_sha256":tree_digest(finalroot),"annual_overview_hits":overview_hits,
+        "rankings_tree_sha256":tree_digest(finalroot),"annual_overview_hits":overview_hits,"annual_overview_replacement":{"1890":{"top_widespread_meetings":"帝国"}},
         "known_unresolved_labels":["冷や (1894)","告げ (1890)","村々 (1917)","団体法 (1939)"],
-        "scope_note":"The audit-based release does not imply error-free morphology; unresolved original four slots retained. The 1890 スルガ was confirmed grammar in three representative speeches and withheld only in 1890. ID21 source annual artifacts remain unchanged."}
+        "scope_note":"The audit-based release does not imply error-free morphology; unresolved original four slots retained. The 1890 スルガ and サレタ were confirmed grammar in three representative speeches each and withheld only in 1890. ID21 source annual artifacts remain unchanged."}
     write(output/"release-audit"/"manifest.json",manifest)
     print("ID100_FINAL_RELEASE_VERIFIED "+json.dumps(manifest,ensure_ascii=False,sort_keys=True),flush=True)
     return manifest

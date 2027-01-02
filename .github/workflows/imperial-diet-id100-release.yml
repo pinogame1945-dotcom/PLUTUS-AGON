@@ -2,7 +2,7 @@ name: Imperial Diet ID-1.0.0 final ranking release
 on:
   push:
     branches: [release/imperial-diet-id-1.0.0]
-    paths: ['.github/workflows/imperial-diet-id100-release.yml']
+    paths: ['.github/workflows/imperial-diet-id100-release.yml','scripts/imperial_id100_release.py']
   workflow_dispatch:
 permissions:
   contents: read
