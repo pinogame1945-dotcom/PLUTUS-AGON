@@ -123,10 +123,8 @@ jobs:
           assert audit["retained_words"]==76671 and audit["speech_records"]==1747478
           assert audit["evidence_links"]==120760 and audit["overview_missing_words"]==[]
           PY
-          find _site/imperial -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
-          # Unlisted review page; do not invite search engines before editorial review.
-          # All standalone history HTML, including articles, must remain unlisted.
-          find _site/history -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
+          # Check the approved public SEO policy and keep review drafts unindexed.
+          python scripts/site_seo.py --check _site
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
       - name: Choose unique Pages artifact name

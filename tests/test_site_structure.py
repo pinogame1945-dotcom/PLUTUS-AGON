@@ -9,6 +9,8 @@ from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked
 from scripts.history_frequent import apply_year
 from scripts.archive_quality import remove_coverage_note
 from scripts.site_link_audit import audit
+from scripts.site_seo import apply as apply_seo, validate as validate_seo, BASE as SEO_BASE
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = '''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>史料</title></head><body><header class="mast"><a href="../">旧ヘッダー</a></header><nav class="explore-nav" aria-label="旧メニュー"><div class="inner explore-tabs"><a href="./">年別</a></div></nav><main class="inner"><h1>史料</h1><p>本文 <strong>原文</strong> <a href="https://example.org/evidence">原典</a></p><nav aria-label="章"><a href="#part">章</a></nav><h2 id="part">章</h2></main><footer>運営：PLUTUS</footer></body></html>'''
@@ -157,6 +159,31 @@ class SiteStructure(unittest.TestCase):
                     audit(root)
                 page.write_text(current)
 
+    def test_seo_keeps_review_unlisted_and_merges_only_identical_imperial_evidence(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            paths = ['index.html','history/discovery/review-1947-1956.html',
+                     'imperial/themes/5.html','imperial/debates/3.html']
+            theme = ARCHIVE.replace('<h1>史料</h1>', '<h1>労働と農業</h1><section class="imperial-card"><h2>小作</h2><p>原典リンク</p></section>')
+            for name in paths:
+                p = root/name
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(theme if name.startswith('imperial/') else ARCHIVE, encoding='utf-8')
+            review = root/paths[1]
+            original = review.read_text()
+            self.assertEqual(apply_seo(root), (2,1,1))
+            self.assertEqual(review.read_text(), original)
+            duplicate = (root/paths[3]).read_text()
+            self.assertIn(f'rel="canonical" href="{SEO_BASE}imperial/themes/5.html"', duplicate)
+            self.assertIn('name="robots" content="index,follow"', duplicate)
+            sitemap = (root/'sitemap.xml').read_text()
+            self.assertIn(SEO_BASE+'imperial/themes/5.html', sitemap)
+            self.assertNotIn('review-', sitemap)
+            self.assertNotIn('debates/3.html', sitemap)
+            (root/paths[3]).write_text(duplicate.replace('原典リンク','新しい解説'))
+            with self.assertRaises(ValueError):
+                validate_seo(root)
+
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
             with self.subTest(filename=filename):
@@ -208,7 +235,9 @@ class SiteStructure(unittest.TestCase):
             self.assertEqual((output/'data'/'example.json').read_text(),'{}')
             self.assertEqual((output/'photos'/'example.webp').read_bytes(),b'example')
             self.assertEqual((folder/'history'/'stories'/'0001.html').read_text(),ANNUAL)
-            self.assertIn('noindex,nofollow',(output/'history'/'stories'/'0001.html').read_text())
+            self.assertIn('name="robots" content="index,follow"',(output/'history'/'stories'/'0001.html').read_text())
+            self.assertIn(f'rel="canonical" href="{SEO_BASE}history/stories/0001.html"',(output/'history'/'stories'/'0001.html').read_text())
+            self.assertEqual(validate_seo(output), (18,0,0))
             self.assertFalse((output/'activity'/'data').exists())
             with self.assertRaises(ValueError):
                 assemble(source,folder/'history',folder/'imperial',output)

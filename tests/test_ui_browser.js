@@ -60,7 +60,7 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       await page.goto(base);await page.locator('.member-table tbody [data-member-row]').first().waitFor();
       if(width===390)assert.ok(forced.lower>=2,'A transient lower-house 503 should be retried automatically');
       assert.equal(Number((await page.locator('#total').innerText()).replace(/,/g,'')),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0));
-      assert.equal(await page.title(),'国会議員活動ランキング | PLUTUS');
+      assert.equal(await page.title(),assembled?'国会議員の活動ランキング・議員名鑑 | PLUTUS 国会':'国会議員活動ランキング | PLUTUS');
       const palette=await page.evaluate(()=>({header:getComputedStyle(document.querySelector('.mast')).backgroundColor,headerText:getComputedStyle(document.querySelector('.mast')).color,session:getComputedStyle(document.querySelector('.session-band')).backgroundColor,footer:getComputedStyle(document.querySelector('.site-footer')).backgroundColor,score:getComputedStyle(document.querySelector('.num')).color,theme:document.querySelector('meta[name="theme-color"]').content}));
       assert.deepEqual(palette,{header:assembled?'rgb(255, 255, 255)':'rgb(24, 84, 138)',headerText:assembled?'rgb(32, 33, 36)':'rgb(255, 255, 255)',session:'rgb(246, 249, 252)',footer:'rgb(255, 255, 255)',score:'rgb(24, 84, 138)',theme:assembled?'#ffffff':'#18548a'});
       assert.equal(await page.locator('h1').innerText(),assembled?'国会議員活動':'国会議員活動ランキング');
