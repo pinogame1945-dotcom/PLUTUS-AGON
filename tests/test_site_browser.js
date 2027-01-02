@@ -108,6 +108,8 @@ async function checkStory(page,width,label){
         await checkTargets(page,'#decade,#prev-decade,#next-decade','timeline decade');
         await page.locator('.agon-subnav').getByRole('link',{name:'ワード比較',exact:true}).click();
         await checkNav(page,'compare',width,'戦後国会',true,reference);
+        await page.goto(base+'history/compare.html?words='+encodeURIComponent('消費税'));
+        await page.locator('#comparison').waitFor({state:'visible'});
         await checkTargets(page,'#from-year,#until-year','comparison range');
         await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
         await checkNav(page,'discovery',width,'戦後国会',true,reference);
