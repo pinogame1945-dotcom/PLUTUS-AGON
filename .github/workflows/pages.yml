@@ -125,6 +125,42 @@ jobs:
           PY
           # Check the approved public SEO policy and keep review drafts unindexed.
           python scripts/site_seo.py --preview --check _site
+      # Exchange only the validated static preview, not collector code or raw data.
+      - name: Checkout PLUTUS release export
+        id: release_checkout
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: plutus-release
+          path: _plutus_release
+      - name: Publish validated exchange snapshot
+        if: steps.release_checkout.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          root=Path('_site')
+          assert sum(1 for p in root.rglob('*.html')) == 204
+          files={}
+          for p in sorted(root.rglob('*')):
+              assert not p.is_symlink(), p
+              if p.is_file():
+                  files[p.relative_to(root).as_posix()]=hashlib.sha256(p.read_bytes()).hexdigest()
+          assert 'sitemap.xml' not in files
+          source=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          Path('_plutus_release/release.json').write_text(json.dumps({'schema':1,'source':source,'files':files},sort_keys=True,separators=(',',':'))+'\n')
+          PY
+          rm -rf _plutus_release/site
+          cp -a _site _plutus_release/site
+          cd _plutus_release
+          git config user.name "AGON release exporter"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- site release.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Export validated AGON exchange snapshot"
+            git push origin HEAD:plutus-release
+          fi
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
       - name: Choose unique Pages artifact name
