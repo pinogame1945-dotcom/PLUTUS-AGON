@@ -104,7 +104,7 @@ jobs:
       - name: Checkout verified Imperial Diet edition
         uses: actions/checkout@v4
         with:
-          ref: d91dcc8b474f6944917ac495a97b0198a0d26787
+          ref: b380437c7a7b2925b939ab1f26083e5b1d89587d
           path: _imperial_snapshot
           persist-credentials: false
       - name: Prepare static site
@@ -121,7 +121,11 @@ jobs:
           import json, os, re
           root=Path("_site")
           audit=json.loads((root/"imperial/data/audit.json").read_text())
-          assert audit["years"]==58 and audit["series_rows"]==735354
+          assert audit["years"]==58 and audit["series_rows"]==718449
+          assert audit["analysis_revision"]=="ID-1.0.0" and audit["normalization_revision"]=="ID-0.21.0"
+          assert audit["feature_top100_slots"]==5800 and audit["feature_top200_slots"]==11600
+          assert audit["retained_words"]==76671 and audit["speech_records"]==1747478
+          assert audit["evidence_links"]==120760 and audit["overview_missing_words"]==[]
           for p in (root/"history").rglob("*.html"):
               s=p.read_text(encoding="utf-8")
               href=os.path.relpath(root/"imperial",p.parent)+"/"
