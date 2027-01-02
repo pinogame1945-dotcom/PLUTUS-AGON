@@ -16,7 +16,21 @@ const server=http.createServer((req,res)=>{
   if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end();return}
   res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
 });
-async function checkNav(page,label,width,expected,archive=false){
+async function checkTargets(page,selector,label){
+  const sizes=await page.locator(selector).evaluateAll(els=>els.filter(e=>e.getClientRects().length).map(e=>({name:e.id||e.textContent.trim(),height:e.getBoundingClientRect().height})));
+  assert.ok(sizes.length>0,label+': controls missing');
+  for(const item of sizes)assert.ok(item.height>=44,label+': touch target '+item.name+' '+item.height);
+}
+async function checkSingleLineLabels(page,selector,label){
+  const wrapped=await page.locator(selector).evaluateAll(els=>els.filter(e=>{
+    const range=document.createRange();range.selectNodeContents(e);return range.getClientRects().length>1;
+  }).map(e=>e.textContent.trim()));
+  assert.deepEqual(wrapped,[],label+': wrapped navigation text');
+}
+async function globalPosition(page){
+  return page.locator('.agon-global-brand,.agon-global-nav,.agon-global-parent').evaluateAll(els=>els.map(e=>{const b=e.getBoundingClientRect();return [b.x,b.y,b.width,b.height].map(Math.round)}));
+}
+async function checkNav(page,label,width,expected,archive=false,reference=null){
   assert.equal(await page.locator('.agon-global-nav a').count(),3,`${label}: regional navigation`);
   assert.equal(await page.locator('.agon-global-nav a[aria-current]').count(),expected?1:0);
   if(expected)assert.equal(await page.locator('.agon-global-nav a[aria-current]').innerText(),expected);
@@ -28,8 +42,12 @@ async function checkNav(page,label,width,expected,archive=false){
   }
   const geometry=await page.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,menu:[...document.querySelectorAll('.agon-global-nav a,.agon-subnav a')].map(e=>({name:e.textContent,box:e.getBoundingClientRect().toJSON()}))}));
   assert.ok(geometry.scroll<=geometry.width+1,`${label} ${width}px horizontal overflow: ${geometry.scroll}`);
-  for(const item of geometry.menu){assert.ok(item.box.left>=-1&&item.box.right<=geometry.width+1&&item.box.height>=34,`${label} ${width}px navigation out of bounds: ${item.name}`)}
+  for(const item of geometry.menu){assert.ok(item.box.left>=-1&&item.box.right<=geometry.width+1&&item.box.height>=44,`${label} ${width}px navigation out of bounds: ${item.name}`)}
+  if(width>=390)await checkSingleLineLabels(page,'.agon-global-nav a,.agon-subnav a',label);
+  const position=await globalPosition(page);
+  if(reference)assert.deepEqual(position,reference,label+': common header alignment changed');
   console.log(`PASS ${width}px ${label} navigation`);
+  return position;
 }
 async function checkStory(page,width,label){
   const marks=await page.locator('.story-body strong').allTextContents();
@@ -39,6 +57,7 @@ async function checkStory(page,width,label){
   const method=page.locator('.story-method');
   assert.equal(await method.count(),1);
   assert.equal(await method.getAttribute('open'),null);
+  await checkTargets(page,'.story-method summary,.story-source summary,.story-contents summary',label+' disclosure');
   await method.locator('summary').click();
   assert.notEqual(await method.getAttribute('open'),null);
   assert.ok(await method.innerText().then(x=>x.includes('発言の賛否を示さない')&&x.includes('特徴語の初出')));
@@ -62,30 +81,55 @@ async function checkStory(page,width,label){
       page.on('pageerror',e=>errors.push(e.message));
       await page.goto(base);
       assert.equal(await page.locator('h1').innerText(),'国会の記録');
-      await checkNav(page,'portal',width,null);
-      if(process.env.UI_SCREENSHOT_DIR&&[390,1440].includes(width)){fs.mkdirSync(process.env.UI_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-portal.png`),fullPage:false})}
+      const reference=await checkNav(page,'portal',width,null);
+      await checkTargets(page,'.agon-section h2 a,.agon-portal-links a','portal');
+      await page.keyboard.press('Tab');
+      assert.equal(await page.evaluate(()=>document.activeElement.className),'agon-skip');
+      await page.keyboard.press('Tab');
+      assert.equal(await page.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle),'solid');
+      await page.evaluate(()=>document.activeElement.blur());
+      if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width)){fs.mkdirSync(process.env.UI_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-portal.png`),fullPage:false})}
       await page.locator('.agon-global-nav').getByRole('link',{name:'議員活動',exact:true}).click();
       await page.locator('.leader-main').first().waitFor();
       assert.equal(await page.locator('#total').innerText(),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0).toLocaleString('ja-JP'));
-      await checkNav(page,'activity',width,'議員活動');
-      if(process.env.UI_SCREENSHOT_DIR&&[390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-activity-shell.png`),fullPage:false});
+      await checkNav(page,'activity',width,'議員活動',false,reference);
+      assert.equal(await page.locator('.agon-activity-mast .top').count(),0);
+      assert.equal(await page.getByRole('heading',{level:1,name:'国会議員活動'}).count(),1);
+      assert.equal(await page.locator('.agon-visually-hidden').evaluate(e=>e.getBoundingClientRect().height),1);
+      await checkTargets(page,'.site-nav .nav button','activity tabs');
+      if(width>=390)await checkSingleLineLabels(page,'.site-nav .nav button','activity tabs');
+      if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-activity-shell.png`),fullPage:false});
       await page.locator('.agon-global-nav').getByRole('link',{name:'戦後国会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
-      await checkNav(page,'history ranking',width,'戦後国会',true);
-      if(process.env.UI_SCREENSHOT_DIR&&[390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-history-shell.png`),fullPage:false});
+      await checkNav(page,'history ranking',width,'戦後国会',true,reference);
+      await checkTargets(page,'.year-picker button,.year-picker select,.tabs button','history ranking');
+      if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-history-shell.png`),fullPage:false});
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
       await page.locator('main a[href="1959.html"]').click();
-      await checkNav(page,'history article',width,'戦後国会',true);
+      await checkNav(page,'history article',width,'戦後国会',true,reference);
       assert.equal(await page.locator('.agon-subnav a[aria-current]').innerText(),'年別解説');
       await checkStory(page,width,'history');
       await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史',exact:true}).click();
       assert.equal(await page.locator('h1').innerText(),'政策論争史');
+      if([320,390,1440].includes(width)){
+        await page.locator('.agon-subnav').getByRole('link',{name:'歴史年表',exact:true}).click();
+        await checkNav(page,'timeline',width,'戦後国会',true,reference);
+        await checkTargets(page,'#decade,#prev-decade,#next-decade','timeline decade');
+        await page.locator('.agon-subnav').getByRole('link',{name:'ワード比較',exact:true}).click();
+        await checkNav(page,'compare',width,'戦後国会',true,reference);
+        await page.goto(base+'history/compare.html?words='+encodeURIComponent('消費税'));
+        await page.locator('#comparison').waitFor({state:'visible'});
+        await checkTargets(page,'#from-year,#until-year','comparison range');
+        await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
+        await checkNav(page,'discovery',width,'戦後国会',true,reference);
+        await checkTargets(page,'#found-search,#found-year,#found-sort,#found-random','discovery');
+      }
       await page.locator('.agon-global-nav').getByRole('link',{name:'帝国議会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
-      await checkNav(page,'imperial ranking',width,'帝国議会',true);
+      await checkNav(page,'imperial ranking',width,'帝国議会',true,reference);
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
       await page.locator('main a[href="1944.html"]').click();
-      await checkNav(page,'imperial article',width,'帝国議会',true);
+      await checkNav(page,'imperial article',width,'帝国議会',true,reference);
       await checkStory(page,width,'imperial');
       await page.locator('.agon-global-brand').click();
       assert.equal(await page.url(),base);

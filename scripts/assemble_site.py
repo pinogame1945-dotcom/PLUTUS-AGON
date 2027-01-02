@@ -47,14 +47,13 @@ def once(pattern: str, replacement: str, content: str, label: str) -> str:
 
 
 def header(root: Path, page: Path, section: str) -> str:
-    archive = " agon-global--archive" if section in ("history", "imperial") else ""
     brand_current = ' aria-current="page"' if section == "home" else ""
     nav = []
     for key, label in REGIONS:
         current = ' aria-current="true"' if key == section else ""
         nav.append(f'<a href="{rel_url(root, page, key + "/")}"{current}>{label}</a>')
     return (
-        f'<header class="agon-global{archive}"><div class="agon-global-inner">'
+        f'<header class="agon-global"><div class="agon-global-inner">'
         f'<a class="agon-global-brand" href="{rel_url(root, page, "")}\"{brand_current}>PLUTUS <span>国会</span></a>'
         '<nav class="agon-global-nav" aria-label="国会サイトの主要メニュー">' + "".join(nav) + '</nav>'
         '<a class="agon-global-parent" href="https://plutus-jp.com/">PLUTUS ↗</a>'
@@ -88,7 +87,7 @@ def archive_nav(root: Path, page: Path, section: str) -> str:
 
 def shell_css(root: Path, page: Path, html: str) -> str:
     href = rel_url(root, page, "site-shell.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=2"></head>', html, str(page))
+    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=3"></head>', html, str(page))
 
 
 def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
@@ -114,7 +113,11 @@ def decorate_activity(root: Path, page: Path, html: str) -> str:
     html = html.replace('src="./analysis.js?', 'src="../analysis.js?')
     html = html.replace('src="./app.js?', 'src="../app.js?')
     html = once(r'<header class="mast">', header(root, page, "activity") + '\n<header class="mast agon-activity-mast">', html, str(page))
-    html = once(r'\s*<a class="parent"[^>]*>.*?</a>', '', html, str(page))
+    # The common brand and active tab identify the section. Retain its accessible
+    # page heading, but avoid another visible masthead above the session controls.
+    html = once(r'<div class="wrap top">.*?</div>',
+                '<h1 class="agon-visually-hidden">国会議員活動</h1>', html, str(page))
+    html = once(r'<meta name="theme-color" content="#18548a">', '<meta name="theme-color" content="#ffffff">', html, str(page))
     return shell_css(root, page, html)
 
 
