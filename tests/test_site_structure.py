@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from scripts.assemble_site import assemble, decorate_archive, header, archive_active, ARCHIVE_NAV
 
-from scripts.story_editorial import edit_story, strip_repeated_rank
+from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked, render_first_marks
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = '''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>史料</title></head><body><header class="mast"><a href="../">旧ヘッダー</a></header><nav class="explore-nav" aria-label="旧メニュー"><div class="inner explore-tabs"><a href="./">年別</a></div></nav><main class="inner"><h1>史料</h1><p>本文 <strong>原文</strong> <a href="https://example.org/evidence">原典</a></p><nav aria-label="章"><a href="#part">章</a></nav><h2 id="part">章</h2></main><footer>運営：PLUTUS</footer></body></html>'''
@@ -37,7 +37,8 @@ class SiteStructure(unittest.TestCase):
         out, stats = edit_story(ANNUAL, [{'heading':'国会の仕事','before':'締めの文章。','after':'新しい締め。'}], 'fixture')
         self.assertIn('<p class="story-body">議員が請願を紹介した。</p>', out)
         self.assertIn('原典を確認した。新しい締め。', out)
-        self.assertEqual(stats['removed_bold'], 2)
+        self.assertEqual(stats['source_marks'], 2)
+        self.assertEqual(stats['first_feature_marks'], 0)
         self.assertEqual(stats['removed_rank_lists'], 1)
         self.assertEqual(stats['reviewed_sentences'], 1)
         self.assertIn('<strong>原文</strong>', out) # unrelated content preserved
@@ -54,6 +55,27 @@ class SiteStructure(unittest.TestCase):
         chips = {('請願',2),('議会',4)}
         for original in ['請願が3位。説明。','請願が2位、議会が5位。説明。','請願が2位となった理由を考える。','この年は請願が2位。']:
             self.assertEqual(strip_repeated_rank(original,chips),original)
+
+    def test_first_keyword_across_paragraphs_and_sections(self):
+        first = '<p class="story-body">沿岸には<strong>岸</strong>首相。<strong>請願</strong>を紹介。<strong>請願</strong>を審議。</p>'
+        second = '<p class="story-body"><strong>請願</strong>を提出、<strong>岸</strong>首相。</p>'
+        article = ANNUAL.replace('<p class="story-body"><strong>請願</strong>が2位、<strong>議会</strong>が4位。議員が請願を紹介した。</p>', first)
+        topic = re.search(r'<section class="story-topic">.*?</section>', article, re.S)[0]
+        article = article.replace(topic, topic + topic.replace(first,second))
+        out, stats = edit_story(article, [], 'fixture')
+        self.assertIn('沿岸には<strong>岸</strong>首相。<strong>請願</strong>を紹介。請願を審議。',out)
+        self.assertIn('<p class="story-body">請願を提出、岸首相。</p>',out)
+        self.assertEqual(out.count('<strong>請願</strong>'),1)
+        self.assertEqual(out.count('<strong>岸</strong>'),1)
+        self.assertEqual(stats['first_feature_marks'],2)
+        self.assertEqual(stats['repeated_marks_suppressed'],3)
+        self.assertIn('本文の太字は関連する特徴語の初出を示す。',out)
+
+    def test_retains_annotation_after_reviewed_edit_and_rank_removal(self):
+        article = ANNUAL.replace('議員が請願を紹介した。','議員が<strong>請願</strong>を紹介した。')
+        out, stats = edit_story(article, [{'heading':'国会の仕事','before':'議員が請願を紹介した。','after':'請願を議員が紹介した。'}], 'fixture')
+        self.assertIn('<p class="story-body"><strong>請願</strong>を議員が紹介した。</p>',out)
+        self.assertEqual(stats['first_feature_marks'],1)
 
     def test_long_story_contents(self):
         section = re.search(r'<section class="story-topic">.*?</section>', ANNUAL, re.S)[0]
