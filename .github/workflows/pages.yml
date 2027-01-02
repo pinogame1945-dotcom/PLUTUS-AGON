@@ -104,7 +104,7 @@ jobs:
       - name: Checkout verified Imperial Diet edition
         uses: actions/checkout@v4
         with:
-          ref: 667a995c45fa72889d7237d25afa4d4b4d90cebb
+          ref: d454109f047aef369f7c95c2dafb562ead608912
           path: _imperial_snapshot
           persist-credentials: false
       - name: Prepare static site
