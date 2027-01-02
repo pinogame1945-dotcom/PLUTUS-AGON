@@ -90,7 +90,7 @@ async function checkStory(page,width,label){
       await page.evaluate(()=>document.activeElement.blur());
       if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width)){fs.mkdirSync(process.env.UI_SCREENSHOT_DIR,{recursive:true});await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-portal.png`),fullPage:false})}
       await page.locator('.agon-global-nav').getByRole('link',{name:'議員活動',exact:true}).click();
-      await page.locator('.leader-main').first().waitFor();
+      await page.locator('.member-table tbody [data-member-row]').first().waitFor();
       assert.equal(await page.locator('#total').innerText(),Object.values(meta.counts.roster).reduce((a,b)=>a+b,0).toLocaleString('ja-JP'));
       await checkNav(page,'activity',width,'議員活動',false,reference);
       assert.equal(await page.locator('.agon-activity-mast .top').count(),0);

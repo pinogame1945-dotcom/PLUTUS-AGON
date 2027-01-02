@@ -71,7 +71,7 @@ jobs:
         run: |
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
-          node tests/test_ui_browser.js
+          AGON_SITE_ROOT="$RUNNER_TEMP/agon-site" node tests/test_ui_browser.js
           AGON_SITE_ROOT="$RUNNER_TEMP/agon-site" node tests/test_site_browser.js
       - name: Keep review screenshots
         if: always()
