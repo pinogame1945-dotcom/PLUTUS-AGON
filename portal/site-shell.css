@@ -102,3 +102,10 @@ main.inner,footer.inner{width:min(calc(100% - 2 * var(--agon-gutter)),900px)}
 .story-page .story-contents a{color:#234b71;text-underline-offset:3px}
 .story-page h2[id^="agon-story-"]{scroll-margin-top:16px}
 .story-page .story-method{margin:0 0 12px;border-bottom:1px solid #d8dde3}
+
+/* Keyboard focus and reflow. Existing visual layouts and article emphasis remain. */
+main[tabindex="-1"]:focus-visible,#content h2[tabindex="-1"]:focus-visible,#word-title:focus-visible{outline:2px solid var(--agon-accent);outline-offset:3px}
+.agon-skip:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+.agon-global a:focus-visible,.agon-subnav a:focus-visible{outline-width:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(forced-colors:active){.agon-global a[aria-current],.agon-subnav a[aria-current],button[aria-pressed="true"],button[aria-current="page"]{outline:2px solid Highlight;outline-offset:-2px}}

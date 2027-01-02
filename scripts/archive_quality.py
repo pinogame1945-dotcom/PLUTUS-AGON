@@ -46,6 +46,20 @@ def ranking(source: str) -> str:
     source = e('}catch(e){hideSuggestions()}', '}catch(e){if(id===suggestionRequest)hideSuggestions()}')
     source = e('word=clean(word);$("word-input").value=word;',
                'word=clean(word);$("word-input").value=word;if(!word)return;')
+    source = e('async function selectWord(word,y,scroll){',
+               'let detailOrigin=null;\nasync function selectWord(word,y,scroll){if(scroll)detailOrigin=document.activeElement;')
+    source = e('if(scroll)$("word-detail").scrollIntoView({behavior:"smooth",block:"start"});',
+               'if(scroll){$("word-title").focus({preventScroll:true});$("word-detail").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth",block:"start"})}')
+    source = e('if(!selected)return;detailYear=y;draw();',
+               'if(!selected)return;detailYear=y;$("detail-year").value=String(y);draw();')
+    source = e('$("year").append(opt)}',
+               '$("year").append(opt);$("detail-year").append(opt.cloneNode(true))}\n    $("detail-year").addEventListener("change",e=>focusYear(Number(e.target.value)));')
+    source = e('setURL(year,null);$("word-detail").hidden=true});',
+               'setURL(year,null);$("word-detail").hidden=true;const target=detailOrigin?.isConnected&&detailOrigin.getClientRects().length?detailOrigin:$("word-input");target.focus();detailOrigin=null});')
+    source = e('$("word-form").addEventListener("submit",',
+               '$("word-form").addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing){clearTimeout(suggestionsTimer);++suggestionRequest;hideSuggestions();$("word-input").focus()}});\n    $("word-form").addEventListener("submit",')
+    source = e('append(tr,item("td",String(a.year)),',
+               'const yearCell=item("th",String(a.year));yearCell.scope="row";append(tr,yearCell,')
     return source.replace('名詞1万語あたり', '名詞1万語当たり')
 
 
@@ -70,6 +84,14 @@ def explorer(source: str) -> str:
     # sequence and rendered four times; coalesce duplicate shards and draw once.
     source = e('const initial=(new URLSearchParams(location.search).get("words")||"").split(",").filter(Boolean).slice(0,4);\n say("");for(const w of initial)await insert(w);if(!selected.length)renderComparison();',
                'const initial=[...new Set((params.get("words")||"").split(",").map(clean).filter(Boolean))].slice(0,4);\n $("compare-input").disabled=true;$("compare-form").querySelector("button[type=submit]").disabled=true;\n const results=await Promise.allSettled(initial.map(lookup));\n selected=results.filter(r=>r.status==="fulfilled"&&r.value).map((r,i)=>({...r.value,color:palette[i]}));\n say(results.some(r=>r.status==="rejected")?"一部の語を読み込めませんでした。":selected.length!==initial.length?"一部の語は収録されていません。":"");renderComparison();')
+    source = e('selected=selected.filter(v=>v!==w);renderComparison()',
+               'selected=selected.filter(v=>v!==w);renderComparison();$("compare-input").focus()')
+    source = e('$("compare-input").value="";say("");renderComparison()',
+               '$("compare-input").value="";say("");renderComparison();($("compare-input").disabled?$("chips").querySelector("button:last-child"):$("compare-input"))?.focus()')
+    source = e('$("compare-form").addEventListener("submit",',
+               '$("compare-form").addEventListener("keydown",e=>{if(e.key==="Escape"&&!e.isComposing){clearTimeout(timer);++seq;hideMatches();$("compare-input").focus()}});\n $("compare-form").addEventListener("submit",')
+    source = e('r.append(node("td",String(y)));',
+               'const yearCell=node("th",String(y));yearCell.scope="row";r.append(yearCell);')
     return source
 
 
@@ -82,6 +104,6 @@ def patch_archive_apps(dest: Path) -> None:
         script.write_text(transform(script.read_text(encoding='utf-8')), encoding='utf-8')
         for page in dest.glob('*.html'):
             content = page.read_text(encoding='utf-8')
-            updated, n = re.subn(r'src="' + re.escape(name) + r'\?v=[^"]+"', f'src="{name}?v=quality5"', content)
+            updated, n = re.subn(r'src="' + re.escape(name) + r'\?v=[^"]+"', f'src="{name}?v=quality6"', content)
             if n:
                 page.write_text(updated, encoding='utf-8')

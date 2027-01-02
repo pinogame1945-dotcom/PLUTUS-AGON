@@ -23,6 +23,7 @@ if __package__:
     from .site_link_audit import audit as audit_links
     from .site_seo import apply as apply_seo
     from .activity_bundles import mount as mount_activity_bundles
+    from .site_accessibility import audit as audit_accessibility
 else:
     from story_editorial import edit_story, load_rules
     from history_frequent import mount as mount_frequency
@@ -30,6 +31,7 @@ else:
     from site_link_audit import audit as audit_links
     from site_seo import apply as apply_seo
     from activity_bundles import mount as mount_activity_bundles
+    from site_accessibility import audit as audit_accessibility
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -98,7 +100,7 @@ def archive_nav(root: Path, page: Path, section: str) -> str:
 
 def shell_css(root: Path, page: Path, html: str) -> str:
     href = rel_url(root, page, "site-shell.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=3"></head>', html, str(page))
+    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=4"></head>', html, str(page))
 
 
 def archive_view(relative: Path) -> str:
@@ -174,7 +176,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
             if years != list(range(first, last + 1)):
                 raise ValueError(f"Non-contiguous archive bounds: {section}")
             html = once(r'<html lang="ja">', f'<html lang="ja" data-archive-first-year="{first}" data-archive-last-year="{last}">', html, str(page))
-    html, count = re.subn(r'<main(?=\s|>)', f'<main id="agon-main" data-archive-region="{section}" data-archive-view="{view}"', html)
+    html, count = re.subn(r'<main(?=\s|>)', f'<main id="agon-main" data-archive-region="{section}" data-archive-view="{view}" tabindex="-1"', html)
     if count != 1:
         raise ValueError(f"{page}: expected one main, got {count}")
     home = rel_url(root, page, "")
@@ -182,6 +184,13 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     # Do not modify that content. Public articles have a site footer after main.
     if html.rfind("</footer>") > html.rfind("</main>"):
         html = once(r'</footer>', f'　<a class="agon-home-return" href="{home}">国会トップ</a></footer>', html, str(page))
+    html = html.replace('<div class="story-words" aria-label=','<div class="story-words" role="group" aria-label=')
+    html = html.replace('<div class="series-scroll">','<div class="series-scroll" role="region" aria-label="年別ワード出現データ" tabindex="0">')
+    html = html.replace('<div class="compare-table-wrap">','<div class="compare-table-wrap" role="region" aria-label="年別ワード比較データ" tabindex="0">')
+    if relative.as_posix() == "index.html" and 'id="year-focus"' in html:
+        html = once(r'(<div id="year-focus"[^>]*>)',
+                    '<label class="agon-detail-year" for="detail-year">原典を確認する年<select id="detail-year"></select></label><div id="year-focus" aria-live="polite">',html,str(page))
+        html = once(r'<h2 id="word-title">','<h2 id="word-title" tabindex="-1">',html,str(page))
     if section == "imperial" and relative.as_posix() == "stories/index.html":
         html = imperial_story_index(html)
     if section == "history" and relative.as_posix() == "discovery/index.html" and 'id="found-list"' in html:
@@ -189,7 +198,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
         html = once(r'<script defer src="discovery\.js\?v=[^"]+"></script>',
                     f'<script defer src="{script}?v=1"></script>', html, str(page))
     css = rel_url(root, page, "archive-ui.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=2"></head>',
+    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=4"></head>',
                 shell_css(root, page, html), str(page))
 
 
@@ -199,7 +208,8 @@ def decorate_activity(root: Path, page: Path, html: str) -> str:
     html = html.replace('href="./style.css?', 'href="../style.css?')
     html = html.replace('src="./analysis.js?', 'src="../analysis.js?')
     html = html.replace('src="./app.js?', 'src="../app.js?')
-    html = once(r'<header class="mast">', header(root, page, "activity") + '\n<header class="mast agon-activity-mast">', html, str(page))
+    html = once(r'<header class="mast">', header(root, page, "activity") + '\n<div class="mast agon-activity-mast">', html, str(page))
+    html = once(r'</header>\s*<nav class="site-nav"', '</div>\n<nav class="site-nav"', html, str(page))
     # The common brand and active tab identify the section. Retain its accessible
     # page heading, but avoid another visible masthead above the session controls.
     html = once(r'<div class="wrap top">.*?</div>',
@@ -208,7 +218,7 @@ def decorate_activity(root: Path, page: Path, html: str) -> str:
     return shell_css(root, page, html)
 
 
-def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
+def assemble(source: Path, history: Path, imperial: Path, output: Path, preview: bool = False) -> None:
     if output.exists() and any(output.iterdir()):
         raise ValueError(f"Output directory must be empty: {output}")
     output.mkdir(parents=True, exist_ok=True)
@@ -256,8 +266,9 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
             count += 1
         print(f"{section}: {count} HTML pages integrated")
     print(f"Annual-story editorial pass: {dict(editorial_stats)}")
-    apply_seo(output)
+    apply_seo(output, preview=preview)
     audit_links(output)
+    audit_accessibility(output)
     print("Public site assembled: portal, activity, history and imperial")
 
 
@@ -267,8 +278,9 @@ def main() -> None:
     parser.add_argument("--history", type=Path, required=True)
     parser.add_argument("--imperial", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--preview", action="store_true", help="Keep all pages unindexed; do not create a sitemap")
     args = parser.parse_args()
-    assemble(args.source, args.history, args.imperial, args.output)
+    assemble(args.source, args.history, args.imperial, args.output, preview=args.preview)
 
 
 if __name__ == "__main__":

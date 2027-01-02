@@ -111,7 +111,7 @@ jobs:
         run: |
           test -f _history_snapshot/preview-site/data/index.json
           test -f _imperial_snapshot/imperial-site/data/audit.json
-          python scripts/assemble_site.py --history _history_snapshot/preview-site --imperial _imperial_snapshot/imperial-site --output _site
+          python scripts/assemble_site.py --preview --history _history_snapshot/preview-site --imperial _imperial_snapshot/imperial-site --output _site
           python - <<'PY'
           from pathlib import Path
           import json
@@ -124,7 +124,7 @@ jobs:
           assert audit["evidence_links"]==120760 and audit["overview_missing_words"]==[]
           PY
           # Check the approved public SEO policy and keep review drafts unindexed.
-          python scripts/site_seo.py --check _site
+          python scripts/site_seo.py --preview --check _site
       # A re-run may retain the artifact from the previous attempt. Give each
       # build attempt a unique name and pass the exact name to its deploy job.
       - name: Choose unique Pages artifact name
