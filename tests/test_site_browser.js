@@ -38,7 +38,7 @@ async function checkNav(page,label,width,expected,archive=false,reference=null){
     assert.equal(await page.locator('.agon-subnav a').count(),7);
     assert.equal(await page.locator('.agon-subnav a[aria-current]').count(),1);
     assert.equal(await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史'}).count(),1);
-    assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'index,follow');
+    assert.equal(await page.locator('meta[name=robots]').getAttribute('content'),'noindex,nofollow');
   }
   const url=new URL(page.url());
   const canonical=await page.locator('link[rel=canonical]').getAttribute('href');
@@ -90,7 +90,14 @@ async function checkRanking(page,width,region){
     assert.equal(await page.locator('#word-title').innerText(),frequent[0].word);
     await page.locator('#year-focus .evidence a').first().waitFor();
     assert.equal(await page.locator('#year-focus .evidence a').first().getAttribute('href'),data.evidence[String(frequent[0].word_id)][0].url);
-    await page.locator('#close-detail').click();
+    const targetYear=String(year-1);
+    const detail=page.locator('#detail-year');
+    assert.equal(await detail.getAttribute('id'),'detail-year');
+    await detail.focus();await page.keyboard.press('ArrowUp');
+    await page.waitForFunction(y=>document.getElementById('detail-year').value===y&&document.getElementById('year-focus').textContent.includes(y+'年'),targetYear);
+    await page.locator('#close-detail').focus();await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#word-detail').isHidden(),true);
+    assert.ok(await page.evaluate(()=>document.activeElement.matches('.rank-row,#word-input')));
   }
   await page.locator('[data-kind="distinctive"]').click();
   assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),data.distinctive[0].word);

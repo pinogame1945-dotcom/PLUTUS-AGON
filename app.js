@@ -12,7 +12,10 @@ const num=(m,f)=>Number(m[f]??0);
 // The source preview is at the root; the public activity page lives one level down.
 const assetPrefix=document.documentElement?.dataset?.assetPrefix==='../'?'../':'./';
 let meta,activeMember=null,sequence=0,government=null,dataBase=assetPrefix+'data/',portraits={},analysisUI=null;
-let profileOrigin=null,returnScroll=null;
+let profileOrigin=null,returnScroll=null,returnFocus=null;
+const announce=message=>{const node=document.getElementById("activity-status");if(node)node.textContent=message};
+function focusContent(target){const node=target||el.querySelector("h2")||el;if(!node.matches("a,button,input,select,[tabindex]"))node.tabIndex=-1;node.focus({preventScroll:true})}
+function renderFocused(target){const done=render(),seq=sequence;done.then(()=>{if(seq===sequence)focusContent(typeof target==="function"?target():null)});return done}
 const revision=()=>encodeURIComponent(meta.revision||meta.asOf||meta.version);
 // The snapshot is static and sharded. Avoid a burst of 40+ requests at once, and
 // recover from transient CDN/network errors without presenting partial rankings.
@@ -70,13 +73,13 @@ async function load(h,needEvents=false){
  }
  return d;
 }
-function buttons(){return '<div class="seg" aria-label="院"><button data-house="lower" aria-pressed="'+(state.house==='lower')+'" class="'+(state.house==='lower'?'active':'')+'">衆議院</button><button data-house="upper" aria-pressed="'+(state.house==='upper')+'" class="'+(state.house==='upper'?'active':'')+'">参議院</button></div>'}
+function buttons(){return '<div class="seg" role="group" aria-label="院"><button data-house="lower" aria-pressed="'+(state.house==='lower')+'" class="'+(state.house==='lower'?'active':'')+'">衆議院</button><button data-house="upper" aria-pressed="'+(state.house==='upper')+'" class="'+(state.house==='upper'?'active':'')+'">参議院</button></div>'}
 function memberHref(id){return '#member='+encodeURIComponent(id)}
-function openMember(id){if(!location.hash.startsWith('#member='))profileOrigin={tab:state.tab,view:state.analysisView,top:window.scrollY};state.eventFilter='すべて';state.eventPage=0;state.profileView='overview';const hash=memberHref(id);if(location.hash===hash)render();else location.hash=hash}
+function openMember(id){if(!location.hash.startsWith('#member='))profileOrigin={tab:state.tab,view:state.analysisView,top:window.scrollY,id};state.eventFilter='すべて';state.eventPage=0;state.profileView='overview';const hash=memberHref(id);if(location.hash===hash)renderFocused();else location.hash=hash}
 function analyzer(){return analysisUI||(analysisUI=AGONAnalysis.createUI({el,esc,fmt,options,buttons,portrait,memberHref,fields,roles,anchor}))}
 function openAnalysis(view){
  state.tab='analysis';state.analysisView=view;
- const hash='#analysis='+view;if(location.hash===hash)render();else location.hash=hash;
+ const hash='#analysis='+view;if(location.hash===hash)renderFocused();else location.hash=hash;
 }
 function shortName(m){return String(m.name??'').split(/[\[［]/)[0].trim()}
 function heading(m){return esc(shortName(m))}
@@ -217,10 +220,10 @@ async function render(){
   try{id=decodeURIComponent(hash.slice(8))}catch{el.innerHTML='<p class="notice error">議員のURLが正しくありません。</p><button class="back" data-back>一覧に戻る</button>';return}
  }
  activeMember=null;
- if(!id&&state.tab==='rules'){rules();return}
- el.innerHTML='<p class="notice">データを読み込んでいます…</p>';
+ if(!id&&state.tab==='rules'){rules();announce('集計ルールを表示しました');return}
+ el.innerHTML='<p class="notice">データを読み込んでいます…</p>';announce('データを読み込んでいます');
  try{
-  if(!id&&state.tab==='government'){await governmentPage(seq);return}
+  if(!id&&state.tab==='government'){await governmentPage(seq);if(seq===sequence)announce('内閣法案を表示しました');return}
   const h=id?(id.startsWith('参議院-')?'upper':'lower'):state.house;
   const needEvents=id?state.profileView==='activity':state.tab==='analysis'&&state.analysisView==='trend';
   const d=await (!id&&state.tab==='analysis'&&state.analysisView==='committee'?loadCommitteeData():load(h,needEvents));if(seq!==sequence)return;
@@ -228,7 +231,8 @@ async function render(){
   else if(state.tab==='parties')parties(d);
   else if(state.tab==='analysis')analyzer().render(state.analysisView,d,h,meta);
   else memberList(d);
- }catch(e){if(seq===sequence)el.innerHTML='<div class="load-error panel"><p class="notice error">データを読み込めませんでした。</p><button class="analysis-action primary-action" data-retry>再試行</button></div>';console.error(e)}
+  announce((el.querySelector('h2')?.textContent||'データ')+'を表示しました');
+ }catch(e){if(seq===sequence){announce('データの読み込みに失敗しました');el.innerHTML='<div class="load-error panel"><p class="notice error">データを読み込めませんでした。</p><button class="analysis-action primary-action" data-retry>再試行</button></div>'}console.error(e)}
 }
 document.addEventListener('click',e=>{
  const memberLink=e.target.closest('a[data-member]');
@@ -237,26 +241,26 @@ document.addEventListener('click',e=>{
  if(row&&!e.target.closest('a,button,input,select,summary')&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){openMember(row.dataset.memberRow);return}
  const b=e.target.closest('button');if(!b)return;
  if(b.hasAttribute('data-init-retry')){init()}
- else if(b.hasAttribute('data-retry')){render()}
+ else if(b.hasAttribute('data-retry')){renderFocused()}
 
  else if(b.dataset.profileView&&activeMember){state.profileView=b.dataset.profileView;state.eventPage=0;const view=state.profileView,d=store[activeMember.startsWith('参議院-')?'upper':'lower'];if(view==='activity'&&!d.events){const done=render(),seq=sequence;done.then(()=>{if(seq===sequence)document.querySelector('[data-profile-view="'+view+'"]')?.focus({preventScroll:true})})}else{profile(d,activeMember);document.querySelector('[data-profile-view="'+view+'"]')?.focus({preventScroll:true})}}
- else if(b.dataset.eventPage&&activeMember){state.eventPage+=Number(b.dataset.eventPage);profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);document.querySelector('.profile-nav')?.scrollIntoView({block:'start'})}
- else if(b.dataset.tab){state.tab=b.dataset.tab;state.page=0;state.eventFilter='すべて';state.eventPage=0;state.profileView='overview';if(state.tab==='analysis'){openAnalysis(state.analysisView)}else if(location.hash)location.hash='';else{render();if(b.closest('footer'))window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'})}}
+ else if(b.dataset.eventPage&&activeMember){state.eventPage+=Number(b.dataset.eventPage);profile(store[activeMember.startsWith('参議院-')?'upper':'lower'],activeMember);focusContent(el.querySelector('#event-type'));document.querySelector('.profile-nav')?.scrollIntoView({block:'start'})}
+ else if(b.dataset.tab){state.tab=b.dataset.tab;state.page=0;state.eventFilter='すべて';state.eventPage=0;state.profileView='overview';if(state.tab==='analysis'){openAnalysis(state.analysisView)}else if(location.hash)location.hash='';else{renderFocused();if(b.closest('footer'))window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'})}}
  else if(b.dataset.analysisView){openAnalysis(b.dataset.analysisView)}
- else if(b.dataset.house){state.house=b.dataset.house;state.page=0;state.party='';if(state.house==='lower'&&state.metric==='voted')state.metric='score';render()}
+ else if(b.dataset.house){state.house=b.dataset.house;state.page=0;state.party='';if(state.house==='lower'&&state.metric==='voted')state.metric='score';renderFocused(()=>el.querySelector('[data-house="'+state.house+'"]'))}
  else if(b.dataset.partyAnalysis){analyzer().chooseParty(b.dataset.partyAnalysis,state.house,state.position,state.metric);openAnalysis('party')}
- else if(b.dataset.party){state.tab='ranking';state.party=b.dataset.party;state.page=0;state.search='';render()}
+ else if(b.dataset.party){state.tab='ranking';state.party=b.dataset.party;state.page=0;state.search='';renderFocused()}
  else if(b.dataset.memberCompare||b.dataset.memberTrend){
   const mid=b.dataset.memberCompare||b.dataset.memberTrend,h=mid.startsWith('参議院-')?'upper':'lower';state.house=h;
   if(b.dataset.memberCompare){analyzer().addCompare(mid,h);openAnalysis('compare')}else{analyzer().chooseTrend(mid,h);openAnalysis('trend')}
  }
  else if(b.dataset.member){openMember(b.dataset.member)}
- else if(b.hasAttribute('data-back')){returnScroll=profileOrigin?.tab===state.tab&&(state.tab!=='analysis'||profileOrigin.view===state.analysisView)?profileOrigin.top:null;profileOrigin=null;if(state.tab==='analysis')openAnalysis(state.analysisView);else location.hash=''}
- else if(b.dataset.page){state.page+=Number(b.dataset.page);render();window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'})}
+ else if(b.hasAttribute('data-back')){returnScroll=profileOrigin?.tab===state.tab&&(state.tab!=='analysis'||profileOrigin.view===state.analysisView)?profileOrigin.top:null;returnFocus=returnScroll!==null?profileOrigin.id:null;profileOrigin=null;if(state.tab==='analysis')openAnalysis(state.analysisView);else location.hash=''}
+ else if(b.dataset.page){state.page+=Number(b.dataset.page);renderFocused(()=>el.querySelector('.member-table [data-member]'));window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'})}
  
 });
 document.addEventListener('error',e=>{if(e.target?.matches?.('.portrait img')){e.target.parentElement.classList.add('portrait-empty');e.target.remove()}},true);
-window.addEventListener('hashchange',e=>{if(!location.hash&&state.tab==='analysis'&&e.oldURL&&new URL(e.oldURL).hash.startsWith('#analysis='))state.tab='ranking';const restore=returnScroll;returnScroll=null;const next=sequence+1;const done=render();window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'});if(restore!==null)done.then(()=>{if(sequence===next)window.scrollTo({top:restore,behavior:'instant'})})});
+window.addEventListener('hashchange',e=>{if(!location.hash&&state.tab==='analysis'&&e.oldURL&&new URL(e.oldURL).hash.startsWith('#analysis='))state.tab='ranking';const restore=returnScroll,id=returnFocus;returnScroll=returnFocus=null;const next=sequence+1;const done=render();window.scrollTo({top:Math.max(0,document.querySelector('main').offsetTop-12),behavior:'instant'});done.then(()=>{if(sequence===next){const link=id?[...el.querySelectorAll('[data-member]')].find(a=>a.dataset.member===id):null;focusContent(link);if(restore!==null)window.scrollTo({top:restore,behavior:'instant'})}})});
 async function init(){
  el.innerHTML='<p class="notice">公開記録を読み込んでいます…</p>';
  try{

@@ -157,7 +157,7 @@ def replace_title(html: str, title: str) -> str:
     return result
 
 
-def decorate(path: Path, html: str, canonical: Path | None = None) -> str:
+def decorate(path: Path, html: str, canonical: Path | None = None, preview: bool = False) -> str:
     if policy(path) == "review":
         if ROBOTS.findall(html) != ["noindex,nofollow"]:
             raise ValueError(f"Review page lost source robots guard: {path}")
@@ -172,7 +172,7 @@ def decorate(path: Path, html: str, canonical: Path | None = None) -> str:
     html = DESC.sub("", html)
     html = ROBOTS.sub("", html)
     meta = [
-        '<meta name="robots" content="index,follow">',
+        f'<meta name="robots" content="{'noindex,nofollow' if preview else 'index,follow'}">',
         f'<meta name="description" content="{escape(desc,quote=True)}">',
         f'<link rel="canonical" href="{canonical_url}">',
         '<meta property="og:site_name" content="PLUTUS 国会">',
@@ -203,7 +203,7 @@ def decorate(path: Path, html: str, canonical: Path | None = None) -> str:
     return html.replace("</head>", "\n" + "\n".join(meta) + "\n</head>", 1)
 
 
-def validate(root: Path) -> tuple[int, int, int]:
+def validate(root: Path, preview: bool = False) -> tuple[int, int, int]:
     duplicate = aliases(root)
     wanted = set()
     titles = set()
@@ -218,7 +218,7 @@ def validate(root: Path) -> tuple[int, int, int]:
             review_count += 1
             continue
         expected = url(duplicate.get(path, path))
-        if ROBOTS.findall(html) != ["index,follow"] or CANONICAL.findall(html) != [expected]:
+        if ROBOTS.findall(html) != ["noindex,nofollow" if preview else "index,follow"] or CANONICAL.findall(html) != [expected]:
             raise ValueError(f"Invalid SEO robots/canonical: {path}")
         title, desc = TITLE.findall(html), DESC.findall(html)
         if len(title) != 1 or len(desc) != 1 or not plain(desc[0]) or not all([
@@ -237,6 +237,11 @@ def validate(root: Path) -> tuple[int, int, int]:
         structured = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
         if len(structured) != 1 or json.loads(structured[0])["url"] != expected:
             raise ValueError(f"Invalid structured data: {path}")
+    if preview:
+        if (root / "sitemap.xml").exists():
+            raise ValueError("Preview must not advertise a sitemap")
+        print(f"SEO preview audit: {len(wanted)} eligible canonical URLs; {review_count} review pages; {len(duplicate)} aliases; all noindex")
+        return len(wanted), review_count, len(duplicate)
     tree = ET.parse(root / "sitemap.xml").getroot()
     rows = [n.text for n in tree.findall(f"{{{NS}}}url/{{{NS}}}loc")]
     if tree.tag != f"{{{NS}}}urlset" or len(rows) != len(set(rows)) or set(rows) != wanted:
@@ -245,7 +250,7 @@ def validate(root: Path) -> tuple[int, int, int]:
     return len(wanted), review_count, len(duplicate)
 
 
-def apply(root: Path) -> tuple[int, int, int]:
+def apply(root: Path, preview: bool = False) -> tuple[int, int, int]:
     duplicate = aliases(root)
     listing = []
     for page in sorted(root.rglob("*.html")):
@@ -254,9 +259,11 @@ def apply(root: Path) -> tuple[int, int, int]:
         if policy(path) == "review":
             decorate(path, html)
             continue
-        page.write_text(decorate(path, html, duplicate.get(path)), encoding="utf-8")
+        page.write_text(decorate(path, html, duplicate.get(path), preview=preview), encoding="utf-8")
         if path not in duplicate:
             listing.append(url(path))
+    if preview:
+        return validate(root, preview=True)
     ET.register_namespace("", NS)
     sitemap = ET.Element(f"{{{NS}}}urlset")
     for location in sorted(listing):
@@ -269,4 +276,6 @@ def apply(root: Path) -> tuple[int, int, int]:
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check", type=Path, required=True)
-    validate(p.parse_args().check)
+    p.add_argument("--preview", action="store_true", help="Validate the unindexed AGON verification edition")
+    args = p.parse_args()
+    validate(args.check, preview=args.preview)

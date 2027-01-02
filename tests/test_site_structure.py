@@ -10,6 +10,7 @@ from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked
 from scripts.history_frequent import apply_year
 from scripts.archive_quality import remove_coverage_note
 from scripts.activity_bundles import mount as mount_activity_bundles
+from scripts.site_accessibility import audit as audit_accessibility
 from scripts.site_link_audit import audit
 from scripts.site_seo import apply as apply_seo, validate as validate_seo, BASE as SEO_BASE
 import xml.etree.ElementTree as ET
@@ -32,9 +33,10 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('href="../../imperial/">帝国議会', out)
         self.assertIn('href="../debates/">政策論争史', out)
         self.assertIn('href="./" aria-current="page">年別解説', out)
-        self.assertIn('href="../../site-shell.css?v=3"', out)
-        self.assertIn('href="../../archive-ui.css?v=2"', out)
+        self.assertIn('href="../../site-shell.css?v=4"', out)
+        self.assertIn('href="../../archive-ui.css?v=3"', out)
         self.assertIn('data-archive-view="story"', out)
+        self.assertIn('tabindex="-1"',out)
         self.assertIn('name="robots" content="noindex,nofollow"', out)
         # Except for the skip-link anchor, the entire article remains byte-identical.
         old_main = re.search(r'<main[^>]*>(.*?)</main>', ARCHIVE, re.S).group(1)
@@ -186,6 +188,27 @@ class SiteStructure(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate_seo(root)
 
+    def test_static_accessibility_rejects_unlabelled_controls(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            page=root/'index.html'
+            text='<html lang="ja"><body><a href="#main">本文へ</a><main id="main" tabindex="-1"><h1>国会</h1><label for="query">検索</label><input id="query"><img alt="" src="x"></main></body></html>'
+            page.write_text(text)
+            self.assertEqual(audit_accessibility(root),1)
+            for replacement in ('<input id="unnamed">','<img src="x">','<button></button>'):
+                page.write_text(text.replace('<input id="query">',replacement))
+                with self.assertRaises(ValueError):
+                    audit_accessibility(root)
+
+    def test_preview_never_advertises_search_indexing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root/'index.html').write_text(ARCHIVE)
+            self.assertEqual(apply_seo(root,preview=True),(1,0,0))
+            self.assertIn('name="robots" content="noindex,nofollow"',(root/'index.html').read_text())
+            self.assertFalse((root/'sitemap.xml').exists())
+            self.assertEqual(validate_seo(root,preview=True),(1,0,0))
+
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
             with self.subTest(filename=filename):
@@ -256,8 +279,8 @@ class SiteStructure(unittest.TestCase):
             self.assertIn('<h1 class="agon-visually-hidden">国会議員活動</h1>',act)
             self.assertNotIn('class="wrap top"',act)
             self.assertIn('id="session-select"',act)
-            self.assertIn('site-shell.css?v=3',act)
-            self.assertIn('site-shell.css?v=3',portal)
+            self.assertIn('site-shell.css?v=4',act)
+            self.assertIn('site-shell.css?v=4',portal)
             self.assertNotIn('archive-ui.css', act)
             self.assertNotIn('archive-ui.css', portal)
             self.assertEqual((source/'index.html').read_bytes(),(ROOT/'index.html').read_bytes())

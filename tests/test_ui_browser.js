@@ -77,6 +77,13 @@ async function clickNav(page,name){await page.getByRole('navigation',{name:'メ�
       await clickNav(page,'ランキング');await page.locator('.member-table tbody [data-member-row]').first().waitFor();
       await check(page,'ranking',width);await snap(page,width,'ranking');
       assert.equal(await page.locator('.leaderboard').count(),0,'no duplicated podium');
+      if(width===390){
+        const first=page.locator('.member-table a[data-member]').first(),id=await first.getAttribute('data-member');
+        await first.focus();await page.keyboard.press('Enter');await page.locator('.profile-stats').waitFor();
+        assert.ok(await page.evaluate(()=>document.activeElement.matches('#content h2')),'Keyboard entering profile focuses heading');
+        await page.locator('[data-back]').focus();await page.keyboard.press('Enter');await page.locator('.member-table').waitFor();
+        assert.equal(await page.evaluate(()=>document.activeElement.dataset.member),id,'Returning restores the original member link');
+      }
       const ids=await page.locator('.member-table tbody [data-member-row]').evaluateAll(es=>es.map(e=>e.dataset.memberRow));
       assert.equal(new Set(ids).size,ids.length);
       assert.ok(ids.length>0&&ids.length<=40);

@@ -158,3 +158,11 @@
   [data-archive-view] .range-controls select{padding-inline:4px}
   [data-archive-view="discovery"] .found-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* Contrast and an equivalent, keyboard-operable path to year-specific evidence. */
+[data-archive-view] .num,[data-archive-view] .theme-row h2 span,[data-archive-view] .word-rank{color:#62666a}
+[data-archive-view] .rank-row:nth-child(-n+3) .num{color:#a02c27}
+[data-archive-view] .search input::placeholder,[data-archive-view] .compare-search input::placeholder,[data-archive-view] #found-search::placeholder{color:#62666a;opacity:1}
+[data-archive-view] .agon-detail-year{display:flex;align-items:center;gap:10px;justify-content:flex-start;flex-wrap:wrap;color:#45494d;font-size:14px;font-weight:600;margin:8px 0}
+[data-archive-view] .agon-detail-year select{font:inherit;min-height:44px;min-width:90px;max-width:100%;padding:4px 10px;border:1px solid #777c81;border-radius:5px;background:#fff;color:#202124}
+[data-archive-view] .series-scroll:focus-visible,[data-archive-view] .compare-table-wrap:focus-visible{outline:2px solid #234b71;outline-offset:2px}
