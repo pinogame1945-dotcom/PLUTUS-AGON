@@ -221,10 +221,25 @@ async function checkStory(page,width,label){
       await checkTargets(page,'.site-nav .nav button','activity tabs');
       if(width>=390)await checkSingleLineLabels(page,'.site-nav .nav button','activity tabs');
       if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-activity-shell.png`),fullPage:false});
+      const archiveNetwork=[];
+      page.on('request',r=>archiveNetwork.push({type:'request',url:new URL(r.url()).pathname}));
+      page.on('response',r=>archiveNetwork.push({type:'response',url:new URL(r.url()).pathname}));
+      // Hold each metadata response briefly: the selected year must be
+      // requested before the metadata completes, exactly once.
+      if(width===390)for(const region of ['history','imperial']){
+        await page.route(url=>url.pathname===prefix+region+'/data/index.json',async route=>{
+          await new Promise(resolve=>setTimeout(resolve,300));await route.continue()
+        });
+      }
       await page.locator('.agon-global-nav').getByRole('link',{name:'戦後国会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
       await checkNav(page,'history ranking',width,'戦後国会',true,reference);
       await checkTargets(page,'.year-picker button,.year-picker select,.tabs button','history ranking');
+      if(width===390){
+        const y=await page.locator('#year').inputValue(),yearPath=prefix+'history/data/years/'+y+'.json',indexPath=prefix+'history/data/index.json';
+        assert.equal(archiveNetwork.filter(x=>x.type==='request'&&x.url===yearPath).length,1);
+        assert.ok(archiveNetwork.findIndex(x=>x.type==='request'&&x.url===yearPath)<archiveNetwork.findIndex(x=>x.type==='response'&&x.url===indexPath),'history: selected year fetched in parallel with metadata');
+      }
       await checkRanking(page,width,'history');
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
       assert.equal(await page.locator('.story-list>a').count(),80);
@@ -259,6 +274,11 @@ async function checkStory(page,width,label){
       await page.locator('.agon-global-nav').getByRole('link',{name:'帝国議会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
       await checkNav(page,'imperial ranking',width,'帝国議会',true,reference);
+      if(width===390){
+        const y=await page.locator('#year').inputValue(),yearPath=prefix+'imperial/data/years/'+y+'.json',indexPath=prefix+'imperial/data/index.json';
+        assert.equal(archiveNetwork.filter(x=>x.type==='request'&&x.url===yearPath).length,1);
+        assert.ok(archiveNetwork.findIndex(x=>x.type==='request'&&x.url===yearPath)<archiveNetwork.findIndex(x=>x.type==='response'&&x.url===indexPath),'imperial: selected year fetched in parallel with metadata');
+      }
       await checkRanking(page,width,'imperial');
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
       assert.equal(await page.locator('.story-list>a').count(),58);

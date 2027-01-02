@@ -9,6 +9,7 @@ conservative reading-edition pass and the public edition gets its SEO policy.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 import re
@@ -21,12 +22,14 @@ if __package__:
     from .archive_quality import patch_archive_apps, remove_coverage_note
     from .site_link_audit import audit as audit_links
     from .site_seo import apply as apply_seo
+    from .activity_bundles import mount as mount_activity_bundles
 else:
     from story_editorial import edit_story, load_rules
     from history_frequent import mount as mount_frequency
     from archive_quality import patch_archive_apps, remove_coverage_note
     from site_link_audit import audit as audit_links
     from site_seo import apply as apply_seo
+    from activity_bundles import mount as mount_activity_bundles
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -160,6 +163,17 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     html = once(r'<nav class="explore-nav"[^>]*>.*?</nav>', archive_nav(root, page, section), html, str(page))
     relative = page.relative_to(root / section)
     view = archive_view(relative)
+    # The pinned archive index tells the browser which year it can safely
+    # request immediately, in parallel with the metadata and story catalogue.
+    if relative.as_posix() == "index.html":
+        index_path = root / section / "data" / "index.json"
+        if index_path.is_file():
+            index_data = json.loads(index_path.read_text(encoding="utf-8"))
+            first, last = int(index_data["first_year"]), int(index_data["last_year"])
+            years = [int(a["year"]) for a in index_data["annual"]]
+            if years != list(range(first, last + 1)):
+                raise ValueError(f"Non-contiguous archive bounds: {section}")
+            html = once(r'<html lang="ja">', f'<html lang="ja" data-archive-first-year="{first}" data-archive-last-year="{last}">', html, str(page))
     html, count = re.subn(r'<main(?=\s|>)', f'<main id="agon-main" data-archive-region="{section}" data-archive-view="{view}"', html)
     if count != 1:
         raise ValueError(f"{page}: expected one main, got {count}")
@@ -180,7 +194,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
 
 
 def decorate_activity(root: Path, page: Path, html: str) -> str:
-    html = once(r'<html lang="ja">', '<html lang="ja" data-asset-prefix="../">', html, str(page))
+    html = once(r'<html lang="ja">', '<html lang="ja" data-asset-prefix="../" data-activity-bundles="true">', html, str(page))
     # JS/CSS and underlying datasets keep their established root-level URLs.
     html = html.replace('href="./style.css?', 'href="../style.css?')
     html = html.replace('src="./analysis.js?', 'src="../analysis.js?')
@@ -202,6 +216,7 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
         shutil.copy2(source / name, output / name)
     for name in ("data", "photos"):
         shutil.copytree(source / name, output / name)
+    mount_activity_bundles(output / "data")
     for name in ("site-shell.css", "legacy-route.js", "archive-ui.css", "archive-discovery.js"):
         shutil.copy2(source / "portal" / name, output / name)
     homepage = output / "index.html"

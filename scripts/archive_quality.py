@@ -36,6 +36,8 @@ def ranking(source: str) -> str:
     # The index and editorial titles are independent; do not serialize the fetches.
     source = e('index=await json("index.json");try{stories=new Map((await json("explanations/index.json")).map(s=>[s.year,s]));}catch{}',
                'const [loaded,explanations]=await Promise.all([json("index.json"),json("explanations/index.json").catch(()=>[])]);index=loaded;stories=new Map(explanations.map(s=>[s.year,s]));')
+    source = e('const params=new URLSearchParams(location.search);const [loaded,explanations]=',
+               'const params=new URLSearchParams(location.search);const first=Number(document.documentElement.dataset.archiveFirstYear),last=Number(document.documentElement.dataset.archiveLastYear),requested=Number(params.get("year"));if(first>0&&last>=first){const initialYear=Number.isInteger(requested)&&requested>=first&&requested<=last?requested:last;json("years/"+initialYear+".json").catch(()=>{})}const [loaded,explanations]=')
     # Drop old suggestion results immediately, including during the debounce.
     source = e('clearTimeout(suggestionsTimer);suggestionsTimer=setTimeout(()=>findSuggestions(clean(e.target.value)),150)',
                'clearTimeout(suggestionsTimer);++suggestionRequest;hideSuggestions();if(!e.isComposing)suggestionsTimer=setTimeout(()=>findSuggestions(clean(e.target.value)),150)')
@@ -80,6 +82,6 @@ def patch_archive_apps(dest: Path) -> None:
         script.write_text(transform(script.read_text(encoding='utf-8')), encoding='utf-8')
         for page in dest.glob('*.html'):
             content = page.read_text(encoding='utf-8')
-            updated, n = re.subn(r'src="' + re.escape(name) + r'\?v=[^"]+"', f'src="{name}?v=quality4"', content)
+            updated, n = re.subn(r'src="' + re.escape(name) + r'\?v=[^"]+"', f'src="{name}?v=quality5"', content)
             if n:
                 page.write_text(updated, encoding='utf-8')
