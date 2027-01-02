@@ -58,3 +58,20 @@
   .agon-portal-links a{font-size:14px}.agon-portal-source{font-size:12px;margin-top:15px}
 }
 @media(max-width:340px){.agon-global .agon-global-inner,.agon-portal-main,.agon-portal-footer{width:calc(100% - 24px)}.agon-subnav .explore-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.agon-portal-links{grid-template-columns:1fr}}
+
+/* Reading edition: the historical narrative leads; ranks and evidence remain adjacent. */
+.story-page .story-body{font-weight:400;line-height:1.95}
+.story-page .story-topic{padding:28px 0}
+.story-page .story-words{gap:4px 10px;margin:12px 0 10px}
+.story-page .story-words a{border:0;border-bottom:1px solid #d8dde3;padding:3px 2px;min-height:32px;background:transparent;border-radius:0}
+.story-page .story-words a:hover{text-decoration:underline}
+.story-page .story-words .word-rank{font-size:11px;color:#66717c;font-weight:500}
+.story-page .story-source{margin-top:5px}
+.story-page .story-method,.story-page .story-contents{font-size:14px;color:#49535e}
+.story-page .story-method summary,.story-page .story-contents summary{cursor:pointer;font-weight:650;padding:8px 0}
+.story-page .story-contents{border-bottom:1px solid #d8dde3;margin:12px 0 0}
+.story-page .story-contents ol{margin:0 0 12px;padding-left:24px}
+.story-page .story-contents li{padding:3px 0;line-height:1.5}
+.story-page .story-contents a{color:#234b71;text-underline-offset:3px}
+.story-page h2[id^="agon-story-"]{scroll-margin-top:16px}
+.story-page .story-method{margin:0 0 12px;border-bottom:1px solid #d8dde3}

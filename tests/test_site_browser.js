@@ -31,6 +31,21 @@ async function checkNav(page,label,width,expected,archive=false){
   for(const item of geometry.menu){assert.ok(item.box.left>=-1&&item.box.right<=geometry.width+1&&item.box.height>=34,`${label} ${width}px navigation out of bounds: ${item.name}`)}
   console.log(`PASS ${width}px ${label} navigation`);
 }
+async function checkStory(page,width,label){
+  assert.equal(await page.locator('.story-body strong').count(),0);
+  assert.ok(await page.locator('.story-words a').count()>0);
+  const method=page.locator('.story-method');
+  assert.equal(await method.count(),1);
+  assert.equal(await method.getAttribute('open'),null);
+  await method.locator('summary').click();
+  assert.notEqual(await method.getAttribute('open'),null);
+  assert.ok(await method.innerText().then(x=>x.includes('発言の賛否を示さない')));
+  const source=page.locator('.story-source').first();
+  await source.locator('summary').click();
+  assert.ok(await source.locator('a[href^="https://"]').first().isVisible());
+  if(process.env.UI_SCREENSHOT_DIR&&[390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-${label}-story.png`),fullPage:false});
+  console.log(`PASS ${width}px ${label} reading edition and evidence`);
+}
 (async()=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const base=`http://127.0.0.1:${server.address().port}${prefix}`;
@@ -60,6 +75,7 @@ async function checkNav(page,label,width,expected,archive=false){
       await page.locator('main a[href="1959.html"]').click();
       await checkNav(page,'history article',width,'戦後国会',true);
       assert.equal(await page.locator('.agon-subnav a[aria-current]').innerText(),'年別解説');
+      await checkStory(page,width,'history');
       await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史',exact:true}).click();
       assert.equal(await page.locator('h1').innerText(),'政策論争史');
       await page.locator('.agon-global-nav').getByRole('link',{name:'帝国議会',exact:true}).click();
@@ -68,6 +84,7 @@ async function checkNav(page,label,width,expected,archive=false){
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
       await page.locator('main a[href="1944.html"]').click();
       await checkNav(page,'imperial article',width,'帝国議会',true);
+      await checkStory(page,width,'imperial');
       await page.locator('.agon-global-brand').click();
       assert.equal(await page.url(),base);
       // A previously shared root URL retains both its session and profile hash.

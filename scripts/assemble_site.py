@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Assemble the public AGON site without rewriting historical article content.
+"""Assemble the public AGON site from verified historical snapshots.
 
 The source activity app remains runnable at the repository root for its tests.
 Published activity HTML is mounted at /activity/; data and photos retain their
 original public URLs. Historical snapshots retain all existing paths and robots
-metadata; only their shared header, local navigation and home-return link change.
+metadata; annual essays receive a conservative reading-edition pass.
 """
 from __future__ import annotations
 
@@ -13,6 +13,12 @@ import os
 from pathlib import Path
 import re
 import shutil
+from collections import Counter
+
+if __package__:
+    from .story_editorial import edit_story, load_rules
+else:
+    from story_editorial import edit_story, load_rules
 
 REGIONS = (("activity", "議員活動"), ("history", "戦後国会"), ("imperial", "帝国議会"))
 ARCHIVE_NAV = (
@@ -82,7 +88,7 @@ def archive_nav(root: Path, page: Path, section: str) -> str:
 
 def shell_css(root: Path, page: Path, html: str) -> str:
     href = rel_url(root, page, "site-shell.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=1"></head>', html, str(page))
+    return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=2"></head>', html, str(page))
 
 
 def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
@@ -128,6 +134,8 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
     page = output / "activity" / "index.html"
     page.parent.mkdir()
     page.write_text(decorate_activity(output, page, (source / "index.html").read_text(encoding="utf-8")), encoding="utf-8")
+    rules = load_rules()
+    editorial_stats = Counter()
     for section, snapshot in (("history", history), ("imperial", imperial)):
         dest = output / section
         shutil.copytree(snapshot, dest)
@@ -140,9 +148,14 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
             html = page.read_text(encoding="utf-8")
             if '<meta name="robots" content="noindex,nofollow">' not in html:
                 raise ValueError(f"Unreviewed archive indexing change: {page}")
+            if page.parent == dest / "stories" and re.fullmatch(r"[0-9]{4}\.html", page.name):
+                label = f"{section}/{page.stem}"
+                html, stats = edit_story(html, rules.get(label, []), label)
+                editorial_stats.update(stats)
             page.write_text(decorate_archive(output, page, section, html), encoding="utf-8")
             count += 1
         print(f"{section}: {count} HTML pages integrated")
+    print(f"Annual-story editorial pass: {dict(editorial_stats)}")
     print("Public site assembled: portal, activity, history and imperial")
 
 
