@@ -1,0 +1,56 @@
+name: Build verified Imperial Diet ID-1.0.0 site
+on:
+  push:
+    branches: [history-imperial-id100-data]
+    paths:
+      - .github/workflows/publish-imperial-id100.yml
+      - scripts/publish_imperial_id100.py
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: imperial-id100-site
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve and verify frozen artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/id100-release /tmp/id100-annual /tmp/id100-backup
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18447644746/zip" > /tmp/id100-final.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/18448097940/zip" > /tmp/id100-backup.zip
+          echo "c295ccff78cae8b3ea9184035e452c38e53bf3afdd5a74f597dddfafc8042594  /tmp/id100-final.zip" | sha256sum -c -
+          echo "2fd1d83ecd30916dbcc2780d15142d445ecc05fe09c6e7f1daae306136ca0494  /tmp/id100-backup.zip" | sha256sum -c -
+          unzip -q /tmp/id100-final.zip -d /tmp/id100-release
+          unzip -q /tmp/id100-backup.zip -d /tmp/id100-backup
+          cd /tmp/id100-backup
+          echo "11af18902b1552f5e5297b440882948231c38f22f61c61078b6394f60064cfae  PLUTUS-AGON_ID-0.21.0_annual_aggregates.tar.gz" | sha256sum -c -
+          tar -xzf PLUTUS-AGON_ID-0.21.0_annual_aggregates.tar.gz -C /tmp/id100-annual
+      - name: Build and verify the site snapshot
+        run: |
+          python scripts/publish_imperial_id100.py --release /tmp/id100-release --annual /tmp/id100-annual --site imperial-site
+          node --check imperial-site/history.js
+          node --check imperial-site/explorer.js
+          test "$(find imperial-site/data/years -name '*.json' | wc -l)" -eq 58
+          test "$(find imperial-site/data/series -name '*.json' | wc -l)" -eq 256
+          test "$(find imperial-site/stories -name '*.html' | wc -l)" -eq 59
+          find imperial-site -name '*.html' -print0 | xargs -0 -n1 grep -q 'name="robots" content="noindex,nofollow"'
+      - name: Commit only the derived static site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- imperial-site/
+          if git diff --cached --quiet; then
+            echo "Snapshot unchanged."
+          else
+            git commit -m "data: publish verified Imperial Diet ID-1.0.0 site"
+            git push origin HEAD:history-imperial-id100-data
+          fi
+          git rev-parse HEAD
