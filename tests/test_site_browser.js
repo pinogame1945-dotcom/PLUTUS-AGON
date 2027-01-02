@@ -64,6 +64,12 @@ async function checkRanking(page,width,region){
   await checkSingleLineLabels(page,'.tabs button',region+' ranking types');
   assert.equal(await page.locator('.tabs button').count(),6,region+' six ranking modes');
   await page.locator('[data-kind="frequent"]').click();
+  if(width===390){
+    assert.equal(new URL(page.url()).searchParams.get('kind'),'frequent');
+    await page.reload();
+    await page.locator('.rank-row').first().waitFor();
+    assert.equal(await page.locator('[data-kind="frequent"]').getAttribute('aria-pressed'),'true');
+  }
   const frequent=data.frequent;
   assert.equal(frequent.length,200,region+' frequency coverage');
   assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),frequent[0].word);
@@ -105,6 +111,17 @@ async function checkComparison(page,width,base,region,words,expected,reference){
   assert.equal(await page.locator('#unit-label').innerText(),'出現回数');
   await page.locator('#from-year').selectOption(last);
   assert.equal(await page.locator('#compare-table-body tr').count(),1);
+  if(width===390){
+    const url=new URL(page.url());
+    assert.equal(url.searchParams.get('from'),last);
+    assert.equal(url.searchParams.get('metric'),'count');
+    await page.reload();
+    await page.locator('.chip').nth(3).waitFor();
+    assert.equal(await page.locator('#compare-table-body tr').count(),1);
+    assert.equal(await page.locator('#from-year').inputValue(),last);
+    assert.equal(await page.locator('#until-year').inputValue(),last);
+    assert.equal(await page.locator('#unit-label').innerText(),'出現回数');
+  }
   await page.locator('.chip button').last().click();
   assert.equal(await page.locator('.chip').count(),3);
   assert.equal(await page.locator('#compare-table-head th').count(),4);
@@ -176,8 +193,9 @@ async function checkStory(page,width,label){
     const member=JSON.parse(fs.readFileSync(path.join(root,'data',meta.files.lower[0]),'utf8')).members[0];
     for(const width of [320,390,411,768,1440]){
       const context=await browser.newContext({viewport:{width,height:width<=411?844:960},deviceScaleFactor:1,isMobile:width<=411,hasTouch:width<=411});
-      const page=await context.newPage(),errors=[];
+      const page=await context.newPage(),errors=[],failed=[];
       page.on('pageerror',e=>errors.push(e.message));
+      page.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)failed.push(r.status()+' '+r.url())});
       await page.goto(base);
       assert.equal(await page.locator('h1').innerText(),'国会の記録');
       const reference=await checkNav(page,'portal',width,null);
@@ -224,6 +242,11 @@ async function checkStory(page,width,label){
       await checkTargets(page,'#decade,#prev-decade,#next-decade','timeline decade');
       await page.locator('#decade').selectOption('1980');
       assert.equal(await page.locator('.timeline-year').first().innerText(),'1980');
+      if(width===390){
+        await page.reload();
+        await page.locator('.timeline-entry').first().waitFor();
+        assert.equal(await page.locator('#decade').inputValue(),'1980');
+      }
       await archiveSnap(page,width,'history-timeline');
       await checkComparison(page,width,base,'history',['消費税','所得税','法人税','税制改革'],'戦後国会',reference);
       await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
@@ -241,6 +264,13 @@ async function checkStory(page,width,label){
       await checkNav(page,'imperial article',width,'帝国議会',true,reference);
       await archiveSnap(page,width,'imperial-story');
       await checkStory(page,width,'imperial');
+      if(width===390){
+        await page.goto(base+'imperial/stories/1947.html');
+        assert.ok(!(await page.locator('main').innerText()).includes('会期の偏りを踏まえて読みたい。'));
+        assert.equal(await page.locator('.story-topic').count()>0,true);
+        assert.equal(await page.locator('.story-source a[href^="https://teikokugikai-i.ndl.go.jp/"]').count()>0,true);
+        await archiveSnap(page,width,'imperial-1947');
+      }
       await page.locator('.agon-subnav').getByRole('link',{name:'歴史年表',exact:true}).click();
       await page.locator('.timeline-entry').first().waitFor();
       await checkNav(page,'imperial timeline',width,'帝国議会',true,reference);
@@ -264,6 +294,13 @@ async function checkStory(page,width,label){
       assert.equal(new URL(page.url()).searchParams.get('session'),String(meta.session));
       assert.equal(decodeURIComponent(new URL(page.url()).hash.slice(8)),member.id);
       assert.deepEqual(errors,[],`Runtime errors at ${width}px: ${errors.join('; ')}`);
+      assert.deepEqual(failed,[],`Failed internal requests at ${width}px: ${failed.join('; ')}`);
+      if(width===390){
+        await page.goto(base+'activity/#member=%E0%A4%A');
+        await page.getByText('議員のURLが正しくありません。').waitFor();
+        await page.getByRole('button',{name:'一覧に戻る'}).click();
+        await page.locator('.member-table tbody [data-member-row]').first().waitFor();
+      }
       await context.close();
     }
     console.log('PASS all five widths, section transitions, legacy profile links and archive noindex policy');

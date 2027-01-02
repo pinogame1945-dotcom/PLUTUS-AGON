@@ -7,6 +7,8 @@ from scripts.assemble_site import assemble, decorate_archive, header, archive_ac
 
 from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked, render_first_marks
 from scripts.history_frequent import apply_year
+from scripts.archive_quality import remove_coverage_note
+from scripts.site_link_audit import audit
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = '''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>史料</title></head><body><header class="mast"><a href="../">旧ヘッダー</a></header><nav class="explore-nav" aria-label="旧メニュー"><div class="inner explore-tabs"><a href="./">年別</a></div></nav><main class="inner"><h1>史料</h1><p>本文 <strong>原文</strong> <a href="https://example.org/evidence">原典</a></p><nav aria-label="章"><a href="#part">章</a></nav><h2 id="part">章</h2></main><footer>運営：PLUTUS</footer></body></html>'''
@@ -133,6 +135,27 @@ class SiteStructure(unittest.TestCase):
         self.assertEqual(target["frequent"][0]["per_10000"],2.5)
         with self.assertRaises(ValueError):
             apply_year(copy.deepcopy(before),annual,bundle,{"語0"},series)
+
+    def test_only_boilerplate_coverage_removed(self):
+        note = '<p class="imperial-meta">収録発言は1947-02〜1947-03に限られる。収録発言の約95%は3月に集中している。 会期の偏りを踏まえて読みたい。</p>'
+        short = '<p class="imperial-meta">収録発言の約55%は3月に集中している。 会期の偏りを踏まえて読みたい。</p>'
+        other = '<p class="imperial-meta">1947年 · 32,123発言</p>'
+        narrative = '<p class="story-body">会期の偏りを踏まえて読みたい。議員の発言。</p>'
+        source = other + note + '\n' + short + narrative
+        self.assertEqual(remove_coverage_note(source), (other+narrative, 2))
+
+    def test_link_audit_rejects_missing_paths_anchors_and_duplicate_ids(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root/'index.html'
+            page.write_text('<h1 id="first">Title</h1><a href="#first">Valid</a><a href="https://example.org/unknown">External</a>')
+            self.assertEqual(audit(root), (1,1))
+            for broken in ['<a href="missing.html">bad</a>', '<a href="#missing">bad</a>', '<p id="first">Dup</p>', '<a href="/outside.html">outside</a>']:
+                current = page.read_text()
+                page.write_text(current+broken)
+                with self.assertRaises(ValueError):
+                    audit(root)
+                page.write_text(current)
 
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
