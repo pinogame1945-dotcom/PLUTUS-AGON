@@ -17,8 +17,7 @@
 [data-archive-view] .year-story strong{font-size:14px;line-height:1.45}
 [data-archive-view] #year-story-summary{display:none}
 [data-archive-view] .year-story>span{font-size:19px}
-[data-archive-view] .tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;overflow:visible}
-[data-archive-region="imperial"] .tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+[data-archive-view] .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;overflow:visible}
 [data-archive-view] .tabs button{font-size:14px;padding:8px 3px;min-height:44px;white-space:normal;line-height:1.25}
 [data-archive-view] .method{margin:7px 0;font-size:12px;line-height:1.5}
 [data-archive-view] .rank-row{min-height:54px;padding:8px 0;gap:9px}
@@ -135,7 +134,7 @@
   [data-archive-view] .rank-section{margin-top:13px}
   [data-archive-view] .year-picker select,[data-archive-view] .decade-control select{font-size:24px}
   [data-archive-view] .tabs button{font-size:12px}
-  [data-archive-region="imperial"] .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  [data-archive-view] .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
   [data-archive-view] .rank-row{grid-template-columns:27px minmax(0,1fr) auto;gap:7px}
   [data-archive-view] .rank-row .stat{font-size:17px}
   [data-archive-view] .rank-row .term{font-size:16px}

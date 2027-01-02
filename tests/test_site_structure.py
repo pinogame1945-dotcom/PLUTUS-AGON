@@ -6,6 +6,7 @@ from pathlib import Path
 from scripts.assemble_site import assemble, decorate_archive, header, archive_active, imperial_story_index, ARCHIVE_NAV
 
 from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked, render_first_marks
+from scripts.history_frequent import apply_year
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = '''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>史料</title></head><body><header class="mast"><a href="../">旧ヘッダー</a></header><nav class="explore-nav" aria-label="旧メニュー"><div class="inner explore-tabs"><a href="./">年別</a></div></nav><main class="inner"><h1>史料</h1><p>本文 <strong>原文</strong> <a href="https://example.org/evidence">原典</a></p><nav aria-label="章"><a href="#part">章</a></nav><h2 id="part">章</h2></main><footer>運営：PLUTUS</footer></body></html>'''
@@ -26,7 +27,7 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('href="../debates/">政策論争史', out)
         self.assertIn('href="./" aria-current="page">年別解説', out)
         self.assertIn('href="../../site-shell.css?v=3"', out)
-        self.assertIn('href="../../archive-ui.css?v=1"', out)
+        self.assertIn('href="../../archive-ui.css?v=2"', out)
         self.assertIn('data-archive-view="story"', out)
         self.assertIn('name="robots" content="noindex,nofollow"', out)
         # Except for the skip-link anchor, the entire article remains byte-identical.
@@ -113,6 +114,25 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('src="../../archive-discovery.js?v=1"',out)
         self.assertNotIn('src="discovery.js?v=1"',out)
         self.assertIn('<article class="found-item" id="1947-example">発言記録</article>',out)
+
+    def test_frequency_addition_keeps_original_rankings_and_sources(self):
+        import copy
+        anchor={"date":"2026-04-01","speaker":"議員","count":10,"url":"https://kokkai.ndl.go.jp/txt/123/1"}
+        annual={"year":2026,"tokens":1000000,"word_count":250,"speech_records":500,"terms_min_count":20,"meetings":100}
+        target={"year":2026,"distinctive":[{"word":"語0","count":250}],"candidate_counts":{"distinctive":1},"evidence":{"0":[anchor]}}
+        before=copy.deepcopy(target)
+        rows=[[i,f"語{i}",250-i,20,1,[anchor]] for i in range(200)]
+        bundle={"tokens":annual["tokens"],"word_count":annual["word_count"],"speech_records":annual["speech_records"],"candidate_count":240,"rows":rows}
+        def series(word):return {2026:250-int(word[1:])}
+        added=apply_year(target,annual,bundle,set(),series)
+        self.assertEqual(added,(199,199))
+        self.assertEqual(target["distinctive"],before["distinctive"])
+        self.assertEqual(target["evidence"]["0"],before["evidence"]["0"])
+        self.assertEqual(target["frequent"][0]["count"],250)
+        self.assertEqual(target["frequent"][-1]["count"],51)
+        self.assertEqual(target["frequent"][0]["per_10000"],2.5)
+        with self.assertRaises(ValueError):
+            apply_year(copy.deepcopy(before),annual,bundle,{"語0"},series)
 
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
