@@ -1,0 +1,58 @@
+name: Imperial Diet ID-1.0.0 final ranking release
+on:
+  push:
+    branches: [release/imperial-diet-id-1.0.0]
+    paths: ['.github/workflows/imperial-diet-id100-release.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agon-imperial-id100-release
+  cancel-in-progress: false
+jobs:
+  finalize:
+    if: github.ref == 'refs/heads/release/imperial-diet-id-1.0.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download immutable ID-0.21.0 annual aggregates
+        uses: actions/download-artifact@v4
+        with:
+          run-id: '53248217452'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: imperial-diet-id-0.21.0-year-*
+          path: annual
+      - name: Download immutable verified integrated baseline
+        uses: actions/download-artifact@v4
+        with:
+          run-id: '53248217452'
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: imperial-diet-id-0.21.0-integrated-1890-1947
+          path: prior
+      - name: Verify baseline, rebuild ranking layer only, and freeze ID-1.0.0
+        run: PYTHONPATH=research/imperial-diet:scripts python scripts/imperial_id100_release.py --annual annual --prior prior --output final
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-1.0.0-final-1890-1947
+          path: final/
+          retention-days: 90
+          if-no-files-found: error
+      - name: Package pre-existing annual aggregates for off-repository backup (no raw records)
+        run: |
+          mkdir backup
+          tar -czf backup/PLUTUS-AGON_ID-0.21.0_annual_aggregates.tar.gz -C annual .
+          (cd backup && sha256sum PLUTUS-AGON_ID-0.21.0_annual_aggregates.tar.gz > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imperial-diet-id-1.0.0-source-annual-backup
+          path: backup/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error
