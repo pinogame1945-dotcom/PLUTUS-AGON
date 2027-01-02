@@ -11,6 +11,22 @@ python -m http.server 8000
 
 ブラウザで http://localhost:8000/ を開く。公開対象はHTML/CSS/JS、`data/`、`photos/`。
 
+## 公開サイトの構成
+
+- `/` — 総合トップ（`portal/index.html`）
+- `/activity/` — 現行国会の議員活動・名鑑・分析（既存の `index.html`）
+- `/history/` — 戦後国会（検証済みスナップショット）
+- `/imperial/` — 帝国議会（検証済みスナップショット）
+
+公開時に `scripts/assemble_site.py` が共通ヘッダーと歴史系のメニューを生成する。史料のURL・本文・集計データ・検索登録禁止設定は維持する。旧トップの `?session=…`、`#member=…`、`#analysis=…` は `/activity/` に引き継ぐ。活動用データと写真は従来の `/data/`・`/photos/` に置く。
+
+リポジトリ直下のローカルプレビューは議員活動アプリのテスト用。全体を確認する場合は、Pagesワークフローと同じ検証済みスナップショットを用意して次を実行する。
+
+```sh
+python scripts/assemble_site.py --history _history_snapshot/preview-site --imperial _imperial_snapshot/imperial-site --output _site
+python -m http.server 8000 --directory _site
+```
+
 ## 自動更新
 
 `.github/workflows/pages.yml` が毎日05:37（日本時間）とmainへのpushで起動する。

@@ -9,7 +9,9 @@ const metricVal=(m,k)=>k==='roleDelta'&&m[k]>0?'+'+fmt(m[k]):fmt(m[k]);
 const link=url=>/^https:\/\//.test(url??'')?esc(url):'#';
 const anchor=(u,t)=>'<a href="'+link(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>';
 const num=(m,f)=>Number(m[f]??0);
-let meta,activeMember=null,sequence=0,government=null,dataBase='./data/',portraits={},analysisUI=null;
+// The source preview is at the root; the public activity page lives one level down.
+const assetPrefix=document.documentElement?.dataset?.assetPrefix==='../'?'../':'./';
+let meta,activeMember=null,sequence=0,government=null,dataBase=assetPrefix+'data/',portraits={},analysisUI=null;
 const revision=()=>encodeURIComponent(meta.revision||meta.asOf||meta.version);
 // The snapshot is static and sharded. Avoid a burst of 40+ requests at once, and
 // recover from transient CDN/network errors without presenting partial rankings.
@@ -56,7 +58,7 @@ function photoFor(m){
 }
 function portrait(m,kind='small'){
   const p=photoFor(m);
-  return '<span class="portrait portrait-'+kind+(p?'':' portrait-empty')+'" '+(p?'data-portrait-member="'+esc(m.id)+'"':'role="img" aria-label="写真なし"')+'>'+(p?'<img src="./photos/'+esc(p.local_path)+'" alt="'+esc(m.name)+'" loading="lazy" decoding="async">':'')+'</span>';
+  return '<span class="portrait portrait-'+kind+(p?'':' portrait-empty')+'" '+(p?'data-portrait-member="'+esc(m.id)+'"':'role="img" aria-label="写真なし"')+'>'+(p?'<img src="'+assetPrefix+'photos/'+esc(p.local_path)+'" alt="'+esc(m.name)+'" loading="lazy" decoding="async">':'')+'</span>';
 }
 function creditDetails(m){
  const p=photoFor(m);if(!p)return '';
@@ -186,13 +188,13 @@ window.addEventListener('hashchange',e=>{if(!location.hash&&state.tab==='analysi
 async function init(){
  try{
   const requested=new URLSearchParams(location.search).get('session');
-  const portraitRequest=fetch('./photos/manifest.json',{cache:'no-cache',...(typeof AbortSignal!=='undefined'&&AbortSignal.timeout?{signal:AbortSignal.timeout(6000)}:{})}).catch(()=>null);
+  const portraitRequest=fetch(assetPrefix+'photos/manifest.json',{cache:'no-cache',...(typeof AbortSignal!=='undefined'&&AbortSignal.timeout?{signal:AbortSignal.timeout(6000)}:{})}).catch(()=>null);
   // Old snapshots without a session index remain compatible.
-  const response=await fetch('./data/sessions.json',{cache:'no-cache'});
+  const response=await fetch(assetPrefix+'data/sessions.json',{cache:'no-cache'});
   if(response.ok){
    const index=await response.json(), entries=index.sessions.filter(e=>Number.isInteger(e.session)&&e.session>0);
    const selected=entries.find(e=>String(e.session)===requested)||entries.find(e=>e.session===index.latest);
-   if(selected?.archived)dataBase='./data/archive/'+selected.session+'/';
+   if(selected?.archived)dataBase=assetPrefix+'data/archive/'+selected.session+'/';
    if(entries.length>1&&selected){
     const select=document.getElementById('session-select');
     select.innerHTML=entries.map(e=>'<option value="'+e.session+'" '+(e.session===selected.session?'selected':'')+'>第'+e.session+'回国会'+(e.archived?'（過去）':'')+'</option>').join('');

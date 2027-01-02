@@ -7,6 +7,11 @@ on:
       - 'analysis.js'
       - 'style.css'
       - 'tests/test_ui_browser.js'
+      - 'tests/test_site_browser.js'
+      - 'tests/test_site_structure.py'
+      - 'scripts/assemble_site.py'
+      - 'portal/**'
+      - '.github/workflows/pages.yml'
       - '.github/workflows/ui.yml'
   workflow_dispatch:
 permissions:
@@ -17,6 +22,36 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Read release snapshot pins
+        id: snapshots
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, re
+          from pathlib import Path
+          yaml=Path('.github/workflows/pages.yml').read_text()
+          with open(os.environ['GITHUB_OUTPUT'],'a') as output:
+              for key in ('history','imperial'):
+                  match=re.search(r'ref: ([0-9a-f]{40})\s+path: _'+key+r'_snapshot', yaml)
+                  assert match, f'{key} snapshot pin missing from Pages workflow'
+                  print(f'{key}={match[1]}',file=output)
+          PY
+      - name: Checkout public history snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.snapshots.outputs.history }}
+          path: _history_snapshot
+          persist-credentials: false
+      - name: Checkout public Imperial Diet snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.snapshots.outputs.imperial }}
+          path: _imperial_snapshot
+          persist-credentials: false
+      - name: Verify and assemble the public site
+        run: |
+          python -m unittest discover -s tests -p test_site_structure.py -v
+          python scripts/assemble_site.py --history _history_snapshot/preview-site --imperial _imperial_snapshot/imperial-site --output "$RUNNER_TEMP/agon-site"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -35,6 +70,7 @@ jobs:
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -n "$CHROME_PATH"
           node tests/test_ui_browser.js
+          AGON_SITE_ROOT="$RUNNER_TEMP/agon-site" node tests/test_site_browser.js
       - name: Keep review screenshots
         if: always()
         uses: actions/upload-artifact@v4
