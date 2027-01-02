@@ -24,7 +24,11 @@ const server=http.createServer((req,res)=>{
    const page=await context.newPage();
    const scan=async label=>{
     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
-    const result=await page.evaluate(async()=>{const {violations,incomplete}=await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});return {violations:violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),incomplete:incomplete.map(v=>({id:v.id,nodes:v.nodes.length}))}});
+    // Let the checker inspect all twelve rendered discovery entries, including
+    // those currently outside the viewport. The production rendering optimization remains intact.
+    const scanStyle=label==='history discovery'?await page.addStyleTag({content:'.found-item{content-visibility:visible!important}'}):null;
+    const result=await page.evaluate(async()=>{const {violations,incomplete}=await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});return {violations:violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))})),incomplete:incomplete.map(v=>({id:v.id,nodes:v.nodes.length,examples:v.nodes.slice(0,2).map(n=>({target:n.target,summary:n.failureSummary,detail:n.any.map(a=>a.message)}))}))}});
+    if(scanStyle)await scanStyle.evaluate(e=>e.remove());
     checked++;console.log('ACCESSIBILITY',width,label,'violations',result.violations.map(v=>v.id+':'+v.nodes.length).join(',')||'0','needs-manual',JSON.stringify(result.incomplete));
     for(const v of result.violations){failures.push({width,label,id:v.id,impact:v.impact,examples:v.nodes.slice(0,3)});console.log('A11Y ISSUE',JSON.stringify(failures.at(-1)))}
    };

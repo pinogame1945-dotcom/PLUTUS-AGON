@@ -184,6 +184,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     # Do not modify that content. Public articles have a site footer after main.
     if html.rfind("</footer>") > html.rfind("</main>"):
         html = once(r'</footer>', f'　<a class="agon-home-return" href="{home}">国会トップ</a></footer>', html, str(page))
+    html = html.replace('<div class="story-words" aria-label=','<div class="story-words" role="group" aria-label=')
     html = html.replace('<div class="series-scroll">','<div class="series-scroll" role="region" aria-label="年別ワード出現データ" tabindex="0">')
     html = html.replace('<div class="compare-table-wrap">','<div class="compare-table-wrap" role="region" aria-label="年別ワード比較データ" tabindex="0">')
     if relative.as_posix() == "index.html" and 'id="year-focus"' in html:
@@ -197,7 +198,7 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
         html = once(r'<script defer src="discovery\.js\?v=[^"]+"></script>',
                     f'<script defer src="{script}?v=1"></script>', html, str(page))
     css = rel_url(root, page, "archive-ui.css")
-    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=3"></head>',
+    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=4"></head>',
                 shell_css(root, page, html), str(page))
 
 

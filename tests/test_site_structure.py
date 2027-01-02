@@ -34,7 +34,7 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('href="../debates/">政策論争史', out)
         self.assertIn('href="./" aria-current="page">年別解説', out)
         self.assertIn('href="../../site-shell.css?v=4"', out)
-        self.assertIn('href="../../archive-ui.css?v=3"', out)
+        self.assertIn('href="../../archive-ui.css?v=4"', out)
         self.assertIn('data-archive-view="story"', out)
         self.assertIn('tabindex="-1"',out)
         self.assertIn('name="robots" content="noindex,nofollow"', out)

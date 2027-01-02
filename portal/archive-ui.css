@@ -166,3 +166,5 @@
 [data-archive-view] .agon-detail-year{display:flex;align-items:center;gap:10px;justify-content:flex-start;flex-wrap:wrap;color:#45494d;font-size:14px;font-weight:600;margin:8px 0}
 [data-archive-view] .agon-detail-year select{font:inherit;min-height:44px;min-width:90px;max-width:100%;padding:4px 10px;border:1px solid #777c81;border-radius:5px;background:#fff;color:#202124}
 [data-archive-view] .series-scroll:focus-visible,[data-archive-view] .compare-table-wrap:focus-visible{outline:2px solid #234b71;outline-offset:2px}
+[data-archive-view] .found-period span{color:#62666a}
+[data-archive-view] .search,[data-archive-view] .compare-search,[data-archive-view] .range-controls select,[data-archive-view] .found-sort select,[data-archive-view] #found-search{border-color:#858a90}
