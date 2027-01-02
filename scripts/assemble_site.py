@@ -90,12 +90,51 @@ def shell_css(root: Path, page: Path, html: str) -> str:
     return once(r'</head>', f'<link rel="stylesheet" href="{href}?v=3"></head>', html, str(page))
 
 
+def archive_view(relative: Path) -> str:
+    if relative.parts[0] == "stories":
+        return "story-index" if relative.name == "index.html" else "story"
+    return archive_active(relative)
+
+
+def imperial_story_index(html: str) -> str:
+    """Use the same chronological rows as the postwar index; preserve every title,
+    excerpt and href. Fail rather than silently drop a changed source record."""
+    groups = list(re.finditer(r'<h2>([0-9]{4})〜([0-9]{4})年</h2>\s*<div class="imperial-grid">(.*?)</div>', html, re.S))
+    if not groups:
+        return html  # Minimal assembly contract fixture.
+    jumps = []
+    sections = []
+    total = 0
+    for group in groups:
+        start, end, body = group.groups()
+        rows = []
+        pattern = r'<a class="imperial-tile" href="([0-9]{4}\.html)"><strong>([0-9]{4})年　(.*?)</strong><small>(.*?)</small></a>'
+        for m in re.finditer(pattern, body, re.S):
+            href, year, title, synopsis = m.groups()
+            if href != year + ".html" or not int(start) <= int(year) <= int(end):
+                raise ValueError(f"Imperial annual index: inconsistent year {year}")
+            rows.append(f'<a href="{href}"><time>{year}</time><div><h3>{title}</h3><p>{synopsis}</p></div></a>')
+        if re.sub(pattern, "", body, flags=re.S).strip() or len(rows) != int(end) - int(start) + 1:
+            raise ValueError(f"Imperial annual index: unrecognized entries {start}–{end}")
+        total += len(rows)
+        jumps.append(f'<a href="#d{start}">{start}年代</a>')
+        sections.append(f'<section class="decade-story" id="d{start}"><h2 class="decade-heading">{start}〜{end}年</h2><div class="story-list">' + "".join(rows) + '</div></section>')
+    if total != 58:
+        raise ValueError(f"Imperial annual index: expected 58 entries, got {total}")
+    if any(html[a.end():b.start()].strip() for a,b in zip(groups, groups[1:])):
+        raise ValueError("Imperial annual index: unexpected content between decades")
+    nav = '<nav class="decade-jumps" aria-label="年代へ移動">' + "".join(jumps) + '</nav>'
+    return html[:groups[0].start()] + nav + "".join(sections) + html[groups[-1].end():]
+
+
 def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     # Keep the article, data/scripts, IDs and all source links intact.
     html = once(r'<header class="mast">.*?</header>',
                 '<a class="agon-skip" href="#agon-main">本文へ</a>' + header(root, page, section), html, str(page))
     html = once(r'<nav class="explore-nav"[^>]*>.*?</nav>', archive_nav(root, page, section), html, str(page))
-    html, count = re.subn(r'<main(?=\s|>)', '<main id="agon-main"', html)
+    relative = page.relative_to(root / section)
+    view = archive_view(relative)
+    html, count = re.subn(r'<main(?=\s|>)', f'<main id="agon-main" data-archive-region="{section}" data-archive-view="{view}"', html)
     if count != 1:
         raise ValueError(f"{page}: expected one main, got {count}")
     home = rel_url(root, page, "")
@@ -103,7 +142,15 @@ def decorate_archive(root: Path, page: Path, section: str, html: str) -> str:
     # Do not modify that content. Public articles have a site footer after main.
     if html.rfind("</footer>") > html.rfind("</main>"):
         html = once(r'</footer>', f'　<a class="agon-home-return" href="{home}">国会トップ</a></footer>', html, str(page))
-    return shell_css(root, page, html)
+    if section == "imperial" and relative.as_posix() == "stories/index.html":
+        html = imperial_story_index(html)
+    if section == "history" and relative.as_posix() == "discovery/index.html" and 'id="found-list"' in html:
+        script = rel_url(root, page, "archive-discovery.js")
+        html = once(r'<script defer src="discovery\.js\?v=[^"]+"></script>',
+                    f'<script defer src="{script}?v=1"></script>', html, str(page))
+    css = rel_url(root, page, "archive-ui.css")
+    return once(r'</head>', f'<link rel="stylesheet" href="{css}?v=1"></head>',
+                shell_css(root, page, html), str(page))
 
 
 def decorate_activity(root: Path, page: Path, html: str) -> str:
@@ -129,7 +176,7 @@ def assemble(source: Path, history: Path, imperial: Path, output: Path) -> None:
         shutil.copy2(source / name, output / name)
     for name in ("data", "photos"):
         shutil.copytree(source / name, output / name)
-    for name in ("site-shell.css", "legacy-route.js"):
+    for name in ("site-shell.css", "legacy-route.js", "archive-ui.css", "archive-discovery.js"):
         shutil.copy2(source / "portal" / name, output / name)
     homepage = output / "index.html"
     html = (source / "portal" / "index.html").read_text(encoding="utf-8")

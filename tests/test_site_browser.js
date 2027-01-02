@@ -49,6 +49,84 @@ async function checkNav(page,label,width,expected,archive=false,reference=null){
   console.log(`PASS ${width}px ${label} navigation`);
   return position;
 }
+async function archiveSnap(page,width,label){
+  if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width)){
+    await page.evaluate(()=>window.scrollTo(0,0));
+    await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-archive-${label}.png`),animations:'disabled',fullPage:false});
+  }
+}
+async function checkRanking(page,width,region){
+  const year=Number(await page.locator('#year').inputValue());
+  const data=JSON.parse(fs.readFileSync(path.join(root,region,'data','years',year+'.json'),'utf8'));
+  assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),data.distinctive[0].word);
+  assert.equal(await page.locator('.rank-row .stat').first().evaluate(e=>e.firstChild.nodeValue),new Intl.NumberFormat('ja-JP',{minimumFractionDigits:1,maximumFractionDigits:1}).format(data.distinctive[0].lift)+'倍');
+  await checkTargets(page,'.year-picker button,.year-picker select,.tabs button,.rank-row,.search>button',region+' ranking');
+  await checkSingleLineLabels(page,'.tabs button',region+' ranking types');
+  await archiveSnap(page,width,region+'-ranking');
+  await page.locator('#prev-year').click();
+  await page.waitForFunction(y=>document.getElementById('year').value===String(y-1)&&!document.getElementById('ranking').hidden,year);
+  const previous=JSON.parse(fs.readFileSync(path.join(root,region,'data','years',(year-1)+'.json'),'utf8'));
+  assert.equal(await page.locator('.rank-row .term').first().evaluate(e=>e.firstChild.nodeValue),previous.distinctive[0].word);
+  await page.locator('#next-year').click();
+  await page.waitForFunction(y=>document.getElementById('year').value===String(y)&&!document.getElementById('ranking').hidden,year);
+}
+async function checkComparison(page,width,base,region,words,expected,reference){
+  await page.goto(base+region+'/compare.html?words='+encodeURIComponent(words.join(',')));
+  await page.locator('.chip').nth(3).waitFor();
+  await checkNav(page,region+' comparison',width,expected,true,reference);
+  await checkTargets(page,'#from-year,#until-year,.metric-toggle button,.chip button',region+' comparison controls');
+  const first=await page.locator('#from-year').inputValue();
+  const last=await page.locator('#until-year').inputValue();
+  assert.equal(await page.locator('#compare-table-head th').count(),5);
+  assert.equal(await page.locator('#compare-table-body tr').count(),Number(last)-Number(first)+1);
+  await archiveSnap(page,width,region+'-compare');
+  await page.locator('#compare-count').click();
+  assert.equal(await page.locator('#unit-label').innerText(),'出現回数');
+  await page.locator('#from-year').selectOption(last);
+  assert.equal(await page.locator('#compare-table-body tr').count(),1);
+  await page.locator('.chip button').last().click();
+  assert.equal(await page.locator('.chip').count(),3);
+  assert.equal(await page.locator('#compare-table-head th').count(),4);
+}
+async function checkDiscovery(page,width,base,reference){
+  await checkNav(page,'discovery',width,'戦後国会',true,reference);
+  await checkTargets(page,'#found-search,#found-year,#found-sort,#found-random,.tag-filter,.found-pager button','discovery controls');
+  const all=page.locator('.found-item'),visible=page.locator('.found-item:not([hidden])');
+  assert.equal(await all.count(),589);
+  assert.equal(await visible.count(),12);
+  assert.equal(await page.locator('#found-status').innerText(),'1–12 / 589件');
+  const originalFirst=await visible.first().getAttribute('id');
+  const last=await all.last().getAttribute('id');
+  await archiveSnap(page,width,'discovery');
+  await page.locator('[data-found-page="1"]').click();
+  assert.equal(await visible.count(),12);
+  assert.equal(await page.locator('#found-status').innerText(),'13–24 / 589件');
+  assert.notEqual(await visible.first().getAttribute('id'),originalFirst);
+  await page.locator('[data-found-page="-1"]').click();
+  assert.equal(await visible.first().getAttribute('id'),originalFirst);
+  await page.locator('#found-sort').selectOption('desc');
+  assert.equal(await visible.first().getAttribute('id'),last);
+  await page.locator('#found-sort').selectOption('asc');
+  await page.locator('#found-search').fill('エノケン');
+  assert.ok(await visible.count()>0&&await visible.count()<12);
+  assert.ok((await visible.allTextContents()).every(v=>v.includes('エノケン')));
+  await page.locator('#found-random').click();
+  assert.ok(await page.evaluate(()=>{const x=document.getElementById(decodeURIComponent(location.hash.slice(1)));return x&&!x.hidden}));
+  await page.locator('#found-search').fill('__agon_empty_8279__');
+  assert.equal(await visible.count(),0);
+  assert.equal(await page.locator('#found-status').innerText(),'0件');
+  assert.ok(await page.locator('#found-random').isDisabled());
+  await page.locator('#found-search').fill('');
+  await page.locator('.tag-filter[data-tag="スポーツ"]').click();
+  assert.ok(await visible.count()>0);
+  assert.ok((await visible.evaluateAll(es=>es.map(e=>e.dataset.tags))).every(v=>v.split('|').includes('スポーツ')));
+  await page.goto(base+'history/discovery/#'+encodeURIComponent(last));
+  await page.reload();
+  await page.waitForFunction(id=>!document.getElementById(id).hidden,last);
+  assert.equal(await page.locator('#found-status').innerText(),'589–589 / 589件');
+  assert.equal(await visible.count(),1);
+  console.log(`PASS ${width}px discovery pagination, filters, random and deep links`);
+}
 async function checkStory(page,width,label){
   const marks=await page.locator('.story-body strong').allTextContents();
   assert.ok(marks.length>0);
@@ -103,34 +181,59 @@ async function checkStory(page,width,label){
       await page.locator('.rank-row').first().waitFor();
       await checkNav(page,'history ranking',width,'戦後国会',true,reference);
       await checkTargets(page,'.year-picker button,.year-picker select,.tabs button','history ranking');
-      if(process.env.UI_SCREENSHOT_DIR&&[320,390,1440].includes(width))await page.screenshot({path:path.join(process.env.UI_SCREENSHOT_DIR,`${width}-history-shell.png`),fullPage:false});
+      await checkRanking(page,width,'history');
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
+      assert.equal(await page.locator('.story-list>a').count(),80);
+      await checkTargets(page,'.decade-jumps a','postwar decade links');
+      await archiveSnap(page,width,'history-story-index');
       await page.locator('main a[href="1959.html"]').click();
       await checkNav(page,'history article',width,'戦後国会',true,reference);
       assert.equal(await page.locator('.agon-subnav a[aria-current]').innerText(),'年別解説');
+      await archiveSnap(page,width,'history-story');
       await checkStory(page,width,'history');
       await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史',exact:true}).click();
       assert.equal(await page.locator('h1').innerText(),'政策論争史');
-      if([320,390,1440].includes(width)){
-        await page.locator('.agon-subnav').getByRole('link',{name:'歴史年表',exact:true}).click();
-        await checkNav(page,'timeline',width,'戦後国会',true,reference);
-        await checkTargets(page,'#decade,#prev-decade,#next-decade','timeline decade');
-        await page.locator('.agon-subnav').getByRole('link',{name:'ワード比較',exact:true}).click();
-        await checkNav(page,'compare',width,'戦後国会',true,reference);
-        await page.goto(base+'history/compare.html?words='+encodeURIComponent('消費税'));
-        await page.locator('#comparison').waitFor({state:'visible'});
-        await checkTargets(page,'#from-year,#until-year','comparison range');
-        await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
-        await checkNav(page,'discovery',width,'戦後国会',true,reference);
-        await checkTargets(page,'#found-search,#found-year,#found-sort,#found-random','discovery');
-      }
+      await archiveSnap(page,width,'history-debates');
+      await page.locator('.agon-subnav').getByRole('link',{name:'テーマ別',exact:true}).click();
+      await checkNav(page,'history themes',width,'戦後国会',true,reference);
+      await archiveSnap(page,width,'history-themes');
+      await page.locator('.agon-subnav').getByRole('link',{name:'歴史年表',exact:true}).click();
+      await page.locator('.timeline-entry').first().waitFor();
+      await checkNav(page,'timeline',width,'戦後国会',true,reference);
+      await checkTargets(page,'#decade,#prev-decade,#next-decade','timeline decade');
+      await page.locator('#decade').selectOption('1980');
+      assert.equal(await page.locator('.timeline-year').first().innerText(),'1980');
+      await archiveSnap(page,width,'history-timeline');
+      await checkComparison(page,width,base,'history',['消費税','所得税','法人税','税制改革'],'戦後国会',reference);
+      await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
+      await checkDiscovery(page,width,base,reference);
       await page.locator('.agon-global-nav').getByRole('link',{name:'帝国議会',exact:true}).click();
       await page.locator('.rank-row').first().waitFor();
       await checkNav(page,'imperial ranking',width,'帝国議会',true,reference);
+      await checkRanking(page,width,'imperial');
       await page.locator('.agon-subnav').getByRole('link',{name:'年別解説',exact:true}).click();
+      assert.equal(await page.locator('.story-list>a').count(),58);
+      assert.equal(await page.locator('.decade-jumps a').count(),6);
+      await checkTargets(page,'.decade-jumps a','imperial decade links');
+      await archiveSnap(page,width,'imperial-story-index');
       await page.locator('main a[href="1944.html"]').click();
       await checkNav(page,'imperial article',width,'帝国議会',true,reference);
+      await archiveSnap(page,width,'imperial-story');
       await checkStory(page,width,'imperial');
+      await page.locator('.agon-subnav').getByRole('link',{name:'歴史年表',exact:true}).click();
+      await page.locator('.timeline-entry').first().waitFor();
+      await checkNav(page,'imperial timeline',width,'帝国議会',true,reference);
+      await archiveSnap(page,width,'imperial-timeline');
+      await page.locator('.agon-subnav').getByRole('link',{name:'テーマ別',exact:true}).click();
+      await checkNav(page,'imperial themes',width,'帝国議会',true,reference);
+      await archiveSnap(page,width,'imperial-themes');
+      await page.locator('.agon-subnav').getByRole('link',{name:'政策論争史',exact:true}).click();
+      await checkNav(page,'imperial debates',width,'帝国議会',true,reference);
+      await archiveSnap(page,width,'imperial-debates');
+      await page.locator('.agon-subnav').getByRole('link',{name:'国会発掘録',exact:true}).click();
+      await checkNav(page,'imperial discovery',width,'帝国議会',true,reference);
+      await archiveSnap(page,width,'imperial-discovery');
+      await checkComparison(page,width,base,'imperial',['選挙','普通選挙','政党','議会'],'帝国議会',reference);
       await page.locator('.agon-global-brand').click();
       assert.equal(await page.url(),base);
       // A previously shared root URL retains both its session and profile hash.

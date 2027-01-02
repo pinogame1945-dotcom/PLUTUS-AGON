@@ -3,7 +3,7 @@ import re
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.assemble_site import assemble, decorate_archive, header, archive_active, ARCHIVE_NAV
+from scripts.assemble_site import assemble, decorate_archive, header, archive_active, imperial_story_index, ARCHIVE_NAV
 
 from scripts.story_editorial import edit_story, strip_repeated_rank, read_marked, render_first_marks
 
@@ -26,6 +26,8 @@ class SiteStructure(unittest.TestCase):
         self.assertIn('href="../debates/">政策論争史', out)
         self.assertIn('href="./" aria-current="page">年別解説', out)
         self.assertIn('href="../../site-shell.css?v=3"', out)
+        self.assertIn('href="../../archive-ui.css?v=1"', out)
+        self.assertIn('data-archive-view="story"', out)
         self.assertIn('name="robots" content="noindex,nofollow"', out)
         # Except for the skip-link anchor, the entire article remains byte-identical.
         old_main = re.search(r'<main[^>]*>(.*?)</main>', ARCHIVE, re.S).group(1)
@@ -87,6 +89,31 @@ class SiteStructure(unittest.TestCase):
             self.assertIn(f'href="#agon-story-{i}"',out)
             self.assertIn(f'id="agon-story-{i}"',out)
 
+    def test_imperial_index_keeps_all_annual_links_titles_and_excerpts(self):
+        groups = []
+        for start in range(1890,1950,10):
+            end = min(1947,start+9)
+            rows = "".join(f'<a class="imperial-tile" href="{y}.html"><strong>{y}年　見出し{y}</strong><small>要約{y}。</small></a>' for y in range(start,end+1))
+            groups.append(f'<h2>{start}〜{end}年</h2><div class="imperial-grid">{rows}</div>')
+        source = "\n".join(groups)
+        result = imperial_story_index(source)
+        self.assertEqual(result.count('class="decade-story"'),6)
+        self.assertEqual(result.count('class="story-list"'),6)
+        self.assertEqual(result.count('<time>'),58)
+        for y in range(1890,1948):
+            self.assertIn(f'<a href="{y}.html"><time>{y}</time><div><h3>見出し{y}</h3><p>要約{y}。</p></div></a>',result)
+        with self.assertRaises(ValueError):
+            imperial_story_index(source.replace('href="1890.html"','href="1891.html"'))
+
+    def test_discovery_switch_preserves_article_and_anchor(self):
+        root = Path('/tmp/agon-test')
+        page = root / 'history/discovery/index.html'
+        source = ARCHIVE.replace('</head>','<script defer src="discovery.js?v=1"></script></head>').replace('<p>本文','<div id="found-list"><article class="found-item" id="1947-example">発言記録</article></div><p>本文')
+        out = decorate_archive(root,page,'history',source)
+        self.assertIn('src="../../archive-discovery.js?v=1"',out)
+        self.assertNotIn('src="discovery.js?v=1"',out)
+        self.assertIn('<article class="found-item" id="1947-example">発言記録</article>',out)
+
     def test_active_sections(self):
         for filename, active in [('index.html','ranking'),('topics/tax.html','themes'),('themes/tax.html','themes'),('themes.html','themes'),('debates/index.html','debates'),('compare.html','compare'),('timeline.html','timeline'),('discovery/review-1947-1956.html','discovery')]:
             with self.subTest(filename=filename):
@@ -101,7 +128,7 @@ class SiteStructure(unittest.TestCase):
                 else: (source/file).write_bytes((ROOT/file).read_bytes())
             for directory in ('data','photos','portal'):
                 (source/directory).mkdir()
-            for file in ('index.html','site-shell.css','legacy-route.js'):
+            for file in ('index.html','site-shell.css','legacy-route.js','archive-ui.css','archive-discovery.js'):
                 (source/'portal'/file).write_bytes((ROOT/'portal'/file).read_bytes())
             (source/'data'/'example.json').write_text('{}')
             (source/'photos'/'example.webp').write_bytes(b'example')
@@ -132,6 +159,8 @@ class SiteStructure(unittest.TestCase):
             self.assertIn('id="session-select"',act)
             self.assertIn('site-shell.css?v=3',act)
             self.assertIn('site-shell.css?v=3',portal)
+            self.assertNotIn('archive-ui.css', act)
+            self.assertNotIn('archive-ui.css', portal)
             self.assertEqual((source/'index.html').read_bytes(),(ROOT/'index.html').read_bytes())
             self.assertEqual((output/'data'/'example.json').read_text(),'{}')
             self.assertEqual((output/'photos'/'example.webp').read_bytes(),b'example')
